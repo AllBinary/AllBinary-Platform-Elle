@@ -1,0 +1,75 @@
+// jpackage org.allbinary.business.context.modules.storefront
+// jclass StoreFrontsData extends Object
+// jfield StoreFrontsData TYPE RETAIL SUBSCRIPTION AUCTION NEWS BLOG FORUM
+let StoreFrontsData__sinit: i64 = 0;
+let StoreFrontsData__sv_instance: i64 = 0;
+fn StoreFrontsData__sget_instance() -> i64 {
+    StoreFrontsData__clinit();
+    return StoreFrontsData__sv_instance;
+}
+fn StoreFrontsData__sset_instance(i64 v_v) -> i64 {
+    StoreFrontsData__clinit();
+    StoreFrontsData__sv_instance = v_v;
+    return v_v;
+}
+fn StoreFrontsData__clinit() -> i64 {
+    if StoreFrontsData__sinit != 0 {
+        return 0;
+    }
+    StoreFrontsData__sinit = 1;
+    Object__clinit();
+    StoreFrontsData__sv_instance = StoreFrontsData__new_0();
+    return 0;
+}
+fn StoreFrontsData__initFields(i64 v_this) -> i64 {
+    StoreFrontsData__uset_TYPE(v_this, jr_str(jr_lit("STOREFRONTS_TYPE")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_RETAIL(v_this, jr_str(jr_lit("STOREFRONTS_RETAIL")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_SUBSCRIPTION(v_this, jr_str(jr_lit("STOREFRONTS_SUBSCRIPTION")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_AUCTION(v_this, jr_str(jr_lit("STOREFRONTS_AUCTION")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_NEWS(v_this, jr_str(jr_lit("STOREFRONTS_NEWS")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_BLOG(v_this, jr_str(jr_lit("STOREFRONTS_BLOG")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontsData__uset_FORUM(v_this, jr_str(jr_lit("STOREFRONTS_FORUM")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreFrontsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return StoreFrontsData__initFields(v_this);
+}
+fn StoreFrontsData__new_0() -> i64 {
+    StoreFrontsData__clinit();
+    v_this: i64 = jnew(jcid_StoreFrontsData, jsize_StoreFrontsData);
+    StoreFrontsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StoreFrontsData__s_getInstance_0() -> i64 {
+    StoreFrontsData__clinit();
+    return StoreFrontsData__sget_instance();
+}
+

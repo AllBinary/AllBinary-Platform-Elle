@@ -1,0 +1,40 @@
+// jpackage org.allbinary.logic.math
+// jclass PrimitiveIntUtil extends Object
+let PrimitiveIntUtil__sinit: i64 = 0;
+fn PrimitiveIntUtil__clinit() -> i64 {
+    if PrimitiveIntUtil__sinit != 0 {
+        return 0;
+    }
+    PrimitiveIntUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PrimitiveIntUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PrimitiveIntUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PrimitiveIntUtil__initFields(v_this);
+    return 0;
+}
+fn PrimitiveIntUtil__new_0() -> i64 {
+    PrimitiveIntUtil__clinit();
+    v_this: i64 = jnew(jcid_PrimitiveIntUtil, jsize_PrimitiveIntUtil);
+    PrimitiveIntUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PrimitiveIntUtil__s_getArrayInstance_0() -> i64 {
+    PrimitiveIntUtil__clinit();
+    return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0());
+}
+fn PrimitiveIntUtil__s_getTwoDimensionalArrayInstance_0() -> i64 {
+    PrimitiveIntUtil__clinit();
+    return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0());
+}
+

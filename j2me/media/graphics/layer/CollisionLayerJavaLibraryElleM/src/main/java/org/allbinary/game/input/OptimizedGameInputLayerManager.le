@@ -1,0 +1,32 @@
+// jpackage org.allbinary.game.input
+// jclass OptimizedGameInputLayerManager extends LayerManager
+let OptimizedGameInputLayerManager__sinit: i64 = 0;
+fn OptimizedGameInputLayerManager__clinit() -> i64 {
+    if OptimizedGameInputLayerManager__sinit != 0 {
+        return 0;
+    }
+    OptimizedGameInputLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+}
+fn OptimizedGameInputLayerManager__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OptimizedGameInputLayerManager__init_0(i64 v_this) -> i64 {
+    LayerManager__init_1(v_this, LayerManagerNoDebug__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OptimizedGameInputLayerManager__initFields(v_this);
+    return 0;
+}
+fn OptimizedGameInputLayerManager__new_0() -> i64 {
+    OptimizedGameInputLayerManager__clinit();
+    v_this: i64 = jnew(jcid_OptimizedGameInputLayerManager, jsize_OptimizedGameInputLayerManager);
+    OptimizedGameInputLayerManager__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

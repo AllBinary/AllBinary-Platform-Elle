@@ -1,0 +1,87 @@
+// jpackage org.allbinary.globals
+// jclass UrlGlobalsData extends Object
+let UrlGlobalsData__sinit: i64 = 0;
+let UrlGlobalsData__sv_NAME: i64 = 0;
+fn UrlGlobalsData__sget_NAME() -> i64 {
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_NAME;
+}
+fn UrlGlobalsData__sset_NAME(i64 v_v) -> i64 {
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_NAME = v_v;
+    return v_v;
+}
+let UrlGlobalsData__sv_WEBAPPPATH: i64 = 0;
+fn UrlGlobalsData__sget_WEBAPPPATH() -> i64 {
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_WEBAPPPATH;
+}
+fn UrlGlobalsData__sset_WEBAPPPATH(i64 v_v) -> i64 {
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_WEBAPPPATH = v_v;
+    return v_v;
+}
+let UrlGlobalsData__sv_TESTINGMODE: i64 = 0;
+fn UrlGlobalsData__sget_TESTINGMODE() -> i64 {
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_TESTINGMODE;
+}
+fn UrlGlobalsData__sset_TESTINGMODE(i64 v_v) -> i64 {
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_TESTINGMODE = v_v;
+    return v_v;
+}
+let UrlGlobalsData__sv_TESTINGHTMLPATH: i64 = 0;
+fn UrlGlobalsData__sget_TESTINGHTMLPATH() -> i64 {
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_TESTINGHTMLPATH;
+}
+fn UrlGlobalsData__sset_TESTINGHTMLPATH(i64 v_v) -> i64 {
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_TESTINGHTMLPATH = v_v;
+    return v_v;
+}
+let UrlGlobalsData__sv_MAINPATH: i64 = 0;
+fn UrlGlobalsData__sget_MAINPATH() -> i64 {
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_MAINPATH;
+}
+fn UrlGlobalsData__sset_MAINPATH(i64 v_v) -> i64 {
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_MAINPATH = v_v;
+    return v_v;
+}
+fn UrlGlobalsData__clinit() -> i64 {
+    if UrlGlobalsData__sinit != 0 {
+        return 0;
+    }
+    UrlGlobalsData__sinit = 1;
+    Object__clinit();
+    UrlGlobalsData__sv_NAME = jr_str(jr_lit("URLGLOBALS_NAME"));
+    UrlGlobalsData__sv_WEBAPPPATH = jr_str(jr_lit("URLGLOBALS_WEBAPPPATH"));
+    UrlGlobalsData__sv_TESTINGMODE = jr_str(jr_lit("URLGLOBALS_TESTINGMODE"));
+    UrlGlobalsData__sv_TESTINGHTMLPATH = jr_str(jr_lit("URLGLOBALS_TESTINGHTMLPATH"));
+    UrlGlobalsData__sv_MAINPATH = jr_str(jr_lit("URLGLOBALS_MAINPATH"));
+    return 0;
+}
+fn UrlGlobalsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UrlGlobalsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UrlGlobalsData__initFields(v_this);
+    return 0;
+}
+fn UrlGlobalsData__new_0() -> i64 {
+    UrlGlobalsData__clinit();
+    v_this: i64 = jnew(jcid_UrlGlobalsData, jsize_UrlGlobalsData);
+    UrlGlobalsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

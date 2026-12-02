@@ -1,0 +1,47 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass FileDomDataModel extends Object implements DomNodeInterface
+// jfield FileDomDataModel file
+let FileDomDataModel__sinit: i64 = 0;
+fn FileDomDataModel__clinit() -> i64 {
+    if FileDomDataModel__sinit != 0 {
+        return 0;
+    }
+    FileDomDataModel__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn FileDomDataModel__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FileDomDataModel__init_1(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FileDomDataModel__initFields(v_this);
+    FileDomDataModel__uset_file(v_this, l_file);
+    return 0;
+}
+fn FileDomDataModel__new_1(i64 p_file) -> i64 {
+    FileDomDataModel__clinit();
+    v_this: i64 = jnew(jcid_FileDomDataModel, jsize_FileDomDataModel);
+    FileDomDataModel__init_1(v_this, p_file);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FileDomDataModel__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_tableMappingInterface: i64 = FileTableMapping__new_1(FileDomDataModel__uget_file(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_hashMap: i64 = jm_toHashMap_0(l_tableMappingInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str(jr_lit("file")), l_hashMap);
+}
+

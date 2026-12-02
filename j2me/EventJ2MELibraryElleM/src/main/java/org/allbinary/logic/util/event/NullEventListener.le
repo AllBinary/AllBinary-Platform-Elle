@@ -1,0 +1,46 @@
+// jpackage org.allbinary.logic.util.event
+// jclass NullEventListener extends Object implements EventListenerInterface
+let NullEventListener__sinit: i64 = 0;
+let NullEventListener__sv_NULL_EVENT_LISTENER: i64 = 0;
+fn NullEventListener__sget_NULL_EVENT_LISTENER() -> i64 {
+    NullEventListener__clinit();
+    return NullEventListener__sv_NULL_EVENT_LISTENER;
+}
+fn NullEventListener__sset_NULL_EVENT_LISTENER(i64 v_v) -> i64 {
+    NullEventListener__clinit();
+    NullEventListener__sv_NULL_EVENT_LISTENER = v_v;
+    return v_v;
+}
+fn NullEventListener__clinit() -> i64 {
+    if NullEventListener__sinit != 0 {
+        return 0;
+    }
+    NullEventListener__sinit = 1;
+    Object__clinit();
+    NullEventListener__sv_NULL_EVENT_LISTENER = NullEventListener__new_0();
+    return 0;
+}
+fn NullEventListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullEventListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullEventListener__initFields(v_this);
+}
+fn NullEventListener__new_0() -> i64 {
+    NullEventListener__clinit();
+    v_this: i64 = jnew(jcid_NullEventListener, jsize_NullEventListener);
+    NullEventListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    return 0;
+}
+

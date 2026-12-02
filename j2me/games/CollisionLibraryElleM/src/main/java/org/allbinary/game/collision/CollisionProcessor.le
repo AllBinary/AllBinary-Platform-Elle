@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.collision
+// jclass CollisionProcessor extends Object
+let CollisionProcessor__sinit: i64 = 0;
+fn CollisionProcessor__clinit() -> i64 {
+    if CollisionProcessor__sinit != 0 {
+        return 0;
+    }
+    CollisionProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CollisionProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CollisionProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CollisionProcessor__initFields(v_this);
+}
+fn CollisionProcessor__new_0() -> i64 {
+    CollisionProcessor__clinit();
+    v_this: i64 = jnew(jcid_CollisionProcessor, jsize_CollisionProcessor);
+    CollisionProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollisionProcessor__m_isCollision_2__pOO(i64 v_this, i64 p_myLayer, i64 p_myLayer2) -> i64 {
+    l_myLayer: i64 = p_myLayer;
+    l_myLayer2: i64 = p_myLayer2;
+    return 0;
+}
+

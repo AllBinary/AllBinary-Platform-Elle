@@ -1,0 +1,73 @@
+// jpackage org.allbinary.vector
+// jclass VectorInfo extends Object
+// jfield VectorInfo width height points totalFrames
+let VectorInfo__sinit: i64 = 0;
+fn VectorInfo__clinit() -> i64 {
+    if VectorInfo__sinit != 0 {
+        return 0;
+    }
+    VectorInfo__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn VectorInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn VectorInfo__init_4(i64 v_this, i64 p_width, i64 p_height, i64 p_points, i64 p_totalFrames) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_points: i64 = p_points;
+    l_totalFrames: i64 = p_totalFrames;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    VectorInfo__initFields(v_this);
+    VectorInfo__uset_width(v_this, l_width);
+    VectorInfo__uset_height(v_this, l_height);
+    VectorInfo__uset_points(v_this, l_points);
+    VectorInfo__uset_totalFrames(v_this, l_totalFrames);
+    return 0;
+}
+fn VectorInfo__new_4(i64 p_width, i64 p_height, i64 p_points, i64 p_totalFrames) -> i64 {
+    VectorInfo__clinit();
+    v_this: i64 = jnew(jcid_VectorInfo, jsize_VectorInfo);
+    VectorInfo__init_4(v_this, p_width, p_height, p_points, p_totalFrames);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn VectorInfo__m_getWidth_0(i64 v_this) -> i64 {
+    return VectorInfo__uget_width(v_this);
+}
+fn VectorInfo__m_setWidth_1__pI(i64 v_this, i64 p_width) -> i64 {
+    l_width: i64 = p_width;
+    VectorInfo__uset_width(v_this, l_width);
+    return 0;
+}
+fn VectorInfo__m_getHeight_0(i64 v_this) -> i64 {
+    return VectorInfo__uget_height(v_this);
+}
+fn VectorInfo__m_setHeight_1__pI(i64 v_this, i64 p_height) -> i64 {
+    l_height: i64 = p_height;
+    VectorInfo__uset_height(v_this, l_height);
+    return 0;
+}
+fn VectorInfo__m_getPoints_0(i64 v_this) -> i64 {
+    return VectorInfo__uget_points(v_this);
+}
+fn VectorInfo__m_setPoints_1__pA(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    VectorInfo__uset_points(v_this, l_points);
+    return 0;
+}
+fn VectorInfo__m_getTotalFrames_0(i64 v_this) -> i64 {
+    return VectorInfo__uget_totalFrames(v_this);
+}
+fn VectorInfo__m_setTotalFrames_1__pI(i64 v_this, i64 p_totalFrames) -> i64 {
+    l_totalFrames: i64 = p_totalFrames;
+    VectorInfo__uset_totalFrames(v_this, l_totalFrames);
+    return 0;
+}
+

@@ -1,0 +1,102 @@
+// jpackage org.allbinary.input.motion.button
+// jclass CancelTouchButtonInputFactory extends Object
+// jfield CancelTouchButtonInputFactory cancelInputArray
+let CancelTouchButtonInputFactory__sinit: i64 = 0;
+let CancelTouchButtonInputFactory__sv_instance: i64 = 0;
+fn CancelTouchButtonInputFactory__sget_instance() -> i64 {
+    CancelTouchButtonInputFactory__clinit();
+    return CancelTouchButtonInputFactory__sv_instance;
+}
+fn CancelTouchButtonInputFactory__sset_instance(i64 v_v) -> i64 {
+    CancelTouchButtonInputFactory__clinit();
+    CancelTouchButtonInputFactory__sv_instance = v_v;
+    return v_v;
+}
+fn CancelTouchButtonInputFactory__clinit() -> i64 {
+    if CancelTouchButtonInputFactory__sinit != 0 {
+        return 0;
+    }
+    CancelTouchButtonInputFactory__sinit = 1;
+    Object__clinit();
+    CancelTouchButtonInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn CancelTouchButtonInputFactory__initFields(i64 v_this) -> i64 {
+    CancelTouchButtonInputFactory__uset_cancelInputArray(v_this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CancelTouchButtonInputFactory__s_getInstance_0() -> i64 {
+    CancelTouchButtonInputFactory__clinit();
+    if jt(CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        CancelTouchButtonInputFactory__sset_instance(CancelTouchButtonInputFactory__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return CancelTouchButtonInputFactory__sget_instance();
+}
+fn CancelTouchButtonInputFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CancelTouchButtonInputFactory__initFields(v_this);
+    l_basicTouchInputFactory: i64 = BasicTouchInputFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this)) - 1);
+        v_jfirst_N67580: i64 = 1;
+        while true {
+            if v_jfirst_N67580 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N67580 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), l_index, jgetf_NONE(l_basicTouchInputFactory));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), jm_getSourceId_0(jgetf_UP(l_basicTouchInputFactory)), jgetf_DOWN(l_basicTouchInputFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), jm_getSourceId_0(jgetf_DOWN(l_basicTouchInputFactory)), jgetf_UP(l_basicTouchInputFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), jm_getSourceId_0(jgetf_LEFT(l_basicTouchInputFactory)), jgetf_RIGHT(l_basicTouchInputFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), jm_getSourceId_0(jgetf_RIGHT(l_basicTouchInputFactory)), jgetf_LEFT(l_basicTouchInputFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CancelTouchButtonInputFactory__new_0() -> i64 {
+    CancelTouchButtonInputFactory__clinit();
+    v_this: i64 = jnew(jcid_CancelTouchButtonInputFactory, jsize_CancelTouchButtonInputFactory);
+    CancelTouchButtonInputFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CancelTouchButtonInputFactory__m_getCancel_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(v_this), jm_getSourceId_0(l_touchButtonInput));
+}
+

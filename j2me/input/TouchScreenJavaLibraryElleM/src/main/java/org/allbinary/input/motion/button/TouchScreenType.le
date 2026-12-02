@@ -1,0 +1,41 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchScreenType extends Object
+// jfield TouchScreenType name
+let TouchScreenType__sinit: i64 = 0;
+fn TouchScreenType__clinit() -> i64 {
+    if TouchScreenType__sinit != 0 {
+        return 0;
+    }
+    TouchScreenType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TouchScreenType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchScreenType__init_1(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TouchScreenType__initFields(v_this);
+    TouchScreenType__uset_name(v_this, l_name);
+    return 0;
+}
+fn TouchScreenType__new_1(i64 p_name) -> i64 {
+    TouchScreenType__clinit();
+    v_this: i64 = jnew(jcid_TouchScreenType, jsize_TouchScreenType);
+    TouchScreenType__init_1(v_this, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchScreenType__m_getName_0(i64 v_this) -> i64 {
+    return TouchScreenType__uget_name(v_this);
+}
+fn TouchScreenType__m_toString_0(i64 v_this) -> i64 {
+    return jm_getName_0(v_this);
+}
+

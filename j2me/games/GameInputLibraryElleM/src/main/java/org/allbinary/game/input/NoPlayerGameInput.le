@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.input
+// jclass NoPlayerGameInput extends PlayerGameInput
+let NoPlayerGameInput__sinit: i64 = 0;
+let NoPlayerGameInput__sv_SINGLETON: i64 = 0;
+fn NoPlayerGameInput__sget_SINGLETON() -> i64 {
+    NoPlayerGameInput__clinit();
+    return NoPlayerGameInput__sv_SINGLETON;
+}
+fn NoPlayerGameInput__sset_SINGLETON(i64 v_v) -> i64 {
+    NoPlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NoPlayerGameInput__clinit() -> i64 {
+    if NoPlayerGameInput__sinit != 0 {
+        return 0;
+    }
+    NoPlayerGameInput__sinit = 1;
+    PlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = NoPlayerGameInput__new_0();
+    return 0;
+}
+fn NoPlayerGameInput__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoPlayerGameInput__s_getInstance_0() -> i64 {
+    NoPlayerGameInput__clinit();
+    return NoPlayerGameInput__sget_SINGLETON();
+}
+fn NoPlayerGameInput__init_0(i64 v_this) -> i64 {
+    PlayerGameInput__init_3(v_this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
+    if jexc != 0 {
+        return 0;
+    }
+    NoPlayerGameInput__initFields(v_this);
+    return 0;
+}
+fn NoPlayerGameInput__new_0() -> i64 {
+    NoPlayerGameInput__clinit();
+    v_this: i64 = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput);
+    NoPlayerGameInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    return 0;
+}
+fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    return 0;
+}
+

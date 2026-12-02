@@ -1,0 +1,74 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass DemoCanvasBasicStartInputProcessor extends BasicMenuInputProcessor
+let DemoCanvasBasicStartInputProcessor__sinit: i64 = 0;
+fn DemoCanvasBasicStartInputProcessor__clinit() -> i64 {
+    if DemoCanvasBasicStartInputProcessor__sinit != 0 {
+        return 0;
+    }
+    DemoCanvasBasicStartInputProcessor__sinit = 1;
+    BasicMenuInputProcessor__clinit();
+    return 0;
+}
+fn DemoCanvasBasicStartInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DemoCanvasBasicStartInputProcessor__init_2(i64 v_this, i64 p_gameKeyEventList, i64 p_gameCanvas) -> i64 {
+    l_gameKeyEventList: i64 = p_gameKeyEventList;
+    l_gameCanvas: i64 = p_gameCanvas;
+    BasicMenuInputProcessor__init_3(v_this, l_gameKeyEventList, (-1), l_gameCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    DemoCanvasBasicStartInputProcessor__initFields(v_this);
+    return 0;
+}
+fn DemoCanvasBasicStartInputProcessor__new_2(i64 p_gameKeyEventList, i64 p_gameCanvas) -> i64 {
+    DemoCanvasBasicStartInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_DemoCanvasBasicStartInputProcessor, jsize_DemoCanvasBasicStartInputProcessor);
+    DemoCanvasBasicStartInputProcessor__init_2(v_this, p_gameKeyEventList, p_gameCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(i64 v_this) -> i64 {
+    l_list: i64 = jm_getGameKeyEventList_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    l_gameKeyEvent: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N76742: i64 = 1;
+        while true {
+            if v_jfirst_N76742 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N76742 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Start GameKey: "))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), v_this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_commandAction_2__hUU(jm_getCustomCommandListener_0(jm_getCanvas_0(v_this)), jgetf_START_COMMAND(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS());
+    if jexc != 0 {
+        return 0;
+    }
+    return l_size;
+}
+

@@ -1,0 +1,51 @@
+// jpackage org.osgi.framework
+// jclass NullServiceReferenceFactory extends Object
+// jfield NullServiceReferenceFactory NULL_SERVICE_REFERENCE
+let NullServiceReferenceFactory__sinit: i64 = 0;
+let NullServiceReferenceFactory__sv_instance: i64 = 0;
+fn NullServiceReferenceFactory__sget_instance() -> i64 {
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sv_instance;
+}
+fn NullServiceReferenceFactory__sset_instance(i64 v_v) -> i64 {
+    NullServiceReferenceFactory__clinit();
+    NullServiceReferenceFactory__sv_instance = v_v;
+    return v_v;
+}
+fn NullServiceReferenceFactory__clinit() -> i64 {
+    if NullServiceReferenceFactory__sinit != 0 {
+        return 0;
+    }
+    NullServiceReferenceFactory__sinit = 1;
+    Object__clinit();
+    NullServiceReferenceFactory__sv_instance = NullServiceReferenceFactory__new_0();
+    return 0;
+}
+fn NullServiceReferenceFactory__initFields(i64 v_this) -> i64 {
+    NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE(v_this, NullServiceReference__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullServiceReferenceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullServiceReferenceFactory__initFields(v_this);
+}
+fn NullServiceReferenceFactory__new_0() -> i64 {
+    NullServiceReferenceFactory__clinit();
+    v_this: i64 = jnew(jcid_NullServiceReferenceFactory, jsize_NullServiceReferenceFactory);
+    NullServiceReferenceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullServiceReferenceFactory__s_getInstance_0() -> i64 {
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sget_instance();
+}
+

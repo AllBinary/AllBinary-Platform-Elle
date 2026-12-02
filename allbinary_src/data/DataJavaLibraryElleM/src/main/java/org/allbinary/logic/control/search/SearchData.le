@@ -1,0 +1,285 @@
+// jpackage org.allbinary.logic.control.search
+// jclass SearchData extends Object
+let SearchData__sinit: i64 = 0;
+let SearchData__sv_TOTAL_NUMBER_PAGES: i64 = 0;
+fn SearchData__sget_TOTAL_NUMBER_PAGES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_PAGES;
+}
+fn SearchData__sset_TOTAL_NUMBER_PAGES(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_PAGES = v_v;
+    return v_v;
+}
+let SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: i64 = 0;
+fn SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE;
+}
+fn SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = v_v;
+    return v_v;
+}
+let SearchData__sv_TOTAL_NUMBER_ITEMS: i64 = 0;
+fn SearchData__sget_TOTAL_NUMBER_ITEMS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TOTAL_NUMBER_ITEMS;
+}
+fn SearchData__sset_TOTAL_NUMBER_ITEMS(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TOTAL_NUMBER_ITEMS = v_v;
+    return v_v;
+}
+let SearchData__sv_DEFAULT_PAGE_LENGTH: i64 = 0;
+fn SearchData__sget_DEFAULT_PAGE_LENGTH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_DEFAULT_PAGE_LENGTH;
+}
+fn SearchData__sset_DEFAULT_PAGE_LENGTH(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_DEFAULT_PAGE_LENGTH = v_v;
+    return v_v;
+}
+let SearchData__sv_GENERATESTATICPAGES: i64 = 0;
+fn SearchData__sget_GENERATESTATICPAGES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_GENERATESTATICPAGES;
+}
+fn SearchData__sset_GENERATESTATICPAGES(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_GENERATESTATICPAGES = v_v;
+    return v_v;
+}
+let SearchData__sv_SEARCHBYSUMMARY: i64 = 0;
+fn SearchData__sget_SEARCHBYSUMMARY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYSUMMARY;
+}
+fn SearchData__sset_SEARCHBYSUMMARY(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYSUMMARY = v_v;
+    return v_v;
+}
+let SearchData__sv_SEARCHBYDESCRIPTION: i64 = 0;
+fn SearchData__sget_SEARCHBYDESCRIPTION() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYDESCRIPTION;
+}
+fn SearchData__sset_SEARCHBYDESCRIPTION(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYDESCRIPTION = v_v;
+    return v_v;
+}
+let SearchData__sv_SEARCHBYCATEGORY: i64 = 0;
+fn SearchData__sget_SEARCHBYCATEGORY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHBYCATEGORY;
+}
+fn SearchData__sset_SEARCHBYCATEGORY(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHBYCATEGORY = v_v;
+    return v_v;
+}
+let SearchData__sv_SEARCHCATEGORIES: i64 = 0;
+fn SearchData__sget_SEARCHCATEGORIES() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCHCATEGORIES;
+}
+fn SearchData__sset_SEARCHCATEGORIES(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCHCATEGORIES = v_v;
+    return v_v;
+}
+let SearchData__sv_FILENAME: i64 = 0;
+fn SearchData__sget_FILENAME() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FILENAME;
+}
+fn SearchData__sset_FILENAME(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FILENAME = v_v;
+    return v_v;
+}
+let SearchData__sv_COLUMNNAME: i64 = 0;
+fn SearchData__sget_COLUMNNAME() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_COLUMNNAME;
+}
+fn SearchData__sset_COLUMNNAME(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_COLUMNNAME = v_v;
+    return v_v;
+}
+let SearchData__sv_COLUMNVALUE: i64 = 0;
+fn SearchData__sget_COLUMNVALUE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_COLUMNVALUE;
+}
+fn SearchData__sset_COLUMNVALUE(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_COLUMNVALUE = v_v;
+    return v_v;
+}
+let SearchData__sv_PARAMS: i64 = 0;
+fn SearchData__sget_PARAMS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PARAMS;
+}
+fn SearchData__sset_PARAMS(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PARAMS = v_v;
+    return v_v;
+}
+let SearchData__sv_LENGTH: i64 = 0;
+fn SearchData__sget_LENGTH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_LENGTH;
+}
+fn SearchData__sset_LENGTH(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_LENGTH = v_v;
+    return v_v;
+}
+let SearchData__sv_ORDER: i64 = 0;
+fn SearchData__sget_ORDER() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_ORDER;
+}
+fn SearchData__sset_ORDER(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_ORDER = v_v;
+    return v_v;
+}
+let SearchData__sv_PAGE: i64 = 0;
+fn SearchData__sget_PAGE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PAGE;
+}
+fn SearchData__sset_PAGE(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PAGE = v_v;
+    return v_v;
+}
+let SearchData__sv_FIELDS: i64 = 0;
+fn SearchData__sget_FIELDS() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FIELDS;
+}
+fn SearchData__sset_FIELDS(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FIELDS = v_v;
+    return v_v;
+}
+let SearchData__sv_FIELD: i64 = 0;
+fn SearchData__sget_FIELD() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_FIELD;
+}
+fn SearchData__sset_FIELD(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_FIELD = v_v;
+    return v_v;
+}
+let SearchData__sv_SORTBY: i64 = 0;
+fn SearchData__sget_SORTBY() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SORTBY;
+}
+fn SearchData__sset_SORTBY(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SORTBY = v_v;
+    return v_v;
+}
+let SearchData__sv_TYPE: i64 = 0;
+fn SearchData__sget_TYPE() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_TYPE;
+}
+fn SearchData__sset_TYPE(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_TYPE = v_v;
+    return v_v;
+}
+let SearchData__sv_PAGE_INFO: i64 = 0;
+fn SearchData__sget_PAGE_INFO() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_PAGE_INFO;
+}
+fn SearchData__sset_PAGE_INFO(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_PAGE_INFO = v_v;
+    return v_v;
+}
+let SearchData__sv_SEARCH: i64 = 0;
+fn SearchData__sget_SEARCH() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_SEARCH;
+}
+fn SearchData__sset_SEARCH(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_SEARCH = v_v;
+    return v_v;
+}
+let SearchData__sv_MAKEPUBLIC: i64 = 0;
+fn SearchData__sget_MAKEPUBLIC() -> i64 {
+    SearchData__clinit();
+    return SearchData__sv_MAKEPUBLIC;
+}
+fn SearchData__sset_MAKEPUBLIC(i64 v_v) -> i64 {
+    SearchData__clinit();
+    SearchData__sv_MAKEPUBLIC = v_v;
+    return v_v;
+}
+fn SearchData__clinit() -> i64 {
+    if SearchData__sinit != 0 {
+        return 0;
+    }
+    SearchData__sinit = 1;
+    Object__clinit();
+    SearchData__sv_TOTAL_NUMBER_PAGES = jr_str(jr_lit("SEARCHDATA_TOTALNUMBEROFPAGES"));
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE = jr_str(jr_lit("SEARCHDATA_TOTALNUMBEROFITEMSONTHISPAGE"));
+    SearchData__sv_TOTAL_NUMBER_ITEMS = jr_str(jr_lit("SEARCHDATA_TOTALNUMBEROFITEMS"));
+    SearchData__sv_DEFAULT_PAGE_LENGTH = 10;
+    SearchData__sv_GENERATESTATICPAGES = jr_str(jr_lit("Generate Static Pages"));
+    SearchData__sv_SEARCHBYSUMMARY = jr_str(jr_lit("Search By Summary"));
+    SearchData__sv_SEARCHBYDESCRIPTION = jr_str(jr_lit("Search By Description"));
+    SearchData__sv_SEARCHBYCATEGORY = jr_str(jr_lit("Search By Category"));
+    SearchData__sv_SEARCHCATEGORIES = jr_str(jr_lit("Search Categories"));
+    SearchData__sv_FILENAME = jr_str(jr_lit("SEARCHDATA_BASEFILENAME"));
+    SearchData__sv_COLUMNNAME = jr_str(jr_lit("COLUMN_NAME"));
+    SearchData__sv_COLUMNVALUE = jr_str(jr_lit("COLUMN_VALUE"));
+    SearchData__sv_PARAMS = jr_str(jr_lit("SEARCHDATA_PARAMS"));
+    SearchData__sv_LENGTH = jr_str(jr_lit("SEARCHDATA_LENGTH"));
+    SearchData__sv_ORDER = jr_str(jr_lit("SEARCHDATA_ORDER"));
+    SearchData__sv_PAGE = jr_str(jr_lit("SEARCHDATA_PAGE"));
+    SearchData__sv_FIELDS = jr_str(jr_lit("SEARCHDATA_FIELDS"));
+    SearchData__sv_FIELD = jr_str(jr_lit("SEARCHDATA_FIELD"));
+    SearchData__sv_SORTBY = jr_str(jr_lit("SEARCHDATA_SORTBY"));
+    SearchData__sv_TYPE = jr_str(jr_lit("SEARCHDATA_TYPE"));
+    SearchData__sv_PAGE_INFO = jr_str(jr_lit("pageInfo"));
+    SearchData__sv_SEARCH = jr_str(jr_lit("search"));
+    SearchData__sv_MAKEPUBLIC = jr_str(jr_lit("Make Public"));
+    return 0;
+}
+fn SearchData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SearchData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SearchData__initFields(v_this);
+    return 0;
+}
+fn SearchData__new_0() -> i64 {
+    SearchData__clinit();
+    v_this: i64 = jnew(jcid_SearchData, jsize_SearchData);
+    SearchData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

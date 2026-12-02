@@ -1,0 +1,60 @@
+// jpackage org.allbinary.graphics.j2me.workarea.tools.event
+// jclass MyGraphicItemEvent extends EventObject
+let MyGraphicItemEvent__sinit: i64 = 0;
+fn MyGraphicItemEvent__clinit() -> i64 {
+    if MyGraphicItemEvent__sinit != 0 {
+        return 0;
+    }
+    MyGraphicItemEvent__sinit = 1;
+    EventObject__clinit();
+    return 0;
+}
+fn MyGraphicItemEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MyGraphicItemEvent__init_1(i64 v_this, i64 p_source) -> i64 {
+    l_source: i64 = p_source;
+    EventObject__init_1(v_this, l_source);
+    if jexc != 0 {
+        return 0;
+    }
+    MyGraphicItemEvent__initFields(v_this);
+    return 0;
+}
+fn MyGraphicItemEvent__new_1(i64 p_source) -> i64 {
+    MyGraphicItemEvent__clinit();
+    v_this: i64 = jnew(jcid_MyGraphicItemEvent, jsize_MyGraphicItemEvent);
+    MyGraphicItemEvent__init_1(v_this, p_source);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MyGraphicItemEvent__m_getSource_0(i64 v_this) -> i64 {
+    return EventObject__m_getSource_0(v_this);
+}
+fn MyGraphicItemEvent__m_toString_0(i64 v_this) -> i64 {
+    return EventObject__m_toString_0(v_this);
+}
+fn MyGraphicItemEvent__m_getCommand_0(i64 v_this) -> i64 {
+    l_myEventSource: i64 = jm_getSource_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getCommand_0(l_myEventSource);
+}
+fn MyGraphicItemEvent__m_getTreeNode_0(i64 v_this) -> i64 {
+    l_myEventSource: i64 = jm_getSource_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getTreeNode_0(l_myEventSource);
+}
+fn MyGraphicItemEvent__m_getAngle_0(i64 v_this) -> i64 {
+    l_myEventSource: i64 = jm_getSource_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getAngle_0(l_myEventSource);
+}
+

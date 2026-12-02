@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics
+// jclass ScreenCaptureFactory extends Object
+let ScreenCaptureFactory__sinit: i64 = 0;
+let ScreenCaptureFactory__sv_instance: i64 = 0;
+fn ScreenCaptureFactory__sget_instance() -> i64 {
+    ScreenCaptureFactory__clinit();
+    return ScreenCaptureFactory__sv_instance;
+}
+fn ScreenCaptureFactory__sset_instance(i64 v_v) -> i64 {
+    ScreenCaptureFactory__clinit();
+    ScreenCaptureFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ScreenCaptureFactory__clinit() -> i64 {
+    if ScreenCaptureFactory__sinit != 0 {
+        return 0;
+    }
+    ScreenCaptureFactory__sinit = 1;
+    Object__clinit();
+    ScreenCaptureFactory__sv_instance = ScreenCaptureNoneFactory__s_getInstance_0();
+    return 0;
+}
+fn ScreenCaptureFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScreenCaptureFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ScreenCaptureFactory__initFields(v_this);
+}
+fn ScreenCaptureFactory__new_0() -> i64 {
+    ScreenCaptureFactory__clinit();
+    v_this: i64 = jnew(jcid_ScreenCaptureFactory, jsize_ScreenCaptureFactory);
+    ScreenCaptureFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScreenCaptureFactory__s_getInstance_0() -> i64 {
+    ScreenCaptureFactory__clinit();
+    return ScreenCaptureFactory__sget_instance();
+}
+

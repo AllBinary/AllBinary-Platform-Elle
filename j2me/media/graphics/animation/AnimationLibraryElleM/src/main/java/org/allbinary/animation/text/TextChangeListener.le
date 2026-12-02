@@ -1,0 +1,49 @@
+// jpackage org.allbinary.animation.text
+// jclass TextChangeListener extends Object
+let TextChangeListener__sinit: i64 = 0;
+let TextChangeListener__sv_instance: i64 = 0;
+fn TextChangeListener__sget_instance() -> i64 {
+    TextChangeListener__clinit();
+    return TextChangeListener__sv_instance;
+}
+fn TextChangeListener__sset_instance(i64 v_v) -> i64 {
+    TextChangeListener__clinit();
+    TextChangeListener__sv_instance = v_v;
+    return v_v;
+}
+fn TextChangeListener__clinit() -> i64 {
+    if TextChangeListener__sinit != 0 {
+        return 0;
+    }
+    TextChangeListener__sinit = 1;
+    Object__clinit();
+    TextChangeListener__sv_instance = TextChangeListener__new_0();
+    return 0;
+}
+fn TextChangeListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TextChangeListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TextChangeListener__initFields(v_this);
+}
+fn TextChangeListener__new_0() -> i64 {
+    TextChangeListener__clinit();
+    v_this: i64 = jnew(jcid_TextChangeListener, jsize_TextChangeListener);
+    TextChangeListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TextChangeListener__s_getInstance_0() -> i64 {
+    TextChangeListener__clinit();
+    return TextChangeListener__sget_instance();
+}
+fn TextChangeListener__m_onMeasure_0(i64 v_this) -> i64 {
+    return 0;
+}
+

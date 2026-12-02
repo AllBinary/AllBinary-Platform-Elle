@@ -1,0 +1,55 @@
+// jpackage org.allbinary.logic.util.visitor
+// jclass Visitor extends Object implements VisitorInterface
+// jfield Visitor nullUtil
+let Visitor__sinit: i64 = 0;
+let Visitor__sv_instance: i64 = 0;
+fn Visitor__sget_instance() -> i64 {
+    Visitor__clinit();
+    return Visitor__sv_instance;
+}
+fn Visitor__sset_instance(i64 v_v) -> i64 {
+    Visitor__clinit();
+    Visitor__sv_instance = v_v;
+    return v_v;
+}
+fn Visitor__clinit() -> i64 {
+    if Visitor__sinit != 0 {
+        return 0;
+    }
+    Visitor__sinit = 1;
+    Object__clinit();
+    Visitor__sv_instance = Visitor__new_0();
+    return 0;
+}
+fn Visitor__initFields(i64 v_this) -> i64 {
+    Visitor__uset_nullUtil(v_this, NullUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Visitor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return Visitor__initFields(v_this);
+}
+fn Visitor__new_0() -> i64 {
+    Visitor__clinit();
+    v_this: i64 = jnew(jcid_Visitor, jsize_Visitor);
+    Visitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Visitor__m_visit_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(v_this));
+}
+fn Visitor__s_getInstance_0() -> i64 {
+    Visitor__clinit();
+    return Visitor__sget_instance();
+}
+

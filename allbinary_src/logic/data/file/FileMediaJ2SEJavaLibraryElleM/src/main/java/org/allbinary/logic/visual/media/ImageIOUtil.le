@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.visual.media
+// jclass ImageIOUtil extends Object
+let ImageIOUtil__sinit: i64 = 0;
+fn ImageIOUtil__clinit() -> i64 {
+    if ImageIOUtil__sinit != 0 {
+        return 0;
+    }
+    ImageIOUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ImageIOUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageIOUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageIOUtil__initFields(v_this);
+}
+fn ImageIOUtil__new_0() -> i64 {
+    ImageIOUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageIOUtil, jsize_ImageIOUtil);
+    ImageIOUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageIOUtil__s_read_1__pO(i64 p_file) -> i64 {
+    ImageIOUtil__clinit();
+    l_file: i64 = p_file;
+    return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file));
+}
+fn ImageIOUtil__s_write_3__pOSO(i64 p_renderedImage, i64 p_name, i64 p_file) -> i64 {
+    ImageIOUtil__clinit();
+    l_renderedImage: i64 = p_renderedImage;
+    l_name: i64 = p_name;
+    l_file: i64 = p_file;
+    return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file));
+}
+

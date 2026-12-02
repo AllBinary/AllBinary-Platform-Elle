@@ -1,0 +1,37 @@
+// jpackage org.allbinary.logic.communication.http.file.upload
+// jclass AbFileUpload extends FileUpload
+let AbFileUpload__sinit: i64 = 0;
+fn AbFileUpload__clinit() -> i64 {
+    if AbFileUpload__sinit != 0 {
+        return 0;
+    }
+    AbFileUpload__sinit = 1;
+    FileUpload__clinit();
+    return 0;
+}
+fn AbFileUpload__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbFileUpload__init_1(i64 v_this, i64 p_fileItemFactory) -> i64 {
+    l_fileItemFactory: i64 = p_fileItemFactory;
+    FileUpload__init_1(v_this, l_fileItemFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    AbFileUpload__initFields(v_this);
+    return 0;
+}
+fn AbFileUpload__new_1(i64 p_fileItemFactory) -> i64 {
+    AbFileUpload__clinit();
+    v_this: i64 = jnew(jcid_AbFileUpload, jsize_AbFileUpload);
+    AbFileUpload__init_1(v_this, p_fileItemFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbFileUpload__m_getItemIterator_1__pO(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    return FileUpload__m_getItemIterator_1__hO(v_this, ServletRequestContext__new_1(l_request));
+}
+

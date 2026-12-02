@@ -1,0 +1,60 @@
+// jpackage org.allbinary.android.input.motion
+// jclass BaseGameInputMotionEventProcessor extends MotionEventProcessor
+// jfield BaseGameInputMotionEventProcessor commonStrings gameMotionGestureListener
+let BaseGameInputMotionEventProcessor__sinit: i64 = 0;
+fn BaseGameInputMotionEventProcessor__clinit() -> i64 {
+    if BaseGameInputMotionEventProcessor__sinit != 0 {
+        return 0;
+    }
+    BaseGameInputMotionEventProcessor__sinit = 1;
+    MotionEventProcessor__clinit();
+    return 0;
+}
+fn BaseGameInputMotionEventProcessor__initFields(i64 v_this) -> i64 {
+    BaseGameInputMotionEventProcessor__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BaseGameInputMotionEventProcessor__init_0(i64 v_this) -> i64 {
+    MotionEventProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BaseGameInputMotionEventProcessor__initFields(v_this);
+    BaseGameInputMotionEventProcessor__uset_gameMotionGestureListener(v_this, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListener_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BaseGameInputMotionEventProcessor__new_0() -> i64 {
+    BaseGameInputMotionEventProcessor__clinit();
+    v_this: i64 = jnew(jcid_BaseGameInputMotionEventProcessor, jsize_BaseGameInputMotionEventProcessor);
+    BaseGameInputMotionEventProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseGameInputMotionEventProcessor__m_process_1__pO(i64 v_this, i64 p_motionEvent) -> i64 {
+    l_motionEvent: i64 = p_motionEvent;
+    return 0;
+}
+fn BaseGameInputMotionEventProcessor__m_addListener_0(i64 v_this) -> i64 {
+    l_motionGesturesHandler: i64 = BasicMotionGesturesHandler__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

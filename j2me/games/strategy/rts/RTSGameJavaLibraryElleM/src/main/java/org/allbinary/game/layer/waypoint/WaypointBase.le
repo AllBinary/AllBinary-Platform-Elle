@@ -1,0 +1,117 @@
+// jpackage org.allbinary.game.layer.waypoint
+// jclass WaypointBase extends Object implements EventListenerInterface
+// jfield WaypointBase connectedWaypointList sound allBinaryGameLayerManagerP
+let WaypointBase__sinit: i64 = 0;
+let WaypointBase__sv_NULL_WAYPOINT_BASE: i64 = 0;
+fn WaypointBase__sget_NULL_WAYPOINT_BASE() -> i64 {
+    WaypointBase__clinit();
+    return WaypointBase__sv_NULL_WAYPOINT_BASE;
+}
+fn WaypointBase__sset_NULL_WAYPOINT_BASE(i64 v_v) -> i64 {
+    WaypointBase__clinit();
+    WaypointBase__sv_NULL_WAYPOINT_BASE = v_v;
+    return v_v;
+}
+fn WaypointBase__clinit() -> i64 {
+    if WaypointBase__sinit != 0 {
+        return 0;
+    }
+    WaypointBase__sinit = 1;
+    Object__clinit();
+    WaypointBase__sv_NULL_WAYPOINT_BASE = WaypointBase__new_1(NoSound__s_getInstance_0());
+    return 0;
+}
+fn WaypointBase__initFields(i64 v_this) -> i64 {
+    WaypointBase__uset_connectedWaypointList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WaypointBase__uset_allBinaryGameLayerManagerP(v_this, AllBinaryGameLayerManager__s_getNullInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__init_1(i64 v_this, i64 p_sound) -> i64 {
+    l_sound: i64 = p_sound;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WaypointBase__initFields(v_this);
+    WaypointBase__uset_sound(v_this, l_sound);
+    return 0;
+}
+fn WaypointBase__new_1(i64 p_sound) -> i64 {
+    WaypointBase__clinit();
+    v_this: i64 = jnew(jcid_WaypointBase, jsize_WaypointBase);
+    WaypointBase__init_1(v_this, p_sound);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WaypointBase__m_getSound_0(i64 v_this) -> i64 {
+    return WaypointBase__uget_sound(v_this);
+}
+fn WaypointBase__m_setAllBinaryGameLayerManager_1__pO(i64 v_this, i64 p_allBinaryGameLayerManager) -> i64 {
+    l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
+    WaypointBase__uset_allBinaryGameLayerManagerP(v_this, l_allBinaryGameLayerManager);
+    return 0;
+}
+fn WaypointBase__m_getConnectedWaypointList_0(i64 v_this) -> i64 {
+    return WaypointBase__uget_connectedWaypointList(v_this);
+}
+fn WaypointBase__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__m_getPathFindingInfo_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__m_getPathsList_3__pOOO(i64 v_this, i64 p_geographicMapCellPosition, i64 p_pathFindingInfo, i64 p_multipassState) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    l_pathFindingInfo: i64 = p_pathFindingInfo;
+    l_multipassState: i64 = p_multipassState;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__m_getPathsListRunnable_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__m_getPathsListFromCacheOnly_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBase__m_visit_1__pO(i64 v_this, i64 p_unitLayer) -> i64 {
+    l_unitLayer: i64 = p_unitLayer;
+    return 0;
+}
+fn WaypointBase__m_reset_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn WaypointBase__m_getType_0(i64 v_this) -> i64 {
+    return 0;
+}
+

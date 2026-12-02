@@ -1,0 +1,48 @@
+// jpackage org.allbinary.android.view
+// jclass BaseViewWrapper extends Object
+let BaseViewWrapper__sinit: i64 = 0;
+let BaseViewWrapper__sv_NULL_VIEW_WRAPPER: i64 = 0;
+fn BaseViewWrapper__sget_NULL_VIEW_WRAPPER() -> i64 {
+    BaseViewWrapper__clinit();
+    return BaseViewWrapper__sv_NULL_VIEW_WRAPPER;
+}
+fn BaseViewWrapper__sset_NULL_VIEW_WRAPPER(i64 v_v) -> i64 {
+    BaseViewWrapper__clinit();
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = v_v;
+    return v_v;
+}
+fn BaseViewWrapper__clinit() -> i64 {
+    if BaseViewWrapper__sinit != 0 {
+        return 0;
+    }
+    BaseViewWrapper__sinit = 1;
+    Object__clinit();
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = BaseViewWrapper__new_0();
+    return 0;
+}
+fn BaseViewWrapper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BaseViewWrapper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BaseViewWrapper__initFields(v_this);
+}
+fn BaseViewWrapper__new_0() -> i64 {
+    BaseViewWrapper__clinit();
+    v_this: i64 = jnew(jcid_BaseViewWrapper, jsize_BaseViewWrapper);
+    BaseViewWrapper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseViewWrapper__m_invalidate_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn BaseViewWrapper__m_postInvalidate_0(i64 v_this) -> i64 {
+    return 0;
+}
+

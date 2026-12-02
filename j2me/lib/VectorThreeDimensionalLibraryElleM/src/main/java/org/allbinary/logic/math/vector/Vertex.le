@@ -1,0 +1,88 @@
+// jpackage org.allbinary.logic.math.vector
+// jclass Vertex extends Object
+// jfield Vertex x y z
+let Vertex__sinit: i64 = 0;
+fn Vertex__clinit() -> i64 {
+    if Vertex__sinit != 0 {
+        return 0;
+    }
+    Vertex__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Vertex__initFields(i64 v_this) -> i64 {
+    Vertex__uset_x(v_this, BasicDecimal__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    Vertex__uset_y(v_this, BasicDecimal__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    Vertex__uset_z(v_this, BasicDecimal__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Vertex__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Vertex__initFields(v_this);
+    return 0;
+}
+fn Vertex__new_0() -> i64 {
+    Vertex__clinit();
+    v_this: i64 = jnew(jcid_Vertex, jsize_Vertex);
+    Vertex__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Vertex__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_positionStrings: i64 = PositionStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_x(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_y(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_z(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

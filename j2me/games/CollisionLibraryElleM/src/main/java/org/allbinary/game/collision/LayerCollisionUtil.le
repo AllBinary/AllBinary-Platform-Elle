@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game.collision
+// jclass LayerCollisionUtil extends Object
+// jfield LayerCollisionUtil collisionProcessor
+let LayerCollisionUtil__sinit: i64 = 0;
+let LayerCollisionUtil__sv_instance: i64 = 0;
+fn LayerCollisionUtil__sget_instance() -> i64 {
+    LayerCollisionUtil__clinit();
+    return LayerCollisionUtil__sv_instance;
+}
+fn LayerCollisionUtil__sset_instance(i64 v_v) -> i64 {
+    LayerCollisionUtil__clinit();
+    LayerCollisionUtil__sv_instance = v_v;
+    return v_v;
+}
+fn LayerCollisionUtil__clinit() -> i64 {
+    if LayerCollisionUtil__sinit != 0 {
+        return 0;
+    }
+    LayerCollisionUtil__sinit = 1;
+    Object__clinit();
+    LayerCollisionUtil__sv_instance = LayerCollisionUtil__new_0();
+    return 0;
+}
+fn LayerCollisionUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LayerCollisionUtil__s_getInstance_0() -> i64 {
+    LayerCollisionUtil__clinit();
+    return LayerCollisionUtil__sget_instance();
+}
+fn LayerCollisionUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LayerCollisionUtil__initFields(v_this);
+    l_features: i64 = Features__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_gameFeatureFactory: i64 = GameFeatureFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && jt(jnot(jm_isFeature_1__hU(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory))))) {
+        LayerCollisionUtil__uset_collisionProcessor(v_this, CollisionThreedProcessor__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        LayerCollisionUtil__uset_collisionProcessor(v_this, Collision2DProcessor__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn LayerCollisionUtil__new_0() -> i64 {
+    LayerCollisionUtil__clinit();
+    v_this: i64 = jnew(jcid_LayerCollisionUtil, jsize_LayerCollisionUtil);
+    LayerCollisionUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LayerCollisionUtil__m_isCollision_2__pOO(i64 v_this, i64 p_myLayer, i64 p_myLayer2) -> i64 {
+    l_myLayer: i64 = p_myLayer;
+    l_myLayer2: i64 = p_myLayer2;
+    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(v_this), l_myLayer, l_myLayer2);
+}
+

@@ -1,0 +1,54 @@
+// jpackage org.allbinary.time
+// jclass TimeStampUtil extends Object
+let TimeStampUtil__sinit: i64 = 0;
+let TimeStampUtil__sv_instance: i64 = 0;
+fn TimeStampUtil__sget_instance() -> i64 {
+    TimeStampUtil__clinit();
+    return TimeStampUtil__sv_instance;
+}
+fn TimeStampUtil__sset_instance(i64 v_v) -> i64 {
+    TimeStampUtil__clinit();
+    TimeStampUtil__sv_instance = v_v;
+    return v_v;
+}
+fn TimeStampUtil__clinit() -> i64 {
+    if TimeStampUtil__sinit != 0 {
+        return 0;
+    }
+    TimeStampUtil__sinit = 1;
+    Object__clinit();
+    TimeStampUtil__sv_instance = TimeStampUtil__new_0();
+    return 0;
+}
+fn TimeStampUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TimeStampUtil__s_getInstance_0() -> i64 {
+    TimeStampUtil__clinit();
+    return TimeStampUtil__sget_instance();
+}
+fn TimeStampUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeStampUtil__initFields(v_this);
+    return 0;
+}
+fn TimeStampUtil__new_0() -> i64 {
+    TimeStampUtil__clinit();
+    v_this: i64 = jnew(jcid_TimeStampUtil, jsize_TimeStampUtil);
+    TimeStampUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TimeStampUtil__m_getAsString_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

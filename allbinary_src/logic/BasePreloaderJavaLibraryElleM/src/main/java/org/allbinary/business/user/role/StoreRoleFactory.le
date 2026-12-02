@@ -1,0 +1,93 @@
+// jpackage org.allbinary.business.user.role
+// jclass StoreRoleFactory extends Object
+// jfield StoreRoleFactory roles subscriberRoles wholesaleRoles
+let StoreRoleFactory__sinit: i64 = 0;
+let StoreRoleFactory__sv_instance: i64 = 0;
+fn StoreRoleFactory__sget_instance() -> i64 {
+    StoreRoleFactory__clinit();
+    return StoreRoleFactory__sv_instance;
+}
+fn StoreRoleFactory__sset_instance(i64 v_v) -> i64 {
+    StoreRoleFactory__clinit();
+    StoreRoleFactory__sv_instance = v_v;
+    return v_v;
+}
+fn StoreRoleFactory__clinit() -> i64 {
+    if StoreRoleFactory__sinit != 0 {
+        return 0;
+    }
+    StoreRoleFactory__sinit = 1;
+    Object__clinit();
+    StoreRoleFactory__sv_instance = StoreRoleFactory__new_0();
+    return 0;
+}
+fn StoreRoleFactory__initFields(i64 v_this) -> i64 {
+    StoreRoleFactory__uset_roles(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    StoreRoleFactory__uset_subscriberRoles(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    StoreRoleFactory__uset_wholesaleRoles(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreRoleFactory__s_getInstance_0() -> i64 {
+    StoreRoleFactory__clinit();
+    return StoreRoleFactory__sget_instance();
+}
+fn StoreRoleFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreRoleFactory__initFields(v_this);
+    l_basicUserRoleFactory: i64 = BasicUserRoleFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(v_this), jgetf_CUSTOMER(l_basicUserRoleFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(v_this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_roles(v_this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_subscriberRoles(v_this), jgetf_SUBSCRIBERCUSTOMER(l_basicUserRoleFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hU(StoreRoleFactory__uget_wholesaleRoles(v_this), jgetf_WHOLESALECUSTOMER(l_basicUserRoleFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreRoleFactory__new_0() -> i64 {
+    StoreRoleFactory__clinit();
+    v_this: i64 = jnew(jcid_StoreRoleFactory, jsize_StoreRoleFactory);
+    StoreRoleFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StoreRoleFactory__m_getRoles_0(i64 v_this) -> i64 {
+    return StoreRoleFactory__uget_roles(v_this);
+}
+fn StoreRoleFactory__m_getSubscriberRoles_0(i64 v_this) -> i64 {
+    return StoreRoleFactory__uget_subscriberRoles(v_this);
+}
+fn StoreRoleFactory__m_getWholesaleRoles_0(i64 v_this) -> i64 {
+    return StoreRoleFactory__uget_wholesaleRoles(v_this);
+}
+

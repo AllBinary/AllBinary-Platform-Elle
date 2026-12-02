@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game.input.motion.action
+// jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
+// jfield GameKeyCompleteMotionGestureInputEvent gameKey gameKeyEvent
+let GameKeyCompleteMotionGestureInputEvent__sinit: i64 = 0;
+fn GameKeyCompleteMotionGestureInputEvent__clinit() -> i64 {
+    if GameKeyCompleteMotionGestureInputEvent__sinit != 0 {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__sinit = 1;
+    CompleteMotionGestureInputEvent__clinit();
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__initFields(i64 v_this) -> i64 {
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(v_this, GameKey__sget_NULL_GAME_KEY());
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(v_this, GameKeyEvent__sget_NONE());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__init_3(i64 v_this, i64 p_name, i64 p_motionGestureInput, i64 p_inputToGameKeyMapping) -> i64 {
+    l_name: i64 = p_name;
+    l_motionGestureInput: i64 = p_motionGestureInput;
+    l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    CompleteMotionGestureInputEvent__init_2(v_this, l_name, l_motionGestureInput);
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__initFields(v_this);
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__new_3(i64 p_name, i64 p_motionGestureInput, i64 p_inputToGameKeyMapping) -> i64 {
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    v_this: i64 = jnew(jcid_GameKeyCompleteMotionGestureInputEvent, jsize_GameKeyCompleteMotionGestureInputEvent);
+    GameKeyCompleteMotionGestureInputEvent__init_3(v_this, p_name, p_motionGestureInput, p_inputToGameKeyMapping);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_update_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(v_this, l_gameKeyEvent);
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(i64 v_this) -> i64 {
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(v_this);
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(i64 v_this, i64 p_gameKey) -> i64 {
+    l_gameKey: i64 = p_gameKey;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(v_this, l_gameKey);
+    return 0;
+}
+fn GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0(i64 v_this) -> i64 {
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(v_this);
+}
+

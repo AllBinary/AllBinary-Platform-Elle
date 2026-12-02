@@ -1,0 +1,88 @@
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass TransformInfoProperties extends Object
+// jfield TransformInfoProperties name label description objectFileName objectConfigFileName templateFileName
+let TransformInfoProperties__sinit: i64 = 0;
+fn TransformInfoProperties__clinit() -> i64 {
+    if TransformInfoProperties__sinit != 0 {
+        return 0;
+    }
+    TransformInfoProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TransformInfoProperties__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformInfoProperties__init_6(i64 v_this, i64 p_name, i64 p_label, i64 p_description, i64 p_objectFileName, i64 p_objectConfigFileName, i64 p_templateFileName) -> i64 {
+    l_name: i64 = p_name;
+    l_label: i64 = p_label;
+    l_description: i64 = p_description;
+    l_objectFileName: i64 = p_objectFileName;
+    l_objectConfigFileName: i64 = p_objectConfigFileName;
+    l_templateFileName: i64 = p_templateFileName;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoProperties__initFields(v_this);
+    TransformInfoProperties__uset_name(v_this, l_name);
+    TransformInfoProperties__uset_label(v_this, l_label);
+    TransformInfoProperties__uset_description(v_this, l_description);
+    TransformInfoProperties__uset_objectFileName(v_this, l_objectFileName);
+    TransformInfoProperties__uset_templateFileName(v_this, l_templateFileName);
+    TransformInfoProperties__uset_objectConfigFileName(v_this, l_objectConfigFileName);
+    return 0;
+}
+fn TransformInfoProperties__new_6(i64 p_name, i64 p_label, i64 p_description, i64 p_objectFileName, i64 p_objectConfigFileName, i64 p_templateFileName) -> i64 {
+    TransformInfoProperties__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoProperties, jsize_TransformInfoProperties);
+    TransformInfoProperties__init_6(v_this, p_name, p_label, p_description, p_objectFileName, p_objectConfigFileName, p_templateFileName);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoProperties__m_setName_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    TransformInfoProperties__uset_name(v_this, l_value);
+    return 0;
+}
+fn TransformInfoProperties__m_setDescription_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    TransformInfoProperties__uset_description(v_this, l_value);
+    return 0;
+}
+fn TransformInfoProperties__m_setViewFile_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    TransformInfoProperties__uset_objectFileName(v_this, l_value);
+    return 0;
+}
+fn TransformInfoProperties__m_setTemplateFile_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    TransformInfoProperties__uset_templateFileName(v_this, l_value);
+    return 0;
+}
+fn TransformInfoProperties__m_setObjectConfigFile_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    TransformInfoProperties__uset_objectConfigFileName(v_this, l_value);
+    return 0;
+}
+fn TransformInfoProperties__m_getName_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_name(v_this);
+}
+fn TransformInfoProperties__m_getLabel_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_label(v_this);
+}
+fn TransformInfoProperties__m_getDescription_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_description(v_this);
+}
+fn TransformInfoProperties__m_getViewFile_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_objectFileName(v_this);
+}
+fn TransformInfoProperties__m_getTemplateFile_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_templateFileName(v_this);
+}
+fn TransformInfoProperties__m_getObjectConfigFile_0(i64 v_this) -> i64 {
+    return TransformInfoProperties__uget_objectConfigFileName(v_this);
+}
+

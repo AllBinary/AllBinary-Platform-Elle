@@ -1,0 +1,31 @@
+// jpackage org.allbinary.graphics.form.item
+// jclass ChoiceGroupItem extends Object
+let ChoiceGroupItem__sinit: i64 = 0;
+fn ChoiceGroupItem__clinit() -> i64 {
+    if ChoiceGroupItem__sinit != 0 {
+        return 0;
+    }
+    ChoiceGroupItem__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ChoiceGroupItem__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ChoiceGroupItem__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ChoiceGroupItem__initFields(v_this);
+}
+fn ChoiceGroupItem__new_0() -> i64 {
+    ChoiceGroupItem__clinit();
+    v_this: i64 = jnew(jcid_ChoiceGroupItem, jsize_ChoiceGroupItem);
+    ChoiceGroupItem__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

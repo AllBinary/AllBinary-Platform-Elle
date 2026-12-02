@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.input
+// jclass RTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
+let RTSGameLayerPositionFinder__sinit: i64 = 0;
+let RTSGameLayerPositionFinder__sv_instance: i64 = 0;
+fn RTSGameLayerPositionFinder__sget_instance() -> i64 {
+    RTSGameLayerPositionFinder__clinit();
+    return RTSGameLayerPositionFinder__sv_instance;
+}
+fn RTSGameLayerPositionFinder__sset_instance(i64 v_v) -> i64 {
+    RTSGameLayerPositionFinder__clinit();
+    RTSGameLayerPositionFinder__sv_instance = v_v;
+    return v_v;
+}
+fn RTSGameLayerPositionFinder__clinit() -> i64 {
+    if RTSGameLayerPositionFinder__sinit != 0 {
+        return 0;
+    }
+    RTSGameLayerPositionFinder__sinit = 1;
+    Object__clinit();
+    RTSGameLayerPositionFinder__sv_instance = RTSGameLayerPositionFinder__new_0();
+    return 0;
+}
+fn RTSGameLayerPositionFinder__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RTSGameLayerPositionFinder__s_getInstance_0() -> i64 {
+    RTSGameLayerPositionFinder__clinit();
+    return RTSGameLayerPositionFinder__sget_instance();
+}
+fn RTSGameLayerPositionFinder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RTSGameLayerPositionFinder__initFields(v_this);
+    return 0;
+}
+fn RTSGameLayerPositionFinder__new_0() -> i64 {
+    RTSGameLayerPositionFinder__clinit();
+    v_this: i64 = jnew(jcid_RTSGameLayerPositionFinder, jsize_RTSGameLayerPositionFinder);
+    RTSGameLayerPositionFinder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+}
+

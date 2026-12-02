@@ -1,0 +1,78 @@
+// jpackage org.allbinary.thread
+// jclass ThreadUtil extends Object
+// jfield ThreadUtil logUtil JOIN
+let ThreadUtil__sinit: i64 = 0;
+let ThreadUtil__sv_instance: i64 = 0;
+fn ThreadUtil__sget_instance() -> i64 {
+    ThreadUtil__clinit();
+    return ThreadUtil__sv_instance;
+}
+fn ThreadUtil__sset_instance(i64 v_v) -> i64 {
+    ThreadUtil__clinit();
+    ThreadUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ThreadUtil__clinit() -> i64 {
+    if ThreadUtil__sinit != 0 {
+        return 0;
+    }
+    ThreadUtil__sinit = 1;
+    Object__clinit();
+    ThreadUtil__sv_instance = ThreadUtil__new_0();
+    return 0;
+}
+fn ThreadUtil__initFields(i64 v_this) -> i64 {
+    ThreadUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ThreadUtil__uset_JOIN(v_this, jr_str(jr_lit("join")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThreadUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ThreadUtil__initFields(v_this);
+}
+fn ThreadUtil__new_0() -> i64 {
+    ThreadUtil__clinit();
+    v_this: i64 = jnew(jcid_ThreadUtil, jsize_ThreadUtil);
+    ThreadUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ThreadUtil__s_getInstance_0() -> i64 {
+    ThreadUtil__clinit();
+    return ThreadUtil__sget_instance();
+}
+fn ThreadUtil__m_isRunning_1__pO(i64 v_this, i64 p_thread) -> i64 {
+    l_thread: i64 = p_thread;
+    if jt(jt(l_thread != 0) && jt(jm_isAlive_0(l_thread))) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn ThreadUtil__m_join_1__pO(i64 v_this, i64 p_thread) -> i64 {
+    l_thread: i64 = p_thread;
+    if jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) {
+        jm_putF_3__hSOS(ThreadUtil__uget_logUtil(v_this), jr_str(jr_lit("Waiting for Thread To Join/End")), v_this, ThreadUtil__uget_JOIN(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_join_0(l_thread);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

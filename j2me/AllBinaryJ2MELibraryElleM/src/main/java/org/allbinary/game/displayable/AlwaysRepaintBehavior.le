@@ -1,0 +1,82 @@
+// jpackage org.allbinary.game.displayable
+// jclass AlwaysRepaintBehavior extends RepaintBehavior
+// jfield AlwaysRepaintBehavior NAME
+let AlwaysRepaintBehavior__sinit: i64 = 0;
+let AlwaysRepaintBehavior__sv_instanceC: i64 = 0;
+fn AlwaysRepaintBehavior__sget_instanceC() -> i64 {
+    AlwaysRepaintBehavior__clinit();
+    return AlwaysRepaintBehavior__sv_instanceC;
+}
+fn AlwaysRepaintBehavior__sset_instanceC(i64 v_v) -> i64 {
+    AlwaysRepaintBehavior__clinit();
+    AlwaysRepaintBehavior__sv_instanceC = v_v;
+    return v_v;
+}
+fn AlwaysRepaintBehavior__clinit() -> i64 {
+    if AlwaysRepaintBehavior__sinit != 0 {
+        return 0;
+    }
+    AlwaysRepaintBehavior__sinit = 1;
+    RepaintBehavior__clinit();
+    AlwaysRepaintBehavior__sv_instanceC = AlwaysRepaintBehavior__new_0();
+    return 0;
+}
+fn AlwaysRepaintBehavior__initFields(i64 v_this) -> i64 {
+    AlwaysRepaintBehavior__uset_NAME(v_this, jr_str(jr_lit("AlwaysRepaintBehavior")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AlwaysRepaintBehavior__init_0(i64 v_this) -> i64 {
+    RepaintBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AlwaysRepaintBehavior__initFields(v_this);
+}
+fn AlwaysRepaintBehavior__new_0() -> i64 {
+    AlwaysRepaintBehavior__clinit();
+    v_this: i64 = jnew(jcid_AlwaysRepaintBehavior, jsize_AlwaysRepaintBehavior);
+    AlwaysRepaintBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AlwaysRepaintBehavior__s_getInstance_0() -> i64 {
+    AlwaysRepaintBehavior__clinit();
+    return AlwaysRepaintBehavior__sget_instanceC();
+}
+fn AlwaysRepaintBehavior__m_repaint_1__pO(i64 v_this, i64 p_canvas) -> i64 {
+    l_canvas: i64 = p_canvas;
+    l_features: i64 = Features__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) {
+        jm_process_0(DisplayInfoSingleton__s_getInstance_0());
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        l_thread: i64 = Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_start_0(l_thread);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(i64 v_this, i64 p_canvas) -> i64 {
+    l_canvas: i64 = p_canvas;
+    return 0;
+}
+

@@ -1,0 +1,63 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchScreenTypesFactory extends Object
+// jfield TouchScreenTypesFactory FINGER NOTOUCH STYLUS UNDEFINED
+let TouchScreenTypesFactory__sinit: i64 = 0;
+let TouchScreenTypesFactory__sv_instance: i64 = 0;
+fn TouchScreenTypesFactory__sget_instance() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    return TouchScreenTypesFactory__sv_instance;
+}
+fn TouchScreenTypesFactory__sset_instance(i64 v_v) -> i64 {
+    TouchScreenTypesFactory__clinit();
+    TouchScreenTypesFactory__sv_instance = v_v;
+    return v_v;
+}
+fn TouchScreenTypesFactory__clinit() -> i64 {
+    if TouchScreenTypesFactory__sinit != 0 {
+        return 0;
+    }
+    TouchScreenTypesFactory__sinit = 1;
+    Object__clinit();
+    TouchScreenTypesFactory__sv_instance = TouchScreenTypesFactory__new_0();
+    return 0;
+}
+fn TouchScreenTypesFactory__initFields(i64 v_this) -> i64 {
+    TouchScreenTypesFactory__uset_FINGER(v_this, TouchScreenType__new_1(jr_str(jr_lit("Finger"))));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_NOTOUCH(v_this, TouchScreenType__new_1(jr_str(jr_lit("No Touch"))));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_STYLUS(v_this, TouchScreenType__new_1(jr_str(jr_lit("Stylus"))));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchScreenTypesFactory__uset_UNDEFINED(v_this, TouchScreenType__new_1(jr_str(jr_lit("Undefined"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchScreenTypesFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TouchScreenTypesFactory__initFields(v_this);
+}
+fn TouchScreenTypesFactory__new_0() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    v_this: i64 = jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory);
+    TouchScreenTypesFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchScreenTypesFactory__s_getInstance_0() -> i64 {
+    TouchScreenTypesFactory__clinit();
+    return TouchScreenTypesFactory__sget_instance();
+}
+

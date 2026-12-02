@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.audio
+// jclass GameYouWinSound extends CompositeSound
+let GameYouWinSound__sinit: i64 = 0;
+let GameYouWinSound__sv_soundInterface: i64 = 0;
+fn GameYouWinSound__sget_soundInterface() -> i64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sv_soundInterface;
+}
+fn GameYouWinSound__sset_soundInterface(i64 v_v) -> i64 {
+    GameYouWinSound__clinit();
+    GameYouWinSound__sv_soundInterface = v_v;
+    return v_v;
+}
+fn GameYouWinSound__clinit() -> i64 {
+    if GameYouWinSound__sinit != 0 {
+        return 0;
+    }
+    GameYouWinSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0();
+    return 0;
+}
+fn GameYouWinSound__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameYouWinSound__init_0(i64 v_this) -> i64 {
+    CompositeSound__init_1(v_this, jr_str(jr_lit("resource:/wav/youwin.wav")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameYouWinSound__initFields(v_this);
+    return 0;
+}
+fn GameYouWinSound__new_0() -> i64 {
+    GameYouWinSound__clinit();
+    v_this: i64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound);
+    GameYouWinSound__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameYouWinSound__s_getInstance_0() -> i64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sget_soundInterface();
+}
+

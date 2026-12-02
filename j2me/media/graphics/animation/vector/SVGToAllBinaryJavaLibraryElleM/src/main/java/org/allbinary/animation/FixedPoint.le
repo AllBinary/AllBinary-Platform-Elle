@@ -1,0 +1,73 @@
+// jpackage org.allbinary.animation
+// jclass FixedPoint extends Object
+// jfield FixedPoint ONE
+let FixedPoint__sinit: i64 = 0;
+let FixedPoint__sv_instance: i64 = 0;
+fn FixedPoint__sget_instance() -> i64 {
+    FixedPoint__clinit();
+    return FixedPoint__sv_instance;
+}
+fn FixedPoint__sset_instance(i64 v_v) -> i64 {
+    FixedPoint__clinit();
+    FixedPoint__sv_instance = v_v;
+    return v_v;
+}
+fn FixedPoint__clinit() -> i64 {
+    if FixedPoint__sinit != 0 {
+        return 0;
+    }
+    FixedPoint__sinit = 1;
+    Object__clinit();
+    FixedPoint__sv_instance = FixedPoint__new_0();
+    return 0;
+}
+fn FixedPoint__initFields(i64 v_this) -> i64 {
+    FixedPoint__uset_ONE(v_this, jishl(1, 16));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FixedPoint__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return FixedPoint__initFields(v_this);
+}
+fn FixedPoint__new_0() -> i64 {
+    FixedPoint__clinit();
+    v_this: i64 = jnew(jcid_FixedPoint, jsize_FixedPoint);
+    FixedPoint__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FixedPoint__s_getInstance_0() -> i64 {
+    FixedPoint__clinit();
+    return FixedPoint__sget_instance();
+}
+fn FixedPoint__m_toFixed_1__pD(i64 v_this, i64 p_val) -> i64 {
+    l_val: i64 = p_val;
+    return jr_d2i(jd(jf(l_val) * jf(jd(jk_dbits(4679240012837945344)))));
+}
+fn FixedPoint__m_toFixed_1__pD(i64 v_this, i64 p_val) -> i64 {
+    l_val: i64 = p_val;
+    return jr_d2i(jd2f(jd(jf(l_val) * jf(jd(jk_dbits(4679240012837945344))))));
+}
+fn FixedPoint__m_mul_2__pII(i64 v_this, i64 p_a, i64 p_b) -> i64 {
+    l_a: i64 = p_a;
+    l_b: i64 = p_b;
+    return ji(jlshr(jlmul(l_a, l_b), 16));
+}
+fn FixedPoint__m_div_2__pII(i64 v_this, i64 p_a, i64 p_b) -> i64 {
+    l_a: i64 = p_a;
+    l_b: i64 = p_b;
+    return ji(jldiv(jlshl(l_a, 16), l_b));
+}
+fn FixedPoint__m_toInt_1__pI(i64 v_this, i64 p_fixed) -> i64 {
+    l_fixed: i64 = p_fixed;
+    return jishr(l_fixed, 16);
+}
+

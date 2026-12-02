@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.theme
+// jclass ThemesData extends Object
+// jfield ThemesData NAME
+let ThemesData__sinit: i64 = 0;
+let ThemesData__sv_instance: i64 = 0;
+fn ThemesData__sget_instance() -> i64 {
+    ThemesData__clinit();
+    return ThemesData__sv_instance;
+}
+fn ThemesData__sset_instance(i64 v_v) -> i64 {
+    ThemesData__clinit();
+    ThemesData__sv_instance = v_v;
+    return v_v;
+}
+fn ThemesData__clinit() -> i64 {
+    if ThemesData__sinit != 0 {
+        return 0;
+    }
+    ThemesData__sinit = 1;
+    Object__clinit();
+    ThemesData__sv_instance = ThemesData__new_0();
+    return 0;
+}
+fn ThemesData__initFields(i64 v_this) -> i64 {
+    ThemesData__uset_NAME(v_this, jr_str(jr_lit("THEMES_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThemesData__s_getInstance_0() -> i64 {
+    ThemesData__clinit();
+    return ThemesData__sget_instance();
+}
+fn ThemesData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ThemesData__initFields(v_this);
+    return 0;
+}
+fn ThemesData__new_0() -> i64 {
+    ThemesData__clinit();
+    v_this: i64 = jnew(jcid_ThemesData, jsize_ThemesData);
+    ThemesData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

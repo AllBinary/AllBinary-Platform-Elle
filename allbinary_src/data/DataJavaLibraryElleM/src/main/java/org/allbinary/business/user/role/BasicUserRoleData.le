@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user.role
+// jclass BasicUserRoleData extends Object
+let BasicUserRoleData__sinit: i64 = 0;
+let BasicUserRoleData__sv_NAME: i64 = 0;
+fn BasicUserRoleData__sget_NAME() -> i64 {
+    BasicUserRoleData__clinit();
+    return BasicUserRoleData__sv_NAME;
+}
+fn BasicUserRoleData__sset_NAME(i64 v_v) -> i64 {
+    BasicUserRoleData__clinit();
+    BasicUserRoleData__sv_NAME = v_v;
+    return v_v;
+}
+fn BasicUserRoleData__clinit() -> i64 {
+    if BasicUserRoleData__sinit != 0 {
+        return 0;
+    }
+    BasicUserRoleData__sinit = 1;
+    Object__clinit();
+    BasicUserRoleData__sv_NAME = jr_str(jr_lit("BASIC_USER_ROLE_NAME"));
+    return 0;
+}
+fn BasicUserRoleData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicUserRoleData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicUserRoleData__initFields(v_this);
+    return 0;
+}
+fn BasicUserRoleData__new_0() -> i64 {
+    BasicUserRoleData__clinit();
+    v_this: i64 = jnew(jcid_BasicUserRoleData, jsize_BasicUserRoleData);
+    BasicUserRoleData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

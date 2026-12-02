@@ -1,0 +1,38 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+// jclass PaymentTransactionKeys extends Object
+// jfield PaymentTransactionKeys key
+let PaymentTransactionKeys__sinit: i64 = 0;
+fn PaymentTransactionKeys__clinit() -> i64 {
+    if PaymentTransactionKeys__sinit != 0 {
+        return 0;
+    }
+    PaymentTransactionKeys__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PaymentTransactionKeys__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentTransactionKeys__init_1(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentTransactionKeys__initFields(v_this);
+    PaymentTransactionKeys__uset_key(v_this, l_value);
+    return 0;
+}
+fn PaymentTransactionKeys__new_1(i64 p_value) -> i64 {
+    PaymentTransactionKeys__clinit();
+    v_this: i64 = jnew(jcid_PaymentTransactionKeys, jsize_PaymentTransactionKeys);
+    PaymentTransactionKeys__init_1(v_this, p_value);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentTransactionKeys__m_toString_0(i64 v_this) -> i64 {
+    return PaymentTransactionKeys__uget_key(v_this);
+}
+

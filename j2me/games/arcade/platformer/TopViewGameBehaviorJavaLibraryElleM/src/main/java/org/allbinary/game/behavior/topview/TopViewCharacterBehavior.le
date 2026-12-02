@@ -1,0 +1,77 @@
+// jpackage org.allbinary.game.behavior.topview
+// jclass TopViewCharacterBehavior extends Object
+let TopViewCharacterBehavior__sinit: i64 = 0;
+fn TopViewCharacterBehavior__clinit() -> i64 {
+    if TopViewCharacterBehavior__sinit != 0 {
+        return 0;
+    }
+    TopViewCharacterBehavior__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TopViewCharacterBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TopViewCharacterBehavior__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TopViewCharacterBehavior__initFields(v_this);
+}
+fn TopViewCharacterBehavior__new_0() -> i64 {
+    TopViewCharacterBehavior__clinit();
+    v_this: i64 = jnew(jcid_TopViewCharacterBehavior, jsize_TopViewCharacterBehavior);
+    TopViewCharacterBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(i64 v_this, i64 p_layer, i64 p_direction, i64 p_x, i64 p_y, i64 p_geographicMapInterfaceArray, i64 p_geographicMapCellPosition) -> i64 {
+    l_layer: i64 = p_layer;
+    l_direction: i64 = p_direction;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    return 0;
+}
+fn TopViewCharacterBehavior__m_terrainMove_4__pOAII(i64 v_this, i64 p_layer, i64 p_geographicMapInterfaceArray, i64 p_x, i64 p_y) -> i64 {
+    l_layer: i64 = p_layer;
+    l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    return 0;
+}
+fn TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(i64 v_this, i64 p_geographicMapInterfaceArray, i64 p_geographicMapCellTypeArray) -> i64 {
+    l_geographicMapInterfaceArray: i64 = p_geographicMapInterfaceArray;
+    l_geographicMapCellTypeArray: i64 = p_geographicMapCellTypeArray;
+    l_size: i64 = jr_alen(l_geographicMapInterfaceArray);
+    l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N70375: i64 = 1;
+        while true {
+            if v_jfirst_N70375 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N70375 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index));
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) {
+                return 1;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

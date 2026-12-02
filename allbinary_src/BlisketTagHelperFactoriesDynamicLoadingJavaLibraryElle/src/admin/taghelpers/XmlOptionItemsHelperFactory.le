@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass XmlOptionItemsHelperFactory extends Object implements TagHelperFactoryInterface
+let XmlOptionItemsHelperFactory__sinit: i64 = 0;
+let XmlOptionItemsHelperFactory__sv_CLASSNAME: i64 = 0;
+fn XmlOptionItemsHelperFactory__sget_CLASSNAME() -> i64 {
+    XmlOptionItemsHelperFactory__clinit();
+    return XmlOptionItemsHelperFactory__sv_CLASSNAME;
+}
+fn XmlOptionItemsHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    XmlOptionItemsHelperFactory__clinit();
+    XmlOptionItemsHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let XmlOptionItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn XmlOptionItemsHelperFactory__sget_FACTORYNAME() -> i64 {
+    XmlOptionItemsHelperFactory__clinit();
+    return XmlOptionItemsHelperFactory__sv_FACTORYNAME;
+}
+fn XmlOptionItemsHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    XmlOptionItemsHelperFactory__clinit();
+    XmlOptionItemsHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn XmlOptionItemsHelperFactory__clinit() -> i64 {
+    if XmlOptionItemsHelperFactory__sinit != 0 {
+        return 0;
+    }
+    XmlOptionItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    XmlOptionItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.XmlOptionItemsHelper"));
+    XmlOptionItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("XmlOptionHelperFactory"));
+    return 0;
+}
+fn XmlOptionItemsHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn XmlOptionItemsHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    XmlOptionItemsHelperFactory__initFields(v_this);
+    return 0;
+}
+fn XmlOptionItemsHelperFactory__new_0() -> i64 {
+    XmlOptionItemsHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_XmlOptionItemsHelperFactory, jsize_XmlOptionItemsHelperFactory);
+    XmlOptionItemsHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn XmlOptionItemsHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(XmlOptionItemsHelperFactory__uget_FACTORYNAME(v_this), XmlOptionItemsHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

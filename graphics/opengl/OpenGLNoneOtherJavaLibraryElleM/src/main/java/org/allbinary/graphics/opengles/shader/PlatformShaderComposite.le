@@ -1,0 +1,39 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass PlatformShaderComposite extends ShaderComposite
+let PlatformShaderComposite__sinit: i64 = 0;
+fn PlatformShaderComposite__clinit() -> i64 {
+    if PlatformShaderComposite__sinit != 0 {
+        return 0;
+    }
+    PlatformShaderComposite__sinit = 1;
+    ShaderComposite__clinit();
+    return 0;
+}
+fn PlatformShaderComposite__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PlatformShaderComposite__init_7(i64 v_this, i64 p_requiresOpenGLVersion, i64 p_shaderArray, i64 p_compositeShaderUpdater, i64 p_shaderInitializer, i64 p_modelViewProjection, i64 p_colorOpenGLProcessor, i64 p_vertexOpenGLProcessor) -> i64 {
+    l_requiresOpenGLVersion: i64 = p_requiresOpenGLVersion;
+    l_shaderArray: i64 = p_shaderArray;
+    l_compositeShaderUpdater: i64 = p_compositeShaderUpdater;
+    l_shaderInitializer: i64 = p_shaderInitializer;
+    l_modelViewProjection: i64 = p_modelViewProjection;
+    l_colorOpenGLProcessor: i64 = p_colorOpenGLProcessor;
+    l_vertexOpenGLProcessor: i64 = p_vertexOpenGLProcessor;
+    ShaderComposite__init_8(v_this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, NullOpenGLProcessorFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    PlatformShaderComposite__initFields(v_this);
+    return 0;
+}
+fn PlatformShaderComposite__new_7(i64 p_requiresOpenGLVersion, i64 p_shaderArray, i64 p_compositeShaderUpdater, i64 p_shaderInitializer, i64 p_modelViewProjection, i64 p_colorOpenGLProcessor, i64 p_vertexOpenGLProcessor) -> i64 {
+    PlatformShaderComposite__clinit();
+    v_this: i64 = jnew(jcid_PlatformShaderComposite, jsize_PlatformShaderComposite);
+    PlatformShaderComposite__init_7(v_this, p_requiresOpenGLVersion, p_shaderArray, p_compositeShaderUpdater, p_shaderInitializer, p_modelViewProjection, p_colorOpenGLProcessor, p_vertexOpenGLProcessor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

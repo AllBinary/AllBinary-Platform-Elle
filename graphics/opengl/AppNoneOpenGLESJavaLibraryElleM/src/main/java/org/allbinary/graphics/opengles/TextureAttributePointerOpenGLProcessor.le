@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass TextureAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+let TextureAttributePointerOpenGLProcessor__sinit: i64 = 0;
+let TextureAttributePointerOpenGLProcessor__sv_instance: i64 = 0;
+fn TextureAttributePointerOpenGLProcessor__sget_instance() -> i64 {
+    TextureAttributePointerOpenGLProcessor__clinit();
+    return TextureAttributePointerOpenGLProcessor__sv_instance;
+}
+fn TextureAttributePointerOpenGLProcessor__sset_instance(i64 v_v) -> i64 {
+    TextureAttributePointerOpenGLProcessor__clinit();
+    TextureAttributePointerOpenGLProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn TextureAttributePointerOpenGLProcessor__clinit() -> i64 {
+    if TextureAttributePointerOpenGLProcessor__sinit != 0 {
+        return 0;
+    }
+    TextureAttributePointerOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    TextureAttributePointerOpenGLProcessor__sv_instance = TextureAttributePointerOpenGLProcessor__new_0();
+    return 0;
+}
+fn TextureAttributePointerOpenGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TextureAttributePointerOpenGLProcessor__s_getInstance_0() -> i64 {
+    TextureAttributePointerOpenGLProcessor__clinit();
+    return TextureAttributePointerOpenGLProcessor__sget_instance();
+}
+fn TextureAttributePointerOpenGLProcessor__init_0(i64 v_this) -> i64 {
+    ObjectThreedOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TextureAttributePointerOpenGLProcessor__initFields(v_this);
+    return 0;
+}
+fn TextureAttributePointerOpenGLProcessor__new_0() -> i64 {
+    TextureAttributePointerOpenGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_TextureAttributePointerOpenGLProcessor, jsize_TextureAttributePointerOpenGLProcessor);
+    TextureAttributePointerOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TextureAttributePointerOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_anyType) -> i64 {
+    l_gl: i64 = p_gl;
+    l_anyType: i64 = p_anyType;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

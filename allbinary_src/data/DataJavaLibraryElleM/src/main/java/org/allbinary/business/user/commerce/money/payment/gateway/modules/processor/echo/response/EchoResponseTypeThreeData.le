@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.echo.response
+// jclass EchoResponseTypeThreeData extends Object
+let EchoResponseTypeThreeData__sinit: i64 = 0;
+let EchoResponseTypeThreeData__sv_NAME: i64 = 0;
+fn EchoResponseTypeThreeData__sget_NAME() -> i64 {
+    EchoResponseTypeThreeData__clinit();
+    return EchoResponseTypeThreeData__sv_NAME;
+}
+fn EchoResponseTypeThreeData__sset_NAME(i64 v_v) -> i64 {
+    EchoResponseTypeThreeData__clinit();
+    EchoResponseTypeThreeData__sv_NAME = v_v;
+    return v_v;
+}
+fn EchoResponseTypeThreeData__clinit() -> i64 {
+    if EchoResponseTypeThreeData__sinit != 0 {
+        return 0;
+    }
+    EchoResponseTypeThreeData__sinit = 1;
+    Object__clinit();
+    EchoResponseTypeThreeData__sv_NAME = jr_str(jr_lit("ECHOTYPE3"));
+    return 0;
+}
+fn EchoResponseTypeThreeData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn EchoResponseTypeThreeData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    EchoResponseTypeThreeData__initFields(v_this);
+    return 0;
+}
+fn EchoResponseTypeThreeData__new_0() -> i64 {
+    EchoResponseTypeThreeData__clinit();
+    v_this: i64 = jnew(jcid_EchoResponseTypeThreeData, jsize_EchoResponseTypeThreeData);
+    EchoResponseTypeThreeData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

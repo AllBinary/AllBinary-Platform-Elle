@@ -1,0 +1,62 @@
+// jpackage org.allbinary.animation.image
+// jclass ImageArrayAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+// jfield ImageArrayAnimationFactory dx dy imageArray animationBehaviorFactory
+let ImageArrayAnimationFactory__sinit: i64 = 0;
+fn ImageArrayAnimationFactory__clinit() -> i64 {
+    if ImageArrayAnimationFactory__sinit != 0 {
+        return 0;
+    }
+    ImageArrayAnimationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ImageArrayAnimationFactory__initFields(i64 v_this) -> i64 {
+    ImageArrayAnimationFactory__uset_dx(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageArrayAnimationFactory__uset_dy(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageArrayAnimationFactory__init_4(i64 v_this, i64 p_imageArray, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    l_imageArray: i64 = p_imageArray;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageArrayAnimationFactory__initFields(v_this);
+    ImageArrayAnimationFactory__uset_imageArray(v_this, l_imageArray);
+    ImageArrayAnimationFactory__uset_animationBehaviorFactory(v_this, l_animationBehaviorFactory);
+    ImageArrayAnimationFactory__uset_dx(v_this, l_dx);
+    ImageArrayAnimationFactory__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn ImageArrayAnimationFactory__new_4(i64 p_imageArray, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    ImageArrayAnimationFactory__clinit();
+    v_this: i64 = jnew(jcid_ImageArrayAnimationFactory, jsize_ImageArrayAnimationFactory);
+    ImageArrayAnimationFactory__init_4(v_this, p_imageArray, p_dx, p_dy, p_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageArrayAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    if jt(jt(ImageArrayAnimationFactory__uget_dx(v_this) != 0) || jt(ImageArrayAnimationFactory__uget_dy(v_this) != 0)) {
+        return AdjustedImageArrayAnimation__new_4(ImageArrayAnimationFactory__uget_imageArray(v_this), ImageArrayAnimationFactory__uget_dx(v_this), ImageArrayAnimationFactory__uget_dy(v_this), jm_getOrCreateInstance_0(ImageArrayAnimationFactory__uget_animationBehaviorFactory(v_this)));
+    } else {
+        return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(v_this), AnimationBehavior__s_getInstance_0());
+    }
+    return 0;
+}
+fn ImageArrayAnimationFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+    l_scaleProperties: i64 = p_scaleProperties;
+    return 0;
+}
+

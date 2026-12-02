@@ -1,0 +1,79 @@
+// jpackage org.allbinary.math
+// jclass PositionStrings extends Object
+// jfield PositionStrings X Y X_LABEL Y_LABEL Z_LABEL DX_LABEL DY_LABEL DZ_LABEL
+let PositionStrings__sinit: i64 = 0;
+let PositionStrings__sv_instance: i64 = 0;
+fn PositionStrings__sget_instance() -> i64 {
+    PositionStrings__clinit();
+    return PositionStrings__sv_instance;
+}
+fn PositionStrings__sset_instance(i64 v_v) -> i64 {
+    PositionStrings__clinit();
+    PositionStrings__sv_instance = v_v;
+    return v_v;
+}
+fn PositionStrings__clinit() -> i64 {
+    if PositionStrings__sinit != 0 {
+        return 0;
+    }
+    PositionStrings__sinit = 1;
+    Object__clinit();
+    PositionStrings__sv_instance = PositionStrings__new_0();
+    return 0;
+}
+fn PositionStrings__initFields(i64 v_this) -> i64 {
+    PositionStrings__uset_X(v_this, jr_str(jr_lit("x")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_Y(v_this, jr_str(jr_lit("y")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_X_LABEL(v_this, jr_str(jr_lit("x: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_Y_LABEL(v_this, jr_str(jr_lit("y: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_Z_LABEL(v_this, jr_str(jr_lit("z: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_DX_LABEL(v_this, jr_str(jr_lit("dx: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_DY_LABEL(v_this, jr_str(jr_lit("dy: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    PositionStrings__uset_DZ_LABEL(v_this, jr_str(jr_lit("dz: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PositionStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PositionStrings__initFields(v_this);
+}
+fn PositionStrings__new_0() -> i64 {
+    PositionStrings__clinit();
+    v_this: i64 = jnew(jcid_PositionStrings, jsize_PositionStrings);
+    PositionStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PositionStrings__s_getInstance_0() -> i64 {
+    PositionStrings__clinit();
+    return PositionStrings__sget_instance();
+}
+

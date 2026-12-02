@@ -1,0 +1,60 @@
+// jpackage org.allbinary.input.gyro
+// jclass AllBinaryOrientationSensor extends AllBinarySensor
+// jfield AllBinaryOrientationSensor listener
+let AllBinaryOrientationSensor__sinit: i64 = 0;
+let AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR: i64 = 0;
+fn AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR() -> i64 {
+    AllBinaryOrientationSensor__clinit();
+    return AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR;
+}
+fn AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR(i64 v_v) -> i64 {
+    AllBinaryOrientationSensor__clinit();
+    AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = v_v;
+    return v_v;
+}
+fn AllBinaryOrientationSensor__clinit() -> i64 {
+    if AllBinaryOrientationSensor__sinit != 0 {
+        return 0;
+    }
+    AllBinaryOrientationSensor__sinit = 1;
+    AllBinarySensor__clinit();
+    AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = AllBinaryOrientationSensor__new_0();
+    return 0;
+}
+fn AllBinaryOrientationSensor__initFields(i64 v_this) -> i64 {
+    AllBinaryOrientationSensor__uset_listener(v_this, NoCompleteMotionGestureInputEventListener__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AllBinaryOrientationSensor__m_setListener_1__pO(i64 v_this, i64 p_completeMotionGestureInputEventListenerInterface) -> i64 {
+    l_completeMotionGestureInputEventListenerInterface: i64 = p_completeMotionGestureInputEventListenerInterface;
+    AllBinaryOrientationSensor__uset_listener(v_this, l_completeMotionGestureInputEventListenerInterface);
+    return 0;
+}
+fn AllBinaryOrientationSensor__init_0(i64 v_this) -> i64 {
+    AllBinarySensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryOrientationSensor__initFields(v_this);
+    return 0;
+}
+fn AllBinaryOrientationSensor__new_0() -> i64 {
+    AllBinaryOrientationSensor__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryOrientationSensor, jsize_AllBinaryOrientationSensor);
+    AllBinaryOrientationSensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryOrientationSensor__m_getOrientation_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

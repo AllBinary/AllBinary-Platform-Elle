@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPElle</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPElle</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryElleP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryElleM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryElleM</module>        
+
+        <module>../data/DataTableInterfacesElleM</module>
+        
+        <module>../QueueJavaLibraryElleM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryElleM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryElleM</module>
+
+        <module>../JavaUtilLibraryElleM</module>
+        <module>../NullInitInfoJavaLibraryElleM</module>        
+        <module>../InitInfoJavaLibraryElleM</module>
+        <module>../PreLoaderHttpJavaLibraryElleM</module>
+        
+        <module>../TagsBaseJavaLibraryElleM</module>
+        <module>../CustomLoaderJavaLibraryElleM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryElleM</module>
+        <module>../logic/data/file/FileJavaLibraryElleM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryElleM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryElleM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryElleM</module>
+
+        <module>../VisualStyleJavaLibraryElleM</module>
+
+        <module>../ConfigurationJavaLibraryElleM</module>
+
+        <module>../VisualTransformBaseJavaLibraryElleM</module>
+
+        <module>../CategoryBaseJavaLibraryElleM</module>
+        <module>../CategoryJavaLibraryElleM</module>
+
+        <module>../UserJavaLibraryElleM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryElleM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryElleM</module>
+        <module>../PaymentGatewayJavaLibraryElleM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryElleM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryElleM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryElleM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryElleM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryElleM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryElleM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryElleM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryElleM</module>
+        <module>../data/EntityVisualTransformJavaLibraryElleM</module>
+        <module>../data/EntityUserJavaLibraryElleM</module>
+        <module>../data/EntityWorkflowJavaLibraryElleM</module>
+
+        <module>../SMTPConfigurationJavaLibraryElleM</module>
+        <module>../SMTPBaseJavaLibraryElleM</module>
+
+        <module>../VisualTransformJavaLibraryElleM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryElleM</module>
+        <module>../GatewayJavaLibraryElleM</module>
+        
+        <module>../WorkflowBaseJavaLibraryElleM</module>
+        <module>../WorkflowJavaLibraryElleM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryElleM</module>
+        <module>../BlisketPreVOJavaLibraryElleM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryElleM</module>
+
+        <module>../UserCommerceJavaLibraryElleM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryElleM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryElleM</module>
+        <module>../BlisketBaseJavaLibraryElleM</module>
+
+        <module>../logging/LoggingGAEAllElleM</module>
+        <module>../BlisketJavaLibraryElleM</module>
+        
+    </modules>
+
+</project>
+

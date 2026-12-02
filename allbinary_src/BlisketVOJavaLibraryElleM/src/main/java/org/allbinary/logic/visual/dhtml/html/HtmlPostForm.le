@@ -1,0 +1,37 @@
+// jpackage org.allbinary.logic.visual.dhtml.html
+// jclass HtmlPostForm extends HtmlForm
+let HtmlPostForm__sinit: i64 = 0;
+fn HtmlPostForm__clinit() -> i64 {
+    if HtmlPostForm__sinit != 0 {
+        return 0;
+    }
+    HtmlPostForm__sinit = 1;
+    HtmlForm__clinit();
+    return 0;
+}
+fn HtmlPostForm__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HtmlPostForm__init_1(i64 v_this, i64 p_action) -> i64 {
+    l_action: i64 = p_action;
+    HtmlForm__init_1(v_this, l_action);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlPostForm__initFields(v_this);
+    HtmlPostForm__u_setPost_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlPostForm__new_1(i64 p_action) -> i64 {
+    HtmlPostForm__clinit();
+    v_this: i64 = jnew(jcid_HtmlPostForm, jsize_HtmlPostForm);
+    HtmlPostForm__init_1(v_this, p_action);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

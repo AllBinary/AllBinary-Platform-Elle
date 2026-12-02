@@ -1,0 +1,136 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.table
+// jclass HtmlCell extends HtmlTag
+// jfield HtmlCell END START ENDTAG HEIGHT WIDTH height width before body after
+let HtmlCell__sinit: i64 = 0;
+fn HtmlCell__clinit() -> i64 {
+    if HtmlCell__sinit != 0 {
+        return 0;
+    }
+    HtmlCell__sinit = 1;
+    HtmlTag__clinit();
+    return 0;
+}
+fn HtmlCell__initFields(i64 v_this) -> i64 {
+    HtmlCell__uset_END(v_this, jr_str(jr_lit(">")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_START(v_this, jr_str(jr_lit("<td ")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_ENDTAG(v_this, jr_str(jr_lit("</td>")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_HEIGHT(v_this, jr_str(jr_lit("height")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_WIDTH(v_this, jr_str(jr_lit("width")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlCell__init_4(i64 v_this, i64 p_before, i64 p_width, i64 p_height, i64 p_after) -> i64 {
+    l_before: i64 = p_before;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_after: i64 = p_after;
+    HtmlTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__initFields(v_this);
+    HtmlCell__uset_before(v_this, jr_newString1(l_before));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_after(v_this, jr_newString1(l_after));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_height(v_this, jr_newString1(l_height));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__uset_width(v_this, jr_newString1(l_width));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__u_addAttribute_2__hSS(v_this, HtmlCell__uget_HEIGHT(v_this), HtmlCell__uget_height(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCell__u_addAttribute_2__hSS(v_this, HtmlCell__uget_WIDTH(v_this), HtmlCell__uget_width(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlCell__new_4(i64 p_before, i64 p_width, i64 p_height, i64 p_after) -> i64 {
+    HtmlCell__clinit();
+    v_this: i64 = jnew(jcid_HtmlCell, jsize_HtmlCell);
+    HtmlCell__init_4(v_this, p_before, p_width, p_height, p_after);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlCell__m_addText_1__pS(i64 v_this, i64 p_body) -> i64 {
+    l_body: i64 = p_body;
+    HtmlCell__uset_body(v_this, l_body);
+    return 0;
+}
+fn HtmlCell__m_toString_0(i64 v_this) -> i64 {
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlCell__uget_otherAttributes(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_attributeSize: i64 = jr_alen(l_attributeKeys);
+    l_result = HtmlCell__uget_before(v_this);
+    l_result = jr_concat(l_result, HtmlCell__uget_START(v_this));
+    l_result = jr_concat(l_result, jr_str(jr_lit(" ")));
+    {
+        l_i: i64 = 0;
+        v_jfirst_N67293: i64 = 1;
+        while true {
+            if v_jfirst_N67293 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N67293 = 0;
+            if jt(l_i < l_attributeSize) == 0 {
+                break;
+            }
+            l_key: i64 = jr_aget(l_attributeKeys, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_value: i64 = jm_get_1__hS(HtmlCell__uget_otherAttributes(v_this), l_key);
+            if jexc != 0 {
+                break;
+            }
+            if jt(jt(l_value != 0) && jt(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_str(jr_lit("=~0022")));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_str(jr_lit("~0022 ")));
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlCell__uget_END(v_this));
+    l_result = jr_concat(l_result, HtmlCell__uget_body(v_this));
+    l_result = jr_concat(l_result, HtmlCell__uget_ENDTAG(v_this));
+    l_result = jr_concat(l_result, HtmlCell__uget_after(v_this));
+    return l_result;
+}
+

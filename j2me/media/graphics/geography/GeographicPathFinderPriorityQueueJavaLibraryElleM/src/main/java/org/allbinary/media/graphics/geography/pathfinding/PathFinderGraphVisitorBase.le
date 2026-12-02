@@ -1,0 +1,67 @@
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass PathFinderGraphVisitorBase extends Object
+let PathFinderGraphVisitorBase__sinit: i64 = 0;
+fn PathFinderGraphVisitorBase__clinit() -> i64 {
+    if PathFinderGraphVisitorBase__sinit != 0 {
+        return 0;
+    }
+    PathFinderGraphVisitorBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PathFinderGraphVisitorBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PathFinderGraphVisitorBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PathFinderGraphVisitorBase__initFields(v_this);
+}
+fn PathFinderGraphVisitorBase__new_0() -> i64 {
+    PathFinderGraphVisitorBase__clinit();
+    v_this: i64 = jnew(jcid_PathFinderGraphVisitorBase, jsize_PathFinderGraphVisitorBase);
+    PathFinderGraphVisitorBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PathFinderGraphVisitorBase__m_visit_3__pOOO(i64 v_this, i64 p_graph, i64 p_startPathFindingNodeList, i64 p_endPathFindingNodeList) -> i64 {
+    l_graph: i64 = p_graph;
+    l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PathFinderGraphVisitorBase__m_fixPath_3__pOOO(i64 v_this, i64 p_startPathFindingNodeList, i64 p_endPathFindingNodeList, i64 p_pathList) -> i64 {
+    l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    l_pathList: i64 = p_pathList;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PathFinderGraphVisitorBase__m_isValid_1__pO(i64 v_this, i64 p_graphPath) -> i64 {
+    l_graphPath: i64 = p_graphPath;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(i64 v_this, i64 p_graphPath) -> i64 {
+    l_graphPath: i64 = p_graphPath;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,87 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+// jclass KeyboardActionScriptInputData extends Object
+let KeyboardActionScriptInputData__sinit: i64 = 0;
+let KeyboardActionScriptInputData__sv_NAME: i64 = 0;
+fn KeyboardActionScriptInputData__sget_NAME() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_NAME;
+}
+fn KeyboardActionScriptInputData__sset_NAME(i64 v_v) -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_NAME = v_v;
+    return v_v;
+}
+let KeyboardActionScriptInputData__sv_KEY: i64 = 0;
+fn KeyboardActionScriptInputData__sget_KEY() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_KEY;
+}
+fn KeyboardActionScriptInputData__sset_KEY(i64 v_v) -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_KEY = v_v;
+    return v_v;
+}
+let KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS: i64 = 0;
+fn KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS;
+}
+fn KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS(i64 v_v) -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = v_v;
+    return v_v;
+}
+let KeyboardActionScriptInputData__sv_PRESS: i64 = 0;
+fn KeyboardActionScriptInputData__sget_PRESS() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_PRESS;
+}
+fn KeyboardActionScriptInputData__sset_PRESS(i64 v_v) -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_PRESS = v_v;
+    return v_v;
+}
+let KeyboardActionScriptInputData__sv_RELEASE: i64 = 0;
+fn KeyboardActionScriptInputData__sget_RELEASE() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_RELEASE;
+}
+fn KeyboardActionScriptInputData__sset_RELEASE(i64 v_v) -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_RELEASE = v_v;
+    return v_v;
+}
+fn KeyboardActionScriptInputData__clinit() -> i64 {
+    if KeyboardActionScriptInputData__sinit != 0 {
+        return 0;
+    }
+    KeyboardActionScriptInputData__sinit = 1;
+    Object__clinit();
+    KeyboardActionScriptInputData__sv_NAME = jr_str(jr_lit("KEY_ACTION_INPUT_NAME"));
+    KeyboardActionScriptInputData__sv_KEY = jr_str(jr_lit("KEY_ACTION_INPUT_KEY"));
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = jr_str(jr_lit("KEY_ACTION_INPUT_DELAY_BETWEEN_KEYS"));
+    KeyboardActionScriptInputData__sv_PRESS = jr_str(jr_lit("KEY_ACTION_INPUT_PRESS"));
+    KeyboardActionScriptInputData__sv_RELEASE = jr_str(jr_lit("KEY_ACTION_INPUT_RELEASE"));
+    return 0;
+}
+fn KeyboardActionScriptInputData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn KeyboardActionScriptInputData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    KeyboardActionScriptInputData__initFields(v_this);
+    return 0;
+}
+fn KeyboardActionScriptInputData__new_0() -> i64 {
+    KeyboardActionScriptInputData__clinit();
+    v_this: i64 = jnew(jcid_KeyboardActionScriptInputData, jsize_KeyboardActionScriptInputData);
+    KeyboardActionScriptInputData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

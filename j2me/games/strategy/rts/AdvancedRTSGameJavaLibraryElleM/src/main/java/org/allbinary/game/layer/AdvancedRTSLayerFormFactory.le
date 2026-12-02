@@ -1,0 +1,74 @@
+// jpackage org.allbinary.game.layer
+// jclass AdvancedRTSLayerFormFactory extends RTSLayerFormFactory
+// jfield AdvancedRTSLayerFormFactory logUtil scrollSelectionForm
+let AdvancedRTSLayerFormFactory__sinit: i64 = 0;
+fn AdvancedRTSLayerFormFactory__clinit() -> i64 {
+    if AdvancedRTSLayerFormFactory__sinit != 0 {
+        return 0;
+    }
+    AdvancedRTSLayerFormFactory__sinit = 1;
+    RTSLayerFormFactory__clinit();
+    return 0;
+}
+fn AdvancedRTSLayerFormFactory__initFields(i64 v_this) -> i64 {
+    AdvancedRTSLayerFormFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvancedRTSLayerFormFactory__init_2(i64 v_this, i64 p_label, i64 p_itemArrayFactoryInterface) -> i64 {
+    l_label: i64 = p_label;
+    l_itemArrayFactoryInterface: i64 = p_itemArrayFactoryInterface;
+    RTSLayerFormFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvancedRTSLayerFormFactory__initFields(v_this);
+    l_scrollSelectionForm: i64 = ScrollSelectionForm__s_getNullScrollSelectionForm_0();
+    if jexc != 0 {
+        return 0;
+    }
+    while true {
+        l_items: i64 = jm_getItems_0(l_itemArrayFactoryInterface);
+        if jexc != 0 {
+            break;
+        }
+        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(v_this, l_scrollSelectionForm);
+    return 0;
+}
+fn AdvancedRTSLayerFormFactory__new_2(i64 p_label, i64 p_itemArrayFactoryInterface) -> i64 {
+    AdvancedRTSLayerFormFactory__clinit();
+    v_this: i64 = jnew(jcid_AdvancedRTSLayerFormFactory, jsize_AdvancedRTSLayerFormFactory);
+    AdvancedRTSLayerFormFactory__init_2(v_this, p_label, p_itemArrayFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdvancedRTSLayerFormFactory__m_getInstance_1__pO(i64 v_this, i64 p_rtsLayer) -> i64 {
+    l_rtsLayer: i64 = p_rtsLayer;
+    return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(v_this);
+}
+

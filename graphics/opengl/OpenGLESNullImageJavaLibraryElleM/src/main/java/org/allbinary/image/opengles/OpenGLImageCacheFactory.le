@@ -1,0 +1,52 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLImageCacheFactory extends Object
+let OpenGLImageCacheFactory__sinit: i64 = 0;
+let OpenGLImageCacheFactory__sv_IMAGE_CACHE: i64 = 0;
+fn OpenGLImageCacheFactory__sget_IMAGE_CACHE() -> i64 {
+    OpenGLImageCacheFactory__clinit();
+    return OpenGLImageCacheFactory__sv_IMAGE_CACHE;
+}
+fn OpenGLImageCacheFactory__sset_IMAGE_CACHE(i64 v_v) -> i64 {
+    OpenGLImageCacheFactory__clinit();
+    OpenGLImageCacheFactory__sv_IMAGE_CACHE = v_v;
+    return v_v;
+}
+fn OpenGLImageCacheFactory__clinit() -> i64 {
+    if OpenGLImageCacheFactory__sinit != 0 {
+        return 0;
+    }
+    OpenGLImageCacheFactory__sinit = 1;
+    Object__clinit();
+    OpenGLImageCacheFactory__sv_IMAGE_CACHE = ImageCache__sget_NULL_IMAGE_CACHE();
+    return 0;
+}
+fn OpenGLImageCacheFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLImageCacheFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLImageCacheFactory__initFields(v_this);
+}
+fn OpenGLImageCacheFactory__new_0() -> i64 {
+    OpenGLImageCacheFactory__clinit();
+    v_this: i64 = jnew(jcid_OpenGLImageCacheFactory, jsize_OpenGLImageCacheFactory);
+    OpenGLImageCacheFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLImageCacheFactory__s_getInstance_0() -> i64 {
+    OpenGLImageCacheFactory__clinit();
+    return OpenGLImageCacheFactory__sget_IMAGE_CACHE();
+}
+fn OpenGLImageCacheFactory__s_init_0() -> i64 {
+    OpenGLImageCacheFactory__clinit();
+    if jt(OpenGLImageCacheFactory__sget_IMAGE_CACHE() == 0) {
+    }
+    return 0;
+}
+

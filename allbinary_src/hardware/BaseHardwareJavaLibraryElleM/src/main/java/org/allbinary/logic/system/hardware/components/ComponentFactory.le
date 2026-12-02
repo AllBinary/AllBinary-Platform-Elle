@@ -1,0 +1,99 @@
+// jpackage org.allbinary.logic.system.hardware.components
+// jclass ComponentFactory extends Object
+// jfield ComponentFactory VGA IDE SCSI BRIDGE ETHERNET USB MULTIMEDIA PCI RAID SMBUS PIC Class UNKNOWN
+let ComponentFactory__sinit: i64 = 0;
+let ComponentFactory__sv_instance: i64 = 0;
+fn ComponentFactory__sget_instance() -> i64 {
+    ComponentFactory__clinit();
+    return ComponentFactory__sv_instance;
+}
+fn ComponentFactory__sset_instance(i64 v_v) -> i64 {
+    ComponentFactory__clinit();
+    ComponentFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ComponentFactory__clinit() -> i64 {
+    if ComponentFactory__sinit != 0 {
+        return 0;
+    }
+    ComponentFactory__sinit = 1;
+    Object__clinit();
+    ComponentFactory__sv_instance = ComponentFactory__new_0();
+    return 0;
+}
+fn ComponentFactory__initFields(i64 v_this) -> i64 {
+    ComponentFactory__uset_VGA(v_this, Component__new_1(jr_str(jr_lit("VGA"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_IDE(v_this, Component__new_1(jr_str(jr_lit("IDE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_SCSI(v_this, Component__new_1(jr_str(jr_lit("SCSI"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_BRIDGE(v_this, Component__new_1(jr_str(jr_lit("bridge"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_ETHERNET(v_this, Component__new_1(jr_str(jr_lit("Ethernet"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_USB(v_this, Component__new_1(jr_str(jr_lit("USB"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_MULTIMEDIA(v_this, Component__new_1(jr_str(jr_lit("Multimedia"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_PCI(v_this, Component__new_1(jr_str(jr_lit("PCI"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_RAID(v_this, Component__new_1(jr_str(jr_lit("RAID"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_SMBUS(v_this, Component__new_1(jr_str(jr_lit("SMBus"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_PIC(v_this, Component__new_1(jr_str(jr_lit("PIC"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_Class(v_this, Component__new_1(jr_str(jr_lit("Class"))));
+    if jexc != 0 {
+        return 0;
+    }
+    ComponentFactory__uset_UNKNOWN(v_this, Component__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ComponentFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ComponentFactory__initFields(v_this);
+}
+fn ComponentFactory__new_0() -> i64 {
+    ComponentFactory__clinit();
+    v_this: i64 = jnew(jcid_ComponentFactory, jsize_ComponentFactory);
+    ComponentFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ComponentFactory__s_getInstance_0() -> i64 {
+    ComponentFactory__clinit();
+    return ComponentFactory__sget_instance();
+}
+

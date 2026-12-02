@@ -1,0 +1,60 @@
+// jpackage org.allbinary.logic.control.crypt.jcehelper
+// jclass KeySpecFactory extends Object
+let KeySpecFactory__sinit: i64 = 0;
+let KeySpecFactory__sv_DES: i64 = 0;
+fn KeySpecFactory__sget_DES() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_DES;
+}
+fn KeySpecFactory__sset_DES(i64 v_v) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DES = v_v;
+    return v_v;
+}
+let KeySpecFactory__sv_DESEDE: i64 = 0;
+fn KeySpecFactory__sget_DESEDE() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_DESEDE;
+}
+fn KeySpecFactory__sset_DESEDE(i64 v_v) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_DESEDE = v_v;
+    return v_v;
+}
+fn KeySpecFactory__clinit() -> i64 {
+    if KeySpecFactory__sinit != 0 {
+        return 0;
+    }
+    KeySpecFactory__sinit = 1;
+    Object__clinit();
+    KeySpecFactory__sv_DES = jr_str(jr_lit("DES"));
+    KeySpecFactory__sv_DESEDE = jr_str(jr_lit("DESede"));
+    return 0;
+}
+fn KeySpecFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn KeySpecFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    KeySpecFactory__initFields(v_this);
+    return 0;
+}
+fn KeySpecFactory__new_0() -> i64 {
+    KeySpecFactory__clinit();
+    v_this: i64 = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory);
+    KeySpecFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn KeySpecFactory__s_getInstance_2__pSA(i64 p_algorithm, i64 p_keyData) -> i64 {
+    KeySpecFactory__clinit();
+    l_algorithm: i64 = p_algorithm;
+    l_keyData: i64 = p_keyData;
+    return 0;
+}
+

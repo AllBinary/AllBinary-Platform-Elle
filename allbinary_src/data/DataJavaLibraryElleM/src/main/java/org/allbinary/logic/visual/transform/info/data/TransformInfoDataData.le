@@ -1,0 +1,56 @@
+// jpackage org.allbinary.logic.visual.transform.info.data
+// jclass TransformInfoDataData extends Object
+// jfield TransformInfoDataData UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+let TransformInfoDataData__sinit: i64 = 0;
+let TransformInfoDataData__sv_instance: i64 = 0;
+fn TransformInfoDataData__sget_instance() -> i64 {
+    TransformInfoDataData__clinit();
+    return TransformInfoDataData__sv_instance;
+}
+fn TransformInfoDataData__sset_instance(i64 v_v) -> i64 {
+    TransformInfoDataData__clinit();
+    TransformInfoDataData__sv_instance = v_v;
+    return v_v;
+}
+fn TransformInfoDataData__clinit() -> i64 {
+    if TransformInfoDataData__sinit != 0 {
+        return 0;
+    }
+    TransformInfoDataData__sinit = 1;
+    Object__clinit();
+    TransformInfoDataData__sv_instance = TransformInfoDataData__new_0();
+    return 0;
+}
+fn TransformInfoDataData__initFields(i64 v_this) -> i64 {
+    TransformInfoDataData__uset_UNCRYPTED_EXTENSION(v_this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDataData__uset_ENCRYPTED_EXTENSION(v_this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransformInfoDataData__s_getInstance_0() -> i64 {
+    TransformInfoDataData__clinit();
+    return TransformInfoDataData__sget_instance();
+}
+fn TransformInfoDataData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDataData__initFields(v_this);
+    return 0;
+}
+fn TransformInfoDataData__new_0() -> i64 {
+    TransformInfoDataData__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoDataData, jsize_TransformInfoDataData);
+    TransformInfoDataData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

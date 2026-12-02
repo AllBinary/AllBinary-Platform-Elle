@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass InitHelperFactory extends Object implements TagHelperFactoryInterface
+let InitHelperFactory__sinit: i64 = 0;
+let InitHelperFactory__sv_CLASSNAME: i64 = 0;
+fn InitHelperFactory__sget_CLASSNAME() -> i64 {
+    InitHelperFactory__clinit();
+    return InitHelperFactory__sv_CLASSNAME;
+}
+fn InitHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    InitHelperFactory__clinit();
+    InitHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let InitHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn InitHelperFactory__sget_FACTORYNAME() -> i64 {
+    InitHelperFactory__clinit();
+    return InitHelperFactory__sv_FACTORYNAME;
+}
+fn InitHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    InitHelperFactory__clinit();
+    InitHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn InitHelperFactory__clinit() -> i64 {
+    if InitHelperFactory__sinit != 0 {
+        return 0;
+    }
+    InitHelperFactory__sinit = 1;
+    Object__clinit();
+    InitHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.InitHelper"));
+    InitHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("InitHelperFactory"));
+    return 0;
+}
+fn InitHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InitHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InitHelperFactory__initFields(v_this);
+    return 0;
+}
+fn InitHelperFactory__new_0() -> i64 {
+    InitHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_InitHelperFactory, jsize_InitHelperFactory);
+    InitHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InitHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(InitHelperFactory__uget_FACTORYNAME(v_this), InitHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

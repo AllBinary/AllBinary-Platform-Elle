@@ -1,0 +1,183 @@
+// jpackage org.allbinary.media.image.comparison
+// jclass ComparisonImageInputOutput extends Object implements ImageIOInterface
+// jfield ComparisonImageInputOutput logUtil
+let ComparisonImageInputOutput__sinit: i64 = 0;
+let ComparisonImageInputOutput__sv_ROOT_NAME: i64 = 0;
+fn ComparisonImageInputOutput__sget_ROOT_NAME() -> i64 {
+    ComparisonImageInputOutput__clinit();
+    return ComparisonImageInputOutput__sv_ROOT_NAME;
+}
+fn ComparisonImageInputOutput__sset_ROOT_NAME(i64 v_v) -> i64 {
+    ComparisonImageInputOutput__clinit();
+    ComparisonImageInputOutput__sv_ROOT_NAME = v_v;
+    return v_v;
+}
+fn ComparisonImageInputOutput__clinit() -> i64 {
+    if ComparisonImageInputOutput__sinit != 0 {
+        return 0;
+    }
+    ComparisonImageInputOutput__sinit = 1;
+    Object__clinit();
+    ComparisonImageInputOutput__sv_ROOT_NAME = jr_str(jr_lit("_Changed_"));
+    return 0;
+}
+fn ComparisonImageInputOutput__initFields(i64 v_this) -> i64 {
+    ComparisonImageInputOutput__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ComparisonImageInputOutput__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ComparisonImageInputOutput__initFields(v_this);
+    return 0;
+}
+fn ComparisonImageInputOutput__new_0() -> i64 {
+    ComparisonImageInputOutput__clinit();
+    v_this: i64 = jnew(jcid_ComparisonImageInputOutput, jsize_ComparisonImageInputOutput);
+    ComparisonImageInputOutput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ComparisonImageInputOutput__m_save_1__pO(i64 v_this, i64 p_frame) -> i64 {
+    l_frame: i64 = p_frame;
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_frame > 0) {
+        l_imageComparisonResultFrameCacheable: i64 = jm_get_1__hO(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_frame);
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(l_imageComparisonResultFrameCacheable != 0) {
+            l_imageComparisonResult: i64 = jm_getImageComparisonResult_0(l_imageComparisonResultFrameCacheable);
+            if jexc != 0 {
+                return 0;
+            }
+            jm_save_2__hOU(v_this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable));
+            if jexc != 0 {
+                return 0;
+            }
+        } else {
+            jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Comparison Results Not Available for Output: ")), jr_strOf(l_frame)), v_this, jgetf_SAVE(l_commonStrings));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    } else {
+        jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("No Comparison Results: for first frame: ")), jr_strOf(l_frame)), v_this, jgetf_SAVE(l_commonStrings));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn ComparisonImageInputOutput__m_save_2__pOO(i64 v_this, i64 p_imageComparisonResult, i64 p_frame) -> i64 {
+    l_imageComparisonResult: i64 = p_imageComparisonResult;
+    l_frame: i64 = p_frame;
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePathStringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, ComparisonImageInputOutput__sget_ROOT_NAME());
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePathStringBuffer1: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer1, jr_str(jr_lit("_1")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePath1: i64 = jm_toString_0(l_filePathStringBuffer1);
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePathStringBuffer2: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer2, jr_str(jr_lit("_2")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePath2: i64 = jm_toString_0(l_filePathStringBuffer2);
+    if jexc != 0 {
+        return 0;
+    }
+    l_bufferedImageCacheables: i64 = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Comparison Image File Path 1: ")), l_filePath1), v_this, jgetf_SAVE(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Comparison Image File Path 2: ")), l_filePath2), v_this, jgetf_SAVE(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    l_bufferedImageArray: i64 = jr_newArray(2);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_bufferedImageArray, 0, jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_bufferedImageArray, 1, jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_imagePersistanceUtil: i64 = ImagePersistanceUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

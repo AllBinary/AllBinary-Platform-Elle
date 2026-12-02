@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game
+// jclass NullIntermissionEnableListener extends Object implements IntermissionEnableListenerInterface
+let NullIntermissionEnableListener__sinit: i64 = 0;
+let NullIntermissionEnableListener__sv_SINGLETON: i64 = 0;
+fn NullIntermissionEnableListener__sget_SINGLETON() -> i64 {
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sv_SINGLETON;
+}
+fn NullIntermissionEnableListener__sset_SINGLETON(i64 v_v) -> i64 {
+    NullIntermissionEnableListener__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NullIntermissionEnableListener__clinit() -> i64 {
+    if NullIntermissionEnableListener__sinit != 0 {
+        return 0;
+    }
+    NullIntermissionEnableListener__sinit = 1;
+    Object__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = NullIntermissionEnableListener__new_0();
+    return 0;
+}
+fn NullIntermissionEnableListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullIntermissionEnableListener__s_getInstance_0() -> i64 {
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sget_SINGLETON();
+}
+fn NullIntermissionEnableListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NullIntermissionEnableListener__initFields(v_this);
+    return 0;
+}
+fn NullIntermissionEnableListener__new_0() -> i64 {
+    NullIntermissionEnableListener__clinit();
+    v_this: i64 = jnew(jcid_NullIntermissionEnableListener, jsize_NullIntermissionEnableListener);
+    NullIntermissionEnableListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullIntermissionEnableListener__m_notifyIntermission_1__pZ(i64 v_this, i64 p_enable) -> i64 {
+    l_enable: i64 = p_enable;
+    return 0;
+}
+

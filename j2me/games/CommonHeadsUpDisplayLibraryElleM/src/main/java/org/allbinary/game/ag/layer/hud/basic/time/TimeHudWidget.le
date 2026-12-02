@@ -1,0 +1,121 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.time
+// jclass TimeHudWidget extends BasicHud
+// jfield TimeHudWidget TIME_STRING TIME_CHAR_ARRAY offset string totalDigits timer
+let TimeHudWidget__sinit: i64 = 0;
+fn TimeHudWidget__clinit() -> i64 {
+    if TimeHudWidget__sinit != 0 {
+        return 0;
+    }
+    TimeHudWidget__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+}
+fn TimeHudWidget__initFields(i64 v_this) -> i64 {
+    TimeHudWidget__uset_TIME_STRING(v_this, jr_str(jr_lit("Time ")));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_TIME_CHAR_ARRAY(v_this, jr_arrayOfStack(jk_bp0(84) && jk_bp(105) && jk_bp(109) && jk_bp(101) && jk_bp(32)));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_string(v_this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_totalDigits(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TimeHudWidget__s_getInstance_4__pIIOO(i64 p_location, i64 p_direction, i64 p_basicColor, i64 p_timer) -> i64 {
+    TimeHudWidget__clinit();
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    l_basicColor: i64 = p_basicColor;
+    l_timer: i64 = p_timer;
+    return TimeHudWidget__new_5(l_location, l_direction, 2, l_basicColor, l_timer);
+}
+fn TimeHudWidget__init_5(i64 v_this, i64 p_location, i64 p_direction, i64 p_bufferZone, i64 p_basicColor, i64 p_timer) -> i64 {
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    l_bufferZone: i64 = p_bufferZone;
+    l_basicColor: i64 = p_basicColor;
+    l_timer: i64 = p_timer;
+    BasicHud__init_4(v_this, l_location, l_direction, l_bufferZone, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__initFields(v_this);
+    TimeHudWidget__uset_timer(v_this, l_timer);
+    jm_set_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_updateMaxHeight(v_this, 14);
+    return 0;
+}
+fn TimeHudWidget__new_5(i64 p_location, i64 p_direction, i64 p_bufferZone, i64 p_basicColor, i64 p_timer) -> i64 {
+    TimeHudWidget__clinit();
+    v_this: i64 = jnew(jcid_TimeHudWidget, jsize_TimeHudWidget);
+    TimeHudWidget__init_5(v_this, p_location, p_direction, p_bufferZone, p_basicColor, p_timer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TimeHudWidget__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_font: i64 = jm_getFont_0(l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_updateMaxWidth(v_this, ji(jm_getSize_0(l_font) * 5));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_offset(v_this, ji(jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(v_this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3)));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicHud__m_updateMeasurement_1__hO(v_this, l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TimeHudWidget__m_update_0(i64 v_this) -> i64 {
+    jm_update_0(TimeHudWidget__uget_timer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_set_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TimeHudWidget__m_set_0(i64 v_this) -> i64 {
+    TimeHudWidget__uset_string(v_this, jm_getTimeChars_0(TimeHudWidget__uget_timer(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeHudWidget__uset_totalDigits(v_this, jm_getCurrentTotalDigits_0(TimeHudWidget__uget_timer(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TimeHudWidget__m_getTimer_0(i64 v_this) -> i64 {
+    return TimeHudWidget__uget_timer(v_this);
+}
+fn TimeHudWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    BasicHud__m_paintDX_8__hOAIIAIII(v_this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(v_this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(v_this)), TimeHudWidget__uget_string(v_this), 0, TimeHudWidget__uget_totalDigits(v_this), TimeHudWidget__uget_offset(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,45 @@
+// jpackage org.allbinary.graphics.canvas.transition.progress
+// jclass ProgressEndListener extends Object
+let ProgressEndListener__sinit: i64 = 0;
+let ProgressEndListener__sv_instance: i64 = 0;
+fn ProgressEndListener__sget_instance() -> i64 {
+    ProgressEndListener__clinit();
+    return ProgressEndListener__sv_instance;
+}
+fn ProgressEndListener__sset_instance(i64 v_v) -> i64 {
+    ProgressEndListener__clinit();
+    ProgressEndListener__sv_instance = v_v;
+    return v_v;
+}
+fn ProgressEndListener__clinit() -> i64 {
+    if ProgressEndListener__sinit != 0 {
+        return 0;
+    }
+    ProgressEndListener__sinit = 1;
+    Object__clinit();
+    ProgressEndListener__sv_instance = ProgressEndListener__new_0();
+    return 0;
+}
+fn ProgressEndListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ProgressEndListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ProgressEndListener__initFields(v_this);
+}
+fn ProgressEndListener__new_0() -> i64 {
+    ProgressEndListener__clinit();
+    v_this: i64 = jnew(jcid_ProgressEndListener, jsize_ProgressEndListener);
+    ProgressEndListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ProgressEndListener__m_onEndEvent_0(i64 v_this) -> i64 {
+    return 0;
+}
+

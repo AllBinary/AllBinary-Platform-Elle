@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.echo.response
+// jclass EchoResponseTypeTwoData extends Object
+let EchoResponseTypeTwoData__sinit: i64 = 0;
+let EchoResponseTypeTwoData__sv_NAME: i64 = 0;
+fn EchoResponseTypeTwoData__sget_NAME() -> i64 {
+    EchoResponseTypeTwoData__clinit();
+    return EchoResponseTypeTwoData__sv_NAME;
+}
+fn EchoResponseTypeTwoData__sset_NAME(i64 v_v) -> i64 {
+    EchoResponseTypeTwoData__clinit();
+    EchoResponseTypeTwoData__sv_NAME = v_v;
+    return v_v;
+}
+fn EchoResponseTypeTwoData__clinit() -> i64 {
+    if EchoResponseTypeTwoData__sinit != 0 {
+        return 0;
+    }
+    EchoResponseTypeTwoData__sinit = 1;
+    Object__clinit();
+    EchoResponseTypeTwoData__sv_NAME = jr_str(jr_lit("ECHOTYPE2"));
+    return 0;
+}
+fn EchoResponseTypeTwoData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn EchoResponseTypeTwoData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    EchoResponseTypeTwoData__initFields(v_this);
+    return 0;
+}
+fn EchoResponseTypeTwoData__new_0() -> i64 {
+    EchoResponseTypeTwoData__clinit();
+    v_this: i64 = jnew(jcid_EchoResponseTypeTwoData, jsize_EchoResponseTypeTwoData);
+    EchoResponseTypeTwoData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

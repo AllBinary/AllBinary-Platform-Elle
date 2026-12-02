@@ -1,0 +1,84 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLOptions extends Object
+let OpenGLOptions__sinit: i64 = 0;
+fn OpenGLOptions__clinit() -> i64 {
+    if OpenGLOptions__sinit != 0 {
+        return 0;
+    }
+    OpenGLOptions__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn OpenGLOptions__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLOptions__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLOptions__initFields(v_this);
+}
+fn OpenGLOptions__new_0() -> i64 {
+    OpenGLOptions__clinit();
+    v_this: i64 = jnew(jcid_OpenGLOptions, jsize_OpenGLOptions);
+    OpenGLOptions__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLOptions__m_init_0(i64 v_this) -> i64 {
+    l_openGLFeatureFactory: i64 = OpenGLFeatureFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory))) {
+        l_openGLMultipleList: i64 = BasicArrayListD__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jr_lit("OpenGL (Complete Restart)")), l_openGLMultipleList);
+        if jexc != 0 {
+            return 0;
+        }
+        l_openGLVersionSelectorMultipleList: i64 = BasicArrayListD__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("OpenGL Version Selector")), l_openGLVersionSelectorMultipleList);
+        if jexc != 0 {
+            return 0;
+        }
+        l_openGLImageColorMultipleList: i64 = BasicArrayListD__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jr_lit("OpenGL Image Color RGBA")), l_openGLImageColorMultipleList);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

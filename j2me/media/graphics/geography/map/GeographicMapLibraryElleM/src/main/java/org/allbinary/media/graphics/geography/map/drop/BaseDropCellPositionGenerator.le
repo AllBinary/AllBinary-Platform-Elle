@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.graphics.geography.map.drop
+// jclass BaseDropCellPositionGenerator extends Object implements DropCellPositionGeneratorInterface
+let BaseDropCellPositionGenerator__sinit: i64 = 0;
+fn BaseDropCellPositionGenerator__clinit() -> i64 {
+    if BaseDropCellPositionGenerator__sinit != 0 {
+        return 0;
+    }
+    BaseDropCellPositionGenerator__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BaseDropCellPositionGenerator__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BaseDropCellPositionGenerator__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BaseDropCellPositionGenerator__initFields(v_this);
+}
+fn BaseDropCellPositionGenerator__new_0() -> i64 {
+    BaseDropCellPositionGenerator__clinit();
+    v_this: i64 = jnew(jcid_BaseDropCellPositionGenerator, jsize_BaseDropCellPositionGenerator);
+    BaseDropCellPositionGenerator__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseDropCellPositionGenerator__m_getName_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+fn BaseDropCellPositionGenerator__m_update_2__pOO(i64 v_this, i64 p_allBinaryGameLayerManager, i64 p_geographicMapInterface) -> i64 {
+    l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    return 0;
+}
+fn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    return 1;
+}
+fn BaseDropCellPositionGenerator__m_processTick_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    return 0;
+}
+

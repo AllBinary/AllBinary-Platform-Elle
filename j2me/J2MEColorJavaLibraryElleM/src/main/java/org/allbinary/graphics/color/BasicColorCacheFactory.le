@@ -1,0 +1,78 @@
+// jpackage org.allbinary.graphics.color
+// jclass BasicColorCacheFactory extends Object
+// jfield BasicColorCacheFactory hashtable
+let BasicColorCacheFactory__sinit: i64 = 0;
+let BasicColorCacheFactory__sv_instance: i64 = 0;
+fn BasicColorCacheFactory__sget_instance() -> i64 {
+    BasicColorCacheFactory__clinit();
+    return BasicColorCacheFactory__sv_instance;
+}
+fn BasicColorCacheFactory__sset_instance(i64 v_v) -> i64 {
+    BasicColorCacheFactory__clinit();
+    BasicColorCacheFactory__sv_instance = v_v;
+    return v_v;
+}
+fn BasicColorCacheFactory__clinit() -> i64 {
+    if BasicColorCacheFactory__sinit != 0 {
+        return 0;
+    }
+    BasicColorCacheFactory__sinit = 1;
+    Object__clinit();
+    BasicColorCacheFactory__sv_instance = BasicColorCacheFactory__new_0();
+    return 0;
+}
+fn BasicColorCacheFactory__initFields(i64 v_this) -> i64 {
+    BasicColorCacheFactory__uset_hashtable(v_this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicColorCacheFactory__s_getInstance_0() -> i64 {
+    BasicColorCacheFactory__clinit();
+    return BasicColorCacheFactory__sget_instance();
+}
+fn BasicColorCacheFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicColorCacheFactory__initFields(v_this);
+    return 0;
+}
+fn BasicColorCacheFactory__new_0() -> i64 {
+    BasicColorCacheFactory__clinit();
+    v_this: i64 = jnew(jcid_BasicColorCacheFactory, jsize_BasicColorCacheFactory);
+    BasicColorCacheFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicColorCacheFactory__m_add_1__pO(i64 v_this, i64 p_basicDefaultColor) -> i64 {
+    l_basicDefaultColor: i64 = p_basicDefaultColor;
+    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(v_this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicColorCacheFactory__m_getAndOrCreate_1__pO(i64 v_this, i64 p_integer) -> i64 {
+    l_integer: i64 = p_integer;
+    l_basicColor: i64 = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(v_this), l_integer);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_basicColor == 0) {
+        l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(v_this), l_integer, l_basicColor);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_basicColor;
+}
+

@@ -1,0 +1,65 @@
+// jpackage org.allbinary.input.automation.robot
+// jclass TempInputRobotNames extends Object
+let TempInputRobotNames__sinit: i64 = 0;
+let TempInputRobotNames__sv_LOW_NAME: i64 = 0;
+fn TempInputRobotNames__sget_LOW_NAME() -> i64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_LOW_NAME;
+}
+fn TempInputRobotNames__sset_LOW_NAME(i64 v_v) -> i64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_LOW_NAME = v_v;
+    return v_v;
+}
+let TempInputRobotNames__sv_SYS_NAME: i64 = 0;
+fn TempInputRobotNames__sget_SYS_NAME() -> i64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_SYS_NAME;
+}
+fn TempInputRobotNames__sset_SYS_NAME(i64 v_v) -> i64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_SYS_NAME = v_v;
+    return v_v;
+}
+let TempInputRobotNames__sv_DX_NAME: i64 = 0;
+fn TempInputRobotNames__sget_DX_NAME() -> i64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_DX_NAME;
+}
+fn TempInputRobotNames__sset_DX_NAME(i64 v_v) -> i64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_DX_NAME = v_v;
+    return v_v;
+}
+fn TempInputRobotNames__clinit() -> i64 {
+    if TempInputRobotNames__sinit != 0 {
+        return 0;
+    }
+    TempInputRobotNames__sinit = 1;
+    Object__clinit();
+    TempInputRobotNames__sv_LOW_NAME = jr_str(jr_lit("Low Level"));
+    TempInputRobotNames__sv_SYS_NAME = jr_str(jr_lit("System Drivers"));
+    TempInputRobotNames__sv_DX_NAME = jr_str(jr_lit("DirectX"));
+    return 0;
+}
+fn TempInputRobotNames__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TempInputRobotNames__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TempInputRobotNames__initFields(v_this);
+    return 0;
+}
+fn TempInputRobotNames__new_0() -> i64 {
+    TempInputRobotNames__clinit();
+    v_this: i64 = jnew(jcid_TempInputRobotNames, jsize_TempInputRobotNames);
+    TempInputRobotNames__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

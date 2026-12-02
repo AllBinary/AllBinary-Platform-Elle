@@ -1,0 +1,240 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.download
+// jclass DownloadItemData extends Object
+let DownloadItemData__sinit: i64 = 0;
+let DownloadItemData__sv_NAME: i64 = 0;
+fn DownloadItemData__sget_NAME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_NAME;
+}
+fn DownloadItemData__sset_NAME(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_NAME = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_ID: i64 = 0;
+fn DownloadItemData__sget_ID() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_ID;
+}
+fn DownloadItemData__sset_ID(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_ID = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_SYSTEM: i64 = 0;
+fn DownloadItemData__sget_SYSTEM() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SYSTEM;
+}
+fn DownloadItemData__sset_SYSTEM(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SYSTEM = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_PLATFORM: i64 = 0;
+fn DownloadItemData__sget_PLATFORM() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_PLATFORM;
+}
+fn DownloadItemData__sset_PLATFORM(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_PLATFORM = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_SPECIAL_NAME: i64 = 0;
+fn DownloadItemData__sget_SPECIAL_NAME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SPECIAL_NAME;
+}
+fn DownloadItemData__sset_SPECIAL_NAME(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SPECIAL_NAME = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VERSION: i64 = 0;
+fn DownloadItemData__sget_VERSION() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VERSION;
+}
+fn DownloadItemData__sset_VERSION(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VERSION = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_CHANGES: i64 = 0;
+fn DownloadItemData__sget_CHANGES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_CHANGES;
+}
+fn DownloadItemData__sset_CHANGES(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_CHANGES = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_LICENSE_FILE: i64 = 0;
+fn DownloadItemData__sget_LICENSE_FILE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_LICENSE_FILE;
+}
+fn DownloadItemData__sset_LICENSE_FILE(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_LICENSE_FILE = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_FILE: i64 = 0;
+fn DownloadItemData__sget_FILE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_FILE;
+}
+fn DownloadItemData__sset_FILE(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_FILE = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_EXTRA_FILES: i64 = 0;
+fn DownloadItemData__sget_EXTRA_FILES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_EXTRA_FILES;
+}
+fn DownloadItemData__sset_EXTRA_FILES(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_EXTRA_FILES = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_SIZE: i64 = 0;
+fn DownloadItemData__sget_SIZE() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SIZE;
+}
+fn DownloadItemData__sset_SIZE(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SIZE = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME;
+}
+fn DownloadItemData__sset_VALID_TIME(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_YEARS: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_YEARS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_YEARS;
+}
+fn DownloadItemData__sset_VALID_TIME_YEARS(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_YEARS = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_MONTHS: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_MONTHS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MONTHS;
+}
+fn DownloadItemData__sset_VALID_TIME_MONTHS(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MONTHS = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_DAYS: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_DAYS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_DAYS;
+}
+fn DownloadItemData__sset_VALID_TIME_DAYS(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_DAYS = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_HOURS: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_HOURS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_HOURS;
+}
+fn DownloadItemData__sset_VALID_TIME_HOURS(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_HOURS = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_MINUTES: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_MINUTES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MINUTES;
+}
+fn DownloadItemData__sset_VALID_TIME_MINUTES(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MINUTES = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_VALID_TIME_SECONDS: i64 = 0;
+fn DownloadItemData__sget_VALID_TIME_SECONDS() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_SECONDS;
+}
+fn DownloadItemData__sset_VALID_TIME_SECONDS(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_SECONDS = v_v;
+    return v_v;
+}
+let DownloadItemData__sv_RETRIES: i64 = 0;
+fn DownloadItemData__sget_RETRIES() -> i64 {
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_RETRIES;
+}
+fn DownloadItemData__sset_RETRIES(i64 v_v) -> i64 {
+    DownloadItemData__clinit();
+    DownloadItemData__sv_RETRIES = v_v;
+    return v_v;
+}
+fn DownloadItemData__clinit() -> i64 {
+    if DownloadItemData__sinit != 0 {
+        return 0;
+    }
+    DownloadItemData__sinit = 1;
+    Object__clinit();
+    DownloadItemData__sv_NAME = jr_str(jr_lit("DOWNLOADITEM_NAME"));
+    DownloadItemData__sv_ID = jr_str(jr_lit("DOWNLOADITEM_ID"));
+    DownloadItemData__sv_SYSTEM = jr_str(jr_lit("DOWNLOADITEM_SYSTEM"));
+    DownloadItemData__sv_PLATFORM = jr_str(jr_lit("DOWNLOADITEM_PLATFORM"));
+    DownloadItemData__sv_SPECIAL_NAME = jr_str(jr_lit("DOWNLOADITEM_SPECIAL_NAME"));
+    DownloadItemData__sv_VERSION = jr_str(jr_lit("DOWNLOADITEM_VERSION"));
+    DownloadItemData__sv_CHANGES = jr_str(jr_lit("DOWNLOADITEM_CHANGES"));
+    DownloadItemData__sv_LICENSE_FILE = jr_str(jr_lit("DOWNLOADITEM_LICENSE_FILE"));
+    DownloadItemData__sv_FILE = jr_str(jr_lit("DOWNLOADITEM_FILE"));
+    DownloadItemData__sv_EXTRA_FILES = jr_str(jr_lit("DOWNLOADITEM_EXTRA_FILES"));
+    DownloadItemData__sv_SIZE = jr_str(jr_lit("DOWNLOADITEM_SIZE"));
+    DownloadItemData__sv_VALID_TIME = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME"));
+    DownloadItemData__sv_VALID_TIME_YEARS = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_YEAR"));
+    DownloadItemData__sv_VALID_TIME_MONTHS = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_MONTH"));
+    DownloadItemData__sv_VALID_TIME_DAYS = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_DAY"));
+    DownloadItemData__sv_VALID_TIME_HOURS = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_HOUR"));
+    DownloadItemData__sv_VALID_TIME_MINUTES = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_MINUTES"));
+    DownloadItemData__sv_VALID_TIME_SECONDS = jr_str(jr_lit("DOWNLOADITEM_VALID_TIME_SECONDS"));
+    DownloadItemData__sv_RETRIES = jr_str(jr_lit("DOWNLOADITEM_RETRIES"));
+    return 0;
+}
+fn DownloadItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DownloadItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DownloadItemData__initFields(v_this);
+}
+fn DownloadItemData__new_0() -> i64 {
+    DownloadItemData__clinit();
+    v_this: i64 = jnew(jcid_DownloadItemData, jsize_DownloadItemData);
+    DownloadItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

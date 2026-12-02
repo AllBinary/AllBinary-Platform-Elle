@@ -1,0 +1,64 @@
+// jpackage org.allbinary.game.layer.geological.resources
+// jclass ResourceWaypointLayer extends WaypointLayer
+let ResourceWaypointLayer__sinit: i64 = 0;
+fn ResourceWaypointLayer__clinit() -> i64 {
+    if ResourceWaypointLayer__sinit != 0 {
+        return 0;
+    }
+    ResourceWaypointLayer__sinit = 1;
+    WaypointLayer__clinit();
+    return 0;
+}
+fn ResourceWaypointLayer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ResourceWaypointLayer__init_10(i64 v_this, i64 p_remoteInfo, i64 p_parentLayer, i64 p_groupInterface, i64 p_rootName, i64 p_name, i64 p_animationInterfaceFactoryInterface, i64 p_proceduralAnimationInterfaceFactoryInterface, i64 p_rectangle, i64 p_x, i64 p_y) -> i64 {
+    l_remoteInfo: i64 = p_remoteInfo;
+    l_parentLayer: i64 = p_parentLayer;
+    l_groupInterface: i64 = p_groupInterface;
+    l_rootName: i64 = p_rootName;
+    l_name: i64 = p_name;
+    l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
+    l_proceduralAnimationInterfaceFactoryInterface: i64 = p_proceduralAnimationInterfaceFactoryInterface;
+    l_rectangle: i64 = p_rectangle;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    WaypointLayer__init_10(v_this, l_remoteInfo, l_parentLayer, l_groupInterface, l_rootName, l_name, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    ResourceWaypointLayer__initFields(v_this);
+    return 0;
+}
+fn ResourceWaypointLayer__new_10(i64 p_remoteInfo, i64 p_parentLayer, i64 p_groupInterface, i64 p_rootName, i64 p_name, i64 p_animationInterfaceFactoryInterface, i64 p_proceduralAnimationInterfaceFactoryInterface, i64 p_rectangle, i64 p_x, i64 p_y) -> i64 {
+    ResourceWaypointLayer__clinit();
+    v_this: i64 = jnew(jcid_ResourceWaypointLayer, jsize_ResourceWaypointLayer);
+    ResourceWaypointLayer__init_10(v_this, p_remoteInfo, p_parentLayer, p_groupInterface, p_rootName, p_name, p_animationInterfaceFactoryInterface, p_proceduralAnimationInterfaceFactoryInterface, p_rectangle, p_x, p_y);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ResourceWaypointLayer__m_createHudPaintable_0(i64 v_this) -> i64 {
+    l_rtsLayerHudPaintable: i64 = GeologicalResourceInfoHudPaintableSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(ResourceWaypointLayer__uget_allBinaryGameLayerManagerP(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_rtsLayerHudPaintable;
+}
+fn ResourceWaypointLayer__m_getHudPaintable_0(i64 v_this) -> i64 {
+    l_rtsLayerHudPaintable: i64 = GeologicalResourceInfoHudPaintableSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return l_rtsLayerHudPaintable;
+}
+

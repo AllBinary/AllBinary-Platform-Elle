@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass CustomItemsHelperFactory extends Object implements TagHelperFactoryInterface
+let CustomItemsHelperFactory__sinit: i64 = 0;
+let CustomItemsHelperFactory__sv_CLASSNAME: i64 = 0;
+fn CustomItemsHelperFactory__sget_CLASSNAME() -> i64 {
+    CustomItemsHelperFactory__clinit();
+    return CustomItemsHelperFactory__sv_CLASSNAME;
+}
+fn CustomItemsHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    CustomItemsHelperFactory__clinit();
+    CustomItemsHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let CustomItemsHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn CustomItemsHelperFactory__sget_FACTORYNAME() -> i64 {
+    CustomItemsHelperFactory__clinit();
+    return CustomItemsHelperFactory__sv_FACTORYNAME;
+}
+fn CustomItemsHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    CustomItemsHelperFactory__clinit();
+    CustomItemsHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn CustomItemsHelperFactory__clinit() -> i64 {
+    if CustomItemsHelperFactory__sinit != 0 {
+        return 0;
+    }
+    CustomItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    CustomItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.CustomItemsHelper"));
+    CustomItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("CustomItemselperFactory"));
+    return 0;
+}
+fn CustomItemsHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomItemsHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CustomItemsHelperFactory__initFields(v_this);
+    return 0;
+}
+fn CustomItemsHelperFactory__new_0() -> i64 {
+    CustomItemsHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_CustomItemsHelperFactory, jsize_CustomItemsHelperFactory);
+    CustomItemsHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CustomItemsHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(CustomItemsHelperFactory__uget_FACTORYNAME(v_this), CustomItemsHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

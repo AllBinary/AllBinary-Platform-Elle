@@ -1,0 +1,65 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+// jclass GenericProfileActionScriptInputData extends Object
+let GenericProfileActionScriptInputData__sinit: i64 = 0;
+let GenericProfileActionScriptInputData__sv_NAME: i64 = 0;
+fn GenericProfileActionScriptInputData__sget_NAME() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_NAME;
+}
+fn GenericProfileActionScriptInputData__sset_NAME(i64 v_v) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_NAME = v_v;
+    return v_v;
+}
+let GenericProfileActionScriptInputData__sv_TYPE: i64 = 0;
+fn GenericProfileActionScriptInputData__sget_TYPE() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_TYPE;
+}
+fn GenericProfileActionScriptInputData__sset_TYPE(i64 v_v) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_TYPE = v_v;
+    return v_v;
+}
+let GenericProfileActionScriptInputData__sv_DELAY: i64 = 0;
+fn GenericProfileActionScriptInputData__sget_DELAY() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    return GenericProfileActionScriptInputData__sv_DELAY;
+}
+fn GenericProfileActionScriptInputData__sset_DELAY(i64 v_v) -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    GenericProfileActionScriptInputData__sv_DELAY = v_v;
+    return v_v;
+}
+fn GenericProfileActionScriptInputData__clinit() -> i64 {
+    if GenericProfileActionScriptInputData__sinit != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptInputData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionScriptInputData__sv_NAME = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_NAME"));
+    GenericProfileActionScriptInputData__sv_TYPE = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_TYPE"));
+    GenericProfileActionScriptInputData__sv_DELAY = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_INPUT_DELAY"));
+    return 0;
+}
+fn GenericProfileActionScriptInputData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericProfileActionScriptInputData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptInputData__initFields(v_this);
+    return 0;
+}
+fn GenericProfileActionScriptInputData__new_0() -> i64 {
+    GenericProfileActionScriptInputData__clinit();
+    v_this: i64 = jnew(jcid_GenericProfileActionScriptInputData, jsize_GenericProfileActionScriptInputData);
+    GenericProfileActionScriptInputData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

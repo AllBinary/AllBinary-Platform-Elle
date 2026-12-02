@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.input
+// jclass SelectAdvancedRTSLayerVisitorFactory extends Object implements SelectRTSLayerVisitorFactoryInterface
+let SelectAdvancedRTSLayerVisitorFactory__sinit: i64 = 0;
+let SelectAdvancedRTSLayerVisitorFactory__sv_instance: i64 = 0;
+fn SelectAdvancedRTSLayerVisitorFactory__sget_instance() -> i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    return SelectAdvancedRTSLayerVisitorFactory__sv_instance;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__sset_instance(i64 v_v) -> i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    SelectAdvancedRTSLayerVisitorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__clinit() -> i64 {
+    if SelectAdvancedRTSLayerVisitorFactory__sinit != 0 {
+        return 0;
+    }
+    SelectAdvancedRTSLayerVisitorFactory__sinit = 1;
+    Object__clinit();
+    SelectAdvancedRTSLayerVisitorFactory__sv_instance = SelectAdvancedRTSLayerVisitorFactory__new_0();
+    return 0;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__s_getInstance_0() -> i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    return SelectAdvancedRTSLayerVisitorFactory__sget_instance();
+}
+fn SelectAdvancedRTSLayerVisitorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SelectAdvancedRTSLayerVisitorFactory__initFields(v_this);
+    return 0;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__new_0() -> i64 {
+    SelectAdvancedRTSLayerVisitorFactory__clinit();
+    v_this: i64 = jnew(jcid_SelectAdvancedRTSLayerVisitorFactory, jsize_SelectAdvancedRTSLayerVisitorFactory);
+    SelectAdvancedRTSLayerVisitorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(i64 v_this, i64 p_selectedRTSLayersPlayerGameInput) -> i64 {
+    l_selectedRTSLayersPlayerGameInput: i64 = p_selectedRTSLayersPlayerGameInput;
+    return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput);
+}
+

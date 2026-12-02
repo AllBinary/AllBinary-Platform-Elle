@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.input
+// jclass InputProcessorFactory extends Object
+// jfield InputProcessorFactory inputProcessor
+let InputProcessorFactory__sinit: i64 = 0;
+let InputProcessorFactory__sv_instance: i64 = 0;
+fn InputProcessorFactory__sget_instance() -> i64 {
+    InputProcessorFactory__clinit();
+    return InputProcessorFactory__sv_instance;
+}
+fn InputProcessorFactory__sset_instance(i64 v_v) -> i64 {
+    InputProcessorFactory__clinit();
+    InputProcessorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn InputProcessorFactory__clinit() -> i64 {
+    if InputProcessorFactory__sinit != 0 {
+        return 0;
+    }
+    InputProcessorFactory__sinit = 1;
+    Object__clinit();
+    InputProcessorFactory__sv_instance = InputProcessorFactory__new_0();
+    return 0;
+}
+fn InputProcessorFactory__initFields(i64 v_this) -> i64 {
+    InputProcessorFactory__uset_inputProcessor(v_this, InputProcessor__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputProcessorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return InputProcessorFactory__initFields(v_this);
+}
+fn InputProcessorFactory__new_0() -> i64 {
+    InputProcessorFactory__clinit();
+    v_this: i64 = jnew(jcid_InputProcessorFactory, jsize_InputProcessorFactory);
+    InputProcessorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputProcessorFactory__s_getInstance_0() -> i64 {
+    InputProcessorFactory__clinit();
+    return InputProcessorFactory__sget_instance();
+}
+fn InputProcessorFactory__m_getInputProcessor_0(i64 v_this) -> i64 {
+    return InputProcessorFactory__uget_inputProcessor(v_this);
+}
+

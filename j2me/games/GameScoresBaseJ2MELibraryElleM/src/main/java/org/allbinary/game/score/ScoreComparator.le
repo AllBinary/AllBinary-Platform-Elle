@@ -1,0 +1,150 @@
+// jpackage org.allbinary.game.score
+// jclass ScoreComparator extends Object implements RecordComparator
+// jfield ScoreComparator logUtil isHighestBest
+let ScoreComparator__sinit: i64 = 0;
+fn ScoreComparator__clinit() -> i64 {
+    if ScoreComparator__sinit != 0 {
+        return 0;
+    }
+    ScoreComparator__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ScoreComparator__initFields(i64 v_this) -> i64 {
+    ScoreComparator__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScoreComparator__init_1(i64 v_this, i64 p_isHighestBest) -> i64 {
+    l_isHighestBest: i64 = p_isHighestBest;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ScoreComparator__initFields(v_this);
+    ScoreComparator__uset_isHighestBest(v_this, l_isHighestBest);
+    return 0;
+}
+fn ScoreComparator__new_1(i64 p_isHighestBest) -> i64 {
+    ScoreComparator__clinit();
+    v_this: i64 = jnew(jcid_ScoreComparator, jsize_ScoreComparator);
+    ScoreComparator__init_1(v_this, p_isHighestBest);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScoreComparator__m_getBestScore_0(i64 v_this) -> i64 {
+    return (jt(ScoreComparator__uget_isHighestBest(v_this)) ? Long__sget_MAX_VALUE() : 0);
+}
+fn ScoreComparator__m_compare_2__pAA(i64 v_this, i64 p_recordOne, i64 p_recordTwo) -> i64 {
+    l_recordOne: i64 = p_recordOne;
+    l_recordTwo: i64 = p_recordTwo;
+    l_byteArrayInputStreamOne: i64 = ByteArrayInputStream__new_1(l_recordOne);
+    if jexc != 0 {
+        return 0;
+    }
+    l_inputStreamOne: i64 = DataInputStream__new_1(l_byteArrayInputStreamOne);
+    if jexc != 0 {
+        return 0;
+    }
+    l_byteArrayInputStreamTwo: i64 = ByteArrayInputStream__new_1(l_recordTwo);
+    if jexc != 0 {
+        return 0;
+    }
+    l_inputStreamTwo: i64 = DataInputStream__new_1(l_byteArrayInputStreamTwo);
+    if jexc != 0 {
+        return 0;
+    }
+    l_scoreOne: i64 = 0;
+    l_scoreTwo: i64 = 0;
+    while true {
+        jm_readUTF_0(l_inputStreamOne);
+        if jexc != 0 {
+            break;
+        }
+        jm_readUTF_0(l_inputStreamTwo);
+        if jexc != 0 {
+            break;
+        }
+        l_scoreOne = jm_readLong_0(l_inputStreamOne);
+        if jexc != 0 {
+            break;
+        }
+        l_scoreTwo = jm_readLong_0(l_inputStreamTwo);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_EOFException) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("compare")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_IOException) {
+        l_e_d1: i64 = jexc;
+        jexc = 0;
+        l_commonStrings_d1: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings_d1), v_this, jr_str(jr_lit("compare")), l_e_d1);
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e_d2: i64 = jexc;
+        jexc = 0;
+        l_commonStrings_d2: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings_d2), v_this, jr_str(jr_lit("compare")), l_e_d2);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(ScoreComparator__uget_isHighestBest(v_this)) {
+        return jm_getHighTooLow_2__hLL(v_this, l_scoreOne, l_scoreTwo);
+    } else {
+        return jm_getLowTooHigh_2__hLL(v_this, l_scoreOne, l_scoreTwo);
+    }
+    return 0;
+}
+fn ScoreComparator__m_getHighTooLow_2__pLL(i64 v_this, i64 p_scoreOne, i64 p_scoreTwo) -> i64 {
+    l_scoreOne: i64 = p_scoreOne;
+    l_scoreTwo: i64 = p_scoreTwo;
+    if jt(l_scoreOne > l_scoreTwo) {
+        return RecordComparator__sget_PRECEDES();
+    } else if jt(l_scoreOne < l_scoreTwo) {
+        return RecordComparator__sget_FOLLOWS();
+    } else {
+        return RecordComparator__sget_EQUIVALENT();
+    }
+    return 0;
+}
+fn ScoreComparator__m_getLowTooHigh_2__pLL(i64 v_this, i64 p_scoreOne, i64 p_scoreTwo) -> i64 {
+    l_scoreOne: i64 = p_scoreOne;
+    l_scoreTwo: i64 = p_scoreTwo;
+    if jt(l_scoreOne < l_scoreTwo) {
+        return RecordComparator__sget_PRECEDES();
+    } else if jt(l_scoreOne > l_scoreTwo) {
+        return RecordComparator__sget_FOLLOWS();
+    } else {
+        return RecordComparator__sget_EQUIVALENT();
+    }
+    return 0;
+}
+

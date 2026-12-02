@@ -1,0 +1,112 @@
+// jpackage org.allbinary.game.paint
+// jclass GameScrollMenuPaintable extends BasicGameDemoPaintable implements ColorChangeListener
+let GameScrollMenuPaintable__sinit: i64 = 0;
+fn GameScrollMenuPaintable__clinit() -> i64 {
+    if GameScrollMenuPaintable__sinit != 0 {
+        return 0;
+    }
+    GameScrollMenuPaintable__sinit = 1;
+    BasicGameDemoPaintable__clinit();
+    return 0;
+}
+fn GameScrollMenuPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameScrollMenuPaintable__init_4(i64 v_this, i64 p_mainDemoStatePaintable, i64 p_ownershipPaintable, i64 p_helpPaintableInterface, i64 p_basicColor) -> i64 {
+    l_mainDemoStatePaintable: i64 = p_mainDemoStatePaintable;
+    l_ownershipPaintable: i64 = p_ownershipPaintable;
+    l_helpPaintableInterface: i64 = p_helpPaintableInterface;
+    l_basicColor: i64 = p_basicColor;
+    BasicGameDemoPaintable__init_3(v_this, l_mainDemoStatePaintable, l_ownershipPaintable, l_helpPaintableInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    GameScrollMenuPaintable__initFields(v_this);
+    jm_setColor_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(ColorChangeEventHandler__s_getInstance_0(), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameScrollMenuPaintable__new_4(i64 p_mainDemoStatePaintable, i64 p_ownershipPaintable, i64 p_helpPaintableInterface, i64 p_basicColor) -> i64 {
+    GameScrollMenuPaintable__clinit();
+    v_this: i64 = jnew(jcid_GameScrollMenuPaintable, jsize_GameScrollMenuPaintable);
+    GameScrollMenuPaintable__init_4(v_this, p_mainDemoStatePaintable, p_ownershipPaintable, p_helpPaintableInterface, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameScrollMenuPaintable__m_setState_1__pI(i64 v_this, i64 p_state) -> i64 {
+    l_state: i64 = p_state;
+    jm_setCurrentStatePaintable_1__hU(v_this, jm_getMainDemoStatePaintable_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameScrollMenuPaintable__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    return 0;
+}
+fn GameScrollMenuPaintable__m_setColor_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    l_mainGameDemoStatePaintable: i64 = jm_getMainDemoStatePaintable_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_formPaintable: i64 = jm_getMenuPaintableInterface_0(l_mainGameDemoStatePaintable);
+    if jexc != 0 {
+        return 0;
+    }
+    l_scrollSelectionForm: i64 = jm_getForm_0(l_formPaintable);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    l_item: i64 = 0;
+    l_stringComponent: i64 = 0;
+    {
+        l_index: i64 = ji(jm_size_0(l_scrollSelectionForm) - 1);
+        v_jfirst_N74560: i64 = 1;
+        while true {
+            if v_jfirst_N74560 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N74560 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            l_item = jm_get_1__hI(l_scrollSelectionForm, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_stringComponent = jm_getLabelStringComponent_0(l_item);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_stringComponent != 0) {
+                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

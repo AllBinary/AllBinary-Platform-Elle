@@ -1,0 +1,158 @@
+// jpackage org.allbinary.game.input.event
+// jclass UpGameKeyEventHandler extends UpGameKeyEventHandlerBase
+// jfield UpGameKeyEventHandler playerInputIdFactory
+let UpGameKeyEventHandler__sinit: i64 = 0;
+let UpGameKeyEventHandler__sv_instance: i64 = 0;
+fn UpGameKeyEventHandler__sget_instance() -> i64 {
+    UpGameKeyEventHandler__clinit();
+    return UpGameKeyEventHandler__sv_instance;
+}
+fn UpGameKeyEventHandler__sset_instance(i64 v_v) -> i64 {
+    UpGameKeyEventHandler__clinit();
+    UpGameKeyEventHandler__sv_instance = v_v;
+    return v_v;
+}
+let UpGameKeyEventHandler__sv_instanceArray: i64 = 0;
+fn UpGameKeyEventHandler__sget_instanceArray() -> i64 {
+    UpGameKeyEventHandler__clinit();
+    return UpGameKeyEventHandler__sv_instanceArray;
+}
+fn UpGameKeyEventHandler__sset_instanceArray(i64 v_v) -> i64 {
+    UpGameKeyEventHandler__clinit();
+    UpGameKeyEventHandler__sv_instanceArray = v_v;
+    return v_v;
+}
+fn UpGameKeyEventHandler__clinit() -> i64 {
+    if UpGameKeyEventHandler__sinit != 0 {
+        return 0;
+    }
+    UpGameKeyEventHandler__sinit = 1;
+    UpGameKeyEventHandlerBase__clinit();
+    UpGameKeyEventHandler__sv_instance = UpGameKeyEventHandler__new_0();
+    UpGameKeyEventHandler__sv_instanceArray = jr_arrayOfStack(jk_bp0(UpGameKeyEventHandlerBase__new_0()) && jk_bp(UpGameKeyEventHandlerBase__new_0()) && jk_bp(UpGameKeyEventHandlerBase__new_0()) && jk_bp(UpGameKeyEventHandlerBase__new_0()) && jk_bp(UpGameKeyEventHandlerBase__new_0()) && jk_bp(UpGameKeyEventHandlerBase__new_0()));
+    return 0;
+}
+fn UpGameKeyEventHandler__initFields(i64 v_this) -> i64 {
+    UpGameKeyEventHandler__uset_playerInputIdFactory(v_this, LocalPlayerInputIdFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UpGameKeyEventHandler__s_getInstance_0() -> i64 {
+    UpGameKeyEventHandler__clinit();
+    return UpGameKeyEventHandler__sget_instance();
+}
+fn UpGameKeyEventHandler__m_getInstanceForDevice_1__pI(i64 v_this, i64 p_deviceId) -> i64 {
+    l_deviceId: i64 = p_deviceId;
+    l_playerInputId: i64 = jm_getPlayerForDevice_1__hI(UpGameKeyEventHandler__uget_playerInputIdFactory(v_this), l_deviceId);
+    if jexc != 0 {
+        return 0;
+    }
+    return jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
+}
+fn UpGameKeyEventHandler__m_getInstanceForPlayer_1__pI(i64 v_this, i64 p_playerInputId) -> i64 {
+    l_playerInputId: i64 = p_playerInputId;
+    return jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_playerInputId);
+}
+fn UpGameKeyEventHandler__init_0(i64 v_this) -> i64 {
+    UpGameKeyEventHandlerBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UpGameKeyEventHandler__initFields(v_this);
+    return 0;
+}
+fn UpGameKeyEventHandler__new_0() -> i64 {
+    UpGameKeyEventHandler__clinit();
+    v_this: i64 = jnew(jcid_UpGameKeyEventHandler, jsize_UpGameKeyEventHandler);
+    UpGameKeyEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UpGameKeyEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
+    UpGameKeyEventHandlerBase__m_removeAllListeners_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
+        v_jfirst_N67439: i64 = 1;
+        while true {
+            if v_jfirst_N67439 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N67439 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_removeAllListeners_0(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(v_this, l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
+        v_jfirst_N67640: i64 = 1;
+        while true {
+            if v_jfirst_N67640 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N67640 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_removeListenerSingleThreaded_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UpGameKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    UpGameKeyEventHandlerBase__m_removeListener_1__hO(v_this, l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
+        v_jfirst_N67872: i64 = 1;
+        while true {
+            if v_jfirst_N67872 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N67872 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_removeListener_1__hO(jr_aget(UpGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

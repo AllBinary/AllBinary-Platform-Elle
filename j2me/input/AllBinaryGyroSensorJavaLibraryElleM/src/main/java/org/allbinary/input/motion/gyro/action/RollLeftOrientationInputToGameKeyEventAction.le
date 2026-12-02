@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.gyro.action
+// jclass RollLeftOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+let RollLeftOrientationInputToGameKeyEventAction__sinit: i64 = 0;
+let RollLeftOrientationInputToGameKeyEventAction__sv_instance: i64 = 0;
+fn RollLeftOrientationInputToGameKeyEventAction__sget_instance() -> i64 {
+    RollLeftOrientationInputToGameKeyEventAction__clinit();
+    return RollLeftOrientationInputToGameKeyEventAction__sv_instance;
+}
+fn RollLeftOrientationInputToGameKeyEventAction__sset_instance(i64 v_v) -> i64 {
+    RollLeftOrientationInputToGameKeyEventAction__clinit();
+    RollLeftOrientationInputToGameKeyEventAction__sv_instance = v_v;
+    return v_v;
+}
+fn RollLeftOrientationInputToGameKeyEventAction__clinit() -> i64 {
+    if RollLeftOrientationInputToGameKeyEventAction__sinit != 0 {
+        return 0;
+    }
+    RollLeftOrientationInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    RollLeftOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn RollLeftOrientationInputToGameKeyEventAction__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RollLeftOrientationInputToGameKeyEventAction__s_getInstance_0() -> i64 {
+    RollLeftOrientationInputToGameKeyEventAction__clinit();
+    if jt(RollLeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        RollLeftOrientationInputToGameKeyEventAction__sset_instance(RollLeftOrientationInputToGameKeyEventAction__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return RollLeftOrientationInputToGameKeyEventAction__sget_instance();
+}
+fn RollLeftOrientationInputToGameKeyEventAction__init_0(i64 v_this) -> i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(v_this, jr_str(jr_lit("Roll Left Action")), jgetf_ROLL_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    RollLeftOrientationInputToGameKeyEventAction__initFields(v_this);
+    return 0;
+}
+fn RollLeftOrientationInputToGameKeyEventAction__new_0() -> i64 {
+    RollLeftOrientationInputToGameKeyEventAction__clinit();
+    v_this: i64 = jnew(jcid_RollLeftOrientationInputToGameKeyEventAction, jsize_RollLeftOrientationInputToGameKeyEventAction);
+    RollLeftOrientationInputToGameKeyEventAction__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

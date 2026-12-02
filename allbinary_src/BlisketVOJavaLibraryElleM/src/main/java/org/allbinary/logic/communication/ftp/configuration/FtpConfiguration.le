@@ -1,0 +1,99 @@
+// jpackage org.allbinary.logic.communication.ftp.configuration
+// jclass FtpConfiguration extends Object implements FtpConfigurationInterface
+// jfield FtpConfiguration ftpServer ftpPath ftpUserName ftpPassword
+let FtpConfiguration__sinit: i64 = 0;
+fn FtpConfiguration__clinit() -> i64 {
+    if FtpConfiguration__sinit != 0 {
+        return 0;
+    }
+    FtpConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn FtpConfiguration__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FtpConfiguration__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfiguration__initFields(v_this);
+    return 0;
+}
+fn FtpConfiguration__new_0() -> i64 {
+    FtpConfiguration__clinit();
+    v_this: i64 = jnew(jcid_FtpConfiguration, jsize_FtpConfiguration);
+    FtpConfiguration__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FtpConfiguration__init_1(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfiguration__initFields(v_this);
+    FtpConfiguration__uset_ftpServer(v_this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_SERVER()));
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfiguration__uset_ftpPath(v_this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PATH()));
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfiguration__uset_ftpUserName(v_this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_USERNAME()));
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfiguration__uset_ftpPassword(v_this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PASSWORD()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FtpConfiguration__new_1(i64 p_hashMap) -> i64 {
+    FtpConfiguration__clinit();
+    v_this: i64 = jnew(jcid_FtpConfiguration, jsize_FtpConfiguration);
+    FtpConfiguration__init_1(v_this, p_hashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FtpConfiguration__m_getServer_0(i64 v_this) -> i64 {
+    return FtpConfiguration__uget_ftpServer(v_this);
+}
+fn FtpConfiguration__m_getPath_0(i64 v_this) -> i64 {
+    return FtpConfiguration__uget_ftpPath(v_this);
+}
+fn FtpConfiguration__m_getUserName_0(i64 v_this) -> i64 {
+    return FtpConfiguration__uget_ftpUserName(v_this);
+}
+fn FtpConfiguration__m_getPassword_0(i64 v_this) -> i64 {
+    return FtpConfiguration__uget_ftpPassword(v_this);
+}
+fn FtpConfiguration__m_setServer_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    FtpConfiguration__uset_ftpServer(v_this, l_value);
+    return 0;
+}
+fn FtpConfiguration__m_setPath_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    FtpConfiguration__uset_ftpPath(v_this, l_value);
+    return 0;
+}
+fn FtpConfiguration__m_setUserName_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    FtpConfiguration__uset_ftpUserName(v_this, l_value);
+    return 0;
+}
+fn FtpConfiguration__m_setPassword_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    FtpConfiguration__uset_ftpPassword(v_this, l_value);
+    return 0;
+}
+

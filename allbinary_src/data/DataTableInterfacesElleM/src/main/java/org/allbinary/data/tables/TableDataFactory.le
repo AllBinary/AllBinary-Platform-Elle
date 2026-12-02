@@ -1,0 +1,55 @@
+// jpackage org.allbinary.data.tables
+// jclass TableDataFactory extends Object
+// jfield TableDataFactory INTEGER_MAX_VALUE_STRING ZERO_STRING
+let TableDataFactory__sinit: i64 = 0;
+let TableDataFactory__sv_instance: i64 = 0;
+fn TableDataFactory__sget_instance() -> i64 {
+    TableDataFactory__clinit();
+    return TableDataFactory__sv_instance;
+}
+fn TableDataFactory__sset_instance(i64 v_v) -> i64 {
+    TableDataFactory__clinit();
+    TableDataFactory__sv_instance = v_v;
+    return v_v;
+}
+fn TableDataFactory__clinit() -> i64 {
+    if TableDataFactory__sinit != 0 {
+        return 0;
+    }
+    TableDataFactory__sinit = 1;
+    Object__clinit();
+    TableDataFactory__sv_instance = TableDataFactory__new_0();
+    return 0;
+}
+fn TableDataFactory__initFields(i64 v_this) -> i64 {
+    TableDataFactory__uset_INTEGER_MAX_VALUE_STRING(v_this, jr_strOfLong(Integer__sget_MAX_VALUE()));
+    if jexc != 0 {
+        return 0;
+    }
+    TableDataFactory__uset_ZERO_STRING(v_this, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TableDataFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TableDataFactory__initFields(v_this);
+}
+fn TableDataFactory__new_0() -> i64 {
+    TableDataFactory__clinit();
+    v_this: i64 = jnew(jcid_TableDataFactory, jsize_TableDataFactory);
+    TableDataFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TableDataFactory__s_getInstance_0() -> i64 {
+    TableDataFactory__clinit();
+    return TableDataFactory__sget_instance();
+}
+

@@ -1,0 +1,87 @@
+// jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+// jclass ImageActionScriptOutputData extends Object
+let ImageActionScriptOutputData__sinit: i64 = 0;
+let ImageActionScriptOutputData__sv_NAME: i64 = 0;
+fn ImageActionScriptOutputData__sget_NAME() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_NAME;
+}
+fn ImageActionScriptOutputData__sset_NAME(i64 v_v) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_NAME = v_v;
+    return v_v;
+}
+let ImageActionScriptOutputData__sv_SAVE: i64 = 0;
+fn ImageActionScriptOutputData__sget_SAVE() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_SAVE;
+}
+fn ImageActionScriptOutputData__sset_SAVE(i64 v_v) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_SAVE = v_v;
+    return v_v;
+}
+let ImageActionScriptOutputData__sv_DISPLAY: i64 = 0;
+fn ImageActionScriptOutputData__sget_DISPLAY() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_DISPLAY;
+}
+fn ImageActionScriptOutputData__sset_DISPLAY(i64 v_v) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_DISPLAY = v_v;
+    return v_v;
+}
+let ImageActionScriptOutputData__sv_TYPE: i64 = 0;
+fn ImageActionScriptOutputData__sget_TYPE() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPE;
+}
+fn ImageActionScriptOutputData__sset_TYPE(i64 v_v) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPE = v_v;
+    return v_v;
+}
+let ImageActionScriptOutputData__sv_TYPES: i64 = 0;
+fn ImageActionScriptOutputData__sget_TYPES() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPES;
+}
+fn ImageActionScriptOutputData__sset_TYPES(i64 v_v) -> i64 {
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPES = v_v;
+    return v_v;
+}
+fn ImageActionScriptOutputData__clinit() -> i64 {
+    if ImageActionScriptOutputData__sinit != 0 {
+        return 0;
+    }
+    ImageActionScriptOutputData__sinit = 1;
+    Object__clinit();
+    ImageActionScriptOutputData__sv_NAME = jr_str(jr_lit("IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_SAVE = jr_str(jr_lit("SAVE_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_DISPLAY = jr_str(jr_lit("DISPLAY_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_TYPE = jr_str(jr_lit("TYPE_IMAGE_ACTION_OUTPUT_NAME"));
+    ImageActionScriptOutputData__sv_TYPES = jr_str(jr_lit("TYPES_IMAGE_ACTION_OUTPUT_NAME"));
+    return 0;
+}
+fn ImageActionScriptOutputData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageActionScriptOutputData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageActionScriptOutputData__initFields(v_this);
+    return 0;
+}
+fn ImageActionScriptOutputData__new_0() -> i64 {
+    ImageActionScriptOutputData__clinit();
+    v_this: i64 = jnew(jcid_ImageActionScriptOutputData, jsize_ImageActionScriptOutputData);
+    ImageActionScriptOutputData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

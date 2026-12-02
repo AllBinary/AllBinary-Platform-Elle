@@ -1,0 +1,46 @@
+// jpackage org.allbinary.time
+// jclass LicenseStupidTimerFactory extends Object
+let LicenseStupidTimerFactory__sinit: i64 = 0;
+let LicenseStupidTimerFactory__sv_instance: i64 = 0;
+fn LicenseStupidTimerFactory__sget_instance() -> i64 {
+    LicenseStupidTimerFactory__clinit();
+    return LicenseStupidTimerFactory__sv_instance;
+}
+fn LicenseStupidTimerFactory__sset_instance(i64 v_v) -> i64 {
+    LicenseStupidTimerFactory__clinit();
+    LicenseStupidTimerFactory__sv_instance = v_v;
+    return v_v;
+}
+fn LicenseStupidTimerFactory__clinit() -> i64 {
+    if LicenseStupidTimerFactory__sinit != 0 {
+        return 0;
+    }
+    LicenseStupidTimerFactory__sinit = 1;
+    Object__clinit();
+    LicenseStupidTimerFactory__sv_instance = StupidTimer__new_0();
+    return 0;
+}
+fn LicenseStupidTimerFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LicenseStupidTimerFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LicenseStupidTimerFactory__initFields(v_this);
+}
+fn LicenseStupidTimerFactory__new_0() -> i64 {
+    LicenseStupidTimerFactory__clinit();
+    v_this: i64 = jnew(jcid_LicenseStupidTimerFactory, jsize_LicenseStupidTimerFactory);
+    LicenseStupidTimerFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseStupidTimerFactory__s_getInstance_0() -> i64 {
+    LicenseStupidTimerFactory__clinit();
+    return LicenseStupidTimerFactory__sget_instance();
+}
+

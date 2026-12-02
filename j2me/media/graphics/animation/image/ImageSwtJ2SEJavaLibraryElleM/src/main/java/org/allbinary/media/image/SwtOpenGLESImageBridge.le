@@ -1,0 +1,59 @@
+// jpackage org.allbinary.media.image
+// jclass SwtOpenGLESImageBridge extends Object
+let SwtOpenGLESImageBridge__sinit: i64 = 0;
+fn SwtOpenGLESImageBridge__clinit() -> i64 {
+    if SwtOpenGLESImageBridge__sinit != 0 {
+        return 0;
+    }
+    SwtOpenGLESImageBridge__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SwtOpenGLESImageBridge__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SwtOpenGLESImageBridge__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SwtOpenGLESImageBridge__initFields(v_this);
+    return 0;
+}
+fn SwtOpenGLESImageBridge__new_0() -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    v_this: i64 = jnew(jcid_SwtOpenGLESImageBridge, jsize_SwtOpenGLESImageBridge);
+    SwtOpenGLESImageBridge__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SwtOpenGLESImageBridge__s_addImage_2__pOO(i64 p_util, i64 p_image) -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    l_util: i64 = p_util;
+    l_image: i64 = p_image;
+    return jm_addImage_1__hO(l_util, l_image);
+}
+fn SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(i64 p_util, i64 p_image) -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    l_util: i64 = p_util;
+    l_image: i64 = p_image;
+    return jm_isCustomScaling_1__hO(l_util, l_image);
+}
+fn SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO(i64 p_image) -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    l_image: i64 = p_image;
+    return l_image;
+}
+fn SwtOpenGLESImageBridge__s_getBitmapImage_1__pO(i64 p_image) -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    l_image: i64 = p_image;
+    return jm_getImage_0(jgetf_openGLBitmap(l_image));
+}
+fn SwtOpenGLESImageBridge__s_asImage_1__pO(i64 p_image) -> i64 {
+    SwtOpenGLESImageBridge__clinit();
+    l_image: i64 = p_image;
+    return l_image;
+}
+

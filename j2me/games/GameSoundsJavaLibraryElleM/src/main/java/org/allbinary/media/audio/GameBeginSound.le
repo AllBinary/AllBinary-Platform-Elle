@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.audio
+// jclass GameBeginSound extends CompositeSound
+let GameBeginSound__sinit: i64 = 0;
+let GameBeginSound__sv_soundInterface: i64 = 0;
+fn GameBeginSound__sget_soundInterface() -> i64 {
+    GameBeginSound__clinit();
+    return GameBeginSound__sv_soundInterface;
+}
+fn GameBeginSound__sset_soundInterface(i64 v_v) -> i64 {
+    GameBeginSound__clinit();
+    GameBeginSound__sv_soundInterface = v_v;
+    return v_v;
+}
+fn GameBeginSound__clinit() -> i64 {
+    if GameBeginSound__sinit != 0 {
+        return 0;
+    }
+    GameBeginSound__sinit = 1;
+    CompositeSound__clinit();
+    GameBeginSound__sv_soundInterface = GameBeginSound__new_0();
+    return 0;
+}
+fn GameBeginSound__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameBeginSound__init_0(i64 v_this) -> i64 {
+    CompositeSound__init_1(v_this, jr_str(jr_lit("resource:/wav/begin.wav")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameBeginSound__initFields(v_this);
+    return 0;
+}
+fn GameBeginSound__new_0() -> i64 {
+    GameBeginSound__clinit();
+    v_this: i64 = jnew(jcid_GameBeginSound, jsize_GameBeginSound);
+    GameBeginSound__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameBeginSound__s_getInstance_0() -> i64 {
+    GameBeginSound__clinit();
+    return GameBeginSound__sget_soundInterface();
+}
+

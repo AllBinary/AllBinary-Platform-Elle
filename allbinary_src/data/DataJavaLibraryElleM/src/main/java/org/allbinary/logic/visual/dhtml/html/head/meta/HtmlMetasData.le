@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+// jclass HtmlMetasData extends Object
+// jfield HtmlMetasData NAME
+let HtmlMetasData__sinit: i64 = 0;
+let HtmlMetasData__sv_instance: i64 = 0;
+fn HtmlMetasData__sget_instance() -> i64 {
+    HtmlMetasData__clinit();
+    return HtmlMetasData__sv_instance;
+}
+fn HtmlMetasData__sset_instance(i64 v_v) -> i64 {
+    HtmlMetasData__clinit();
+    HtmlMetasData__sv_instance = v_v;
+    return v_v;
+}
+fn HtmlMetasData__clinit() -> i64 {
+    if HtmlMetasData__sinit != 0 {
+        return 0;
+    }
+    HtmlMetasData__sinit = 1;
+    Object__clinit();
+    HtmlMetasData__sv_instance = HtmlMetasData__new_0();
+    return 0;
+}
+fn HtmlMetasData__initFields(i64 v_this) -> i64 {
+    HtmlMetasData__uset_NAME(v_this, jr_str(jr_lit("HTMLMETAS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlMetasData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlMetasData__initFields(v_this);
+    return 0;
+}
+fn HtmlMetasData__new_0() -> i64 {
+    HtmlMetasData__clinit();
+    v_this: i64 = jnew(jcid_HtmlMetasData, jsize_HtmlMetasData);
+    HtmlMetasData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlMetasData__s_getInstance_0() -> i64 {
+    HtmlMetasData__clinit();
+    return HtmlMetasData__sget_instance();
+}
+

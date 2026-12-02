@@ -1,0 +1,143 @@
+// jpackage org.allbinary.game.layer
+// jclass RTSLayer2SelectedLogHelper extends RTSLayer2LogHelper
+// jfield RTSLayer2SelectedLogHelper logUtil TRACK_TO_FIRE_OR_MOVE BUILDING_CHASE
+let RTSLayer2SelectedLogHelper__sinit: i64 = 0;
+let RTSLayer2SelectedLogHelper__sv_instanceC: i64 = 0;
+fn RTSLayer2SelectedLogHelper__sget_instanceC() -> i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    return RTSLayer2SelectedLogHelper__sv_instanceC;
+}
+fn RTSLayer2SelectedLogHelper__sset_instanceC(i64 v_v) -> i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    RTSLayer2SelectedLogHelper__sv_instanceC = v_v;
+    return v_v;
+}
+fn RTSLayer2SelectedLogHelper__clinit() -> i64 {
+    if RTSLayer2SelectedLogHelper__sinit != 0 {
+        return 0;
+    }
+    RTSLayer2SelectedLogHelper__sinit = 1;
+    RTSLayer2LogHelper__clinit();
+    RTSLayer2SelectedLogHelper__sv_instanceC = RTSLayer2SelectedLogHelper__new_0();
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__initFields(i64 v_this) -> i64 {
+    RTSLayer2SelectedLogHelper__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    RTSLayer2SelectedLogHelper__uset_TRACK_TO_FIRE_OR_MOVE(v_this, jr_str(jr_lit("trackTo:fireOrMove")));
+    if jexc != 0 {
+        return 0;
+    }
+    RTSLayer2SelectedLogHelper__uset_BUILDING_CHASE(v_this, jr_str(jr_lit("buildingChase")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__init_0(i64 v_this) -> i64 {
+    RTSLayer2LogHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RTSLayer2SelectedLogHelper__initFields(v_this);
+}
+fn RTSLayer2SelectedLogHelper__new_0() -> i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    v_this: i64 = jnew(jcid_RTSLayer2SelectedLogHelper, jsize_RTSLayer2SelectedLogHelper);
+    RTSLayer2SelectedLogHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RTSLayer2SelectedLogHelper__s_getInstance_0() -> i64 {
+    RTSLayer2SelectedLogHelper__clinit();
+    return RTSLayer2SelectedLogHelper__sget_instanceC();
+}
+fn RTSLayer2SelectedLogHelper__m_steeringUp_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Up")))), v_this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Fire/All Stop")))), v_this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" Building Above")))), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI(i64 v_this, i64 p_pathFindingLayerInterface, i64 p_angle) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Going Left: "))), l_angle)), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI(i64 v_this, i64 p_pathFindingLayerInterface, i64 p_angle) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Going Right: "))), l_angle)), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingDown_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" Building Below")))), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI(i64 v_this, i64 p_pathFindingLayerInterface, i64 p_angle) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Going Down: "))), l_angle)), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI(i64 v_this, i64 p_pathFindingLayerInterface, i64 p_angle) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    l_angle: i64 = p_angle;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" steering - Going Up: "))), l_angle)), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" Building Left")))), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayer2SelectedLogHelper__m_buildingRight_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(" Building Right")))), v_this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

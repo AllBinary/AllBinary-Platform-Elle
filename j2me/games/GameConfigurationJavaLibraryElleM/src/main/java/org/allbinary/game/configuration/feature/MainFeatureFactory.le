@@ -1,0 +1,67 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass MainFeatureFactory extends Object
+// jfield MainFeatureFactory FULL_SCREEN TITLE_BAR STATIC LOAD_ONDEMAND LOAD_ALL
+let MainFeatureFactory__sinit: i64 = 0;
+let MainFeatureFactory__sv_instance: i64 = 0;
+fn MainFeatureFactory__sget_instance() -> i64 {
+    MainFeatureFactory__clinit();
+    return MainFeatureFactory__sv_instance;
+}
+fn MainFeatureFactory__sset_instance(i64 v_v) -> i64 {
+    MainFeatureFactory__clinit();
+    MainFeatureFactory__sv_instance = v_v;
+    return v_v;
+}
+fn MainFeatureFactory__clinit() -> i64 {
+    if MainFeatureFactory__sinit != 0 {
+        return 0;
+    }
+    MainFeatureFactory__sinit = 1;
+    Object__clinit();
+    MainFeatureFactory__sv_instance = MainFeatureFactory__new_0();
+    return 0;
+}
+fn MainFeatureFactory__initFields(i64 v_this) -> i64 {
+    MainFeatureFactory__uset_FULL_SCREEN(v_this, Feature__new_1(jr_str(jr_lit("Full Screen"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MainFeatureFactory__uset_TITLE_BAR(v_this, Feature__new_1(jr_str(jr_lit("Title Bar"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MainFeatureFactory__uset_STATIC(v_this, Feature__new_1(jr_str(jr_lit("Static Dependent Feature"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MainFeatureFactory__uset_LOAD_ONDEMAND(v_this, Feature__new_1(jr_str(jr_lit("Load OnDemand"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MainFeatureFactory__uset_LOAD_ALL(v_this, Feature__new_1(jr_str(jr_lit("Load All"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MainFeatureFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MainFeatureFactory__initFields(v_this);
+}
+fn MainFeatureFactory__new_0() -> i64 {
+    MainFeatureFactory__clinit();
+    v_this: i64 = jnew(jcid_MainFeatureFactory, jsize_MainFeatureFactory);
+    MainFeatureFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MainFeatureFactory__s_getInstance_0() -> i64 {
+    MainFeatureFactory__clinit();
+    return MainFeatureFactory__sget_instance();
+}
+

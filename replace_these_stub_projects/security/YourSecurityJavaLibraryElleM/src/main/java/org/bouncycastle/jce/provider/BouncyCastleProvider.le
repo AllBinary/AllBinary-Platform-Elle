@@ -1,0 +1,59 @@
+// jpackage org.bouncycastle.jce.provider
+// jclass BouncyCastleProvider extends Provider
+let BouncyCastleProvider__sinit: i64 = 0;
+let BouncyCastleProvider__sv_info: i64 = 0;
+fn BouncyCastleProvider__sget_info() -> i64 {
+    BouncyCastleProvider__clinit();
+    return BouncyCastleProvider__sv_info;
+}
+fn BouncyCastleProvider__sset_info(i64 v_v) -> i64 {
+    BouncyCastleProvider__clinit();
+    BouncyCastleProvider__sv_info = v_v;
+    return v_v;
+}
+let BouncyCastleProvider__sv_PROVIDER_NAME: i64 = 0;
+fn BouncyCastleProvider__sget_PROVIDER_NAME() -> i64 {
+    BouncyCastleProvider__clinit();
+    return BouncyCastleProvider__sv_PROVIDER_NAME;
+}
+fn BouncyCastleProvider__sset_PROVIDER_NAME(i64 v_v) -> i64 {
+    BouncyCastleProvider__clinit();
+    BouncyCastleProvider__sv_PROVIDER_NAME = v_v;
+    return v_v;
+}
+fn BouncyCastleProvider__clinit() -> i64 {
+    if BouncyCastleProvider__sinit != 0 {
+        return 0;
+    }
+    BouncyCastleProvider__sinit = 1;
+    Provider__clinit();
+    BouncyCastleProvider__sv_info = jr_str(jr_lit("BouncyCastle Security Provider v1.41"));
+    BouncyCastleProvider__sv_PROVIDER_NAME = jr_str(jr_lit("BC"));
+    return 0;
+}
+fn BouncyCastleProvider__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BouncyCastleProvider__init_0(i64 v_this) -> i64 {
+    Provider__init_3(v_this, BouncyCastleProvider__sget_PROVIDER_NAME(), jd(jk_dbits(4609028894647239311)), BouncyCastleProvider__sget_info());
+    if jexc != 0 {
+        return 0;
+    }
+    BouncyCastleProvider__initFields(v_this);
+    return 0;
+}
+fn BouncyCastleProvider__new_0() -> i64 {
+    BouncyCastleProvider__clinit();
+    v_this: i64 = jnew(jcid_BouncyCastleProvider, jsize_BouncyCastleProvider);
+    BouncyCastleProvider__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BouncyCastleProvider__m_setParameter_2__pSO(i64 v_this, i64 p_parameterName, i64 p_parameter) -> i64 {
+    l_parameterName: i64 = p_parameterName;
+    l_parameter: i64 = p_parameter;
+    return 0;
+}
+

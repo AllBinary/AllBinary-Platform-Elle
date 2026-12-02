@@ -1,0 +1,31 @@
+// jpackage org.allbinary.animation
+// jclass VectorExplosionType extends Object
+let VectorExplosionType__sinit: i64 = 0;
+fn VectorExplosionType__clinit() -> i64 {
+    if VectorExplosionType__sinit != 0 {
+        return 0;
+    }
+    VectorExplosionType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn VectorExplosionType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn VectorExplosionType__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return VectorExplosionType__initFields(v_this);
+}
+fn VectorExplosionType__new_0() -> i64 {
+    VectorExplosionType__clinit();
+    v_this: i64 = jnew(jcid_VectorExplosionType, jsize_VectorExplosionType);
+    VectorExplosionType__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

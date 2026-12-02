@@ -1,0 +1,61 @@
+// jpackage org.allbinary.graphics.displayable.screen
+// jclass AboutPaintableFactory extends Object
+// jfield AboutPaintableFactory paintableArray
+let AboutPaintableFactory__sinit: i64 = 0;
+let AboutPaintableFactory__sv_instance: i64 = 0;
+fn AboutPaintableFactory__sget_instance() -> i64 {
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sv_instance;
+}
+fn AboutPaintableFactory__sset_instance(i64 v_v) -> i64 {
+    AboutPaintableFactory__clinit();
+    AboutPaintableFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AboutPaintableFactory__clinit() -> i64 {
+    if AboutPaintableFactory__sinit != 0 {
+        return 0;
+    }
+    AboutPaintableFactory__sinit = 1;
+    Object__clinit();
+    AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0();
+    return 0;
+}
+fn AboutPaintableFactory__initFields(i64 v_this) -> i64 {
+    AboutPaintableFactory__uset_paintableArray(v_this, jr_arrayOfStack(jk_bp0(NullPaintable__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AboutPaintableFactory__s_getInstance_0() -> i64 {
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sget_instance();
+}
+fn AboutPaintableFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AboutPaintableFactory__initFields(v_this);
+    l_INFO: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Built with the"))) && jk_bp(jr_str(jr_lit("AllBinary Platform"))) && jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) && jk_bp(jr_str(jr_lit("Comments or Questions:"))) && jk_bp(jr_str(jr_lit("support@allbinary.com"))));
+    if jexc != 0 {
+        return 0;
+    }
+    l_DEVELOPERS: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Developed By:"))) && jk_bp(jr_str(jr_lit("Travis Berthelot"))));
+    AboutPaintableFactory__uset_paintableArray(v_this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AboutPaintableFactory__new_0() -> i64 {
+    AboutPaintableFactory__clinit();
+    v_this: i64 = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
+    AboutPaintableFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

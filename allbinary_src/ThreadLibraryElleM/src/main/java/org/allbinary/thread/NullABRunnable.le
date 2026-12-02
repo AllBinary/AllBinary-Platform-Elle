@@ -1,0 +1,49 @@
+// jpackage org.allbinary.thread
+// jclass NullABRunnable extends ABRunnable
+let NullABRunnable__sinit: i64 = 0;
+let NullABRunnable__sv_instance: i64 = 0;
+fn NullABRunnable__sget_instance() -> i64 {
+    NullABRunnable__clinit();
+    return NullABRunnable__sv_instance;
+}
+fn NullABRunnable__sset_instance(i64 v_v) -> i64 {
+    NullABRunnable__clinit();
+    NullABRunnable__sv_instance = v_v;
+    return v_v;
+}
+fn NullABRunnable__clinit() -> i64 {
+    if NullABRunnable__sinit != 0 {
+        return 0;
+    }
+    NullABRunnable__sinit = 1;
+    ABRunnable__clinit();
+    NullABRunnable__sv_instance = NullABRunnable__new_0();
+    return 0;
+}
+fn NullABRunnable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullABRunnable__init_0(i64 v_this) -> i64 {
+    ABRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullABRunnable__initFields(v_this);
+}
+fn NullABRunnable__new_0() -> i64 {
+    NullABRunnable__clinit();
+    v_this: i64 = jnew(jcid_NullABRunnable, jsize_NullABRunnable);
+    NullABRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullABRunnable__s_getInstance_0() -> i64 {
+    NullABRunnable__clinit();
+    return NullABRunnable__sget_instance();
+}
+fn NullABRunnable__m_isRunning_0(i64 v_this) -> i64 {
+    return 0;
+}
+

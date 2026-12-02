@@ -1,0 +1,52 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLImageFactory extends Object
+let OpenGLImageFactory__sinit: i64 = 0;
+let OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY: i64 = 0;
+fn OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY() -> i64 {
+    OpenGLImageFactory__clinit();
+    return OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY;
+}
+fn OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY(i64 v_v) -> i64 {
+    OpenGLImageFactory__clinit();
+    OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = v_v;
+    return v_v;
+}
+fn OpenGLImageFactory__clinit() -> i64 {
+    if OpenGLImageFactory__sinit != 0 {
+        return 0;
+    }
+    OpenGLImageFactory__sinit = 1;
+    Object__clinit();
+    OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = OpenGLImageFactory__new_0();
+    return 0;
+}
+fn OpenGLImageFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLImageFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLImageFactory__initFields(v_this);
+}
+fn OpenGLImageFactory__new_0() -> i64 {
+    OpenGLImageFactory__clinit();
+    v_this: i64 = jnew(jcid_OpenGLImageFactory, jsize_OpenGLImageFactory);
+    OpenGLImageFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLImageFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_bitmapFactory: i64 = p_bitmapFactory;
+    l_textureFactory: i64 = p_textureFactory;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

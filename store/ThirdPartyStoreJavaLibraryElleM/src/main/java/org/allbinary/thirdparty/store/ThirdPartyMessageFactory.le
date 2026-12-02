@@ -1,0 +1,59 @@
+// jpackage org.allbinary.thirdparty.store
+// jclass ThirdPartyMessageFactory extends Object
+// jfield ThirdPartyMessageFactory AUTHORIZED NOT_AUTHORIZED LINKAGE_ERROR
+let ThirdPartyMessageFactory__sinit: i64 = 0;
+let ThirdPartyMessageFactory__sv_instance: i64 = 0;
+fn ThirdPartyMessageFactory__sget_instance() -> i64 {
+    ThirdPartyMessageFactory__clinit();
+    return ThirdPartyMessageFactory__sv_instance;
+}
+fn ThirdPartyMessageFactory__sset_instance(i64 v_v) -> i64 {
+    ThirdPartyMessageFactory__clinit();
+    ThirdPartyMessageFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ThirdPartyMessageFactory__clinit() -> i64 {
+    if ThirdPartyMessageFactory__sinit != 0 {
+        return 0;
+    }
+    ThirdPartyMessageFactory__sinit = 1;
+    Object__clinit();
+    ThirdPartyMessageFactory__sv_instance = ThirdPartyMessageFactory__new_0();
+    return 0;
+}
+fn ThirdPartyMessageFactory__initFields(i64 v_this) -> i64 {
+    ThirdPartyMessageFactory__uset_AUTHORIZED(v_this, jr_str(jr_lit("Authorized")));
+    if jexc != 0 {
+        return 0;
+    }
+    ThirdPartyMessageFactory__uset_NOT_AUTHORIZED(v_this, jr_str(jr_lit("Not Authorized")));
+    if jexc != 0 {
+        return 0;
+    }
+    ThirdPartyMessageFactory__uset_LINKAGE_ERROR(v_this, jr_str(jr_lit("Linkage Error")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThirdPartyMessageFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ThirdPartyMessageFactory__initFields(v_this);
+}
+fn ThirdPartyMessageFactory__new_0() -> i64 {
+    ThirdPartyMessageFactory__clinit();
+    v_this: i64 = jnew(jcid_ThirdPartyMessageFactory, jsize_ThirdPartyMessageFactory);
+    ThirdPartyMessageFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ThirdPartyMessageFactory__s_getInstance_0() -> i64 {
+    ThirdPartyMessageFactory__clinit();
+    return ThirdPartyMessageFactory__sget_instance();
+}
+

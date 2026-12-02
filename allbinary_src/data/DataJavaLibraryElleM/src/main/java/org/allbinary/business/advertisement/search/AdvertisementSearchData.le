@@ -1,0 +1,64 @@
+// jpackage org.allbinary.business.advertisement.search
+// jclass AdvertisementSearchData extends Object
+// jfield AdvertisementSearchData TITLE PRICE RELEVANCY POPULARITY
+let AdvertisementSearchData__sinit: i64 = 0;
+let AdvertisementSearchData__sv_instance: i64 = 0;
+fn AdvertisementSearchData__sget_instance() -> i64 {
+    AdvertisementSearchData__clinit();
+    return AdvertisementSearchData__sv_instance;
+}
+fn AdvertisementSearchData__sset_instance(i64 v_v) -> i64 {
+    AdvertisementSearchData__clinit();
+    AdvertisementSearchData__sv_instance = v_v;
+    return v_v;
+}
+fn AdvertisementSearchData__clinit() -> i64 {
+    if AdvertisementSearchData__sinit != 0 {
+        return 0;
+    }
+    AdvertisementSearchData__sinit = 1;
+    Object__clinit();
+    AdvertisementSearchData__sv_instance = AdvertisementSearchData__new_0();
+    return 0;
+}
+fn AdvertisementSearchData__initFields(i64 v_this) -> i64 {
+    AdvertisementSearchData__uset_TITLE(v_this, jr_str(jr_lit("AFFILIATE_TITLE")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementSearchData__uset_PRICE(v_this, jr_str(jr_lit("AFFILIATE_PRICE")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementSearchData__uset_RELEVANCY(v_this, jr_str(jr_lit("AFFILIATE_RELEVANCY")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementSearchData__uset_POPULARITY(v_this, jr_str(jr_lit("AFFILIATE_POPULARITY")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvertisementSearchData__s_getInstance_0() -> i64 {
+    AdvertisementSearchData__clinit();
+    return AdvertisementSearchData__sget_instance();
+}
+fn AdvertisementSearchData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementSearchData__initFields(v_this);
+    return 0;
+}
+fn AdvertisementSearchData__new_0() -> i64 {
+    AdvertisementSearchData__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementSearchData, jsize_AdvertisementSearchData);
+    AdvertisementSearchData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

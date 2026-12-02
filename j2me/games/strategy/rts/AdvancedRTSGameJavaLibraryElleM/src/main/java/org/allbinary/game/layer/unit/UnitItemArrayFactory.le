@@ -1,0 +1,117 @@
+// jpackage org.allbinary.game.layer.unit
+// jclass UnitItemArrayFactory extends Object implements ItemArraySingletonFactoryInterface
+// jfield UnitItemArrayFactory commonSeps basicColor resources
+let UnitItemArrayFactory__sinit: i64 = 0;
+let UnitItemArrayFactory__sv_ITEMS: i64 = 0;
+fn UnitItemArrayFactory__sget_ITEMS() -> i64 {
+    UnitItemArrayFactory__clinit();
+    return UnitItemArrayFactory__sv_ITEMS;
+}
+fn UnitItemArrayFactory__sset_ITEMS(i64 v_v) -> i64 {
+    UnitItemArrayFactory__clinit();
+    UnitItemArrayFactory__sv_ITEMS = v_v;
+    return v_v;
+}
+fn UnitItemArrayFactory__clinit() -> i64 {
+    if UnitItemArrayFactory__sinit != 0 {
+        return 0;
+    }
+    UnitItemArrayFactory__sinit = 1;
+    Object__clinit();
+    UnitItemArrayFactory__sv_ITEMS = jgetf_CUSTOM_ITEM_ARRAY(CustomItemUtil__s_getInstance_0());
+    return 0;
+}
+fn UnitItemArrayFactory__initFields(i64 v_this) -> i64 {
+    UnitItemArrayFactory__uset_commonSeps(v_this, CommonSeps__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    UnitItemArrayFactory__uset_basicColor(v_this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UnitItemArrayFactory__init_1(i64 v_this, i64 p_resources) -> i64 {
+    l_resources: i64 = p_resources;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UnitItemArrayFactory__initFields(v_this);
+    UnitItemArrayFactory__uset_resources(v_this, l_resources);
+    return 0;
+}
+fn UnitItemArrayFactory__new_1(i64 p_resources) -> i64 {
+    UnitItemArrayFactory__clinit();
+    v_this: i64 = jnew(jcid_UnitItemArrayFactory, jsize_UnitItemArrayFactory);
+    UnitItemArrayFactory__init_1(v_this, p_resources);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UnitItemArrayFactory__m_createFlagItem_2__pOO(i64 v_this, i64 p_flagResources, i64 p_layerInterfaceFactoryInterface) -> i64 {
+    l_flagResources: i64 = p_flagResources;
+    l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
+    l_name: i64 = jgetf_NAME(l_flagResources);
+    l_index: i64 = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_index >= 0) {
+        l_name = jm_substring_1__hI(l_name, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return jm_createNamedFlagItem_3__hOSO(v_this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+}
+fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(i64 v_this, i64 p_flagResources, i64 p_name, i64 p_layerInterfaceFactoryInterface) -> i64 {
+    l_flagResources: i64 = p_flagResources;
+    l_name: i64 = p_name;
+    l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
+    l_IMAGE_CACHE: i64 = GameFeatureImageCacheFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_image: i64 = jm_getWithKey_1__hS(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources));
+    if jexc != 0 {
+        return 0;
+    }
+    l_item: i64 = LayerInterfaceFactoryImageItem__new_7(l_name, l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(l_flagResources), UnitItemArrayFactory__uget_basicColor(v_this), jr_arrayOfStack(jk_bp0(RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), l_image))), l_layerInterfaceFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_item;
+}
+fn UnitItemArrayFactory__m_getItems_0(i64 v_this) -> i64 {
+    return UnitItemArrayFactory__sget_ITEMS();
+}
+fn UnitItemArrayFactory__m_getResources_0(i64 v_this) -> i64 {
+    return UnitItemArrayFactory__uget_resources(v_this);
+}
+fn UnitItemArrayFactory__m_indexOf_1__pO(i64 v_this, i64 p_basicGameResources) -> i64 {
+    l_basicGameResources: i64 = p_basicGameResources;
+    {
+        l_index: i64 = ji(jr_alen(UnitItemArrayFactory__uget_resources(v_this)) - 1);
+        v_jfirst_N78789: i64 = 1;
+        while true {
+            if v_jfirst_N78789 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N78789 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            if jt(jr_aget(UnitItemArrayFactory__uget_resources(v_this), l_index) == l_basicGameResources) {
+                return l_index;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return (-1);
+}
+

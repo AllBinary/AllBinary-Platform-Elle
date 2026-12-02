@@ -1,0 +1,87 @@
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodData extends Object
+let ShippingMethodData__sinit: i64 = 0;
+let ShippingMethodData__sv_DESCRIPTION: i64 = 0;
+fn ShippingMethodData__sget_DESCRIPTION() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_DESCRIPTION;
+}
+fn ShippingMethodData__sset_DESCRIPTION(i64 v_v) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_DESCRIPTION = v_v;
+    return v_v;
+}
+let ShippingMethodData__sv_DEFAULT: i64 = 0;
+fn ShippingMethodData__sget_DEFAULT() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_DEFAULT;
+}
+fn ShippingMethodData__sset_DEFAULT(i64 v_v) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_DEFAULT = v_v;
+    return v_v;
+}
+let ShippingMethodData__sv_NAME: i64 = 0;
+fn ShippingMethodData__sget_NAME() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_NAME;
+}
+fn ShippingMethodData__sset_NAME(i64 v_v) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_NAME = v_v;
+    return v_v;
+}
+let ShippingMethodData__sv_GROUP: i64 = 0;
+fn ShippingMethodData__sget_GROUP() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_GROUP;
+}
+fn ShippingMethodData__sset_GROUP(i64 v_v) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_GROUP = v_v;
+    return v_v;
+}
+let ShippingMethodData__sv_COST: i64 = 0;
+fn ShippingMethodData__sget_COST() -> i64 {
+    ShippingMethodData__clinit();
+    return ShippingMethodData__sv_COST;
+}
+fn ShippingMethodData__sset_COST(i64 v_v) -> i64 {
+    ShippingMethodData__clinit();
+    ShippingMethodData__sv_COST = v_v;
+    return v_v;
+}
+fn ShippingMethodData__clinit() -> i64 {
+    if ShippingMethodData__sinit != 0 {
+        return 0;
+    }
+    ShippingMethodData__sinit = 1;
+    Object__clinit();
+    ShippingMethodData__sv_DESCRIPTION = jr_str(jr_lit("SHIPPINGMETHOD_DESCRIPTION"));
+    ShippingMethodData__sv_DEFAULT = jr_str(jr_lit("SHIPPINGMETHOD_DEFAULT"));
+    ShippingMethodData__sv_NAME = jr_str(jr_lit("SHIPPINGMETHOD_NAME"));
+    ShippingMethodData__sv_GROUP = jr_str(jr_lit("SHIPPINGMETHOD_GROUP"));
+    ShippingMethodData__sv_COST = jr_str(jr_lit("SHIPPINGMETHOD_COST"));
+    return 0;
+}
+fn ShippingMethodData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShippingMethodData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ShippingMethodData__initFields(v_this);
+    return 0;
+}
+fn ShippingMethodData__new_0() -> i64 {
+    ShippingMethodData__clinit();
+    v_this: i64 = jnew(jcid_ShippingMethodData, jsize_ShippingMethodData);
+    ShippingMethodData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

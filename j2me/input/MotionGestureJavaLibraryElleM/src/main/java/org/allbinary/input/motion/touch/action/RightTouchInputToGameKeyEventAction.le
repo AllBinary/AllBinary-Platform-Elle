@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.touch.action
+// jclass RightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+let RightTouchInputToGameKeyEventAction__sinit: i64 = 0;
+let RightTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
+fn RightTouchInputToGameKeyEventAction__sget_instance() -> i64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    return RightTouchInputToGameKeyEventAction__sv_instance;
+}
+fn RightTouchInputToGameKeyEventAction__sset_instance(i64 v_v) -> i64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    RightTouchInputToGameKeyEventAction__sv_instance = v_v;
+    return v_v;
+}
+fn RightTouchInputToGameKeyEventAction__clinit() -> i64 {
+    if RightTouchInputToGameKeyEventAction__sinit != 0 {
+        return 0;
+    }
+    RightTouchInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    RightTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn RightTouchInputToGameKeyEventAction__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RightTouchInputToGameKeyEventAction__s_getInstance_0() -> i64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    if jt(RightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        RightTouchInputToGameKeyEventAction__sset_instance(RightTouchInputToGameKeyEventAction__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return RightTouchInputToGameKeyEventAction__sget_instance();
+}
+fn RightTouchInputToGameKeyEventAction__init_0(i64 v_this) -> i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(v_this, jr_str(jr_lit("Right Action")), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    RightTouchInputToGameKeyEventAction__initFields(v_this);
+    return 0;
+}
+fn RightTouchInputToGameKeyEventAction__new_0() -> i64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    v_this: i64 = jnew(jcid_RightTouchInputToGameKeyEventAction, jsize_RightTouchInputToGameKeyEventAction);
+    RightTouchInputToGameKeyEventAction__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game
+// jclass GameInfoCopyFactory extends Object
+let GameInfoCopyFactory__sinit: i64 = 0;
+fn GameInfoCopyFactory__clinit() -> i64 {
+    if GameInfoCopyFactory__sinit != 0 {
+        return 0;
+    }
+    GameInfoCopyFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameInfoCopyFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameInfoCopyFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameInfoCopyFactory__initFields(v_this);
+}
+fn GameInfoCopyFactory__new_0() -> i64 {
+    GameInfoCopyFactory__clinit();
+    v_this: i64 = jnew(jcid_GameInfoCopyFactory, jsize_GameInfoCopyFactory);
+    GameInfoCopyFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameInfoCopyFactory__s_getInstanceMaxLevel_2__pOI(i64 p_gameInfo, i64 p_maxLevel) -> i64 {
+    GameInfoCopyFactory__clinit();
+    l_gameInfo: i64 = p_gameInfo;
+    l_maxLevel: i64 = p_maxLevel;
+    return GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jm_getPlayerType_0(l_gameInfo), l_maxLevel, jm_getCurrentLevel_0(l_gameInfo));
+}
+fn GameInfoCopyFactory__s_getInstance_1__pO(i64 p_gameInfo) -> i64 {
+    GameInfoCopyFactory__clinit();
+    l_gameInfo: i64 = p_gameInfo;
+    return GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jm_getPlayerType_0(l_gameInfo), jm_getHighestLevel_0(l_gameInfo), jm_getCurrentLevel_0(l_gameInfo));
+}
+

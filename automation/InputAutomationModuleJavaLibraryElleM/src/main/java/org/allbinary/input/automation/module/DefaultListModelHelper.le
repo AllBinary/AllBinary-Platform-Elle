@@ -1,0 +1,95 @@
+// jpackage org.allbinary.input.automation.module
+// jclass DefaultListModelHelper extends Object
+// jfield DefaultListModelHelper defaultListModel vector
+let DefaultListModelHelper__sinit: i64 = 0;
+fn DefaultListModelHelper__clinit() -> i64 {
+    if DefaultListModelHelper__sinit != 0 {
+        return 0;
+    }
+    DefaultListModelHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DefaultListModelHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DefaultListModelHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DefaultListModelHelper__initFields(v_this);
+    DefaultListModelHelper__uset_vector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DefaultListModelHelper__uset_defaultListModel(v_this, DefaultListModel__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultListModelHelper__new_0() -> i64 {
+    DefaultListModelHelper__clinit();
+    v_this: i64 = jnew(jcid_DefaultListModelHelper, jsize_DefaultListModelHelper);
+    DefaultListModelHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DefaultListModelHelper__m_initDefaultModelList_0(i64 v_this) -> i64 {
+    DefaultListModelHelper__uset_defaultListModel(v_this, DefaultListModel__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(DefaultListModelHelper__uget_vector(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67593: i64 = 1;
+        while true {
+            if v_jfirst_N67593 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67593 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_moduleName: i64 = jm_get_1__hI(DefaultListModelHelper__uget_vector(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(v_this), l_moduleName);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultListModelHelper__m_getListModel_0(i64 v_this) -> i64 {
+    return DefaultListModelHelper__uget_defaultListModel(v_this);
+}
+fn DefaultListModelHelper__m_add_1__pS(i64 v_this, i64 p_string) -> i64 {
+    l_string: i64 = p_string;
+    jm_add_1__hS(DefaultListModelHelper__uget_vector(v_this), l_string);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultListModelHelper__m_remove_1__pS(i64 v_this, i64 p_string) -> i64 {
+    l_string: i64 = p_string;
+    jm_remove_1__hS(DefaultListModelHelper__uget_vector(v_this), l_string);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

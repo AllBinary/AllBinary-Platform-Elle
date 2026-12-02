@@ -1,0 +1,119 @@
+// jpackage org.allbinary.graphics.displayable
+// jclass CanvasStrings extends Object
+// jfield CanvasStrings CONSTRUCTOR PAUSE UN_PAUSE SET_FULL_SCREEN_MODE SIZE_CHANGED SCALED_IMAGES PAINT ON_DISPLAY_CHANGE_EVENT UPDATE_MEASUREMENT FD_WIDTH FD_HEIGHT EMPTY_CHILD_NAME_LIST ABOUT OPTIONS FONT_ATLAS OBJ_MODEL MD2_MODEL _PNG
+let CanvasStrings__sinit: i64 = 0;
+let CanvasStrings__sv_instance: i64 = 0;
+fn CanvasStrings__sget_instance() -> i64 {
+    CanvasStrings__clinit();
+    return CanvasStrings__sv_instance;
+}
+fn CanvasStrings__sset_instance(i64 v_v) -> i64 {
+    CanvasStrings__clinit();
+    CanvasStrings__sv_instance = v_v;
+    return v_v;
+}
+fn CanvasStrings__clinit() -> i64 {
+    if CanvasStrings__sinit != 0 {
+        return 0;
+    }
+    CanvasStrings__sinit = 1;
+    Object__clinit();
+    CanvasStrings__sv_instance = CanvasStrings__new_0();
+    return 0;
+}
+fn CanvasStrings__initFields(i64 v_this) -> i64 {
+    CanvasStrings__uset_CONSTRUCTOR(v_this, jr_str(jr_lit("MyCanvas::MyCanvas")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_PAUSE(v_this, jr_str(jr_lit("MyCanvas::pause")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_UN_PAUSE(v_this, jr_str(jr_lit("MyCanvas::unPause")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_SET_FULL_SCREEN_MODE(v_this, jr_str(jr_lit("setFullScreenMode")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_SIZE_CHANGED(v_this, jr_str(jr_lit("sizeChanged")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_SCALED_IMAGES(v_this, jr_str(jr_lit("scaledImages")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_PAINT(v_this, jr_str(jr_lit("paint")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_ON_DISPLAY_CHANGE_EVENT(v_this, jr_str(jr_lit("onDisplayChangeEvent")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_UPDATE_MEASUREMENT(v_this, jr_str(jr_lit("updateMeasurement")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_FD_WIDTH(v_this, jr_str(jr_lit(" font/display width: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_FD_HEIGHT(v_this, jr_str(jr_lit(" font/display height: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_EMPTY_CHILD_NAME_LIST(v_this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_ABOUT(v_this, jr_str(jr_lit("About")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_OPTIONS(v_this, jr_str(jr_lit("Options")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_FONT_ATLAS(v_this, jr_str(jr_lit("/font.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_OBJ_MODEL(v_this, jr_str(jr_lit("_obj")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset_MD2_MODEL(v_this, jr_str(jr_lit("_md2")));
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasStrings__uset__PNG(v_this, jr_str(jr_lit(".png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CanvasStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CanvasStrings__initFields(v_this);
+}
+fn CanvasStrings__new_0() -> i64 {
+    CanvasStrings__clinit();
+    v_this: i64 = jnew(jcid_CanvasStrings, jsize_CanvasStrings);
+    CanvasStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CanvasStrings__s_getInstance_0() -> i64 {
+    CanvasStrings__clinit();
+    return CanvasStrings__sget_instance();
+}
+

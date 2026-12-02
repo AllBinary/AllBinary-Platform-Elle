@@ -1,0 +1,62 @@
+// jpackage org.allbinary.game.layer
+// jclass GameLayerUtil extends Object
+let GameLayerUtil__sinit: i64 = 0;
+fn GameLayerUtil__clinit() -> i64 {
+    if GameLayerUtil__sinit != 0 {
+        return 0;
+    }
+    GameLayerUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameLayerUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameLayerUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameLayerUtil__initFields(v_this);
+    return 0;
+}
+fn GameLayerUtil__new_0() -> i64 {
+    GameLayerUtil__clinit();
+    v_this: i64 = jnew(jcid_GameLayerUtil, jsize_GameLayerUtil);
+    GameLayerUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameLayerUtil__s_isOnScreen_1__pO(i64 p_layer) -> i64 {
+    GameLayerUtil__clinit();
+    l_layer: i64 = p_layer;
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_viewPosition: i64 = jm_getViewPosition_0(l_layer);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameLayerUtil__s_isInside_8__hIIIIIIII(jm_getX_0(l_viewPosition), jm_getY_0(l_viewPosition), jm_getX2_0(l_viewPosition), jm_getY2_0(l_viewPosition), 0, 0, jm_getLastWidth_0(l_displayInfo), jm_getLastHeight_0(l_displayInfo));
+}
+fn GameLayerUtil__s_isInside_8__pIIIIIIII(i64 p_rectX1, i64 p_rectY1, i64 p_rectX2, i64 p_rectY2, i64 p_rect2X1, i64 p_rect2Y1, i64 p_rect2X2, i64 p_rect2Y2) -> i64 {
+    GameLayerUtil__clinit();
+    l_rectX1: i64 = p_rectX1;
+    l_rectY1: i64 = p_rectY1;
+    l_rectX2: i64 = p_rectX2;
+    l_rectY2: i64 = p_rectY2;
+    l_rect2X1: i64 = p_rect2X1;
+    l_rect2Y1: i64 = p_rect2Y1;
+    l_rect2X2: i64 = p_rect2X2;
+    l_rect2Y2: i64 = p_rect2Y2;
+    if jt(jt(jt(jt(l_rectX1 > l_rect2X1) && jt(l_rectX2 < l_rect2X2)) && jt(l_rectY1 > l_rect2Y1)) && jt(l_rectY2 < l_rect2Y2)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+

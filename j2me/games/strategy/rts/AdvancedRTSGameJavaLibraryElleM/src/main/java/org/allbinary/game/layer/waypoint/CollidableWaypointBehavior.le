@@ -1,0 +1,53 @@
+// jpackage org.allbinary.game.layer.waypoint
+// jclass CollidableWaypointBehavior extends CollidableRTSBehavior
+let CollidableWaypointBehavior__sinit: i64 = 0;
+fn CollidableWaypointBehavior__clinit() -> i64 {
+    if CollidableWaypointBehavior__sinit != 0 {
+        return 0;
+    }
+    CollidableWaypointBehavior__sinit = 1;
+    CollidableRTSBehavior__clinit();
+    return 0;
+}
+fn CollidableWaypointBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CollidableWaypointBehavior__init_1(i64 v_this, i64 p_collidable) -> i64 {
+    l_collidable: i64 = p_collidable;
+    CollidableRTSBehavior__init_1(v_this, l_collidable);
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableWaypointBehavior__initFields(v_this);
+    return 0;
+}
+fn CollidableWaypointBehavior__new_1(i64 p_collidable) -> i64 {
+    CollidableWaypointBehavior__clinit();
+    v_this: i64 = jnew(jcid_CollidableWaypointBehavior, jsize_CollidableWaypointBehavior);
+    CollidableWaypointBehavior__init_1(v_this, p_collidable);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollidableWaypointBehavior__m_isCollision_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collisionLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collisionLayer: i64 = p_collisionLayer;
+    return 0;
+}
+fn CollidableWaypointBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collisionLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collisionLayer: i64 = p_collisionLayer;
+    return 0;
+}
+fn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterface: i64 = p_collidableInterface;
+    return 0;
+}
+fn CollidableWaypointBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterface: i64 = p_collidableInterface;
+    return 0;
+}
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.midlet
+// jclass DemoSetup extends Object
+let DemoSetup__sinit: i64 = 0;
+fn DemoSetup__clinit() -> i64 {
+    if DemoSetup__sinit != 0 {
+        return 0;
+    }
+    DemoSetup__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DemoSetup__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DemoSetup__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DemoSetup__initFields(v_this);
+}
+fn DemoSetup__new_0() -> i64 {
+    DemoSetup__clinit();
+    v_this: i64 = jnew(jcid_DemoSetup, jsize_DemoSetup);
+    DemoSetup__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DemoSetup__m_init_1__pO(i64 v_this, i64 p_gameMidlet) -> i64 {
+    l_gameMidlet: i64 = p_gameMidlet;
+    return 0;
+}
+

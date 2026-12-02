@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass BillingAddressHelperFactory extends Object implements TagHelperFactoryInterface
+let BillingAddressHelperFactory__sinit: i64 = 0;
+let BillingAddressHelperFactory__sv_CLASSNAME: i64 = 0;
+fn BillingAddressHelperFactory__sget_CLASSNAME() -> i64 {
+    BillingAddressHelperFactory__clinit();
+    return BillingAddressHelperFactory__sv_CLASSNAME;
+}
+fn BillingAddressHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    BillingAddressHelperFactory__clinit();
+    BillingAddressHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let BillingAddressHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn BillingAddressHelperFactory__sget_FACTORYNAME() -> i64 {
+    BillingAddressHelperFactory__clinit();
+    return BillingAddressHelperFactory__sv_FACTORYNAME;
+}
+fn BillingAddressHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    BillingAddressHelperFactory__clinit();
+    BillingAddressHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn BillingAddressHelperFactory__clinit() -> i64 {
+    if BillingAddressHelperFactory__sinit != 0 {
+        return 0;
+    }
+    BillingAddressHelperFactory__sinit = 1;
+    Object__clinit();
+    BillingAddressHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.BillingAddressHelper"));
+    BillingAddressHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("BillingAddressHelperFactory"));
+    return 0;
+}
+fn BillingAddressHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BillingAddressHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BillingAddressHelperFactory__initFields(v_this);
+    return 0;
+}
+fn BillingAddressHelperFactory__new_0() -> i64 {
+    BillingAddressHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_BillingAddressHelperFactory, jsize_BillingAddressHelperFactory);
+    BillingAddressHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BillingAddressHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BillingAddressHelperFactory__uget_FACTORYNAME(v_this), BillingAddressHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

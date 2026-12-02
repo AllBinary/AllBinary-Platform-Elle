@@ -1,0 +1,46 @@
+// jpackage org.allbinary.input.automation.robot.osgi
+// jclass InputAutomationRobotChangeEvent extends Object
+// jfield InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
+let InputAutomationRobotChangeEvent__sinit: i64 = 0;
+fn InputAutomationRobotChangeEvent__clinit() -> i64 {
+    if InputAutomationRobotChangeEvent__sinit != 0 {
+        return 0;
+    }
+    InputAutomationRobotChangeEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputAutomationRobotChangeEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationRobotChangeEvent__init_1(i64 v_this, i64 p_inputAutomationRobotInterfaceWrapper) -> i64 {
+    l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationRobotChangeEvent__initFields(v_this);
+    jm_setInputAutomationRobotInterfaceWrapper_1__hO(v_this, l_inputAutomationRobotInterfaceWrapper);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationRobotChangeEvent__new_1(i64 p_inputAutomationRobotInterfaceWrapper) -> i64 {
+    InputAutomationRobotChangeEvent__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationRobotChangeEvent, jsize_InputAutomationRobotChangeEvent);
+    InputAutomationRobotChangeEvent__init_1(v_this, p_inputAutomationRobotInterfaceWrapper);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0(i64 v_this) -> i64 {
+    return InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(v_this);
+}
+fn InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(i64 v_this, i64 p_inputAutomationRobotInterfaceWrapper) -> i64 {
+    l_inputAutomationRobotInterfaceWrapper: i64 = p_inputAutomationRobotInterfaceWrapper;
+    InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(v_this, l_inputAutomationRobotInterfaceWrapper);
+    return 0;
+}
+

@@ -1,0 +1,70 @@
+// jpackage org.allbinary.game.tracking
+// jclass TrackingEventCircularStaticPool extends Object
+// jfield TrackingEventCircularStaticPool EVENT_POOL
+let TrackingEventCircularStaticPool__sinit: i64 = 0;
+let TrackingEventCircularStaticPool__sv_instance: i64 = 0;
+fn TrackingEventCircularStaticPool__sget_instance() -> i64 {
+    TrackingEventCircularStaticPool__clinit();
+    return TrackingEventCircularStaticPool__sv_instance;
+}
+fn TrackingEventCircularStaticPool__sset_instance(i64 v_v) -> i64 {
+    TrackingEventCircularStaticPool__clinit();
+    TrackingEventCircularStaticPool__sv_instance = v_v;
+    return v_v;
+}
+fn TrackingEventCircularStaticPool__clinit() -> i64 {
+    if TrackingEventCircularStaticPool__sinit != 0 {
+        return 0;
+    }
+    TrackingEventCircularStaticPool__sinit = 1;
+    Object__clinit();
+    TrackingEventCircularStaticPool__sv_instance = TrackingEventCircularStaticPool__new_0();
+    return 0;
+}
+fn TrackingEventCircularStaticPool__initFields(i64 v_this) -> i64 {
+    TrackingEventCircularStaticPool__uset_EVENT_POOL(v_this, AllBinaryEventCircularPool__new_1(20));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrackingEventCircularStaticPool__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TrackingEventCircularStaticPool__initFields(v_this);
+}
+fn TrackingEventCircularStaticPool__new_0() -> i64 {
+    TrackingEventCircularStaticPool__clinit();
+    v_this: i64 = jnew(jcid_TrackingEventCircularStaticPool, jsize_TrackingEventCircularStaticPool);
+    TrackingEventCircularStaticPool__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TrackingEventCircularStaticPool__s_getInstance_0() -> i64 {
+    TrackingEventCircularStaticPool__clinit();
+    return TrackingEventCircularStaticPool__sget_instance();
+}
+fn TrackingEventCircularStaticPool__m_init_0(i64 v_this) -> i64 {
+    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(v_this), TrackingEventFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_trackingEvent: i64 = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_trackingEvent;
+}
+

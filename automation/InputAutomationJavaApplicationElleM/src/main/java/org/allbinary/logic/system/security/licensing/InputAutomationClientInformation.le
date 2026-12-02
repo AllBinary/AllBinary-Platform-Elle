@@ -1,0 +1,32 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass InputAutomationClientInformation extends AbeClientInformation
+let InputAutomationClientInformation__sinit: i64 = 0;
+fn InputAutomationClientInformation__clinit() -> i64 {
+    if InputAutomationClientInformation__sinit != 0 {
+        return 0;
+    }
+    InputAutomationClientInformation__sinit = 1;
+    AbeClientInformation__clinit();
+    return 0;
+}
+fn InputAutomationClientInformation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationClientInformation__init_0(i64 v_this) -> i64 {
+    AbeClientInformation__init_4(v_this, jr_str(jr_lit("InputAutomationTool")), jr_str(jr_lit("0.0.1")), jr_str(jr_lit("InputAutomationTool 0.0.1")), jr_str(jr_lit("IA")));
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationClientInformation__initFields(v_this);
+    return 0;
+}
+fn InputAutomationClientInformation__new_0() -> i64 {
+    InputAutomationClientInformation__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationClientInformation, jsize_InputAutomationClientInformation);
+    InputAutomationClientInformation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

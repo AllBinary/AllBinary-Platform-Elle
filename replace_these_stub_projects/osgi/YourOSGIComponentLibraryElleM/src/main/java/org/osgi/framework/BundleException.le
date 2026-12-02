@@ -1,0 +1,31 @@
+// jpackage org.osgi.framework
+// jclass BundleException extends Exception
+let BundleException__sinit: i64 = 0;
+fn BundleException__clinit() -> i64 {
+    if BundleException__sinit != 0 {
+        return 0;
+    }
+    BundleException__sinit = 1;
+    Exception__clinit();
+    return 0;
+}
+fn BundleException__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BundleException__init_0(i64 v_this) -> i64 {
+    Exception__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BundleException__initFields(v_this);
+}
+fn BundleException__new_0() -> i64 {
+    BundleException__clinit();
+    v_this: i64 = jnew(jcid_BundleException, jsize_BundleException);
+    BundleException__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

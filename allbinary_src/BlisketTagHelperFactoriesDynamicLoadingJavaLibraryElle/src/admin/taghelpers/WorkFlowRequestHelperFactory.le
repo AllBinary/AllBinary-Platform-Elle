@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass WorkFlowRequestHelperFactory extends Object implements TagHelperFactoryInterface
+let WorkFlowRequestHelperFactory__sinit: i64 = 0;
+let WorkFlowRequestHelperFactory__sv_CLASSNAME: i64 = 0;
+fn WorkFlowRequestHelperFactory__sget_CLASSNAME() -> i64 {
+    WorkFlowRequestHelperFactory__clinit();
+    return WorkFlowRequestHelperFactory__sv_CLASSNAME;
+}
+fn WorkFlowRequestHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    WorkFlowRequestHelperFactory__clinit();
+    WorkFlowRequestHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let WorkFlowRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn WorkFlowRequestHelperFactory__sget_FACTORYNAME() -> i64 {
+    WorkFlowRequestHelperFactory__clinit();
+    return WorkFlowRequestHelperFactory__sv_FACTORYNAME;
+}
+fn WorkFlowRequestHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    WorkFlowRequestHelperFactory__clinit();
+    WorkFlowRequestHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn WorkFlowRequestHelperFactory__clinit() -> i64 {
+    if WorkFlowRequestHelperFactory__sinit != 0 {
+        return 0;
+    }
+    WorkFlowRequestHelperFactory__sinit = 1;
+    Object__clinit();
+    WorkFlowRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.WorkFlowHelper"));
+    WorkFlowRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("WorkFlowHelperFactory"));
+    return 0;
+}
+fn WorkFlowRequestHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WorkFlowRequestHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowRequestHelperFactory__initFields(v_this);
+    return 0;
+}
+fn WorkFlowRequestHelperFactory__new_0() -> i64 {
+    WorkFlowRequestHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_WorkFlowRequestHelperFactory, jsize_WorkFlowRequestHelperFactory);
+    WorkFlowRequestHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WorkFlowRequestHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(WorkFlowRequestHelperFactory__uget_FACTORYNAME(v_this), WorkFlowRequestHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

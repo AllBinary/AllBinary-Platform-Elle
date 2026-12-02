@@ -1,0 +1,55 @@
+// jpackage org.allbinary.animation.image.sprite
+// jclass ColorCompositeSpriteIndexedAnimationFactory extends BaseImageAnimationFactory implements ProceduralAnimationInterfaceFactoryInterface
+// jfield ColorCompositeSpriteIndexedAnimationFactory animationFactorySpriteScaleUtil basicColorArray
+let ColorCompositeSpriteIndexedAnimationFactory__sinit: i64 = 0;
+fn ColorCompositeSpriteIndexedAnimationFactory__clinit() -> i64 {
+    if ColorCompositeSpriteIndexedAnimationFactory__sinit != 0 {
+        return 0;
+    }
+    ColorCompositeSpriteIndexedAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+}
+fn ColorCompositeSpriteIndexedAnimationFactory__initFields(i64 v_this) -> i64 {
+    ColorCompositeSpriteIndexedAnimationFactory__uset_animationFactorySpriteScaleUtil(v_this, AnimationFactorySpriteScaleUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ColorCompositeSpriteIndexedAnimationFactory__init_5(i64 v_this, i64 p_image, i64 p_basicColorArray, i64 p_width, i64 p_height, i64 p_animationBehaviorFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_basicColorArray: i64 = p_basicColorArray;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(v_this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorCompositeSpriteIndexedAnimationFactory__initFields(v_this);
+    ColorCompositeSpriteIndexedAnimationFactory__uset_basicColorArray(v_this, l_basicColorArray);
+    return 0;
+}
+fn ColorCompositeSpriteIndexedAnimationFactory__new_5(i64 p_image, i64 p_basicColorArray, i64 p_width, i64 p_height, i64 p_animationBehaviorFactory) -> i64 {
+    ColorCompositeSpriteIndexedAnimationFactory__clinit();
+    v_this: i64 = jnew(jcid_ColorCompositeSpriteIndexedAnimationFactory, jsize_ColorCompositeSpriteIndexedAnimationFactory);
+    ColorCompositeSpriteIndexedAnimationFactory__init_5(v_this, p_image, p_basicColorArray, p_width, p_height, p_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    l_sprite: i64 = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(v_this), jm_getImage_0(v_this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(v_this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(v_this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(v_this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(v_this)));
+}
+fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    return jm_getInstance_1__hI(v_this, 0);
+}
+

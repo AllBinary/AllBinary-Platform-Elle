@@ -1,0 +1,297 @@
+// jpackage org.allbinary.game.layer
+// jclass NullVehicleLayer extends Object implements VehicleLayerInterface
+let NullVehicleLayer__sinit: i64 = 0;
+let NullVehicleLayer__sv_NULL_VEHICLE_LAYER: i64 = 0;
+fn NullVehicleLayer__sget_NULL_VEHICLE_LAYER() -> i64 {
+    NullVehicleLayer__clinit();
+    return NullVehicleLayer__sv_NULL_VEHICLE_LAYER;
+}
+fn NullVehicleLayer__sset_NULL_VEHICLE_LAYER(i64 v_v) -> i64 {
+    NullVehicleLayer__clinit();
+    NullVehicleLayer__sv_NULL_VEHICLE_LAYER = v_v;
+    return v_v;
+}
+fn NullVehicleLayer__clinit() -> i64 {
+    if NullVehicleLayer__sinit != 0 {
+        return 0;
+    }
+    NullVehicleLayer__sinit = 1;
+    Object__clinit();
+    NullVehicleLayer__sv_NULL_VEHICLE_LAYER = NullVehicleLayer__new_0();
+    return 0;
+}
+fn NullVehicleLayer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullVehicleLayer__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullVehicleLayer__initFields(v_this);
+}
+fn NullVehicleLayer__new_0() -> i64 {
+    NullVehicleLayer__clinit();
+    v_this: i64 = jnew(jcid_NullVehicleLayer, jsize_NullVehicleLayer);
+    NullVehicleLayer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullVehicleLayer__m_getName_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getGroupInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_setPosition_3__pIII(i64 v_this, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getHeight_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getWidth_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getHalfHeight_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getHalfWidth_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getXP_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getYP_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getZP_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getX2_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getY2_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getZ2_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_isVisible_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_moveDXYZ_3__pIII(i64 v_this, i64 p_dx, i64 p_dy, i64 p_dz) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_dz: i64 = p_dz;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_setVisible_1__pZ(i64 v_this, i64 p_visible) -> i64 {
+    l_visible: i64 = p_visible;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_implmentsTickableInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_implmentsCollidableInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_implmentsGameInputInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_implmentsArtificialIntelligenceCompositeInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getType_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getVehicleProperties_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getGameKeyEventList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getSpeedBasicDecimal_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_isReadyForExplosion_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getRotationAnimationInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_setRotationAnimationInterface_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_isDestroyed_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_isFinish_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getFinalPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_handleFinish_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getGeographicMapCellPositionTracking_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(i64 v_this, i64 p_geographicMapCellHistory) -> i64 {
+    l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullVehicleLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+fn NullVehicleLayer__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

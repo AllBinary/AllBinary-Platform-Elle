@@ -1,0 +1,129 @@
+// jpackage org.allbinary.input.motion
+// jclass GestureOnlyMotionRecognizer extends MotionRecognizer
+// jfield GestureOnlyMotionRecognizer motionGestureRecognizer id
+let GestureOnlyMotionRecognizer__sinit: i64 = 0;
+let GestureOnlyMotionRecognizer__sv_index: i64 = 0;
+fn GestureOnlyMotionRecognizer__sget_index() -> i64 {
+    GestureOnlyMotionRecognizer__clinit();
+    return GestureOnlyMotionRecognizer__sv_index;
+}
+fn GestureOnlyMotionRecognizer__sset_index(i64 v_v) -> i64 {
+    GestureOnlyMotionRecognizer__clinit();
+    GestureOnlyMotionRecognizer__sv_index = v_v;
+    return v_v;
+}
+let GestureOnlyMotionRecognizer__sv_pointCircularPool: i64 = 0;
+fn GestureOnlyMotionRecognizer__sget_pointCircularPool() -> i64 {
+    GestureOnlyMotionRecognizer__clinit();
+    return GestureOnlyMotionRecognizer__sv_pointCircularPool;
+}
+fn GestureOnlyMotionRecognizer__sset_pointCircularPool(i64 v_v) -> i64 {
+    GestureOnlyMotionRecognizer__clinit();
+    GestureOnlyMotionRecognizer__sv_pointCircularPool = v_v;
+    return v_v;
+}
+fn GestureOnlyMotionRecognizer__clinit() -> i64 {
+    if GestureOnlyMotionRecognizer__sinit != 0 {
+        return 0;
+    }
+    GestureOnlyMotionRecognizer__sinit = 1;
+    MotionRecognizer__clinit();
+    GestureOnlyMotionRecognizer__sv_index = 0;
+    GestureOnlyMotionRecognizer__sv_pointCircularPool = GPointCircularPool__new_1(40);
+    return 0;
+}
+fn GestureOnlyMotionRecognizer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GestureOnlyMotionRecognizer__init_0(i64 v_this) -> i64 {
+    MotionRecognizer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GestureOnlyMotionRecognizer__initFields(v_this);
+    GestureOnlyMotionRecognizer__uset_id(v_this, ji(GestureOnlyMotionRecognizer__sset_index(ji(GestureOnlyMotionRecognizer__sget_index() + 1)) - 1));
+    GestureOnlyMotionRecognizer__uset_motionGestureRecognizer(v_this, MotionGestureRecognizer__new_1(GestureOnlyMotionRecognizer__uget_id(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GestureOnlyMotionRecognizer__new_0() -> i64 {
+    GestureOnlyMotionRecognizer__clinit();
+    v_this: i64 = jnew(jcid_GestureOnlyMotionRecognizer, jsize_GestureOnlyMotionRecognizer);
+    GestureOnlyMotionRecognizer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setX_1__hI(l_point, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setY_1__hI(l_point, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(v_this), l_point, l_deviceId, l_modifiers);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setX_1__hI(l_point, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setY_1__hI(l_point, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(v_this), l_point, l_deviceId, l_modifiers);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    l_point: i64 = jm_getNextInstance_0(GestureOnlyMotionRecognizer__sget_pointCircularPool());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setX_1__hI(l_point, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setY_1__hI(l_point, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(v_this), l_point, l_deviceId, l_modifiers);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

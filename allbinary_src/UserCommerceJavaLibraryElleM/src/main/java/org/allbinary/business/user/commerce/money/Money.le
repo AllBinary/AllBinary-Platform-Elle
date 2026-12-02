@@ -1,0 +1,241 @@
+// jpackage org.allbinary.business.user.commerce.money
+// jclass Money extends Object
+// jfield Money units DEFAULT_CURRENCY
+let Money__sinit: i64 = 0;
+fn Money__clinit() -> i64 {
+    if Money__sinit != 0 {
+        return 0;
+    }
+    Money__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Money__initFields(i64 v_this) -> i64 {
+    Money__uset_DEFAULT_CURRENCY(v_this, jr_str(jr_lit("USD")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__init_1(i64 v_this, i64 p_money) -> i64 {
+    l_money: i64 = p_money;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Money__initFields(v_this);
+    Money__uset_units(v_this, Long__new_1(jm_getUnits_0(l_money)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__new_1(i64 p_money) -> i64 {
+    Money__clinit();
+    v_this: i64 = jnew(jcid_Money, jsize_Money);
+    Money__init_1(v_this, p_money);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Money__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Money__initFields(v_this);
+    Money__uset_units(v_this, Long__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__new_0() -> i64 {
+    Money__clinit();
+    v_this: i64 = jnew(jcid_Money, jsize_Money);
+    Money__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Money__init_b_1(i64 v_this, i64 p_usDollarStr) -> i64 {
+    l_usDollarStr: i64 = p_usDollarStr;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Money__initFields(v_this);
+    if jt(jt(l_usDollarStr != 0) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr))) {
+        Money__uset_units(v_this, Long__new_1(Money__u_convertUsdToUnits_1__hS(v_this, l_usDollarStr)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn Money__new_b_1(i64 p_usDollarStr) -> i64 {
+    Money__clinit();
+    v_this: i64 = jnew(jcid_Money, jsize_Money);
+    Money__init_b_1(v_this, p_usDollarStr);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Money__init_c_1(i64 v_this, i64 p_units) -> i64 {
+    l_units: i64 = p_units;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Money__initFields(v_this);
+    Money__uset_units(v_this, Long__new_1(l_units));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__new_c_1(i64 p_units) -> i64 {
+    Money__clinit();
+    v_this: i64 = jnew(jcid_Money, jsize_Money);
+    Money__init_c_1(v_this, p_units);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Money__m_isValid_0(i64 v_this) -> i64 {
+    if jt(jt(jt(Money__uget_units(v_this) != 0) && jt(jm_longValue_0(Money__uget_units(v_this)) > 0)) && jt(jm_longValue_0(Money__uget_units(v_this)) < Long__sget_MAX_VALUE())) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_add_1__pO(i64 v_this, i64 p_moreMoney) -> i64 {
+    l_moreMoney: i64 = p_moreMoney;
+    jm_add_1__hS(v_this, jm_toString_0(l_moreMoney));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_add_1__pS(i64 v_this, i64 p_usDollarStr) -> i64 {
+    l_usDollarStr: i64 = p_usDollarStr;
+    Money__uset_units(v_this, Long__new_1(jladd(jm_longValue_0(Money__uget_units(v_this)), Money__u_convertUsdToUnits_1__hS(v_this, l_usDollarStr))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_subtract_1__pS(i64 v_this, i64 p_usDollarStr) -> i64 {
+    l_usDollarStr: i64 = p_usDollarStr;
+    Money__uset_units(v_this, Long__new_1(jlsub(jm_longValue_0(Money__uget_units(v_this)), Money__u_convertUsdToUnits_1__hS(v_this, l_usDollarStr))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_multiply_1__pO(i64 v_this, i64 p_multiplier) -> i64 {
+    l_multiplier: i64 = p_multiplier;
+    Money__uset_units(v_this, Long__new_1(jm_longValue_0(Float__new_1(jd2f(jd(jf(jd2f(jl2d(jm_longValue_0(Money__uget_units(v_this))))) * jf(jm_floatValue_0(l_multiplier))))))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_multiply_1__pI(i64 v_this, i64 p_multiplier) -> i64 {
+    l_multiplier: i64 = p_multiplier;
+    Money__uset_units(v_this, Long__new_1(jlmul(jm_longValue_0(Money__uget_units(v_this)), l_multiplier)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Money__m_convertUnitsTo_1__pS(i64 v_this, i64 p_currency) -> i64 {
+    l_currency: i64 = p_currency;
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(v_this)) == 0) {
+        l_dollar: i64 = jldiv(jm_longValue_0(Money__uget_units(v_this)), 100);
+        if jexc != 0 {
+            return 0;
+        }
+        l_cents: i64 = jlsub(jm_longValue_0(Money__uget_units(v_this)), jlmul(l_dollar, 100));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Long__new_1(l_dollar)));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(l_cents < 10) {
+            jm_append_1__hS(l_stringBuffer, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(Long__new_1(l_cents)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+fn Money__m_convertUsdToUnits_1__pS(i64 v_this, i64 p_usDollarStr) -> i64 {
+    l_usDollarStr: i64 = p_usDollarStr;
+    l_localUnit: i64 = 0;
+    l_index: i64 = jm_indexOf_1__hS(l_usDollarStr, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_dollarStr: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    l_centsStr: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    if jt(l_index < 1) {
+        l_dollarStr = jr_newString1(l_usDollarStr);
+        if jexc != 0 {
+            return 0;
+        }
+        l_centsStr = jr_str(jr_lit("00"));
+    } else {
+        l_dollarStr = jr_newString1(jm_substring_2__hII(l_usDollarStr, 0, l_index));
+        if jexc != 0 {
+            return 0;
+        }
+        l_centsStr = jr_newString1(jm_substring_1__hI(l_usDollarStr, ji(l_index + 1)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_localUnit = jm_longValue_0(Long__new_1(jlmul(jm_longValue_0(Long__new_1(l_dollarStr)), 100)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_localUnit = jladd(l_localUnit, jm_longValue_0(Long__new_1(l_centsStr)));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_localUnit;
+}
+fn Money__m_getUnits_0(i64 v_this) -> i64 {
+    return jm_longValue_0(Money__uget_units(v_this));
+}
+fn Money__m_getUnitsLong_0(i64 v_this) -> i64 {
+    return Money__uget_units(v_this);
+}
+fn Money__m_toString_0(i64 v_this) -> i64 {
+    return jr_newString1(Money__u_convertUnitsTo_1__hS(v_this, Money__uget_DEFAULT_CURRENCY(v_this)));
+}
+

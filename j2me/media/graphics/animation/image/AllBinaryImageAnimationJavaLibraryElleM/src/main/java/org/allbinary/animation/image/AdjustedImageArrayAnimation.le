@@ -1,0 +1,80 @@
+// jpackage org.allbinary.animation.image
+// jclass AdjustedImageArrayAnimation extends ImageArrayAnimation
+// jfield AdjustedImageArrayAnimation dx dy
+let AdjustedImageArrayAnimation__sinit: i64 = 0;
+fn AdjustedImageArrayAnimation__clinit() -> i64 {
+    if AdjustedImageArrayAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustedImageArrayAnimation__sinit = 1;
+    ImageArrayAnimation__clinit();
+    return 0;
+}
+fn AdjustedImageArrayAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustedImageArrayAnimation__init_4(i64 v_this, i64 p_imageArray, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    l_imageArray: i64 = p_imageArray;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehavior: i64 = p_animationBehavior;
+    ImageArrayAnimation__init_2(v_this, l_imageArray, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustedImageArrayAnimation__initFields(v_this);
+    jm_init_2__hII(v_this, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedImageArrayAnimation__new_4(i64 p_imageArray, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    AdjustedImageArrayAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustedImageArrayAnimation, jsize_AdjustedImageArrayAnimation);
+    AdjustedImageArrayAnimation__init_4(v_this, p_imageArray, p_dx, p_dy, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustedImageArrayAnimation__m_init_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    jm_setDx_1__hI(v_this, l_dx);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setDy_1__hI(v_this, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedImageArrayAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    ImageArrayAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustedImageArrayAnimation__uget_dx(v_this)), ji(l_y + AdjustedImageArrayAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedImageArrayAnimation__m_setDx_1__pI(i64 v_this, i64 p_dx) -> i64 {
+    l_dx: i64 = p_dx;
+    AdjustedImageArrayAnimation__uset_dx(v_this, l_dx);
+    return 0;
+}
+fn AdjustedImageArrayAnimation__m_getDx_0(i64 v_this) -> i64 {
+    return AdjustedImageArrayAnimation__uget_dx(v_this);
+}
+fn AdjustedImageArrayAnimation__m_setDy_1__pI(i64 v_this, i64 p_dy) -> i64 {
+    l_dy: i64 = p_dy;
+    AdjustedImageArrayAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustedImageArrayAnimation__m_getDy_0(i64 v_this) -> i64 {
+    return AdjustedImageArrayAnimation__uget_dy(v_this);
+}
+

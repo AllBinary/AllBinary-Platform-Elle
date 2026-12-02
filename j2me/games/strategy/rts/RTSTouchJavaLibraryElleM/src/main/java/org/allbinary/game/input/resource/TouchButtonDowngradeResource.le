@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.input.resource
+// jclass TouchButtonDowngradeResource extends TouchButtonResource
+let TouchButtonDowngradeResource__sinit: i64 = 0;
+let TouchButtonDowngradeResource__sv_instance: i64 = 0;
+fn TouchButtonDowngradeResource__sget_instance() -> i64 {
+    TouchButtonDowngradeResource__clinit();
+    return TouchButtonDowngradeResource__sv_instance;
+}
+fn TouchButtonDowngradeResource__sset_instance(i64 v_v) -> i64 {
+    TouchButtonDowngradeResource__clinit();
+    TouchButtonDowngradeResource__sv_instance = v_v;
+    return v_v;
+}
+fn TouchButtonDowngradeResource__clinit() -> i64 {
+    if TouchButtonDowngradeResource__sinit != 0 {
+        return 0;
+    }
+    TouchButtonDowngradeResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonDowngradeResource__sv_instance = TouchButtonDowngradeResource__new_0();
+    return 0;
+}
+fn TouchButtonDowngradeResource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonDowngradeResource__s_getInstance_0() -> i64 {
+    TouchButtonDowngradeResource__clinit();
+    return TouchButtonDowngradeResource__sget_instance();
+}
+fn TouchButtonDowngradeResource__init_0(i64 v_this) -> i64 {
+    TouchButtonResource__init_2(v_this, jr_str(jr_lit("/touch_button_downgrade_64_by_64.png")), jr_str(jr_lit("/touch_button_downgrade_hint_64_by_64.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonDowngradeResource__initFields(v_this);
+    return 0;
+}
+fn TouchButtonDowngradeResource__new_0() -> i64 {
+    TouchButtonDowngradeResource__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource);
+    TouchButtonDowngradeResource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

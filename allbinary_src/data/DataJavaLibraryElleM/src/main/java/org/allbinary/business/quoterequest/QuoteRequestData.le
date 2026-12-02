@@ -1,0 +1,72 @@
+// jpackage org.allbinary.business.quoterequest
+// jclass QuoteRequestData extends Object
+// jfield QuoteRequestData ID PROJECT_INFO CUSTOMER_COMMENTS BUDGET TIMEFRAME COMMENTS
+let QuoteRequestData__sinit: i64 = 0;
+let QuoteRequestData__sv_instance: i64 = 0;
+fn QuoteRequestData__sget_instance() -> i64 {
+    QuoteRequestData__clinit();
+    return QuoteRequestData__sv_instance;
+}
+fn QuoteRequestData__sset_instance(i64 v_v) -> i64 {
+    QuoteRequestData__clinit();
+    QuoteRequestData__sv_instance = v_v;
+    return v_v;
+}
+fn QuoteRequestData__clinit() -> i64 {
+    if QuoteRequestData__sinit != 0 {
+        return 0;
+    }
+    QuoteRequestData__sinit = 1;
+    Object__clinit();
+    QuoteRequestData__sv_instance = QuoteRequestData__new_0();
+    return 0;
+}
+fn QuoteRequestData__initFields(i64 v_this) -> i64 {
+    QuoteRequestData__uset_ID(v_this, jr_str(jr_lit("QUOTEREQUEST_ID")));
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__uset_PROJECT_INFO(v_this, jr_str(jr_lit("QUOTEREQUEST_PROJECT_INFO")));
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__uset_CUSTOMER_COMMENTS(v_this, jr_str(jr_lit("QUOTEREQUEST_CUSTOMER_COMMENTS")));
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__uset_BUDGET(v_this, jr_str(jr_lit("QUOTEREQUEST_BUDGET")));
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__uset_TIMEFRAME(v_this, jr_str(jr_lit("QUOTEREQUEST_TIMEFRAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__uset_COMMENTS(v_this, jr_str(jr_lit("QUOTEREQUEST_COMMENTS")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn QuoteRequestData__s_getInstance_0() -> i64 {
+    QuoteRequestData__clinit();
+    return QuoteRequestData__sget_instance();
+}
+fn QuoteRequestData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    QuoteRequestData__initFields(v_this);
+    return 0;
+}
+fn QuoteRequestData__new_0() -> i64 {
+    QuoteRequestData__clinit();
+    v_this: i64 = jnew(jcid_QuoteRequestData, jsize_QuoteRequestData);
+    QuoteRequestData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

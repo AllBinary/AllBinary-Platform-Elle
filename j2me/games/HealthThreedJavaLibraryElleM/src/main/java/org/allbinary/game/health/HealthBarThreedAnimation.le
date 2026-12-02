@@ -1,0 +1,198 @@
+// jpackage org.allbinary.game.health
+// jclass HealthBarThreedAnimation extends HealthBarAnimation
+// jfield HealthBarThreedAnimation rectangle basicColorFactory object3dProcessor
+let HealthBarThreedAnimation__sinit: i64 = 0;
+fn HealthBarThreedAnimation__clinit() -> i64 {
+    if HealthBarThreedAnimation__sinit != 0 {
+        return 0;
+    }
+    HealthBarThreedAnimation__sinit = 1;
+    HealthBarAnimation__clinit();
+    return 0;
+}
+fn HealthBarThreedAnimation__initFields(i64 v_this) -> i64 {
+    HealthBarThreedAnimation__uset_basicColorFactory(v_this, BasicColorFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    HealthBarThreedAnimation__uset_object3dProcessor(v_this, jm_getInstanceObject3dProcessor_0(Object3dProcessorUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthBarThreedAnimation__init_2(i64 v_this, i64 p_layerInterface, i64 p_location) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_location: i64 = p_location;
+    HealthBarAnimation__init_2(v_this, l_layerInterface, l_location);
+    if jexc != 0 {
+        return 0;
+    }
+    HealthBarThreedAnimation__initFields(v_this);
+    HealthBarThreedAnimation__uset_basicColor(v_this, jgetf_GREEN(HealthBarThreedAnimation__uget_basicColorFactory(v_this)));
+    HealthBarThreedAnimation__uset_colorP(v_this, jm_intValue_0(HealthBarThreedAnimation__uget_basicColor(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthBarThreedAnimation__uset_rectangle(v_this, Rectangle__new_5(0, 0, 1, 1, HealthBarThreedAnimation__uget_basicColor(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setDoubleSidedEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(v_this), 1);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setNormalsEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTexturesEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthBarThreedAnimation__new_2(i64 p_layerInterface, i64 p_location) -> i64 {
+    HealthBarThreedAnimation__clinit();
+    v_this: i64 = jnew(jcid_HealthBarThreedAnimation, jsize_HealthBarThreedAnimation);
+    HealthBarThreedAnimation__init_2(v_this, p_layerInterface, p_location);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HealthBarThreedAnimation__m_updateColor_0(i64 v_this) -> i64 {
+    l_colorBufferList: i64 = jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_colorBufferList);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = l_size;
+        v_jfirst_N73483: i64 = 1;
+        while true {
+            v_jfirst_N73483 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(v_this));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthBarThreedAnimation__m_updateSize_0(i64 v_this) -> i64 {
+    l_number3dBufferList: i64 = jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_width: i64 = HealthBarThreedAnimation__uget_x2(v_this);
+    l_height: i64 = ji(HealthBarThreedAnimation__uget_thickness(v_this) * 2);
+    l_segsH: i64 = 1;
+    l_segsW: i64 = 1;
+    l_row: i64 = 0;
+    l_col: i64 = 0;
+    l_w: i64 = jd2f(jl2d(jidiv(l_width, l_segsW)));
+    l_h: i64 = jd2f(jl2d(jidiv(l_height, l_segsH)));
+    l_width5: i64 = jd2f(jd(jf(jd2f(jl2d(l_width))) / jf(jd(jk_dbits(4611686018427387904)))));
+    l_height5: i64 = jd2f(jd(jf(jd2f(jl2d(l_height))) / jf(jd(jk_dbits(4611686018427387904)))));
+    l_index: i64 = 0;
+    {
+        l_row = 0;
+        v_jfirst_N74046: i64 = 1;
+        while true {
+            if v_jfirst_N74046 == 0 {
+                l_row = ji(l_row + 1);
+            }
+            v_jfirst_N74046 = 0;
+            if jt(l_row <= l_segsH) == 0 {
+                break;
+            }
+            {
+                l_col = 0;
+                v_jfirst_N74054: i64 = 1;
+                while true {
+                    if v_jfirst_N74054 == 0 {
+                        l_col = ji(l_col + 1);
+                    }
+                    v_jfirst_N74054 = 0;
+                    if jt(l_col <= l_segsW) == 0 {
+                        break;
+                    }
+                    jm_set_4__hIDDD(l_number3dBufferList, jr_postinc(&l_index), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_col))) * jf(l_w)))) - jf(l_width5))), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_row))) * jf(l_h)))) - jf(l_height5))), jd(jk_dbits(0)));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthBarThreedAnimation__m_onHealthChange_1__pI(i64 v_this, i64 p_newX2) -> i64 {
+    l_newX2: i64 = p_newX2;
+    HealthBarAnimation__m_onHealthChange_1__hI(v_this, l_newX2);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_updateColor_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_updateSize_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    l_openGLESGraphics: i64 = l_graphics;
+    l_gl: i64 = jm_getGl10_0(l_openGLESGraphics);
+    if jexc != 0 {
+        return 0;
+    }
+    l_viewPosition: i64 = jm_getViewPosition_0(HealthBarThreedAnimation__uget_allbinaryLayer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_positionNumber3d: i64 = jm_getPosition_0(HealthBarThreedAnimation__uget_rectangle(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jsetf_x(l_positionNumber3d, jd(jk_dbits(0) - jf(jd2f(jl2d(jm_getX_0(l_viewPosition))))));
+    if jexc != 0 {
+        return 0;
+    }
+    jsetf_z(l_positionNumber3d, jd(jk_dbits(0) - jf(jd2f(jl2d(jm_getY_0(l_viewPosition))))));
+    if jexc != 0 {
+        return 0;
+    }
+    jsetf_y(l_positionNumber3d, jd2f(jl2d(ji(jm_getZ_0(l_viewPosition) + jm_getHeight_0(HealthBarThreedAnimation__uget_allbinaryLayer(v_this))))));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_drawObject_2__hOO(HealthBarThreedAnimation__uget_object3dProcessor(v_this), l_gl, HealthBarThreedAnimation__uget_rectangle(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

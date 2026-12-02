@@ -1,0 +1,68 @@
+// jpackage org.allbinary.media.image
+// jclass ImageScaleUtil extends Object
+let ImageScaleUtil__sinit: i64 = 0;
+let ImageScaleUtil__sv_instance: i64 = 0;
+fn ImageScaleUtil__sget_instance() -> i64 {
+    ImageScaleUtil__clinit();
+    return ImageScaleUtil__sv_instance;
+}
+fn ImageScaleUtil__sset_instance(i64 v_v) -> i64 {
+    ImageScaleUtil__clinit();
+    ImageScaleUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageScaleUtil__clinit() -> i64 {
+    if ImageScaleUtil__sinit != 0 {
+        return 0;
+    }
+    ImageScaleUtil__sinit = 1;
+    Object__clinit();
+    ImageScaleUtil__sv_instance = ImageScaleUtil__new_0();
+    return 0;
+}
+fn ImageScaleUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageScaleUtil__s_getInstance_0() -> i64 {
+    ImageScaleUtil__clinit();
+    return ImageScaleUtil__sget_instance();
+}
+fn ImageScaleUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageScaleUtil__initFields(v_this);
+    return 0;
+}
+fn ImageScaleUtil__new_0() -> i64 {
+    ImageScaleUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
+    ImageScaleUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageScaleUtil__m_createImage2_7__pOODDDDZ(i64 v_this, i64 p_imageCache, i64 p_originalImage, i64 p_scaleNominatorX, i64 p_scaleDenominatorX, i64 p_scaleNominatorY, i64 p_scaleDenominatorY, i64 p_cached) -> i64 {
+    l_imageCache: i64 = p_imageCache;
+    l_originalImage: i64 = p_originalImage;
+    l_scaleNominatorX: i64 = p_scaleNominatorX;
+    l_scaleDenominatorX: i64 = p_scaleDenominatorX;
+    l_scaleNominatorY: i64 = p_scaleNominatorY;
+    l_scaleDenominatorY: i64 = p_scaleDenominatorY;
+    l_cached: i64 = p_cached;
+    return jm_createImage3_8__hOODDDDZZ(v_this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+}
+fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(i64 v_this, i64 p_imageCache, i64 p_originalImage, i64 p_scaleNominatorX, i64 p_scaleDenominatorX, i64 p_scaleNominatorY, i64 p_scaleDenominatorY, i64 p_cached, i64 p_mutable) -> i64 {
+    l_imageCache: i64 = p_imageCache;
+    l_originalImage: i64 = p_originalImage;
+    l_scaleNominatorX: i64 = p_scaleNominatorX;
+    l_scaleDenominatorX: i64 = p_scaleDenominatorX;
+    l_scaleNominatorY: i64 = p_scaleNominatorY;
+    l_scaleDenominatorY: i64 = p_scaleDenominatorY;
+    l_cached: i64 = p_cached;
+    l_mutable: i64 = p_mutable;
+    return l_originalImage;
+}
+

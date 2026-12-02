@@ -1,0 +1,59 @@
+// jpackage org.allbinary.media.audio.music
+// jclass MusicStrings extends Object
+// jfield MusicStrings SONG_EXTRA LEFT_VOLUME RIGHT_VOLUME
+let MusicStrings__sinit: i64 = 0;
+let MusicStrings__sv_instance: i64 = 0;
+fn MusicStrings__sget_instance() -> i64 {
+    MusicStrings__clinit();
+    return MusicStrings__sv_instance;
+}
+fn MusicStrings__sset_instance(i64 v_v) -> i64 {
+    MusicStrings__clinit();
+    MusicStrings__sv_instance = v_v;
+    return v_v;
+}
+fn MusicStrings__clinit() -> i64 {
+    if MusicStrings__sinit != 0 {
+        return 0;
+    }
+    MusicStrings__sinit = 1;
+    Object__clinit();
+    MusicStrings__sv_instance = MusicStrings__new_0();
+    return 0;
+}
+fn MusicStrings__initFields(i64 v_this) -> i64 {
+    MusicStrings__uset_SONG_EXTRA(v_this, jr_str(jr_lit("SONG")));
+    if jexc != 0 {
+        return 0;
+    }
+    MusicStrings__uset_LEFT_VOLUME(v_this, jr_str(jr_lit("LEFT_VOLUME")));
+    if jexc != 0 {
+        return 0;
+    }
+    MusicStrings__uset_RIGHT_VOLUME(v_this, jr_str(jr_lit("RIGHT_VOLUME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MusicStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MusicStrings__initFields(v_this);
+}
+fn MusicStrings__new_0() -> i64 {
+    MusicStrings__clinit();
+    v_this: i64 = jnew(jcid_MusicStrings, jsize_MusicStrings);
+    MusicStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MusicStrings__s_getInstance_0() -> i64 {
+    MusicStrings__clinit();
+    return MusicStrings__sget_instance();
+}
+

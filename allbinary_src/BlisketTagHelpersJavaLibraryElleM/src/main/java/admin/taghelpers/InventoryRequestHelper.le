@@ -1,0 +1,201 @@
+// jpackage admin.taghelpers
+// jclass InventoryRequestHelper extends ModifyTable
+// jfield InventoryRequestHelper logUtil basicItemData itemInterface
+let InventoryRequestHelper__sinit: i64 = 0;
+fn InventoryRequestHelper__clinit() -> i64 {
+    if InventoryRequestHelper__sinit != 0 {
+        return 0;
+    }
+    InventoryRequestHelper__sinit = 1;
+    ModifyTable__clinit();
+    return 0;
+}
+fn InventoryRequestHelper__initFields(i64 v_this) -> i64 {
+    InventoryRequestHelper__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryRequestHelper__uset_basicItemData(v_this, BasicItemData__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryRequestHelper__init_2(i64 v_this, i64 p_propertiesHashMap, i64 p_pageContext) -> i64 {
+    l_propertiesHashMap: i64 = p_propertiesHashMap;
+    l_pageContext: i64 = p_pageContext;
+    ModifyTable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryRequestHelper__initFields(v_this);
+    l_inventoryTag: i64 = jm_get_1__hS(l_propertiesHashMap, AbTagData__sget_PARENT());
+    if jexc != 0 {
+        return 0;
+    }
+    l_itemView: i64 = jm_getInventoryItemView_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag);
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryRequestHelper__uset_itemInterface(v_this, jm_getItemInterface_0(l_itemView));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryRequestHelper__new_2(i64 p_propertiesHashMap, i64 p_pageContext) -> i64 {
+    InventoryRequestHelper__clinit();
+    v_this: i64 = jnew(jcid_InventoryRequestHelper, jsize_InventoryRequestHelper);
+    InventoryRequestHelper__init_2(v_this, p_propertiesHashMap, p_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InventoryRequestHelper__m_insert_0(i64 v_this) -> i64 {
+    while true {
+        l_dataMappingInterface: i64 = jm_getItemInterface_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        l_values: i64 = jm_toVector_0(l_dataMappingInterface);
+        if jexc != 0 {
+            break;
+        }
+        jm_insert_1__hO(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values);
+        if jexc != 0 {
+            break;
+        }
+        l_success: i64 = jr_str(jr_lit("Successfully Added Product"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(v_this), l_success, v_this, jr_str(jr_lit("insert()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_error: i64 = jr_str(jr_lit("Failed to add item to Inventory"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("insert()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryRequestHelper__m_delete_0(i64 v_this) -> i64 {
+    while true {
+        l_dataMappingInterface: i64 = jm_getItemInterface_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        l_id: i64 = jm_getKey_0(l_dataMappingInterface);
+        if jexc != 0 {
+            break;
+        }
+        jm_deleteWhere_2__hSS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jgetf_ID(InventoryRequestHelper__uget_basicItemData(v_this)), l_id);
+        if jexc != 0 {
+            break;
+        }
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Successfully Removed the item with ")));
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_ID(InventoryRequestHelper__uget_basicItemData(v_this)));
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("=")));
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, l_id);
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" from to the Inventory table")));
+        if jexc != 0 {
+            break;
+        }
+        l_success: i64 = jm_toString_0(l_stringBuffer);
+        if jexc != 0 {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(v_this), l_success, v_this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(v_this)));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_error: i64 = jr_str(jr_lit("Failed to remove item with from Inventory"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(v_this)), v_this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(v_this)), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryRequestHelper__m_update_0(i64 v_this) -> i64 {
+    while true {
+        jm_delete_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        jm_insert_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        l_success: i64 = jr_str(jr_lit("Item Successfully Updated"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(v_this), l_success, v_this, jr_str(jr_lit("update()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_error: i64 = jr_str(jr_lit("Failed To Update Item"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("update()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryRequestHelper__m_getItemInterface_0(i64 v_this) -> i64 {
+    return InventoryRequestHelper__uget_itemInterface(v_this);
+}
+

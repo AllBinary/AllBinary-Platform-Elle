@@ -1,0 +1,57 @@
+// jpackage org.allbinary.media.image
+// jclass ImageRotationUtil extends Object
+// jfield ImageRotationUtil anchor
+let ImageRotationUtil__sinit: i64 = 0;
+let ImageRotationUtil__sv_instance: i64 = 0;
+fn ImageRotationUtil__sget_instance() -> i64 {
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sv_instance;
+}
+fn ImageRotationUtil__sset_instance(i64 v_v) -> i64 {
+    ImageRotationUtil__clinit();
+    ImageRotationUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageRotationUtil__clinit() -> i64 {
+    if ImageRotationUtil__sinit != 0 {
+        return 0;
+    }
+    ImageRotationUtil__sinit = 1;
+    Object__clinit();
+    ImageRotationUtil__sv_instance = ImageRotationUtil__new_0();
+    return 0;
+}
+fn ImageRotationUtil__initFields(i64 v_this) -> i64 {
+    ImageRotationUtil__uset_anchor(v_this, Anchor__sget_TOP_LEFT());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageRotationUtil__s_getInstance_0() -> i64 {
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sget_instance();
+}
+fn ImageRotationUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageRotationUtil__initFields(v_this);
+    return 0;
+}
+fn ImageRotationUtil__new_0() -> i64 {
+    ImageRotationUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
+    ImageRotationUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageRotationUtil__m_createRotatedImage_2__pOI(i64 v_this, i64 p_originalImage, i64 p_rotationInDegrees) -> i64 {
+    l_originalImage: i64 = p_originalImage;
+    l_rotationInDegrees: i64 = p_rotationInDegrees;
+    return l_originalImage;
+}
+

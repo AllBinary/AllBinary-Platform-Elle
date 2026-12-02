@@ -1,0 +1,343 @@
+// jpackage org.allbinary.logic.system.hardware.components.linux
+// jclass Cpu extends Object implements CpuInterface HardwareComponentInterface
+// jfield Cpu logUtil commonStrings CPUFILE cpuHashMap
+let Cpu__sinit: i64 = 0;
+fn Cpu__clinit() -> i64 {
+    if Cpu__sinit != 0 {
+        return 0;
+    }
+    Cpu__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Cpu__initFields(i64 v_this) -> i64 {
+    Cpu__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    Cpu__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    Cpu__uset_CPUFILE(v_this, jr_str(jr_lit("/proc/cpuinfo")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Cpu__init_1(i64 v_this, i64 p_filePath) -> i64 {
+    l_filePath: i64 = p_filePath;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Cpu__initFields(v_this);
+    jm_init_1__hS(v_this, l_filePath);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Cpu__new_1(i64 p_filePath) -> i64 {
+    Cpu__clinit();
+    v_this: i64 = jnew(jcid_Cpu, jsize_Cpu);
+    Cpu__init_1(v_this, p_filePath);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Cpu__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Cpu__initFields(v_this);
+    jm_init_1__hS(v_this, Cpu__uget_CPUFILE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Cpu__new_0() -> i64 {
+    Cpu__clinit();
+    v_this: i64 = jnew(jcid_Cpu, jsize_Cpu);
+    Cpu__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Cpu__m_init_1__pS(i64 v_this, i64 p_filePath) -> i64 {
+    l_filePath: i64 = p_filePath;
+    l_lineNumberReader: i64 = 0;
+    while true {
+        jm_init_2__hOS(v_this, l_lineNumberReader, l_filePath);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(Cpu__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Cpu Data: "))), jm_toString_0(v_this))), v_this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(v_this)), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Cpu__m_init_2__pOS(i64 v_this, i64 p_lineNumberReader, i64 p_filePath) -> i64 {
+    l_lineNumberReader: i64 = p_lineNumberReader;
+    l_filePath: i64 = p_filePath;
+    while true {
+        l_fileReader: i64 = FileReader__new_1(l_filePath);
+        if jexc != 0 {
+            break;
+        }
+        l_lineNumberReader = LineNumberReader__new_1(l_fileReader);
+        if jexc != 0 {
+            break;
+        }
+        Cpu__uset_cpuHashMap(v_this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        if jt(l_lineNumberReader == 0) {
+            l_fileVector: i64 = jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(Cpu__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Cpu File BasicArrayList Size: "))), jm_size_0(l_fileVector))), v_this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(v_this)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+            if jt(jnot(jm_isEmpty_0(l_fileVector))) {
+                l_file: i64 = jm_get_1__hI(l_fileVector, 0);
+                if jexc != 0 {
+                    break;
+                }
+                l_lineNumberReader = LineNumberReader__new_1(FileReader__new_1(jm_getPath_0(l_file)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jt(l_lineNumberReader != 0) {
+            l_nextLine: i64 = jm_readLine_0(l_lineNumberReader);
+            if jexc != 0 {
+                break;
+            }
+            while jt(l_nextLine != 0) {
+                l_index: i64 = String__m_indexOfChar_1(l_nextLine, 58);
+                if jexc != 0 {
+                    break;
+                }
+                if jt(l_index >= 0) {
+                    l_key: i64 = jm_substring_2__hII(l_nextLine, 0, l_index);
+                    if jexc != 0 {
+                        break;
+                    }
+                    l_valueIndex: i64 = ji(l_index + 1);
+                    l_value: i64 = jm_substring_2__hII(l_nextLine, l_valueIndex, jm_length_0(l_nextLine));
+                    if jexc != 0 {
+                        break;
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_PROCESSOR())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_PROCESSOR(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_VENDORID())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_VENDORID(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CPUFAMILY())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CPUFAMILY(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_MODEL())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_MODEL(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_MODELNAME())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_MODELNAME(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_STEPPING())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_STEPPING(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CPUMHZ())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CPUMHZ(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    if jt(jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CACHESIZE())) >= 0) {
+                        jm_put_2__hUS(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CACHESIZE(), l_value);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                }
+                l_nextLine = jm_readLine_0(l_lineNumberReader);
+                if jexc != 0 {
+                    break;
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    {
+        v_jsave_N89439: i64 = jexc;
+        jexc = 0;
+        if jt(l_lineNumberReader != 0) {
+            jm_close_0(l_lineNumberReader);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        if jexc == 0 {
+            jexc = v_jsave_N89439;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Cpu__m_getProcessor_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_PROCESSOR());
+}
+fn Cpu__m_getVendorId_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_VENDORID());
+}
+fn Cpu__m_getCpuFamily_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CPUFAMILY());
+}
+fn Cpu__m_getModel_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_MODEL());
+}
+fn Cpu__m_getModelName_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_MODELNAME());
+}
+fn Cpu__m_getStepping_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_STEPPING());
+}
+fn Cpu__m_getCpuSpeed_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CPUMHZ());
+}
+fn Cpu__m_getCacheSize_0(i64 v_this) -> i64 {
+    return jm_get_1__hU(Cpu__uget_cpuHashMap(v_this), CpuInfo__sget_CACHESIZE());
+}
+fn Cpu__m_compareTo_1__pO(i64 v_this, i64 p_cpuInterface) -> i64 {
+    l_cpuInterface: i64 = p_cpuInterface;
+    return 1;
+}
+fn Cpu__m_compareTo_1__pO(i64 v_this, i64 p_componentInterface) -> i64 {
+    l_componentInterface: i64 = p_componentInterface;
+    return 1;
+}
+fn Cpu__m_toString_0(i64 v_this) -> i64 {
+    l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringMaker: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_PROCESSOR())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getProcessor_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_VENDORID())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getVendorId_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUFAMILY())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuFamily_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODEL())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModel_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODELNAME())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModelName_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_STEPPING())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getStepping_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUMHZ())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuSpeed_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CACHESIZE())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCacheSize_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringMaker);
+}
+

@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.collision
+// jclass CollisionHelper extends Object
+// jfield CollisionHelper sourceLayerInterface
+let CollisionHelper__sinit: i64 = 0;
+fn CollisionHelper__clinit() -> i64 {
+    if CollisionHelper__sinit != 0 {
+        return 0;
+    }
+    CollisionHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CollisionHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CollisionHelper__init_1(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
+    l_sourceLayerInterface: i64 = p_sourceLayerInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CollisionHelper__initFields(v_this);
+    CollisionHelper__uset_sourceLayerInterface(v_this, l_sourceLayerInterface);
+    return 0;
+}
+fn CollisionHelper__new_1(i64 p_sourceLayerInterface) -> i64 {
+    CollisionHelper__clinit();
+    v_this: i64 = jnew(jcid_CollisionHelper, jsize_CollisionHelper);
+    CollisionHelper__init_1(v_this, p_sourceLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollisionHelper__m_isCollidable_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    return 1;
+}
+fn CollisionHelper__m_getOwnerLayerInterface_0(i64 v_this) -> i64 {
+    return CollisionHelper__uget_sourceLayerInterface(v_this);
+}
+fn CollisionHelper__m_setOwnerLayerInterface_1__pO(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
+    l_sourceLayerInterface: i64 = p_sourceLayerInterface;
+    CollisionHelper__uset_sourceLayerInterface(v_this, l_sourceLayerInterface);
+    return 0;
+}
+

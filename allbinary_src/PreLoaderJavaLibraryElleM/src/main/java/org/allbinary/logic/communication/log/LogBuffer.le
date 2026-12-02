@@ -1,0 +1,80 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass LogBuffer extends Object
+// jfield LogBuffer logUtil logEntryVector
+let LogBuffer__sinit: i64 = 0;
+fn LogBuffer__clinit() -> i64 {
+    if LogBuffer__sinit != 0 {
+        return 0;
+    }
+    LogBuffer__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LogBuffer__initFields(i64 v_this) -> i64 {
+    LogBuffer__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogBuffer__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogBuffer__initFields(v_this);
+    LogBuffer__uset_logEntryVector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogBuffer__new_0() -> i64 {
+    LogBuffer__clinit();
+    v_this: i64 = jnew(jcid_LogBuffer, jsize_LogBuffer);
+    LogBuffer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LogBuffer__m_add_1__pO(i64 v_this, i64 p_log) -> i64 {
+    l_log: i64 = p_log;
+    jm_add_1__hO(LogBuffer__uget_logEntryVector(v_this), l_log);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogBuffer__m_logAll_0(i64 v_this) -> i64 {
+    l_size: i64 = jm_size_0(LogBuffer__uget_logEntryVector(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N68526: i64 = 1;
+        while true {
+            if v_jfirst_N68526 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N68526 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_log: i64 = jm_get_1__hI(LogBuffer__uget_logEntryVector(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_putL_1__hO(LogBuffer__uget_logUtil(v_this), l_log);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

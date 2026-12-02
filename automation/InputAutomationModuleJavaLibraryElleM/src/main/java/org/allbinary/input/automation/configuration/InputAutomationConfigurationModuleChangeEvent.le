@@ -1,0 +1,46 @@
+// jpackage org.allbinary.input.automation.configuration
+// jclass InputAutomationConfigurationModuleChangeEvent extends Object
+// jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
+let InputAutomationConfigurationModuleChangeEvent__sinit: i64 = 0;
+fn InputAutomationConfigurationModuleChangeEvent__clinit() -> i64 {
+    if InputAutomationConfigurationModuleChangeEvent__sinit != 0 {
+        return 0;
+    }
+    InputAutomationConfigurationModuleChangeEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputAutomationConfigurationModuleChangeEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationConfigurationModuleChangeEvent__init_1(i64 v_this, i64 p_inputAutomationModuleConfiguration) -> i64 {
+    l_inputAutomationModuleConfiguration: i64 = p_inputAutomationModuleConfiguration;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationConfigurationModuleChangeEvent__initFields(v_this);
+    jm_setInputAutomationModuleConfiguration_1__hO(v_this, l_inputAutomationModuleConfiguration);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationConfigurationModuleChangeEvent__new_1(i64 p_inputAutomationModuleConfiguration) -> i64 {
+    InputAutomationConfigurationModuleChangeEvent__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationConfigurationModuleChangeEvent, jsize_InputAutomationConfigurationModuleChangeEvent);
+    InputAutomationConfigurationModuleChangeEvent__init_1(v_this, p_inputAutomationModuleConfiguration);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0(i64 v_this) -> i64 {
+    return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(v_this);
+}
+fn InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(i64 v_this, i64 p_inputAutomationModuleConfiguration) -> i64 {
+    l_inputAutomationModuleConfiguration: i64 = p_inputAutomationModuleConfiguration;
+    InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(v_this, l_inputAutomationModuleConfiguration);
+    return 0;
+}
+

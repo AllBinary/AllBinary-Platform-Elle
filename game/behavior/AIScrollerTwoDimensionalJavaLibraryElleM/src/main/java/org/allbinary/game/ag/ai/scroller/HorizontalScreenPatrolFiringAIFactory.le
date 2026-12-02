@@ -1,0 +1,37 @@
+// jpackage org.allbinary.game.ag.ai.scroller
+// jclass HorizontalScreenPatrolFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+let HorizontalScreenPatrolFiringAIFactory__sinit: i64 = 0;
+fn HorizontalScreenPatrolFiringAIFactory__clinit() -> i64 {
+    if HorizontalScreenPatrolFiringAIFactory__sinit != 0 {
+        return 0;
+    }
+    HorizontalScreenPatrolFiringAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HorizontalScreenPatrolFiringAIFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HorizontalScreenPatrolFiringAIFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return HorizontalScreenPatrolFiringAIFactory__initFields(v_this);
+}
+fn HorizontalScreenPatrolFiringAIFactory__new_0() -> i64 {
+    HorizontalScreenPatrolFiringAIFactory__clinit();
+    v_this: i64 = jnew(jcid_HorizontalScreenPatrolFiringAIFactory, jsize_HorizontalScreenPatrolFiringAIFactory);
+    HorizontalScreenPatrolFiringAIFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_hashtable, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+    l_hashtable: i64 = p_hashtable;
+    l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    l_gameInput: i64 = p_gameInput;
+    return HorizontalScreenPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
+}
+

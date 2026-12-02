@@ -1,0 +1,46 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass ServiceClientInformationInterfaceFactory extends Object
+let ServiceClientInformationInterfaceFactory__sinit: i64 = 0;
+let ServiceClientInformationInterfaceFactory__sv_instance: i64 = 0;
+fn ServiceClientInformationInterfaceFactory__sget_instance() -> i64 {
+    ServiceClientInformationInterfaceFactory__clinit();
+    return ServiceClientInformationInterfaceFactory__sv_instance;
+}
+fn ServiceClientInformationInterfaceFactory__sset_instance(i64 v_v) -> i64 {
+    ServiceClientInformationInterfaceFactory__clinit();
+    ServiceClientInformationInterfaceFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ServiceClientInformationInterfaceFactory__clinit() -> i64 {
+    if ServiceClientInformationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    ServiceClientInformationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    ServiceClientInformationInterfaceFactory__sv_instance = TestClientInformation__new_0();
+    return 0;
+}
+fn ServiceClientInformationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceClientInformationInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ServiceClientInformationInterfaceFactory__initFields(v_this);
+}
+fn ServiceClientInformationInterfaceFactory__new_0() -> i64 {
+    ServiceClientInformationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_ServiceClientInformationInterfaceFactory, jsize_ServiceClientInformationInterfaceFactory);
+    ServiceClientInformationInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ServiceClientInformationInterfaceFactory__s_getInstance_0() -> i64 {
+    ServiceClientInformationInterfaceFactory__clinit();
+    return ServiceClientInformationInterfaceFactory__sget_instance();
+}
+

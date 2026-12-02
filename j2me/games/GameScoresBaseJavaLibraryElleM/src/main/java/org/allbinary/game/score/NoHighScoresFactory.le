@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game.score
+// jclass NoHighScoresFactory extends HighScoresBase
+// jfield NoHighScoresFactory logUtil NO_HIGH_SCORES
+let NoHighScoresFactory__sinit: i64 = 0;
+let NoHighScoresFactory__sv_instance: i64 = 0;
+fn NoHighScoresFactory__sget_instance() -> i64 {
+    NoHighScoresFactory__clinit();
+    return NoHighScoresFactory__sv_instance;
+}
+fn NoHighScoresFactory__sset_instance(i64 v_v) -> i64 {
+    NoHighScoresFactory__clinit();
+    NoHighScoresFactory__sv_instance = v_v;
+    return v_v;
+}
+fn NoHighScoresFactory__clinit() -> i64 {
+    if NoHighScoresFactory__sinit != 0 {
+        return 0;
+    }
+    NoHighScoresFactory__sinit = 1;
+    HighScoresBase__clinit();
+    NoHighScoresFactory__sv_instance = NoHighScoresFactory__new_0();
+    return 0;
+}
+fn NoHighScoresFactory__initFields(i64 v_this) -> i64 {
+    NoHighScoresFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    NoHighScoresFactory__uset_NO_HIGH_SCORES(v_this, jr_newArray(0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NoHighScoresFactory__s_getInstance_0() -> i64 {
+    NoHighScoresFactory__clinit();
+    return NoHighScoresFactory__sget_instance();
+}
+fn NoHighScoresFactory__init_0(i64 v_this) -> i64 {
+    HighScoresBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoHighScoresFactory__initFields(v_this);
+    return 0;
+}
+fn NoHighScoresFactory__new_0() -> i64 {
+    NoHighScoresFactory__clinit();
+    v_this: i64 = jnew(jcid_NoHighScoresFactory, jsize_NoHighScoresFactory);
+    NoHighScoresFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoHighScoresFactory__m_fetchHighScores_2__pOO(i64 v_this, i64 p_gameInfo, i64 p_highScoresResultsListener) -> i64 {
+    l_gameInfo: i64 = p_gameInfo;
+    l_highScoresResultsListener: i64 = p_highScoresResultsListener;
+    jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(v_this), jr_str(jr_lit("Getting No HighScores")), v_this, jr_str(jr_lit("fetchHighScores")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NoHighScoresFactory__m_createHighScoresHelper_0(i64 v_this) -> i64 {
+    return HighScoresHelperBase__new_0();
+}
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.input
+// jclass RTSPlayerGameInputProcessor extends GameInputProcessor
+// jfield RTSPlayerGameInputProcessor rtsPlayerGameInput
+let RTSPlayerGameInputProcessor__sinit: i64 = 0;
+fn RTSPlayerGameInputProcessor__clinit() -> i64 {
+    if RTSPlayerGameInputProcessor__sinit != 0 {
+        return 0;
+    }
+    RTSPlayerGameInputProcessor__sinit = 1;
+    GameInputProcessor__clinit();
+    return 0;
+}
+fn RTSPlayerGameInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RTSPlayerGameInputProcessor__init_1(i64 v_this, i64 p_rtsPlayerGameInput) -> i64 {
+    l_rtsPlayerGameInput: i64 = p_rtsPlayerGameInput;
+    GameInputProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RTSPlayerGameInputProcessor__initFields(v_this);
+    RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(v_this, l_rtsPlayerGameInput);
+    return 0;
+}
+fn RTSPlayerGameInputProcessor__new_1(i64 p_rtsPlayerGameInput) -> i64 {
+    RTSPlayerGameInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_RTSPlayerGameInputProcessor, jsize_RTSPlayerGameInputProcessor);
+    RTSPlayerGameInputProcessor__init_1(v_this, p_rtsPlayerGameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

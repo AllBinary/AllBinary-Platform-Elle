@@ -1,0 +1,36 @@
+// jpackage org.allbinary.logic.visual.transform.data
+// jclass TransformDocumentFactory extends Object
+let TransformDocumentFactory__sinit: i64 = 0;
+fn TransformDocumentFactory__clinit() -> i64 {
+    if TransformDocumentFactory__sinit != 0 {
+        return 0;
+    }
+    TransformDocumentFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TransformDocumentFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformDocumentFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformDocumentFactory__initFields(v_this);
+    return 0;
+}
+fn TransformDocumentFactory__new_0() -> i64 {
+    TransformDocumentFactory__clinit();
+    v_this: i64 = jnew(jcid_TransformDocumentFactory, jsize_TransformDocumentFactory);
+    TransformDocumentFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformDocumentFactory__s_getInstance_0() -> i64 {
+    TransformDocumentFactory__clinit();
+    return TransformDocument__new_0();
+}
+

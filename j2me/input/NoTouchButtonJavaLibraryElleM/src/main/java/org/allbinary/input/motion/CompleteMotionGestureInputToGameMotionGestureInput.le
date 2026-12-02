@@ -1,0 +1,58 @@
+// jpackage org.allbinary.input.motion
+// jclass CompleteMotionGestureInputToGameMotionGestureInput extends Object
+// jfield CompleteMotionGestureInputToGameMotionGestureInput commonStrings
+let CompleteMotionGestureInputToGameMotionGestureInput__sinit: i64 = 0;
+let CompleteMotionGestureInputToGameMotionGestureInput__sv_instance: i64 = 0;
+fn CompleteMotionGestureInputToGameMotionGestureInput__sget_instance() -> i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    return CompleteMotionGestureInputToGameMotionGestureInput__sv_instance;
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__sset_instance(i64 v_v) -> i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = v_v;
+    return v_v;
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__clinit() -> i64 {
+    if CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0 {
+        return 0;
+    }
+    CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1;
+    Object__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = CompleteMotionGestureInputToGameMotionGestureInput__new_0();
+    return 0;
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__initFields(i64 v_this) -> i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CompleteMotionGestureInputToGameMotionGestureInput__initFields(v_this);
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__new_0() -> i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    v_this: i64 = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput);
+    CompleteMotionGestureInputToGameMotionGestureInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() -> i64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance();
+}
+fn CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(i64 v_this) -> i64 {
+    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("No Touch Button = No Compound Motion Gestures")), v_this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,70 @@
+// jpackage org.allbinary.logic.communication.http
+// jclass AcceptableResponseUtil extends Object
+// jfield AcceptableResponseUtil candidateVector tagNameVector
+let AcceptableResponseUtil__sinit: i64 = 0;
+let AcceptableResponseUtil__sv_instance: i64 = 0;
+fn AcceptableResponseUtil__sget_instance() -> i64 {
+    AcceptableResponseUtil__clinit();
+    return AcceptableResponseUtil__sv_instance;
+}
+fn AcceptableResponseUtil__sset_instance(i64 v_v) -> i64 {
+    AcceptableResponseUtil__clinit();
+    AcceptableResponseUtil__sv_instance = v_v;
+    return v_v;
+}
+fn AcceptableResponseUtil__clinit() -> i64 {
+    if AcceptableResponseUtil__sinit != 0 {
+        return 0;
+    }
+    AcceptableResponseUtil__sinit = 1;
+    Object__clinit();
+    AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0();
+    jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AcceptableResponseUtil__initFields(i64 v_this) -> i64 {
+    AcceptableResponseUtil__uset_candidateVector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AcceptableResponseUtil__uset_tagNameVector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AcceptableResponseUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AcceptableResponseUtil__initFields(v_this);
+}
+fn AcceptableResponseUtil__new_0() -> i64 {
+    AcceptableResponseUtil__clinit();
+    v_this: i64 = jnew(jcid_AcceptableResponseUtil, jsize_AcceptableResponseUtil);
+    AcceptableResponseUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AcceptableResponseUtil__s_getInstance_0() -> i64 {
+    AcceptableResponseUtil__clinit();
+    return AcceptableResponseUtil__sget_instance();
+}
+fn AcceptableResponseUtil__m_get_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(v_this), l_index);
+}
+fn AcceptableResponseUtil__m_getTagName_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(v_this), l_index);
+}
+fn AcceptableResponseUtil__m_size_0(i64 v_this) -> i64 {
+    return jm_size_0(AcceptableResponseUtil__uget_candidateVector(v_this));
+}
+

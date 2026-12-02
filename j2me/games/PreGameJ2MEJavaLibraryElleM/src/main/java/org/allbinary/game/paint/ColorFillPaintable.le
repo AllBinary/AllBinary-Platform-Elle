@@ -1,0 +1,50 @@
+// jpackage org.allbinary.game.paint
+// jclass ColorFillPaintable extends ColorFillBasePaintable
+// jfield ColorFillPaintable displayInfoSingleton
+let ColorFillPaintable__sinit: i64 = 0;
+fn ColorFillPaintable__clinit() -> i64 {
+    if ColorFillPaintable__sinit != 0 {
+        return 0;
+    }
+    ColorFillPaintable__sinit = 1;
+    ColorFillBasePaintable__clinit();
+    return 0;
+}
+fn ColorFillPaintable__initFields(i64 v_this) -> i64 {
+    ColorFillPaintable__uset_displayInfoSingleton(v_this, DisplayInfoSingleton__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ColorFillPaintable__init_1(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    ColorFillBasePaintable__init_1(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorFillPaintable__initFields(v_this);
+    return 0;
+}
+fn ColorFillPaintable__new_1(i64 p_basicColor) -> i64 {
+    ColorFillPaintable__clinit();
+    v_this: i64 = jnew(jcid_ColorFillPaintable, jsize_ColorFillPaintable);
+    ColorFillPaintable__init_1(v_this, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ColorFillPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(v_this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

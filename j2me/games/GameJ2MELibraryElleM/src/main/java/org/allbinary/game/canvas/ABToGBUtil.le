@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.canvas
+// jclass ABToGBUtil extends Object
+// jfield ABToGBUtil abCanvas allBinaryGameLayerManager
+let ABToGBUtil__sinit: i64 = 0;
+let ABToGBUtil__sv_instance: i64 = 0;
+fn ABToGBUtil__sget_instance() -> i64 {
+    ABToGBUtil__clinit();
+    return ABToGBUtil__sv_instance;
+}
+fn ABToGBUtil__sset_instance(i64 v_v) -> i64 {
+    ABToGBUtil__clinit();
+    ABToGBUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ABToGBUtil__clinit() -> i64 {
+    if ABToGBUtil__sinit != 0 {
+        return 0;
+    }
+    ABToGBUtil__sinit = 1;
+    Object__clinit();
+    ABToGBUtil__sv_instance = ABToGBUtil__new_0();
+    return 0;
+}
+fn ABToGBUtil__initFields(i64 v_this) -> i64 {
+    ABToGBUtil__uset_abCanvas(v_this, NullCanvas__sget_NULL_CANVAS());
+    if jexc != 0 {
+        return 0;
+    }
+    ABToGBUtil__uset_allBinaryGameLayerManager(v_this, AllBinaryGameLayerManager__s_getNullInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ABToGBUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ABToGBUtil__initFields(v_this);
+}
+fn ABToGBUtil__new_0() -> i64 {
+    ABToGBUtil__clinit();
+    v_this: i64 = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil);
+    ABToGBUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ABToGBUtil__s_getInstance_0() -> i64 {
+    ABToGBUtil__clinit();
+    return ABToGBUtil__sget_instance();
+}
+

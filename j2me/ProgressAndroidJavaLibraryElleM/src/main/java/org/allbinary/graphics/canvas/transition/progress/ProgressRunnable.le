@@ -1,0 +1,41 @@
+// jpackage org.allbinary.graphics.canvas.transition.progress
+// jclass ProgressRunnable extends ARunnable
+// jfield ProgressRunnable midletActivity progressCanvas
+let ProgressRunnable__sinit: i64 = 0;
+fn ProgressRunnable__clinit() -> i64 {
+    if ProgressRunnable__sinit != 0 {
+        return 0;
+    }
+    ProgressRunnable__sinit = 1;
+    ARunnable__clinit();
+    return 0;
+}
+fn ProgressRunnable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ProgressRunnable__init_2(i64 v_this, i64 p_midletActivity, i64 p_progressCanvas) -> i64 {
+    l_midletActivity: i64 = p_midletActivity;
+    l_progressCanvas: i64 = p_progressCanvas;
+    ARunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ProgressRunnable__initFields(v_this);
+    l_midletActivity2: i64 = l_midletActivity;
+    ProgressRunnable__uset_midletActivity(v_this, l_midletActivity2);
+    ProgressRunnable__uset_progressCanvas(v_this, l_progressCanvas);
+    return 0;
+}
+fn ProgressRunnable__new_2(i64 p_midletActivity, i64 p_progressCanvas) -> i64 {
+    ProgressRunnable__clinit();
+    v_this: i64 = jnew(jcid_ProgressRunnable, jsize_ProgressRunnable);
+    ProgressRunnable__init_2(v_this, p_midletActivity, p_progressCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ProgressRunnable__m_run_0(i64 v_this) -> i64 {
+    return 0;
+}
+

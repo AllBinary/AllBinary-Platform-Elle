@@ -1,0 +1,78 @@
+// jpackage org.allbinary.game.state
+// jclass GameStateFactory extends Object
+// jfield GameStateFactory index NO_GAME_STATE PLAYING_GAME_STATE SHOW_END_RESULT_GAME_STATE SHOW_HIGH_SCORE_GAME_STATE
+let GameStateFactory__sinit: i64 = 0;
+let GameStateFactory__sv_instance: i64 = 0;
+fn GameStateFactory__sget_instance() -> i64 {
+    GameStateFactory__clinit();
+    return GameStateFactory__sv_instance;
+}
+fn GameStateFactory__sset_instance(i64 v_v) -> i64 {
+    GameStateFactory__clinit();
+    GameStateFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GameStateFactory__clinit() -> i64 {
+    if GameStateFactory__sinit != 0 {
+        return 0;
+    }
+    GameStateFactory__sinit = 1;
+    Object__clinit();
+    GameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn GameStateFactory__initFields(i64 v_this) -> i64 {
+    GameStateFactory__uset_index(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    GameStateFactory__uset_NO_GAME_STATE(v_this, jm_createGameState_1__hS(v_this, jr_str(jr_lit("NO_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameStateFactory__uset_PLAYING_GAME_STATE(v_this, jm_createGameState_1__hS(v_this, jr_str(jr_lit("PLAYING_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(v_this, jm_createGameState_1__hS(v_this, jr_str(jr_lit("SHOW_END_RESULT_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(v_this, jm_createGameState_1__hS(v_this, jr_str(jr_lit("SHOW_HIGH_SCORE_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameStateFactory__s_getInstance_0() -> i64 {
+    GameStateFactory__clinit();
+    if jt(GameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        GameStateFactory__sset_instance(GameStateFactory__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return GameStateFactory__sget_instance();
+}
+fn GameStateFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameStateFactory__initFields(v_this);
+    return 0;
+}
+fn GameStateFactory__new_0() -> i64 {
+    GameStateFactory__clinit();
+    v_this: i64 = jnew(jcid_GameStateFactory, jsize_GameStateFactory);
+    GameStateFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameStateFactory__m_createGameState_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    return GameState__new_2(l_name, ji(GameStateFactory__uset_index(v_this, ji(GameStateFactory__uget_index(v_this) + 1)) - 1));
+}
+

@@ -1,0 +1,65 @@
+// jpackage org.allbinary.ai
+// jclass ArtificialIntelligence extends Object implements ArtificialIntelligenceInterface
+let ArtificialIntelligence__sinit: i64 = 0;
+let ArtificialIntelligence__sv_AI_ID: i64 = 0;
+fn ArtificialIntelligence__sget_AI_ID() -> i64 {
+    ArtificialIntelligence__clinit();
+    return ArtificialIntelligence__sv_AI_ID;
+}
+fn ArtificialIntelligence__sset_AI_ID(i64 v_v) -> i64 {
+    ArtificialIntelligence__clinit();
+    ArtificialIntelligence__sv_AI_ID = v_v;
+    return v_v;
+}
+let ArtificialIntelligence__sv_instance: i64 = 0;
+fn ArtificialIntelligence__sget_instance() -> i64 {
+    ArtificialIntelligence__clinit();
+    return ArtificialIntelligence__sv_instance;
+}
+fn ArtificialIntelligence__sset_instance(i64 v_v) -> i64 {
+    ArtificialIntelligence__clinit();
+    ArtificialIntelligence__sv_instance = v_v;
+    return v_v;
+}
+fn ArtificialIntelligence__clinit() -> i64 {
+    if ArtificialIntelligence__sinit != 0 {
+        return 0;
+    }
+    ArtificialIntelligence__sinit = 1;
+    Object__clinit();
+    ArtificialIntelligence__sv_AI_ID = 2;
+    ArtificialIntelligence__sv_instance = ArtificialIntelligence__new_0();
+    return 0;
+}
+fn ArtificialIntelligence__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ArtificialIntelligence__s_getInstance_0() -> i64 {
+    ArtificialIntelligence__clinit();
+    return ArtificialIntelligence__sget_instance();
+}
+fn ArtificialIntelligence__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ArtificialIntelligence__initFields(v_this);
+    return 0;
+}
+fn ArtificialIntelligence__new_0() -> i64 {
+    ArtificialIntelligence__clinit();
+    v_this: i64 = jnew(jcid_ArtificialIntelligence, jsize_ArtificialIntelligence);
+    ArtificialIntelligence__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ArtificialIntelligence__m_processAI_1__pO(i64 v_this, i64 p_layerManager) -> i64 {
+    l_layerManager: i64 = p_layerManager;
+    return 0;
+}
+fn ArtificialIntelligence__m_getId_0(i64 v_this) -> i64 {
+    return 1;
+}
+

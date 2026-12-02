@@ -1,0 +1,63 @@
+// jpackage org.allbinary.media.audio
+// jclass AllBinaryMediaManagerShutdown extends Object
+let AllBinaryMediaManagerShutdown__sinit: i64 = 0;
+let AllBinaryMediaManagerShutdown__sv_instance: i64 = 0;
+fn AllBinaryMediaManagerShutdown__sget_instance() -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    return AllBinaryMediaManagerShutdown__sv_instance;
+}
+fn AllBinaryMediaManagerShutdown__sset_instance(i64 v_v) -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = v_v;
+    return v_v;
+}
+fn AllBinaryMediaManagerShutdown__clinit() -> i64 {
+    if AllBinaryMediaManagerShutdown__sinit != 0 {
+        return 0;
+    }
+    AllBinaryMediaManagerShutdown__sinit = 1;
+    Object__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = AllBinaryMediaManagerShutdown__new_0();
+    return 0;
+}
+fn AllBinaryMediaManagerShutdown__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllBinaryMediaManagerShutdown__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AllBinaryMediaManagerShutdown__initFields(v_this);
+}
+fn AllBinaryMediaManagerShutdown__new_0() -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown);
+    AllBinaryMediaManagerShutdown__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryMediaManagerShutdown__s_shutdown_1__pO(i64 p_soundsFactoryInterface) -> i64 {
+    AllBinaryMediaManagerShutdown__clinit();
+    l_soundsFactoryInterface: i64 = p_soundsFactoryInterface;
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit("shutdown")));
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

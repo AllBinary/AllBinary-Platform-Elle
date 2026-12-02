@@ -1,0 +1,33 @@
+// jpackage org.allbinary.animation.image
+// jclass ImageArraySingletonAnimationInterfaceFactory extends SingletonAnimationInterfaceFactory
+let ImageArraySingletonAnimationInterfaceFactory__sinit: i64 = 0;
+fn ImageArraySingletonAnimationInterfaceFactory__clinit() -> i64 {
+    if ImageArraySingletonAnimationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    ImageArraySingletonAnimationInterfaceFactory__sinit = 1;
+    SingletonAnimationInterfaceFactory__clinit();
+    return 0;
+}
+fn ImageArraySingletonAnimationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageArraySingletonAnimationInterfaceFactory__init_1(i64 v_this, i64 p_imageArray) -> i64 {
+    l_imageArray: i64 = p_imageArray;
+    SingletonAnimationInterfaceFactory__init_1(v_this, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageArraySingletonAnimationInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn ImageArraySingletonAnimationInterfaceFactory__new_1(i64 p_imageArray) -> i64 {
+    ImageArraySingletonAnimationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_ImageArraySingletonAnimationInterfaceFactory, jsize_ImageArraySingletonAnimationInterfaceFactory);
+    ImageArraySingletonAnimationInterfaceFactory__init_1(v_this, p_imageArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

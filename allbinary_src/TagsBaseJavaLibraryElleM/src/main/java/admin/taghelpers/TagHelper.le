@@ -1,0 +1,36 @@
+// jpackage admin.taghelpers
+// jclass TagHelper extends Object implements TagHelperInterface
+// jfield TagHelper commonStrings
+let TagHelper__sinit: i64 = 0;
+fn TagHelper__clinit() -> i64 {
+    if TagHelper__sinit != 0 {
+        return 0;
+    }
+    TagHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TagHelper__initFields(i64 v_this) -> i64 {
+    TagHelper__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TagHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TagHelper__initFields(v_this);
+}
+fn TagHelper__new_0() -> i64 {
+    TagHelper__clinit();
+    v_this: i64 = jnew(jcid_TagHelper, jsize_TagHelper);
+    TagHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

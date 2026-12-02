@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.system.os
+// jclass NoOperatingSystem extends GenericOperatingSystem
+let NoOperatingSystem__sinit: i64 = 0;
+let NoOperatingSystem__sv_NO_OPERATING_SYSTEM: i64 = 0;
+fn NoOperatingSystem__sget_NO_OPERATING_SYSTEM() -> i64 {
+    NoOperatingSystem__clinit();
+    return NoOperatingSystem__sv_NO_OPERATING_SYSTEM;
+}
+fn NoOperatingSystem__sset_NO_OPERATING_SYSTEM(i64 v_v) -> i64 {
+    NoOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = v_v;
+    return v_v;
+}
+fn NoOperatingSystem__clinit() -> i64 {
+    if NoOperatingSystem__sinit != 0 {
+        return 0;
+    }
+    NoOperatingSystem__sinit = 1;
+    GenericOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = GenericOperatingSystem__new_0();
+    return 0;
+}
+fn NoOperatingSystem__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoOperatingSystem__init_0(i64 v_this) -> i64 {
+    GenericOperatingSystem__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoOperatingSystem__initFields(v_this);
+    return 0;
+}
+fn NoOperatingSystem__new_0() -> i64 {
+    NoOperatingSystem__clinit();
+    v_this: i64 = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem);
+    NoOperatingSystem__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

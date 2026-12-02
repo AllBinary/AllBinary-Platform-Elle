@@ -1,0 +1,87 @@
+// jpackage org.allbinary.graphics.color
+// jclass ColorLevel extends Object
+let ColorLevel__sinit: i64 = 0;
+let ColorLevel__sv_COLOR_MASK: i64 = 0;
+fn ColorLevel__sget_COLOR_MASK() -> i64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_COLOR_MASK;
+}
+fn ColorLevel__sset_COLOR_MASK(i64 v_v) -> i64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_COLOR_MASK = v_v;
+    return v_v;
+}
+let ColorLevel__sv_MIN: i64 = 0;
+fn ColorLevel__sget_MIN() -> i64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_MIN;
+}
+fn ColorLevel__sset_MIN(i64 v_v) -> i64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_MIN = v_v;
+    return v_v;
+}
+let ColorLevel__sv_AVG: i64 = 0;
+fn ColorLevel__sget_AVG() -> i64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_AVG;
+}
+fn ColorLevel__sset_AVG(i64 v_v) -> i64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_AVG = v_v;
+    return v_v;
+}
+let ColorLevel__sv_LIGHT: i64 = 0;
+fn ColorLevel__sget_LIGHT() -> i64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_LIGHT;
+}
+fn ColorLevel__sset_LIGHT(i64 v_v) -> i64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_LIGHT = v_v;
+    return v_v;
+}
+let ColorLevel__sv_HIGH: i64 = 0;
+fn ColorLevel__sget_HIGH() -> i64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_HIGH;
+}
+fn ColorLevel__sset_HIGH(i64 v_v) -> i64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_HIGH = v_v;
+    return v_v;
+}
+fn ColorLevel__clinit() -> i64 {
+    if ColorLevel__sinit != 0 {
+        return 0;
+    }
+    ColorLevel__sinit = 1;
+    Object__clinit();
+    ColorLevel__sv_COLOR_MASK = 16777215;
+    ColorLevel__sv_MIN = 68;
+    ColorLevel__sv_AVG = 119;
+    ColorLevel__sv_LIGHT = 170;
+    ColorLevel__sv_HIGH = 238;
+    return 0;
+}
+fn ColorLevel__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ColorLevel__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorLevel__initFields(v_this);
+    return 0;
+}
+fn ColorLevel__new_0() -> i64 {
+    ColorLevel__clinit();
+    v_this: i64 = jnew(jcid_ColorLevel, jsize_ColorLevel);
+    ColorLevel__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

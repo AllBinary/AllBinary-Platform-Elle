@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialGameInputFactory extends Object
+let SpecialGameInputFactory__sinit: i64 = 0;
+let SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT: i64 = 0;
+fn SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT() -> i64 {
+    SpecialGameInputFactory__clinit();
+    return SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT;
+}
+fn SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT(i64 v_v) -> i64 {
+    SpecialGameInputFactory__clinit();
+    SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = v_v;
+    return v_v;
+}
+fn SpecialGameInputFactory__clinit() -> i64 {
+    if SpecialGameInputFactory__sinit != 0 {
+        return 0;
+    }
+    SpecialGameInputFactory__sinit = 1;
+    Object__clinit();
+    SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = SpecialGameInput__new_0();
+    return 0;
+}
+fn SpecialGameInputFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialGameInputFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SpecialGameInputFactory__initFields(v_this);
+}
+fn SpecialGameInputFactory__new_0() -> i64 {
+    SpecialGameInputFactory__clinit();
+    v_this: i64 = jnew(jcid_SpecialGameInputFactory, jsize_SpecialGameInputFactory);
+    SpecialGameInputFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

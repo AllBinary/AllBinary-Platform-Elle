@@ -1,0 +1,96 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass ResolveCompleteMotionGestureListener extends Object implements CompleteMotionGestureListenerInterface
+// jfield ResolveCompleteMotionGestureListener logUtil
+let ResolveCompleteMotionGestureListener__sinit: i64 = 0;
+fn ResolveCompleteMotionGestureListener__clinit() -> i64 {
+    if ResolveCompleteMotionGestureListener__sinit != 0 {
+        return 0;
+    }
+    ResolveCompleteMotionGestureListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ResolveCompleteMotionGestureListener__initFields(i64 v_this) -> i64 {
+    ResolveCompleteMotionGestureListener__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ResolveCompleteMotionGestureListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ResolveCompleteMotionGestureListener__initFields(v_this);
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(v_this), jr_str(jr_lit("MotionGesture to CompleteMotionGesture Reciever")), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ResolveCompleteMotionGestureListener__new_0() -> i64 {
+    ResolveCompleteMotionGestureListener__clinit();
+    v_this: i64 = jnew(jcid_ResolveCompleteMotionGestureListener, jsize_ResolveCompleteMotionGestureListener);
+    ResolveCompleteMotionGestureListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_configuration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commandActionsList: i64 = jm_getAssociateCommandActionsList_0(l_configuration);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_commandActionsList);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(l_size - 1);
+        v_jfirst_N69522: i64 = 1;
+        while true {
+            if v_jfirst_N69522 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N69522 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            l_association: i64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1) {
+                l_completeMotionGestureInputEvent: i64 = jm_getCommandAction_0(l_association);
+                if jexc != 0 {
+                    break;
+                }
+                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                if jexc != 0 {
+                    break;
+                }
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

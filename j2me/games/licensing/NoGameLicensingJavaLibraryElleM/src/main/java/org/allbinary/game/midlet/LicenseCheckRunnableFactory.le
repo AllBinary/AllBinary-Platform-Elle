@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.midlet
+// jclass LicenseCheckRunnableFactory extends Object
+let LicenseCheckRunnableFactory__sinit: i64 = 0;
+fn LicenseCheckRunnableFactory__clinit() -> i64 {
+    if LicenseCheckRunnableFactory__sinit != 0 {
+        return 0;
+    }
+    LicenseCheckRunnableFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LicenseCheckRunnableFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LicenseCheckRunnableFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LicenseCheckRunnableFactory__initFields(v_this);
+}
+fn LicenseCheckRunnableFactory__new_0() -> i64 {
+    LicenseCheckRunnableFactory__clinit();
+    v_this: i64 = jnew(jcid_LicenseCheckRunnableFactory, jsize_LicenseCheckRunnableFactory);
+    LicenseCheckRunnableFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseCheckRunnableFactory__m_getInstance_1__pO(i64 v_this, i64 p_specialDemoGameMidlet) -> i64 {
+    l_specialDemoGameMidlet: i64 = p_specialDemoGameMidlet;
+    return NullABRunnable__s_getInstance_0();
+}
+

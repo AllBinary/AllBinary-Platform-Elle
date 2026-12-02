@@ -1,0 +1,387 @@
+// jpackage org.allbinary.emulator.device
+// jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+// jfield TrueTypeFontUtil logUtil preResourceImageUtil realFontSize fontImage
+let TrueTypeFontUtil__sinit: i64 = 0;
+let TrueTypeFontUtil__sv_instance: i64 = 0;
+fn TrueTypeFontUtil__sget_instance() -> i64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sv_instance;
+}
+fn TrueTypeFontUtil__sset_instance(i64 v_v) -> i64 {
+    TrueTypeFontUtil__clinit();
+    TrueTypeFontUtil__sv_instance = v_v;
+    return v_v;
+}
+fn TrueTypeFontUtil__clinit() -> i64 {
+    if TrueTypeFontUtil__sinit != 0 {
+        return 0;
+    }
+    TrueTypeFontUtil__sinit = 1;
+    TrueTypeFontUtilBase__clinit();
+    TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0;
+}
+fn TrueTypeFontUtil__initFields(i64 v_this) -> i64 {
+    TrueTypeFontUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TrueTypeFontUtil__uset_preResourceImageUtil(v_this, PreResourceImageUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TrueTypeFontUtil__uset_realFontSize(v_this, 18);
+    if jexc != 0 {
+        return 0;
+    }
+    TrueTypeFontUtil__uset_fontImage(v_this, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrueTypeFontUtil__s_getInstance_0() -> i64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+}
+fn TrueTypeFontUtil__init_0(i64 v_this) -> i64 {
+    TrueTypeFontUtilBase__init_1(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    TrueTypeFontUtil__initFields(v_this);
+    return 0;
+}
+fn TrueTypeFontUtil__new_0() -> i64 {
+    TrueTypeFontUtil__clinit();
+    v_this: i64 = jnew(jcid_TrueTypeFontUtil, jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(i64 v_this) -> i64 {
+    while true {
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        l_file: i64 = jm_getFilesDir_0(jm_getContext_0(ResourceUtil__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        l_path: i64 = jr_concat(jr_strOf(jm_getAbsolutePath_0(l_file)), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        jm_putF_3__hSOS(TrueTypeFontUtil__uget_logUtil(v_this), l_path, v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if jexc != 0 {
+            break;
+        }
+        l_fos: i64 = FileOutputStream__new_1(l_path);
+        if jexc != 0 {
+            break;
+        }
+        l_bitmap: i64 = jm_getBitmap_0(jm_getImage_0(jgetf_openGLBitmap(TrueTypeFontUtil__uget_fontImage(v_this))));
+        if jexc != 0 {
+            break;
+        }
+        jm_compress_3__hUIO(l_bitmap, jgetf_PNG(Bitmap__sget_CompressFormat()), 100, l_fos);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings_d1: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings_d1), v_this, jgetf_EXCEPTION(l_commonStrings_d1), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(i64 v_this, i64 p_gl, i64 p_filename, i64 p_cellSize, i64 p_basicColor) -> i64 {
+    l_gl: i64 = p_gl;
+    l_filename: i64 = p_filename;
+    l_cellSize: i64 = p_cellSize;
+    l_basicColor: i64 = p_basicColor;
+    if jt(TrueTypeFontUtil__uget_fontImage(v_this) == OpenGLESImage__sget_NULL_OPENGL_IMAGE()) {
+        l_cellsPerRow2: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 2);
+        l_cellsPerRow3: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 3);
+        l_cellsPerRow4: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 4);
+        l_cellsPerRow5: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 5);
+        l_cellsPerRow6: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 6);
+        l_cellsPerRow7: i64 = ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * 7);
+        l_typeface: i64 = Typeface__sget_DEFAULT();
+        l_textureSize: i64 = jm_getAsTextureSize_1__hU(v_this, ji(TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this) * l_cellSize));
+        if jexc != 0 {
+            return 0;
+        }
+        l_bitmap: i64 = Bitmap__s_createBitmap_3__hIIU(l_textureSize, l_textureSize, jgetf_ARGB_8888(Bitmap__sget_Config()));
+        if jexc != 0 {
+            return 0;
+        }
+        l_canvas: i64 = Canvas__new_1(l_bitmap);
+        if jexc != 0 {
+            return 0;
+        }
+        l_paint: i64 = Paint__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setTypeface_1__hO(l_paint, l_typeface);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setTextSize_1__hD(l_paint, jd2f(jl2d(TrueTypeFontUtil__uget_realFontSize(v_this))));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setAlpha_1__hI(l_paint, jgetf_alpha(l_basicColor));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setColor_1__hI(l_paint, jm_intValue_0(l_basicColor));
+        if jexc != 0 {
+            return 0;
+        }
+        l_biggestHeight: i64 = 0;
+        l_bounds: i64 = Rect__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        l_x: i64 = 0;
+        l_y: i64 = 0;
+        {
+            l_index: i64 = 0;
+            v_jfirst_N84472: i64 = 1;
+            while true {
+                if v_jfirst_N84472 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N84472 = 0;
+                if jt(l_index < TrueTypeFontUtil__uget_size(v_this)) == 0 {
+                    break;
+                }
+                jr_aset(TrueTypeFontUtil__uget_characterArray(v_this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(v_this), l_index));
+                if jexc != 0 {
+                    break;
+                }
+                jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(v_this), 0, 1, l_bounds);
+                if jexc != 0 {
+                    break;
+                }
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, jgetf_right(l_bounds));
+                if jexc != 0 {
+                    break;
+                }
+                if jt(jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds)) > l_biggestHeight) {
+                    l_biggestHeight = jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds));
+                }
+                l_x = ji(jirem(l_index, TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this)) * l_cellSize);
+                l_x = ji(l_x + jishr(l_cellSize, 1));
+                l_x = ji(l_x - jishr(jr_aget(TrueTypeFontUtil__uget__characterWidth(v_this), l_index), 1));
+                if jexc != 0 {
+                    break;
+                }
+                l_y = 0;
+                if jt(l_index >= TrueTypeFontUtil__uget_CELLS_PER_ROW(v_this)) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow2) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow3) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow4) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow5) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow6) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                if jt(l_index >= l_cellsPerRow7) {
+                    l_y = ji(l_y + l_cellSize);
+                }
+                l_y = ji(l_y + l_cellSize);
+                l_y = ji(l_y - jishr(l_cellSize, 2));
+                jm_drawText_6__hUIIDDO(l_canvas, TrueTypeFontUtil__uget_characterArray(v_this), 0, 1, jd2f(jd(jf(jd2f(jl2d(l_x))) - jf(jd(jk_dbits(4613937818241073152))))), jd2f(jd(jf(jd2f(jl2d(l_y))) - jf(jd(jk_dbits(4618441417868443648))))), l_paint);
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+        jm_save_0(l_canvas);
+        if jexc != 0 {
+            return 0;
+        }
+        l_image: i64 = AndroidImmutableImage__s_create_1__hO(l_bitmap);
+        if jexc != 0 {
+            return 0;
+        }
+        TrueTypeFontUtil__uset_fontImage(v_this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(v_this), l_image));
+        if jexc != 0 {
+            return 0;
+        }
+        return TrueTypeFontUtil__uget_fontImage(v_this);
+    } else {
+        return TrueTypeFontUtil__uget_fontImage(v_this);
+    }
+    return 0;
+}
+fn TrueTypeFontUtil__m_getFontWidths_2__pSI(i64 v_this, i64 p_filename, i64 p_fontSize) -> i64 {
+    l_filename: i64 = p_filename;
+    l_fontSize: i64 = p_fontSize;
+    l_typeface: i64 = Typeface__sget_DEFAULT();
+    l_paint: i64 = Paint__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTypeface_1__hO(l_paint, l_typeface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTextSize_1__hD(l_paint, jd2f(jl2d(l_fontSize)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setARGB_4__hIIII(l_paint, 255, 255, 255, 255);
+    if jexc != 0 {
+        return 0;
+    }
+    l_bounds: i64 = Rect__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N86100: i64 = 1;
+        while true {
+            if v_jfirst_N86100 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N86100 = 0;
+            if jt(l_index < TrueTypeFontUtil__uget_size(v_this)) == 0 {
+                break;
+            }
+            jr_aset(TrueTypeFontUtil__uget_characterArray(v_this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(v_this), l_index));
+            if jexc != 0 {
+                break;
+            }
+            jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(v_this), 0, 1, l_bounds);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_index < TrueTypeFontUtil__uget_lastCapIndex(v_this)) {
+                if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 49) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 3));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 74) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 86)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 50)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 57)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 73)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 78)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 85)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 1));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 52) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 67)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 69)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 79)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 2));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 66) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 68)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 71)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 72)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 84)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 87)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 3));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 65) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 81)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 82)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 5));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 77) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 6));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 109) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 8));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, jgetf_right(l_bounds));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            } else {
+                if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 32) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 10));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 108) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 105)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 106)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 46)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 33)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 124)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 6));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 102) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 116)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 117)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 118)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 1));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 114) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) + 2));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 97) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 98)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 103)) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 117)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 1));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 111) || jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 101)) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 2));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else if jt(jr_aget(TrueTypeFontUtil__uget_characterArray(v_this), 0) == 109) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, ji(jgetf_right(l_bounds) - 7));
+                    if jexc != 0 {
+                        break;
+                    }
+                } else {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), l_index, jgetf_right(l_bounds));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(TrueTypeFontUtil__uget__characterWidth(v_this), 0, ji(jishr(l_fontSize, 1) - 2));
+    if jexc != 0 {
+        return 0;
+    }
+    return TrueTypeFontUtil__uget__characterWidth(v_this);
+}
+

@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.visual.transform.template.customizer.includes.globals
+// jclass GlobalsData extends Object
+let GlobalsData__sinit: i64 = 0;
+let GlobalsData__sv_NAME: i64 = 0;
+fn GlobalsData__sget_NAME() -> i64 {
+    GlobalsData__clinit();
+    return GlobalsData__sv_NAME;
+}
+fn GlobalsData__sset_NAME(i64 v_v) -> i64 {
+    GlobalsData__clinit();
+    GlobalsData__sv_NAME = v_v;
+    return v_v;
+}
+fn GlobalsData__clinit() -> i64 {
+    if GlobalsData__sinit != 0 {
+        return 0;
+    }
+    GlobalsData__sinit = 1;
+    Object__clinit();
+    GlobalsData__sv_NAME = jr_str(jr_lit("GLOBALS_NAME"));
+    return 0;
+}
+fn GlobalsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GlobalsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GlobalsData__initFields(v_this);
+    return 0;
+}
+fn GlobalsData__new_0() -> i64 {
+    GlobalsData__clinit();
+    v_this: i64 = jnew(jcid_GlobalsData, jsize_GlobalsData);
+    GlobalsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

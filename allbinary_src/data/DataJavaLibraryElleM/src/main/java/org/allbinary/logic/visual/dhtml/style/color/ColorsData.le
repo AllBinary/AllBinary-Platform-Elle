@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.color
+// jclass ColorsData extends Object
+// jfield ColorsData NAME
+let ColorsData__sinit: i64 = 0;
+let ColorsData__sv_instance: i64 = 0;
+fn ColorsData__sget_instance() -> i64 {
+    ColorsData__clinit();
+    return ColorsData__sv_instance;
+}
+fn ColorsData__sset_instance(i64 v_v) -> i64 {
+    ColorsData__clinit();
+    ColorsData__sv_instance = v_v;
+    return v_v;
+}
+fn ColorsData__clinit() -> i64 {
+    if ColorsData__sinit != 0 {
+        return 0;
+    }
+    ColorsData__sinit = 1;
+    Object__clinit();
+    ColorsData__sv_instance = ColorsData__new_0();
+    return 0;
+}
+fn ColorsData__initFields(i64 v_this) -> i64 {
+    ColorsData__uset_NAME(v_this, jr_str(jr_lit("COLORS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ColorsData__s_getInstance_0() -> i64 {
+    ColorsData__clinit();
+    return ColorsData__sget_instance();
+}
+fn ColorsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorsData__initFields(v_this);
+    return 0;
+}
+fn ColorsData__new_0() -> i64 {
+    ColorsData__clinit();
+    v_this: i64 = jnew(jcid_ColorsData, jsize_ColorsData);
+    ColorsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

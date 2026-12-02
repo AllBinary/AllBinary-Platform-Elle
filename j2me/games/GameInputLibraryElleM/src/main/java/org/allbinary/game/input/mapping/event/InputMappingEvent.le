@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.input.mapping.event
+// jclass InputMappingEvent extends AllBinaryEventObject
+// jfield InputMappingEvent inputToGameKeyMapping
+let InputMappingEvent__sinit: i64 = 0;
+fn InputMappingEvent__clinit() -> i64 {
+    if InputMappingEvent__sinit != 0 {
+        return 0;
+    }
+    InputMappingEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn InputMappingEvent__initFields(i64 v_this) -> i64 {
+    InputMappingEvent__uset_inputToGameKeyMapping(v_this, InputToGameKeyMapping__s_getNullInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputMappingEvent__init_1(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    AllBinaryEventObject__init_1(v_this, l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    InputMappingEvent__initFields(v_this);
+    return 0;
+}
+fn InputMappingEvent__new_1(i64 p_anyType) -> i64 {
+    InputMappingEvent__clinit();
+    v_this: i64 = jnew(jcid_InputMappingEvent, jsize_InputMappingEvent);
+    InputMappingEvent__init_1(v_this, p_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
+    l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    InputMappingEvent__uset_inputToGameKeyMapping(v_this, l_inputToGameKeyMapping);
+    return 0;
+}
+fn InputMappingEvent__m_getInputToGameKeyMapping_0(i64 v_this) -> i64 {
+    return InputMappingEvent__uget_inputToGameKeyMapping(v_this);
+}
+

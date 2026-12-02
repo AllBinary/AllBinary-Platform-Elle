@@ -1,0 +1,40 @@
+// jpackage org.allbinary.graphics
+// jclass ScreenCapture extends Object
+let ScreenCapture__sinit: i64 = 0;
+fn ScreenCapture__clinit() -> i64 {
+    if ScreenCapture__sinit != 0 {
+        return 0;
+    }
+    ScreenCapture__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ScreenCapture__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScreenCapture__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ScreenCapture__initFields(v_this);
+}
+fn ScreenCapture__new_0() -> i64 {
+    ScreenCapture__clinit();
+    v_this: i64 = jnew(jcid_ScreenCapture, jsize_ScreenCapture);
+    ScreenCapture__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScreenCapture__m_saveFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScreenCapture__m_startRecording_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScreenCapture__m_endRecording_0(i64 v_this) -> i64 {
+    return 0;
+}
+

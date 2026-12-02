@@ -1,0 +1,45 @@
+// jpackage org.allbinary.logic.io
+// jclass NullCloseable extends Object implements Closeable
+let NullCloseable__sinit: i64 = 0;
+let NullCloseable__sv_NULL_CLOSEABLE: i64 = 0;
+fn NullCloseable__sget_NULL_CLOSEABLE() -> i64 {
+    NullCloseable__clinit();
+    return NullCloseable__sv_NULL_CLOSEABLE;
+}
+fn NullCloseable__sset_NULL_CLOSEABLE(i64 v_v) -> i64 {
+    NullCloseable__clinit();
+    NullCloseable__sv_NULL_CLOSEABLE = v_v;
+    return v_v;
+}
+fn NullCloseable__clinit() -> i64 {
+    if NullCloseable__sinit != 0 {
+        return 0;
+    }
+    NullCloseable__sinit = 1;
+    Object__clinit();
+    NullCloseable__sv_NULL_CLOSEABLE = NullCloseable__new_0();
+    return 0;
+}
+fn NullCloseable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullCloseable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullCloseable__initFields(v_this);
+}
+fn NullCloseable__new_0() -> i64 {
+    NullCloseable__clinit();
+    v_this: i64 = jnew(jcid_NullCloseable, jsize_NullCloseable);
+    NullCloseable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullCloseable__m_close_0(i64 v_this) -> i64 {
+    return 0;
+}
+

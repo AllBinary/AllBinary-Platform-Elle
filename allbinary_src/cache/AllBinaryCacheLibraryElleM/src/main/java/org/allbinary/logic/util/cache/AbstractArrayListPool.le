@@ -1,0 +1,90 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass AbstractArrayListPool extends Object implements PoolInterface
+// jfield AbstractArrayListPool commonStrings buffers cacheableInterfaceFactoryInterface
+let AbstractArrayListPool__sinit: i64 = 0;
+fn AbstractArrayListPool__clinit() -> i64 {
+    if AbstractArrayListPool__sinit != 0 {
+        return 0;
+    }
+    AbstractArrayListPool__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AbstractArrayListPool__initFields(i64 v_this) -> i64 {
+    AbstractArrayListPool__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbstractArrayListPool__uset_buffers(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbstractArrayListPool__init_1(i64 v_this, i64 p_cacheableInterfaceFactoryInterface) -> i64 {
+    l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbstractArrayListPool__initFields(v_this);
+    AbstractArrayListPool__uset_cacheableInterfaceFactoryInterface(v_this, l_cacheableInterfaceFactoryInterface);
+    return 0;
+}
+fn AbstractArrayListPool__new_1(i64 p_cacheableInterfaceFactoryInterface) -> i64 {
+    AbstractArrayListPool__clinit();
+    v_this: i64 = jnew(jcid_AbstractArrayListPool, jsize_AbstractArrayListPool);
+    AbstractArrayListPool__init_1(v_this, p_cacheableInterfaceFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbstractArrayListPool__m_clear_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbstractArrayListPool__m_remove_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbstractArrayListPool__m_add_1__pO(i64 v_this, i64 p_cacheableInterface) -> i64 {
+    l_cacheableInterface: i64 = p_cacheableInterface;
+    jm_add_1__hO(AbstractArrayListPool__uget_buffers(v_this), l_cacheableInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbstractArrayListPool__m_addArray_1__pA(i64 v_this, i64 p_cacheableInterfaces) -> i64 {
+    l_cacheableInterfaces: i64 = p_cacheableInterfaces;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67341: i64 = 1;
+        while true {
+            if v_jfirst_N67341 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67341 = 0;
+            if jt(l_index < jr_alen(l_cacheableInterfaces)) == 0 {
+                break;
+            }
+            jm_add_1__hO(AbstractArrayListPool__uget_buffers(v_this), jr_aget(l_cacheableInterfaces, l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,83 @@
+// jpackage org.allbinary.logic.io
+// jclass AbFileInputStream extends InputStream
+// jfield AbFileInputStream fileInputStream
+let AbFileInputStream__sinit: i64 = 0;
+fn AbFileInputStream__clinit() -> i64 {
+    if AbFileInputStream__sinit != 0 {
+        return 0;
+    }
+    AbFileInputStream__sinit = 1;
+    InputStream__clinit();
+    return 0;
+}
+fn AbFileInputStream__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbFileInputStream__init_1(i64 v_this, i64 p_fileInputStream) -> i64 {
+    l_fileInputStream: i64 = p_fileInputStream;
+    InputStream__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbFileInputStream__initFields(v_this);
+    AbFileInputStream__uset_fileInputStream(v_this, l_fileInputStream);
+    return 0;
+}
+fn AbFileInputStream__new_1(i64 p_fileInputStream) -> i64 {
+    AbFileInputStream__clinit();
+    v_this: i64 = jnew(jcid_AbFileInputStream, jsize_AbFileInputStream);
+    AbFileInputStream__init_1(v_this, p_fileInputStream);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbFileInputStream__m_mark_1__pI(i64 v_this, i64 p_readlimit) -> i64 {
+    l_readlimit: i64 = p_readlimit;
+    jm_mark_1__hI(AbFileInputStream__uget_fileInputStream(v_this), l_readlimit);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbFileInputStream__m_markSupported_0(i64 v_this) -> i64 {
+    return jm_markSupported_0(AbFileInputStream__uget_fileInputStream(v_this));
+}
+fn AbFileInputStream__m_reset_0(i64 v_this) -> i64 {
+    jm_reset_0(AbFileInputStream__uget_fileInputStream(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbFileInputStream__m_available_0(i64 v_this) -> i64 {
+    return jm_available_0(AbFileInputStream__uget_fileInputStream(v_this));
+}
+fn AbFileInputStream__m_close_0(i64 v_this) -> i64 {
+    jm_close_0(AbFileInputStream__uget_fileInputStream(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbFileInputStream__m_getChannel_0(i64 v_this) -> i64 {
+    return jm_getChannel_0(AbFileInputStream__uget_fileInputStream(v_this));
+}
+fn AbFileInputStream__m_read_0(i64 v_this) -> i64 {
+    return jm_read_0(AbFileInputStream__uget_fileInputStream(v_this));
+}
+fn AbFileInputStream__m_read_1__pA(i64 v_this, i64 p_b) -> i64 {
+    l_b: i64 = p_b;
+    return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(v_this), l_b);
+}
+fn AbFileInputStream__m_read_3__pAII(i64 v_this, i64 p_buffer, i64 p_offset, i64 p_count) -> i64 {
+    l_buffer: i64 = p_buffer;
+    l_offset: i64 = p_offset;
+    l_count: i64 = p_count;
+    return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(v_this), l_buffer, l_offset, l_count);
+}
+fn AbFileInputStream__m_skip_1__pL(i64 v_this, i64 p_n) -> i64 {
+    l_n: i64 = p_n;
+    return jm_skip_1__hL(AbFileInputStream__uget_fileInputStream(v_this), l_n);
+}
+

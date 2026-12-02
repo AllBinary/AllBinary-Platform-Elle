@@ -1,0 +1,67 @@
+// jpackage org.allbinary.globals
+// jclass AppUrlGlobals extends UrlGlobalsInterface
+// jfield AppUrlGlobals path
+let AppUrlGlobals__sinit: i64 = 0;
+let AppUrlGlobals__sv_NULL_APP_URL_GLOBALS: i64 = 0;
+fn AppUrlGlobals__sget_NULL_APP_URL_GLOBALS() -> i64 {
+    AppUrlGlobals__clinit();
+    return AppUrlGlobals__sv_NULL_APP_URL_GLOBALS;
+}
+fn AppUrlGlobals__sset_NULL_APP_URL_GLOBALS(i64 v_v) -> i64 {
+    AppUrlGlobals__clinit();
+    AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = v_v;
+    return v_v;
+}
+fn AppUrlGlobals__clinit() -> i64 {
+    if AppUrlGlobals__sinit != 0 {
+        return 0;
+    }
+    AppUrlGlobals__sinit = 1;
+    UrlGlobalsInterface__clinit();
+    AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = AppUrlGlobals__new_0();
+    return 0;
+}
+fn AppUrlGlobals__initFields(i64 v_this) -> i64 {
+    AppUrlGlobals__uset_path(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AppUrlGlobals__init_0(i64 v_this) -> i64 {
+    UrlGlobalsInterface__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AppUrlGlobals__initFields(v_this);
+}
+fn AppUrlGlobals__new_0() -> i64 {
+    AppUrlGlobals__clinit();
+    v_this: i64 = jnew(jcid_AppUrlGlobals, jsize_AppUrlGlobals);
+    AppUrlGlobals__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AppUrlGlobals__m_isTestingMode_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn AppUrlGlobals__m_getWebappPath_0(i64 v_this) -> i64 {
+    return AppUrlGlobals__uget_path(v_this);
+}
+fn AppUrlGlobals__m_setWebappPath_1__pS(i64 v_this, i64 p_path) -> i64 {
+    l_path: i64 = p_path;
+    AppUrlGlobals__uset_path(v_this, l_path);
+    if jt(jnot(jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(v_this), jr_str(jr_lit("~005C")))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(v_this), jr_str(jr_lit("/")))))) {
+        AppUrlGlobals__uset_path(v_this, jr_concat(AppUrlGlobals__uget_path(v_this), jr_str(jr_lit("~005C"))));
+    }
+    return 0;
+}
+fn AppUrlGlobals__m_getTestHtmlPath_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn AppUrlGlobals__m_getMainPath_0(i64 v_this) -> i64 {
+    return AppUrlGlobals__uget_path(v_this);
+}
+

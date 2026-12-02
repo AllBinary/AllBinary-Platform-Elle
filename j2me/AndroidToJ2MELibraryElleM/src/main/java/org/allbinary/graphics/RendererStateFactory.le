@@ -1,0 +1,71 @@
+// jpackage org.allbinary.graphics
+// jclass RendererStateFactory extends Object
+// jfield RendererStateFactory loaded surfaceChanged
+let RendererStateFactory__sinit: i64 = 0;
+let RendererStateFactory__sv_instance: i64 = 0;
+fn RendererStateFactory__sget_instance() -> i64 {
+    RendererStateFactory__clinit();
+    return RendererStateFactory__sv_instance;
+}
+fn RendererStateFactory__sset_instance(i64 v_v) -> i64 {
+    RendererStateFactory__clinit();
+    RendererStateFactory__sv_instance = v_v;
+    return v_v;
+}
+fn RendererStateFactory__clinit() -> i64 {
+    if RendererStateFactory__sinit != 0 {
+        return 0;
+    }
+    RendererStateFactory__sinit = 1;
+    Object__clinit();
+    RendererStateFactory__sv_instance = RendererStateFactory__new_0();
+    return 0;
+}
+fn RendererStateFactory__initFields(i64 v_this) -> i64 {
+    RendererStateFactory__uset_loaded(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    RendererStateFactory__uset_surfaceChanged(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RendererStateFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RendererStateFactory__initFields(v_this);
+}
+fn RendererStateFactory__new_0() -> i64 {
+    RendererStateFactory__clinit();
+    v_this: i64 = jnew(jcid_RendererStateFactory, jsize_RendererStateFactory);
+    RendererStateFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RendererStateFactory__s_getInstance_0() -> i64 {
+    RendererStateFactory__clinit();
+    return RendererStateFactory__sget_instance();
+}
+fn RendererStateFactory__m_setLoaded_1__pZ(i64 v_this, i64 p_loaded) -> i64 {
+    l_loaded: i64 = p_loaded;
+    RendererStateFactory__uset_loaded(v_this, l_loaded);
+    return 0;
+}
+fn RendererStateFactory__m_isLoaded_0(i64 v_this) -> i64 {
+    return RendererStateFactory__uget_loaded(v_this);
+}
+fn RendererStateFactory__m_setSurfaceChanged_1__pZ(i64 v_this, i64 p_initialized) -> i64 {
+    l_initialized: i64 = p_initialized;
+    RendererStateFactory__uset_surfaceChanged(v_this, l_initialized);
+    return 0;
+}
+fn RendererStateFactory__m_isSurfaceChanged_0(i64 v_this) -> i64 {
+    return RendererStateFactory__uget_surfaceChanged(v_this);
+}
+

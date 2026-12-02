@@ -1,0 +1,86 @@
+// jpackage org.allbinary.animation.image.sprite
+// jclass AdjustedSpriteIndexedAnimation extends SpriteIndexedAnimation
+// jfield AdjustedSpriteIndexedAnimation dx dy
+let AdjustedSpriteIndexedAnimation__sinit: i64 = 0;
+fn AdjustedSpriteIndexedAnimation__clinit() -> i64 {
+    if AdjustedSpriteIndexedAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustedSpriteIndexedAnimation__sinit = 1;
+    SpriteIndexedAnimation__clinit();
+    return 0;
+}
+fn AdjustedSpriteIndexedAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustedSpriteIndexedAnimation__init_6(i64 v_this, i64 p_sprite, i64 p_image, i64 p_basicColorArray, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    l_sprite: i64 = p_sprite;
+    l_image: i64 = p_image;
+    l_basicColorArray: i64 = p_basicColorArray;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehavior: i64 = p_animationBehavior;
+    SpriteIndexedAnimation__init_4(v_this, l_sprite, l_image, l_basicColorArray, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustedSpriteIndexedAnimation__initFields(v_this);
+    AdjustedSpriteIndexedAnimation__uset_dx(v_this, l_dx);
+    AdjustedSpriteIndexedAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustedSpriteIndexedAnimation__new_6(i64 p_sprite, i64 p_image, i64 p_basicColorArray, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    AdjustedSpriteIndexedAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustedSpriteIndexedAnimation, jsize_AdjustedSpriteIndexedAnimation);
+    AdjustedSpriteIndexedAnimation__init_6(v_this, p_sprite, p_image, p_basicColorArray, p_dx, p_dy, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_frame: i64 = p_frame;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setFrame_1__hI(v_this, l_frame);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(v_this), ji(l_x + AdjustedSpriteIndexedAnimation__uget_dx(v_this)), ji(l_y + AdjustedSpriteIndexedAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(v_this, l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
+    l_g: i64 = p_g;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(v_this), ji(l_x + AdjustedSpriteIndexedAnimation__uget_dx(v_this)), ji(l_y + AdjustedSpriteIndexedAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(v_this, l_g);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedSpriteIndexedAnimation__m_paint_1__pO(i64 v_this, i64 p_g) -> i64 {
+    l_g: i64 = p_g;
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(v_this), AdjustedSpriteIndexedAnimation__uget_dx(v_this), AdjustedSpriteIndexedAnimation__uget_dy(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(v_this, l_g);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

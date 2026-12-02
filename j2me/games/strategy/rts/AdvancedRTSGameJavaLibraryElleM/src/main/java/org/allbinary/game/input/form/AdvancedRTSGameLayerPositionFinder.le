@@ -1,0 +1,61 @@
+// jpackage org.allbinary.game.input.form
+// jclass AdvancedRTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
+let AdvancedRTSGameLayerPositionFinder__sinit: i64 = 0;
+let AdvancedRTSGameLayerPositionFinder__sv_instance: i64 = 0;
+fn AdvancedRTSGameLayerPositionFinder__sget_instance() -> i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    return AdvancedRTSGameLayerPositionFinder__sv_instance;
+}
+fn AdvancedRTSGameLayerPositionFinder__sset_instance(i64 v_v) -> i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    AdvancedRTSGameLayerPositionFinder__sv_instance = v_v;
+    return v_v;
+}
+fn AdvancedRTSGameLayerPositionFinder__clinit() -> i64 {
+    if AdvancedRTSGameLayerPositionFinder__sinit != 0 {
+        return 0;
+    }
+    AdvancedRTSGameLayerPositionFinder__sinit = 1;
+    Object__clinit();
+    AdvancedRTSGameLayerPositionFinder__sv_instance = AdvancedRTSGameLayerPositionFinder__new_0();
+    return 0;
+}
+fn AdvancedRTSGameLayerPositionFinder__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdvancedRTSGameLayerPositionFinder__s_getInstance_0() -> i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    return AdvancedRTSGameLayerPositionFinder__sget_instance();
+}
+fn AdvancedRTSGameLayerPositionFinder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvancedRTSGameLayerPositionFinder__initFields(v_this);
+    return 0;
+}
+fn AdvancedRTSGameLayerPositionFinder__new_0() -> i64 {
+    AdvancedRTSGameLayerPositionFinder__clinit();
+    v_this: i64 = jnew(jcid_AdvancedRTSGameLayerPositionFinder, jsize_AdvancedRTSGameLayerPositionFinder);
+    AdvancedRTSGameLayerPositionFinder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    l_layerInterface: i64 = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) {
+        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_layerInterface;
+}
+

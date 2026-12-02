@@ -1,0 +1,40 @@
+// jpackage org.allbinary.animation
+// jclass IndexedAnimationBehaviorFactory extends AnimationBehaviorFactory
+// jfield IndexedAnimationBehaviorFactory frameDelayTime loopTotal
+let IndexedAnimationBehaviorFactory__sinit: i64 = 0;
+fn IndexedAnimationBehaviorFactory__clinit() -> i64 {
+    if IndexedAnimationBehaviorFactory__sinit != 0 {
+        return 0;
+    }
+    IndexedAnimationBehaviorFactory__sinit = 1;
+    AnimationBehaviorFactory__clinit();
+    return 0;
+}
+fn IndexedAnimationBehaviorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn IndexedAnimationBehaviorFactory__init_2(i64 v_this, i64 p_loopTotal, i64 p_frameDelayTime) -> i64 {
+    l_loopTotal: i64 = p_loopTotal;
+    l_frameDelayTime: i64 = p_frameDelayTime;
+    AnimationBehaviorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    IndexedAnimationBehaviorFactory__initFields(v_this);
+    IndexedAnimationBehaviorFactory__uset_loopTotal(v_this, l_loopTotal);
+    IndexedAnimationBehaviorFactory__uset_frameDelayTime(v_this, l_frameDelayTime);
+    return 0;
+}
+fn IndexedAnimationBehaviorFactory__new_2(i64 p_loopTotal, i64 p_frameDelayTime) -> i64 {
+    IndexedAnimationBehaviorFactory__clinit();
+    v_this: i64 = jnew(jcid_IndexedAnimationBehaviorFactory, jsize_IndexedAnimationBehaviorFactory);
+    IndexedAnimationBehaviorFactory__init_2(v_this, p_loopTotal, p_frameDelayTime);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0(i64 v_this) -> i64 {
+    return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(v_this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(v_this));
+}
+

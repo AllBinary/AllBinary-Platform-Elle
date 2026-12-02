@@ -1,0 +1,56 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property.font
+// jclass FontFamilyData extends Object
+// jfield FontFamilyData NAME VALUE
+let FontFamilyData__sinit: i64 = 0;
+let FontFamilyData__sv_instance: i64 = 0;
+fn FontFamilyData__sget_instance() -> i64 {
+    FontFamilyData__clinit();
+    return FontFamilyData__sv_instance;
+}
+fn FontFamilyData__sset_instance(i64 v_v) -> i64 {
+    FontFamilyData__clinit();
+    FontFamilyData__sv_instance = v_v;
+    return v_v;
+}
+fn FontFamilyData__clinit() -> i64 {
+    if FontFamilyData__sinit != 0 {
+        return 0;
+    }
+    FontFamilyData__sinit = 1;
+    Object__clinit();
+    FontFamilyData__sv_instance = FontFamilyData__new_0();
+    return 0;
+}
+fn FontFamilyData__initFields(i64 v_this) -> i64 {
+    FontFamilyData__uset_NAME(v_this, jr_str(jr_lit("FONT_FAMILY_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    FontFamilyData__uset_VALUE(v_this, jr_str(jr_lit("font-family")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FontFamilyData__s_getInstance_0() -> i64 {
+    FontFamilyData__clinit();
+    return FontFamilyData__sget_instance();
+}
+fn FontFamilyData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FontFamilyData__initFields(v_this);
+    return 0;
+}
+fn FontFamilyData__new_0() -> i64 {
+    FontFamilyData__clinit();
+    v_this: i64 = jnew(jcid_FontFamilyData, jsize_FontFamilyData);
+    FontFamilyData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

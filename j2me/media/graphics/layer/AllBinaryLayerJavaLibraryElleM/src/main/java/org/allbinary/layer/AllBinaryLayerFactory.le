@@ -1,0 +1,38 @@
+// jpackage org.allbinary.layer
+// jclass AllBinaryLayerFactory extends Object implements AllBinaryLayerFactoryInterface
+// jfield AllBinaryLayerFactory rectangle
+let AllBinaryLayerFactory__sinit: i64 = 0;
+fn AllBinaryLayerFactory__clinit() -> i64 {
+    if AllBinaryLayerFactory__sinit != 0 {
+        return 0;
+    }
+    AllBinaryLayerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AllBinaryLayerFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllBinaryLayerFactory__init_1(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryLayerFactory__initFields(v_this);
+    AllBinaryLayerFactory__uset_rectangle(v_this, l_rectangle);
+    return 0;
+}
+fn AllBinaryLayerFactory__new_1(i64 p_rectangle) -> i64 {
+    AllBinaryLayerFactory__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryLayerFactory, jsize_AllBinaryLayerFactory);
+    AllBinaryLayerFactory__init_1(v_this, p_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryLayerFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(v_this), ViewPosition__s_getInstanceD_0());
+}
+

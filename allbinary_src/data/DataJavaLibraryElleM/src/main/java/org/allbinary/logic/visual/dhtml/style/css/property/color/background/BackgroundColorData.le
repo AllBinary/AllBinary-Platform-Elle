@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css.property.color.background
+// jclass BackgroundColorData extends Object
+// jfield BackgroundColorData VALUE
+let BackgroundColorData__sinit: i64 = 0;
+let BackgroundColorData__sv_instance: i64 = 0;
+fn BackgroundColorData__sget_instance() -> i64 {
+    BackgroundColorData__clinit();
+    return BackgroundColorData__sv_instance;
+}
+fn BackgroundColorData__sset_instance(i64 v_v) -> i64 {
+    BackgroundColorData__clinit();
+    BackgroundColorData__sv_instance = v_v;
+    return v_v;
+}
+fn BackgroundColorData__clinit() -> i64 {
+    if BackgroundColorData__sinit != 0 {
+        return 0;
+    }
+    BackgroundColorData__sinit = 1;
+    Object__clinit();
+    BackgroundColorData__sv_instance = BackgroundColorData__new_0();
+    return 0;
+}
+fn BackgroundColorData__initFields(i64 v_this) -> i64 {
+    BackgroundColorData__uset_VALUE(v_this, jr_str(jr_lit("background-color")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BackgroundColorData__s_getInstance_0() -> i64 {
+    BackgroundColorData__clinit();
+    return BackgroundColorData__sget_instance();
+}
+fn BackgroundColorData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BackgroundColorData__initFields(v_this);
+    return 0;
+}
+fn BackgroundColorData__new_0() -> i64 {
+    BackgroundColorData__clinit();
+    v_this: i64 = jnew(jcid_BackgroundColorData, jsize_BackgroundColorData);
+    BackgroundColorData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

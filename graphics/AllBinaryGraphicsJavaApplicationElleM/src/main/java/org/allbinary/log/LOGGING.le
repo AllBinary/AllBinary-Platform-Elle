@@ -1,0 +1,267 @@
+// jpackage org.allbinary.log
+// jclass LOGGING extends Object
+// jfield LOGGING name
+let LOGGING__sinit: i64 = 0;
+let LOGGING__sv_logging: i64 = 0;
+fn LOGGING__sget_logging() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_logging;
+}
+fn LOGGING__sset_logging(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_logging = v_v;
+    return v_v;
+}
+let LOGGING__sv_GRAPHICSPAINT: i64 = 0;
+fn LOGGING__sget_GRAPHICSPAINT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_GRAPHICSPAINT;
+}
+fn LOGGING__sset_GRAPHICSPAINT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_GRAPHICSPAINT = v_v;
+    return v_v;
+}
+let LOGGING__sv_GRAPHICSCREATION: i64 = 0;
+fn LOGGING__sget_GRAPHICSCREATION() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_GRAPHICSCREATION;
+}
+fn LOGGING__sset_GRAPHICSCREATION(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_GRAPHICSCREATION = v_v;
+    return v_v;
+}
+let LOGGING__sv_GRAPHICSDELETION: i64 = 0;
+fn LOGGING__sget_GRAPHICSDELETION() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_GRAPHICSDELETION;
+}
+fn LOGGING__sset_GRAPHICSDELETION(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_GRAPHICSDELETION = v_v;
+    return v_v;
+}
+let LOGGING__sv_LOADINGERROR: i64 = 0;
+fn LOGGING__sget_LOADINGERROR() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_LOADINGERROR;
+}
+fn LOGGING__sset_LOADINGERROR(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_LOADINGERROR = v_v;
+    return v_v;
+}
+let LOGGING__sv_MENUEVENT: i64 = 0;
+fn LOGGING__sget_MENUEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_MENUEVENT;
+}
+fn LOGGING__sset_MENUEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_MENUEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_MOUSEEVENT: i64 = 0;
+fn LOGGING__sget_MOUSEEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_MOUSEEVENT;
+}
+fn LOGGING__sset_MOUSEEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_MOUSEEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_KEYEVENT: i64 = 0;
+fn LOGGING__sget_KEYEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_KEYEVENT;
+}
+fn LOGGING__sset_KEYEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_KEYEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_ACTIONEVENT: i64 = 0;
+fn LOGGING__sget_ACTIONEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_ACTIONEVENT;
+}
+fn LOGGING__sset_ACTIONEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_ACTIONEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_ADJUSTMENTEVENT: i64 = 0;
+fn LOGGING__sget_ADJUSTMENTEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_ADJUSTMENTEVENT;
+}
+fn LOGGING__sset_ADJUSTMENTEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_ADJUSTMENTEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_COMPONENTEVENT: i64 = 0;
+fn LOGGING__sget_COMPONENTEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_COMPONENTEVENT;
+}
+fn LOGGING__sset_COMPONENTEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_COMPONENTEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_CONTAINEREVENT: i64 = 0;
+fn LOGGING__sget_CONTAINEREVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_CONTAINEREVENT;
+}
+fn LOGGING__sset_CONTAINEREVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_CONTAINEREVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_FOCUSEVENT: i64 = 0;
+fn LOGGING__sget_FOCUSEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_FOCUSEVENT;
+}
+fn LOGGING__sset_FOCUSEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_FOCUSEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_HIERARCHYEVENT: i64 = 0;
+fn LOGGING__sget_HIERARCHYEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_HIERARCHYEVENT;
+}
+fn LOGGING__sset_HIERARCHYEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_HIERARCHYEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_INPUTEVENT: i64 = 0;
+fn LOGGING__sget_INPUTEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_INPUTEVENT;
+}
+fn LOGGING__sset_INPUTEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_INPUTEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_INVOCATIONEVENT: i64 = 0;
+fn LOGGING__sget_INVOCATIONEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_INVOCATIONEVENT;
+}
+fn LOGGING__sset_INVOCATIONEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_INVOCATIONEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_ITEMEVENT: i64 = 0;
+fn LOGGING__sget_ITEMEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_ITEMEVENT;
+}
+fn LOGGING__sset_ITEMEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_ITEMEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_PAINTEVENT: i64 = 0;
+fn LOGGING__sget_PAINTEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_PAINTEVENT;
+}
+fn LOGGING__sset_PAINTEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_PAINTEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_TEXTEVENT: i64 = 0;
+fn LOGGING__sget_TEXTEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_TEXTEVENT;
+}
+fn LOGGING__sset_TEXTEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_TEXTEVENT = v_v;
+    return v_v;
+}
+let LOGGING__sv_WINDOWEVENT: i64 = 0;
+fn LOGGING__sget_WINDOWEVENT() -> i64 {
+    LOGGING__clinit();
+    return LOGGING__sv_WINDOWEVENT;
+}
+fn LOGGING__sset_WINDOWEVENT(i64 v_v) -> i64 {
+    LOGGING__clinit();
+    LOGGING__sv_WINDOWEVENT = v_v;
+    return v_v;
+}
+fn LOGGING__clinit() -> i64 {
+    if LOGGING__sinit != 0 {
+        return 0;
+    }
+    LOGGING__sinit = 1;
+    Object__clinit();
+    LOGGING__sv_logging = BasicArrayListD__new_0();
+    LOGGING__sv_GRAPHICSPAINT = LOGGING__new_1(jr_str(jr_lit("Graphics Paint")));
+    LOGGING__sv_GRAPHICSCREATION = LOGGING__new_1(jr_str(jr_lit("Graphics Creation")));
+    LOGGING__sv_GRAPHICSDELETION = LOGGING__new_1(jr_str(jr_lit("Graphics Deletion")));
+    LOGGING__sv_LOADINGERROR = LOGGING__new_1(jr_str(jr_lit("Loading Error")));
+    LOGGING__sv_MENUEVENT = LOGGING__new_1(jr_str(jr_lit("Menu Action Event")));
+    LOGGING__sv_MOUSEEVENT = LOGGING__new_1(jr_str(jr_lit("Mouse Action Event")));
+    LOGGING__sv_KEYEVENT = LOGGING__new_1(jr_str(jr_lit("Keyboard Action Event")));
+    LOGGING__sv_ACTIONEVENT = LOGGING__new_1(jr_str(jr_lit("Action Event")));
+    LOGGING__sv_ADJUSTMENTEVENT = LOGGING__new_1(jr_str(jr_lit("Adjustment Action Event")));
+    LOGGING__sv_COMPONENTEVENT = LOGGING__new_1(jr_str(jr_lit("Component Action Event")));
+    LOGGING__sv_CONTAINEREVENT = LOGGING__new_1(jr_str(jr_lit("Container Action Event")));
+    LOGGING__sv_FOCUSEVENT = LOGGING__new_1(jr_str(jr_lit("Focus Action Event")));
+    LOGGING__sv_HIERARCHYEVENT = LOGGING__new_1(jr_str(jr_lit("Hierarchy Action Event")));
+    LOGGING__sv_INPUTEVENT = LOGGING__new_1(jr_str(jr_lit("Input Action Event")));
+    LOGGING__sv_INVOCATIONEVENT = LOGGING__new_1(jr_str(jr_lit("Invocation Action Event")));
+    LOGGING__sv_ITEMEVENT = LOGGING__new_1(jr_str(jr_lit("Item Action Event")));
+    LOGGING__sv_PAINTEVENT = LOGGING__new_1(jr_str(jr_lit("Paint Action Event")));
+    LOGGING__sv_TEXTEVENT = LOGGING__new_1(jr_str(jr_lit("Text Action Event")));
+    LOGGING__sv_WINDOWEVENT = LOGGING__new_1(jr_str(jr_lit("Window Action Event")));
+    return 0;
+}
+fn LOGGING__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LOGGING__init_1(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LOGGING__initFields(v_this);
+    LOGGING__uset_name(v_this, l_value);
+    jm_add_1__hS(LOGGING__sget_logging(), l_value);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LOGGING__new_1(i64 p_value) -> i64 {
+    LOGGING__clinit();
+    v_this: i64 = jnew(jcid_LOGGING, jsize_LOGGING);
+    LOGGING__init_1(v_this, p_value);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LOGGING__s_contains_1__pO(i64 p_logType) -> i64 {
+    LOGGING__clinit();
+    l_logType: i64 = p_logType;
+    return jm_contains_1__hS(LOGGING__sget_logging(), jm_toString_0(l_logType));
+}
+fn LOGGING__m_toString_0(i64 v_this) -> i64 {
+    return LOGGING__uget_name(v_this);
+}
+

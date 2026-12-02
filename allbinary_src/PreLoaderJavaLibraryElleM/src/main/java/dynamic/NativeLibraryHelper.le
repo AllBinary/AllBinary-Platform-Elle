@@ -1,0 +1,42 @@
+// jpackage dynamic
+// jclass NativeLibraryHelper extends Object
+// jfield NativeLibraryHelper library
+let NativeLibraryHelper__sinit: i64 = 0;
+fn NativeLibraryHelper__clinit() -> i64 {
+    if NativeLibraryHelper__sinit != 0 {
+        return 0;
+    }
+    NativeLibraryHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn NativeLibraryHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NativeLibraryHelper__init_1(i64 v_this, i64 p_library) -> i64 {
+    l_library: i64 = p_library;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NativeLibraryHelper__initFields(v_this);
+    NativeLibraryHelper__uset_library(v_this, l_library);
+    return 0;
+}
+fn NativeLibraryHelper__new_1(i64 p_library) -> i64 {
+    NativeLibraryHelper__clinit();
+    v_this: i64 = jnew(jcid_NativeLibraryHelper, jsize_NativeLibraryHelper);
+    NativeLibraryHelper__init_1(v_this, p_library);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NativeLibraryHelper__m_load_0(i64 v_this) -> i64 {
+    System__s_loadLibrary_1__hS(NativeLibraryHelper__uget_library(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

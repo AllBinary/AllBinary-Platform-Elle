@@ -1,0 +1,103 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+// jclass PaymentTransactionInterfaceFactory extends Object
+// jfield PaymentTransactionInterfaceFactory logUtil
+let PaymentTransactionInterfaceFactory__sinit: i64 = 0;
+let PaymentTransactionInterfaceFactory__sv_instance: i64 = 0;
+fn PaymentTransactionInterfaceFactory__sget_instance() -> i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    return PaymentTransactionInterfaceFactory__sv_instance;
+}
+fn PaymentTransactionInterfaceFactory__sset_instance(i64 v_v) -> i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    PaymentTransactionInterfaceFactory__sv_instance = v_v;
+    return v_v;
+}
+fn PaymentTransactionInterfaceFactory__clinit() -> i64 {
+    if PaymentTransactionInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    PaymentTransactionInterfaceFactory__sinit = 1;
+    Object__clinit();
+    PaymentTransactionInterfaceFactory__sv_instance = PaymentTransactionInterfaceFactory__new_0();
+    return 0;
+}
+fn PaymentTransactionInterfaceFactory__initFields(i64 v_this) -> i64 {
+    PaymentTransactionInterfaceFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaymentTransactionInterfaceFactory__s_getInstance_0() -> i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    return PaymentTransactionInterfaceFactory__sget_instance();
+}
+fn PaymentTransactionInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentTransactionInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn PaymentTransactionInterfaceFactory__new_0() -> i64 {
+    PaymentTransactionInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_PaymentTransactionInterfaceFactory, jsize_PaymentTransactionInterfaceFactory);
+    PaymentTransactionInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentTransactionInterfaceFactory__m_getInstance_1__pO(i64 v_this, i64 p_orderReview) -> i64 {
+    l_orderReview: i64 = p_orderReview;
+    while true {
+        l_gatewayName: i64 = jm_getPaymentMethod_0(l_orderReview);
+        if jexc != 0 {
+            break;
+        }
+        if jt(l_gatewayName != 0) {
+            l_paymentType: i64 = jm_get_1__hS(PaymentTypeUtil__s_getInstance_0(), l_gatewayName);
+            if jexc != 0 {
+                break;
+            }
+            l_paymentTransactionInterfaceFactoryInterface: i64 = jm_getPaymentTransactionInterfaceFactoryInterface_0(l_paymentType);
+            if jexc != 0 {
+                break;
+            }
+            l_paymentTransactionInterface: i64 = jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
+            if jexc != 0 {
+                break;
+            }
+            return l_paymentTransactionInterface;
+        }
+        jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jr_lit("Failed to create PaymentTransactionInterface: ")), jr_str(jr_lit("GatewayName is: "))), l_gatewayName)));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSOSU(PaymentTransactionInterfaceFactory__uget_logUtil(v_this), jr_str(jr_lit("Failed to generate test data")), v_this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

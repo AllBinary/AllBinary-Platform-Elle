@@ -1,0 +1,82 @@
+// jpackage org.allbinary.game.ai
+// jclass ArtificialIntelligenceInterfaceFactoryInterfaceFactory extends Object
+// jfield ArtificialIntelligenceInterfaceFactoryInterfaceFactory list
+let ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit: i64 = 0;
+let ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON: i64 = 0;
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON() -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() -> i64 {
+    if ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit = 1;
+    Object__clinit();
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0();
+    return 0;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(i64 v_this) -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(v_this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(v_this);
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0() -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_ArtificialIntelligenceInterfaceFactoryInterfaceFactory, jsize_ArtificialIntelligenceInterfaceFactoryInterfaceFactory);
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0(i64 v_this) -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() -> i64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON();
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(i64 v_this, i64 p_hashtable) -> i64 {
+    l_hashtable: i64 = p_hashtable;
+    l_typeInteger: i64 = jm_get_1__hO(l_hashtable, BasicAI__sget_ID());
+    if jexc != 0 {
+        return 0;
+    }
+    l_type: i64 = jm_intValue_0(l_typeInteger);
+    if jexc != 0 {
+        return 0;
+    }
+    l_artificialIntelligenceInterfaceFactoryInterface: i64 = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(v_this)), ji(l_type - 1));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_artificialIntelligenceInterfaceFactoryInterface;
+}
+fn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(i64 v_this, i64 p_artificialIntelligenceInterfaceFactoryInterface) -> i64 {
+    l_artificialIntelligenceInterfaceFactoryInterface: i64 = p_artificialIntelligenceInterfaceFactoryInterface;
+    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(v_this), l_artificialIntelligenceInterfaceFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

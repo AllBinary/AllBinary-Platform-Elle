@@ -1,0 +1,32 @@
+// jpackage org.allbinary.game.tick
+// jclass OptimizedTickableLayerManager extends LayerManager
+let OptimizedTickableLayerManager__sinit: i64 = 0;
+fn OptimizedTickableLayerManager__clinit() -> i64 {
+    if OptimizedTickableLayerManager__sinit != 0 {
+        return 0;
+    }
+    OptimizedTickableLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+}
+fn OptimizedTickableLayerManager__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OptimizedTickableLayerManager__init_0(i64 v_this) -> i64 {
+    LayerManager__init_1(v_this, LayerManagerNoDebug__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OptimizedTickableLayerManager__initFields(v_this);
+    return 0;
+}
+fn OptimizedTickableLayerManager__new_0() -> i64 {
+    OptimizedTickableLayerManager__clinit();
+    v_this: i64 = jnew(jcid_OptimizedTickableLayerManager, jsize_OptimizedTickableLayerManager);
+    OptimizedTickableLayerManager__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

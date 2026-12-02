@@ -1,0 +1,162 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass AbeLicenseInterfaceFactory extends Object
+// jfield AbeLicenseInterfaceFactory logUtil commonStrings time check checkPeriod abeLicenseInterface
+let AbeLicenseInterfaceFactory__sinit: i64 = 0;
+let AbeLicenseInterfaceFactory__sv_SINGLETON: i64 = 0;
+fn AbeLicenseInterfaceFactory__sget_SINGLETON() -> i64 {
+    AbeLicenseInterfaceFactory__clinit();
+    return AbeLicenseInterfaceFactory__sv_SINGLETON;
+}
+fn AbeLicenseInterfaceFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    AbeLicenseInterfaceFactory__clinit();
+    AbeLicenseInterfaceFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn AbeLicenseInterfaceFactory__clinit() -> i64 {
+    if AbeLicenseInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__sinit = 1;
+    Object__clinit();
+    AbeLicenseInterfaceFactory__sv_SINGLETON = AbeLicenseInterfaceFactory__new_0();
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__initFields(i64 v_this) -> i64 {
+    AbeLicenseInterfaceFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__uset_time(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__uset_check(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__uset_checkPeriod(v_this, 36000000);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__uset_abeLicenseInterface(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__s_getInstance_0() -> i64 {
+    AbeLicenseInterfaceFactory__clinit();
+    return AbeLicenseInterfaceFactory__sget_SINGLETON();
+}
+fn AbeLicenseInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeLicenseInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__new_0() -> i64 {
+    AbeLicenseInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_AbeLicenseInterfaceFactory, jsize_AbeLicenseInterfaceFactory);
+    AbeLicenseInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    if jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(v_this)) {
+        return jm_get_1__hO(v_this, l_abeClientInformation);
+    } else {
+        return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this);
+    }
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__m_get_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    while true {
+        jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(v_this), jr_str(jr_lit("Getting Keys")), v_this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(v_this)));
+        if jexc != 0 {
+            break;
+        }
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(v_this, AbeNoLicense__s_getInstance_0());
+        if jexc != 0 {
+            break;
+        }
+        l_licenseClient: i64 = AbeLicenseClient__new_0();
+        if jexc != 0 {
+            break;
+        }
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(v_this, jm_get_1__hO(l_licenseClient, l_abeClientInformation));
+        if jexc != 0 {
+            break;
+        }
+        if jt(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this) != 0) {
+            jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Default Key: ")), jm_getKey_1__hS(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this), jgetf_KEY(AbeClientInformationData__s_getInstance_0()))), v_this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(v_this)));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this);
+    }
+    if jexc != 0 && jr_catch(jcid_IOException) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AbeLicenseInterfaceFactory__uget_logUtil(v_this), jr_str(jr_lit("Licensing IO Error")), v_this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(v_this)), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(LicensingException__new_1(jr_str(jr_lit("License Server Connection Error"))));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e_d1: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AbeLicenseInterfaceFactory__uget_logUtil(v_this), jr_str(jr_lit("Licensing Failure")), v_this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(v_this)), l_e_d1);
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(LicensingException__new_1(jr_concat(jr_str(jr_lit("Unknown License Failure: ")), jr_classNameOf(v_this))));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__m_isTimeToGetKey_0(i64 v_this) -> i64 {
+    l_calendar: i64 = Calendar__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_currentTime: i64 = jm_getTimeInMillis_0(l_calendar);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jt(jt(jt(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this) == 0) || jt(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this) == AbeNoLicense__s_getInstance_0())) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(v_this))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(v_this))) || jt(jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(v_this)) > AbeLicenseInterfaceFactory__uget_time(v_this))) {
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(v_this, 0);
+        AbeLicenseInterfaceFactory__uset_time(v_this, l_currentTime);
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__m_setCheck_1__pZ(i64 v_this, i64 p_check) -> i64 {
+    l_check: i64 = p_check;
+    AbeLicenseInterfaceFactory__uset_check(v_this, l_check);
+    return 0;
+}
+fn AbeLicenseInterfaceFactory__m_isCheck_0(i64 v_this) -> i64 {
+    return AbeLicenseInterfaceFactory__uget_check(v_this);
+}
+

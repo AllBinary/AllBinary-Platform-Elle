@@ -1,0 +1,265 @@
+// jpackage org.allbinary.logic.system.security.crypt.jcehelper
+// jclass AbBasicCrypt extends Object implements CryptInterface
+// jfield AbBasicCrypt cipher secretKey algorithm key
+let AbBasicCrypt__sinit: i64 = 0;
+fn AbBasicCrypt__clinit() -> i64 {
+    if AbBasicCrypt__sinit != 0 {
+        return 0;
+    }
+    AbBasicCrypt__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AbBasicCrypt__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbBasicCrypt__init_2(i64 v_this, i64 p_algorithm, i64 p_key) -> i64 {
+    l_algorithm: i64 = p_algorithm;
+    l_key: i64 = p_key;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbBasicCrypt__initFields(v_this);
+    while true {
+        AbBasicCrypt__uset_algorithm(v_this, l_algorithm);
+        AbBasicCrypt__uset_key(v_this, jm_getBytes_0(l_key));
+        if jexc != 0 {
+            break;
+        }
+        jm_init_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("AbCrypt(alg,key)")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbBasicCrypt__new_2(i64 p_algorithm, i64 p_key) -> i64 {
+    AbBasicCrypt__clinit();
+    v_this: i64 = jnew(jcid_AbBasicCrypt, jsize_AbBasicCrypt);
+    AbBasicCrypt__init_2(v_this, p_algorithm, p_key);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbBasicCrypt__m_init_0(i64 v_this) -> i64 {
+    while true {
+        l_sunJce: i64 = SunJCE__new_0();
+        if jexc != 0 {
+            break;
+        }
+        Security__s_addProvider_1__hO(l_sunJce);
+        if jexc != 0 {
+            break;
+        }
+        l_keySpec: i64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbBasicCrypt__uget_algorithm(v_this), AbBasicCrypt__uget_key(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_keyFactory: i64 = SecretKeyFactory__s_getInstance_1__hS(AbBasicCrypt__uget_algorithm(v_this));
+        if jexc != 0 {
+            break;
+        }
+        AbBasicCrypt__uset_secretKey(v_this, jm_generateSecret_1__hO(l_keyFactory, l_keySpec));
+        if jexc != 0 {
+            break;
+        }
+        AbBasicCrypt__uset_cipher(v_this, Cipher__s_getInstance_1__hS(AbBasicCrypt__uget_algorithm(v_this)));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("init Failed")), v_this, jgetf_INIT(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbBasicCrypt__m_encrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+    l_array: i64 = p_array;
+    while true {
+        jm_init_2__hUO(AbBasicCrypt__uget_cipher(v_this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_ivArray: i64 = jm_getEncoded_0(AbBasicCrypt__uget_secretKey(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_encrypted: i64 = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(v_this), l_array);
+        if jexc != 0 {
+            break;
+        }
+        l_result: i64 = jr_newArray(ji(jr_alen(l_ivArray) + jr_alen(l_encrypted)));
+        if jexc != 0 {
+            break;
+        }
+        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("ivArray Length: ")), jr_strOfLong(jr_alen(l_ivArray))), v_this, jr_str(jr_lit("encrypt")));
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N67833: i64 = 1;
+            while true {
+                if v_jfirst_N67833 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N67833 = 0;
+                if jt(l_index < jr_alen(l_ivArray)) == 0 {
+                    break;
+                }
+                jr_aset(l_result, l_index, jr_aget(l_ivArray, l_index));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index_d1: i64 = 0;
+            v_jfirst_N67968: i64 = 1;
+            while true {
+                if v_jfirst_N67968 == 0 {
+                    l_index_d1 = ji(l_index_d1 + 1);
+                }
+                v_jfirst_N67968 = 0;
+                if jt(l_index_d1 < jr_alen(l_encrypted)) == 0 {
+                    break;
+                }
+                jr_aset(l_result, ji(l_index_d1 + jr_alen(l_ivArray)), jr_aget(l_encrypted, l_index_d1));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        return l_result;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("Encrypt Failed")), v_this, jr_str(jr_lit("encrypt")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbBasicCrypt__m_decrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+    l_array: i64 = p_array;
+    while true {
+        jm_init_2__hUO(AbBasicCrypt__uget_cipher(v_this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_ivArray: i64 = jr_newArray(8);
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N68380: i64 = 1;
+            while true {
+                if v_jfirst_N68380 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N68380 = 0;
+                if jt(l_index < 8) == 0 {
+                    break;
+                }
+                jr_aset(l_ivArray, l_index, jr_aget(l_array, l_index));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("ivArray Length: ")), jr_strOfLong(jr_alen(l_ivArray))), v_this, jr_str(jr_lit("encrypt")));
+        if jexc != 0 {
+            break;
+        }
+        l_result: i64 = jr_newArray(ji(jr_alen(l_array) - jr_alen(l_ivArray)));
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index_d1: i64 = jr_alen(l_ivArray);
+            v_jfirst_N68642: i64 = 1;
+            while true {
+                if v_jfirst_N68642 == 0 {
+                    l_index_d1 = ji(l_index_d1 + 1);
+                }
+                v_jfirst_N68642 = 0;
+                if jt(l_index_d1 < jr_alen(l_array)) == 0 {
+                    break;
+                }
+                jr_aset(l_result, ji(l_index_d1 - jr_alen(l_ivArray)), jr_aget(l_array, l_index_d1));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        l_decrypted: i64 = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(v_this), l_result);
+        if jexc != 0 {
+            break;
+        }
+        return l_result;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("decrypt Failed")), v_this, jr_str(jr_lit("decrypt")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

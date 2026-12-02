@@ -1,0 +1,64 @@
+// jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.title
+// jclass TitleData extends Object
+// jfield TitleData NAME TEXT VIEWNAMEKEY MAXLEN
+let TitleData__sinit: i64 = 0;
+let TitleData__sv_instance: i64 = 0;
+fn TitleData__sget_instance() -> i64 {
+    TitleData__clinit();
+    return TitleData__sv_instance;
+}
+fn TitleData__sset_instance(i64 v_v) -> i64 {
+    TitleData__clinit();
+    TitleData__sv_instance = v_v;
+    return v_v;
+}
+fn TitleData__clinit() -> i64 {
+    if TitleData__sinit != 0 {
+        return 0;
+    }
+    TitleData__sinit = 1;
+    Object__clinit();
+    TitleData__sv_instance = TitleData__new_0();
+    return 0;
+}
+fn TitleData__initFields(i64 v_this) -> i64 {
+    TitleData__uset_NAME(v_this, jr_str(jr_lit("TITLE_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    TitleData__uset_TEXT(v_this, jr_str(jr_lit("TITLE_TEXT")));
+    if jexc != 0 {
+        return 0;
+    }
+    TitleData__uset_VIEWNAMEKEY(v_this, jr_str(jr_lit("Title")));
+    if jexc != 0 {
+        return 0;
+    }
+    TitleData__uset_MAXLEN(v_this, 255);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TitleData__s_getInstance_0() -> i64 {
+    TitleData__clinit();
+    return TitleData__sget_instance();
+}
+fn TitleData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TitleData__initFields(v_this);
+    return 0;
+}
+fn TitleData__new_0() -> i64 {
+    TitleData__clinit();
+    v_this: i64 = jnew(jcid_TitleData, jsize_TitleData);
+    TitleData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

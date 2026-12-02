@@ -1,0 +1,49 @@
+// jpackage org.allbinary.animation
+// jclass AnimationBehaviorFactory extends Object
+let AnimationBehaviorFactory__sinit: i64 = 0;
+let AnimationBehaviorFactory__sv_instance: i64 = 0;
+fn AnimationBehaviorFactory__sget_instance() -> i64 {
+    AnimationBehaviorFactory__clinit();
+    return AnimationBehaviorFactory__sv_instance;
+}
+fn AnimationBehaviorFactory__sset_instance(i64 v_v) -> i64 {
+    AnimationBehaviorFactory__clinit();
+    AnimationBehaviorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AnimationBehaviorFactory__clinit() -> i64 {
+    if AnimationBehaviorFactory__sinit != 0 {
+        return 0;
+    }
+    AnimationBehaviorFactory__sinit = 1;
+    Object__clinit();
+    AnimationBehaviorFactory__sv_instance = AnimationBehaviorFactory__new_0();
+    return 0;
+}
+fn AnimationBehaviorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnimationBehaviorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnimationBehaviorFactory__initFields(v_this);
+}
+fn AnimationBehaviorFactory__new_0() -> i64 {
+    AnimationBehaviorFactory__clinit();
+    v_this: i64 = jnew(jcid_AnimationBehaviorFactory, jsize_AnimationBehaviorFactory);
+    AnimationBehaviorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnimationBehaviorFactory__s_getInstance_0() -> i64 {
+    AnimationBehaviorFactory__clinit();
+    return AnimationBehaviorFactory__sget_instance();
+}
+fn AnimationBehaviorFactory__m_getOrCreateInstance_0(i64 v_this) -> i64 {
+    return AnimationBehavior__s_getInstance_0();
+}
+

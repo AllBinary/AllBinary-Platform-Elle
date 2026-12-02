@@ -1,0 +1,135 @@
+// jpackage org.allbinary.image.sprite
+// jclass AnimationFactorySpriteScaleUtil extends Object
+// jfield AnimationFactorySpriteScaleUtil imageCache imageScaleUtil openGLUtil j2seMath openGLESImageExclusionUtil
+let AnimationFactorySpriteScaleUtil__sinit: i64 = 0;
+let AnimationFactorySpriteScaleUtil__sv_instance: i64 = 0;
+fn AnimationFactorySpriteScaleUtil__sget_instance() -> i64 {
+    AnimationFactorySpriteScaleUtil__clinit();
+    return AnimationFactorySpriteScaleUtil__sv_instance;
+}
+fn AnimationFactorySpriteScaleUtil__sset_instance(i64 v_v) -> i64 {
+    AnimationFactorySpriteScaleUtil__clinit();
+    AnimationFactorySpriteScaleUtil__sv_instance = v_v;
+    return v_v;
+}
+fn AnimationFactorySpriteScaleUtil__clinit() -> i64 {
+    if AnimationFactorySpriteScaleUtil__sinit != 0 {
+        return 0;
+    }
+    AnimationFactorySpriteScaleUtil__sinit = 1;
+    Object__clinit();
+    AnimationFactorySpriteScaleUtil__sv_instance = AnimationFactorySpriteScaleUtil__new_0();
+    return 0;
+}
+fn AnimationFactorySpriteScaleUtil__initFields(i64 v_this) -> i64 {
+    AnimationFactorySpriteScaleUtil__uset_imageCache(v_this, ImageCacheFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationFactorySpriteScaleUtil__uset_imageScaleUtil(v_this, ImageScaleUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationFactorySpriteScaleUtil__uset_openGLUtil(v_this, OpenGLUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationFactorySpriteScaleUtil__uset_j2seMath(v_this, J2SEMath__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationFactorySpriteScaleUtil__uset_openGLESImageExclusionUtil(v_this, OpenGLESImageExclusionUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnimationFactorySpriteScaleUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnimationFactorySpriteScaleUtil__initFields(v_this);
+}
+fn AnimationFactorySpriteScaleUtil__new_0() -> i64 {
+    AnimationFactorySpriteScaleUtil__clinit();
+    v_this: i64 = jnew(jcid_AnimationFactorySpriteScaleUtil, jsize_AnimationFactorySpriteScaleUtil);
+    AnimationFactorySpriteScaleUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnimationFactorySpriteScaleUtil__s_getInstance_0() -> i64 {
+    AnimationFactorySpriteScaleUtil__clinit();
+    return AnimationFactorySpriteScaleUtil__sget_instance();
+}
+fn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(i64 v_this, i64 p_image, i64 p_width, i64 p_height, i64 p_scaleWidth, i64 p_scaleHeight) -> i64 {
+    l_image: i64 = p_image;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_scaleWidth: i64 = p_scaleWidth;
+    l_scaleHeight: i64 = p_scaleHeight;
+    l_spriteFactory: i64 = SpriteFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_sprite: i64 = 0;
+    l_scaledImage: i64 = 0;
+    if jt(jt(l_scaleWidth != 0) && jt(l_scaleHeight != 0)) {
+        l_scaleX: i64 = jd2f(jd(jf(jd2f(jl2d(l_scaleWidth))) / jf(jd2f(jl2d(l_width)))));
+        l_scaleY: i64 = jd2f(jd(jf(jd2f(jl2d(l_scaleHeight))) / jf(jd2f(jl2d(l_height)))));
+        if jt(jt(jt(jf(l_scaleX) == jf(jd(jk_dbits(4607182418800017408)))) && jt(jf(l_scaleY) == jf(jd(jk_dbits(4607182418800017408))))) || jt(jt(jf(l_scaleX) == jf(jd(jk_dbits(0)))) || jt(jf(l_scaleY) == jf(jd(jk_dbits(0)))))) {
+            l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(v_this), l_image);
+            if jexc != 0 {
+                return 0;
+            }
+            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height);
+            if jexc != 0 {
+                return 0;
+            }
+        } else {
+            if jt(jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(v_this), l_image)) {
+                l_width2: i64 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(v_this), jd2f(jd(jf(jd2f(jl2d(l_scaleWidth))) - jf(jd(jk_dbits(4602678819172646912))))));
+                if jexc != 0 {
+                    return 0;
+                }
+                l_height2: i64 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(v_this), jd2f(jd(jf(jd2f(jl2d(l_scaleHeight))) - jf(jd(jk_dbits(4602678819172646912))))));
+                if jexc != 0 {
+                    return 0;
+                }
+                l_multiplesOf16Width: i64 = jidiv(l_width2, 16);
+                l_by16Width: i64 = ji(l_multiplesOf16Width * 16);
+                l_scaleX = jd2f(jd(jf(jd2f(jl2d(l_by16Width))) / jf(jd2f(jl2d(l_width)))));
+                l_multiplesOf16Height: i64 = jidiv(l_height2, 16);
+                l_by16Height: i64 = ji(l_multiplesOf16Height * 16);
+                l_scaleY = jd2f(jd(jf(jd2f(jl2d(l_by16Height))) / jf(jd2f(jl2d(l_height)))));
+                if jt(l_scaleWidth < l_width) {
+                    l_scaleX = jd2f(jd(jf(l_scaleX) * jf(jd(jk_dbits(4612474148362177741)))));
+                }
+                if jt(l_scaleHeight < l_height) {
+                    l_scaleY = jd2f(jd(jf(l_scaleY) * jf(jd(jk_dbits(4612474148362177741)))));
+                }
+            }
+            l_scaledImage = jm_createImage2_7__hOODDDDZ(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(v_this), AnimationFactorySpriteScaleUtil__uget_imageCache(v_this), l_image, l_scaleX, jd(jk_dbits(4607182418800017408)), l_scaleY, jd(jk_dbits(4607182418800017408)), 1);
+            if jexc != 0 {
+                return 0;
+            }
+            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i(jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))), jr_d2i(jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    } else {
+        l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(v_this), l_image);
+        if jexc != 0 {
+            return 0;
+        }
+        l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_sprite;
+}
+

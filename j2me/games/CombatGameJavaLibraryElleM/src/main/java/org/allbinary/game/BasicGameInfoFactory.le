@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game
+// jclass BasicGameInfoFactory extends Object
+// jfield BasicGameInfoFactory currentReleaseIndex currentDestroyIndex total
+let BasicGameInfoFactory__sinit: i64 = 0;
+let BasicGameInfoFactory__sv_SINGLETON: i64 = 0;
+fn BasicGameInfoFactory__sget_SINGLETON() -> i64 {
+    BasicGameInfoFactory__clinit();
+    return BasicGameInfoFactory__sv_SINGLETON;
+}
+fn BasicGameInfoFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    BasicGameInfoFactory__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn BasicGameInfoFactory__clinit() -> i64 {
+    if BasicGameInfoFactory__sinit != 0 {
+        return 0;
+    }
+    BasicGameInfoFactory__sinit = 1;
+    Object__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = BasicGameInfoFactory__new_0();
+    return 0;
+}
+fn BasicGameInfoFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicGameInfoFactory__s_getInstance_0() -> i64 {
+    BasicGameInfoFactory__clinit();
+    return BasicGameInfoFactory__sget_SINGLETON();
+}
+fn BasicGameInfoFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicGameInfoFactory__initFields(v_this);
+    return 0;
+}
+fn BasicGameInfoFactory__new_0() -> i64 {
+    BasicGameInfoFactory__clinit();
+    v_this: i64 = jnew(jcid_BasicGameInfoFactory, jsize_BasicGameInfoFactory);
+    BasicGameInfoFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicGameInfoFactory__m_init_1__pI(i64 v_this, i64 p_total) -> i64 {
+    l_total: i64 = p_total;
+    BasicGameInfoFactory__uset_currentReleaseIndex(v_this, 0);
+    BasicGameInfoFactory__uset_currentDestroyIndex(v_this, 0);
+    BasicGameInfoFactory__uset_total(v_this, l_total);
+    return 0;
+}
+fn BasicGameInfoFactory__m_isPeaked_0(i64 v_this) -> i64 {
+    if jt(BasicGameInfoFactory__uget_currentDestroyIndex(v_this) >= BasicGameInfoFactory__uget_total(v_this)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn BasicGameInfoFactory__m_howManyLeft_0(i64 v_this) -> i64 {
+    return ji(BasicGameInfoFactory__uget_total(v_this) - BasicGameInfoFactory__uget_currentDestroyIndex(v_this));
+}
+

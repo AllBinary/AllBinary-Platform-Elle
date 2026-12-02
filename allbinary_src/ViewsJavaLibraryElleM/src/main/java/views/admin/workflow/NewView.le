@@ -1,0 +1,108 @@
+// jpackage views.admin.workflow
+// jclass NewView extends WorkFlowView implements ValidationComponentInterface
+// jfield NewView logUtil abeClientInformation
+let NewView__sinit: i64 = 0;
+fn NewView__clinit() -> i64 {
+    if NewView__sinit != 0 {
+        return 0;
+    }
+    NewView__sinit = 1;
+    WorkFlowView__clinit();
+    return 0;
+}
+fn NewView__initFields(i64 v_this) -> i64 {
+    NewView__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    NewView__uset_abeClientInformation(v_this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NewView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    WorkFlowView__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    NewView__initFields(v_this);
+    l_httpTransformInfoInterface: i64 = jm_getTransformInfoInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NewView__uset_workFlowInterface(v_this, jm_getInstance_2__hOO(NewWorkFlowFactory__s_getInstance_0(), NewView__uget_abeClientInformation(v_this), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), DynamicObjectData__sget_NAME())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NewView__new_1(i64 p_transformInfoInterface) -> i64 {
+    NewView__clinit();
+    v_this: i64 = jnew(jcid_NewView, jsize_NewView);
+    NewView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NewView__m_isValid_0(i64 v_this) -> i64 {
+    while true {
+        return 1;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewView__uget_logUtil(v_this), jr_str(jr_lit("Failed to validate")), v_this, jgetf_IS_VALID(NewView__uget_commonStrings(v_this)), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NewView__m_validationInfo_0(i64 v_this) -> i64 {
+    while true {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Please Contact Administrator")));
+        if jexc != 0 {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewView__uget_logUtil(v_this), jr_str(jr_lit("Failed to generate validation error info")), v_this, jr_str(jr_lit("validationInfo()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit("Error Getting Validation Info"));
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NewView__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NewView__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn NewView__m_getTransformInfoInterface_0(i64 v_this) -> i64 {
+    return WorkFlowView__m_getTransformInfoInterface_0(v_this);
+}
+

@@ -1,0 +1,117 @@
+// jpackage org.allbinary.thread
+// jclass ThreadFactoryUtil extends Object
+// jfield ThreadFactoryUtil logUtil
+let ThreadFactoryUtil__sinit: i64 = 0;
+let ThreadFactoryUtil__sv_instance: i64 = 0;
+fn ThreadFactoryUtil__sget_instance() -> i64 {
+    ThreadFactoryUtil__clinit();
+    return ThreadFactoryUtil__sv_instance;
+}
+fn ThreadFactoryUtil__sset_instance(i64 v_v) -> i64 {
+    ThreadFactoryUtil__clinit();
+    ThreadFactoryUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ThreadFactoryUtil__clinit() -> i64 {
+    if ThreadFactoryUtil__sinit != 0 {
+        return 0;
+    }
+    ThreadFactoryUtil__sinit = 1;
+    Object__clinit();
+    ThreadFactoryUtil__sv_instance = ThreadFactoryUtil__new_0();
+    return 0;
+}
+fn ThreadFactoryUtil__initFields(i64 v_this) -> i64 {
+    ThreadFactoryUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThreadFactoryUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ThreadFactoryUtil__initFields(v_this);
+}
+fn ThreadFactoryUtil__new_0() -> i64 {
+    ThreadFactoryUtil__clinit();
+    v_this: i64 = jnew(jcid_ThreadFactoryUtil, jsize_ThreadFactoryUtil);
+    ThreadFactoryUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ThreadFactoryUtil__s_getInstance_0() -> i64 {
+    ThreadFactoryUtil__clinit();
+    return ThreadFactoryUtil__sget_instance();
+}
+fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(i64 v_this, i64 p_runnable) -> i64 {
+    l_runnable: i64 = p_runnable;
+    return jm_getInstanceType_2__hOI(v_this, l_runnable, jm_getType_0(l_runnable));
+}
+fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(i64 v_this, i64 p_runnable) -> i64 {
+    l_runnable: i64 = p_runnable;
+    return jm_getInstanceType_2__hOI(v_this, l_runnable, jm_getType_0(l_runnable));
+}
+fn ThreadFactoryUtil__m_getInstanceType_2__pOI(i64 v_this, i64 p_runnable, i64 p_type) -> i64 {
+    l_runnable: i64 = p_runnable;
+    l_type: i64 = p_type;
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(J2MEUtil__s_isHTML_0()) {
+        if jt(jt(l_type == DemoCanvas__sget_TYPE()) || jt(l_type == AllBinaryGameCanvas__sget_TYPE())) {
+            l_demoGameSingleThreadStartRunnable: i64 = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable);
+            if jexc != 0 {
+                return 0;
+            }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: "))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+            if jexc != 0 {
+                return 0;
+            }
+            l_primaryThreadPool: i64 = PrimaryThreadPool__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
+            if jexc != 0 {
+                return 0;
+            }
+        } else {
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Using Pseudo Thread for Runnable under PlayN/HTML5: "))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+            if jexc != 0 {
+                return 0;
+            }
+            l_primaryThreadPool_d1: i64 = PrimaryThreadPool__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_runTask_1__hO(l_primaryThreadPool_d1, l_runnable);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    l_thread: i64 = Thread__new_2(l_runnable, jm_toString_0(l_runnable));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ThreadFactoryUtil__uget_logUtil(v_this), jm_toString_0(l_thread), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_thread;
+}
+fn ThreadFactoryUtil__m_start_1__pO(i64 v_this, i64 p_thread) -> i64 {
+    l_thread: i64 = p_thread;
+    jm_start_0(l_thread);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,82 @@
+// jpackage org.allbinary.input.motion.button
+// jclass MultitouchReleaseHelper extends ReleaseHelper
+let MultitouchReleaseHelper__sinit: i64 = 0;
+fn MultitouchReleaseHelper__clinit() -> i64 {
+    if MultitouchReleaseHelper__sinit != 0 {
+        return 0;
+    }
+    MultitouchReleaseHelper__sinit = 1;
+    ReleaseHelper__clinit();
+    return 0;
+}
+fn MultitouchReleaseHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MultitouchReleaseHelper__init_1(i64 v_this, i64 p_touchButtonRecognizer) -> i64 {
+    l_touchButtonRecognizer: i64 = p_touchButtonRecognizer;
+    ReleaseHelper__init_1(v_this, l_touchButtonRecognizer);
+    if jexc != 0 {
+        return 0;
+    }
+    MultitouchReleaseHelper__initFields(v_this);
+    return 0;
+}
+fn MultitouchReleaseHelper__new_1(i64 p_touchButtonRecognizer) -> i64 {
+    MultitouchReleaseHelper__clinit();
+    v_this: i64 = jnew(jcid_MultitouchReleaseHelper, jsize_MultitouchReleaseHelper);
+    MultitouchReleaseHelper__init_1(v_this, p_touchButtonRecognizer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MultitouchReleaseHelper__m_release_2__pOI(i64 v_this, i64 p_touchButtonInput, i64 p_deviceId) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    l_deviceId: i64 = p_deviceId;
+    l_cancelTouchButtonInput: i64 = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    l_nextTouchButtonInput: i64 = 0;
+    l_gameKeyEvent: i64 = 0;
+    {
+        l_index: i64 = ji(jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this))) - 1);
+        v_jfirst_N67291: i64 = 1;
+        while true {
+            if v_jfirst_N67291 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N67291 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            l_nextTouchButtonInput = jm_get_1__hI(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_index);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_cancelTouchButtonInput == l_nextTouchButtonInput) {
+                l_gameKeyEvent = jm_getGameKeyEvent_0(l_nextTouchButtonInput);
+                if jexc != 0 {
+                    break;
+                }
+                jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_gameKeyEvent);
+                if jexc != 0 {
+                    break;
+                }
+                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_deviceId), l_gameKeyEvent);
+                if jexc != 0 {
+                    break;
+                }
+                jm_removeAt_1__hI(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_index);
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

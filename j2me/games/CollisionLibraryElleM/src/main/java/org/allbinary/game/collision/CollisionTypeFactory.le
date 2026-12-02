@@ -1,0 +1,63 @@
+// jpackage org.allbinary.game.collision
+// jclass CollisionTypeFactory extends Object
+// jfield CollisionTypeFactory NONE DAMAGE PICKUP COLLISION
+let CollisionTypeFactory__sinit: i64 = 0;
+let CollisionTypeFactory__sv_SINGLETON: i64 = 0;
+fn CollisionTypeFactory__sget_SINGLETON() -> i64 {
+    CollisionTypeFactory__clinit();
+    return CollisionTypeFactory__sv_SINGLETON;
+}
+fn CollisionTypeFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    CollisionTypeFactory__clinit();
+    CollisionTypeFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn CollisionTypeFactory__clinit() -> i64 {
+    if CollisionTypeFactory__sinit != 0 {
+        return 0;
+    }
+    CollisionTypeFactory__sinit = 1;
+    Object__clinit();
+    CollisionTypeFactory__sv_SINGLETON = CollisionTypeFactory__new_0();
+    return 0;
+}
+fn CollisionTypeFactory__initFields(i64 v_this) -> i64 {
+    CollisionTypeFactory__uset_NONE(v_this, CollisionType__new_1(jr_str(jr_lit("None"))));
+    if jexc != 0 {
+        return 0;
+    }
+    CollisionTypeFactory__uset_DAMAGE(v_this, CollisionType__new_1(jr_str(jr_lit("Damage"))));
+    if jexc != 0 {
+        return 0;
+    }
+    CollisionTypeFactory__uset_PICKUP(v_this, CollisionType__new_1(jr_str(jr_lit("Pickup"))));
+    if jexc != 0 {
+        return 0;
+    }
+    CollisionTypeFactory__uset_COLLISION(v_this, CollisionType__new_1(jr_str(jr_lit("Collision"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollisionTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CollisionTypeFactory__initFields(v_this);
+}
+fn CollisionTypeFactory__new_0() -> i64 {
+    CollisionTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_CollisionTypeFactory, jsize_CollisionTypeFactory);
+    CollisionTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollisionTypeFactory__s_getInstance_0() -> i64 {
+    CollisionTypeFactory__clinit();
+    return CollisionTypeFactory__sget_SINGLETON();
+}
+

@@ -1,0 +1,109 @@
+// jpackage org.allbinary.graphics.j2me.workarea.tools
+// jclass GraphicItemFactory extends Object
+// jfield GraphicItemFactory graphicItems DEFAULT
+let GraphicItemFactory__sinit: i64 = 0;
+let GraphicItemFactory__sv_instance: i64 = 0;
+fn GraphicItemFactory__sget_instance() -> i64 {
+    GraphicItemFactory__clinit();
+    return GraphicItemFactory__sv_instance;
+}
+fn GraphicItemFactory__sset_instance(i64 v_v) -> i64 {
+    GraphicItemFactory__clinit();
+    GraphicItemFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GraphicItemFactory__clinit() -> i64 {
+    if GraphicItemFactory__sinit != 0 {
+        return 0;
+    }
+    GraphicItemFactory__sinit = 1;
+    Object__clinit();
+    GraphicItemFactory__sv_instance = GraphicItemFactory__new_0();
+    return 0;
+}
+fn GraphicItemFactory__initFields(i64 v_this) -> i64 {
+    GraphicItemFactory__uset_DEFAULT(v_this, SelectionToolFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GraphicItemFactory__s_getInstance_0() -> i64 {
+    GraphicItemFactory__clinit();
+    return GraphicItemFactory__sget_instance();
+}
+fn GraphicItemFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GraphicItemFactory__initFields(v_this);
+    GraphicItemFactory__uset_graphicItems(v_this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSO(GraphicItemFactory__uget_graphicItems(v_this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GraphicItemFactory__new_0() -> i64 {
+    GraphicItemFactory__clinit();
+    v_this: i64 = jnew(jcid_GraphicItemFactory, jsize_GraphicItemFactory);
+    GraphicItemFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GraphicItemFactory__m_getInstance_1__pS(i64 v_this, i64 p_itemName) -> i64 {
+    l_itemName: i64 = p_itemName;
+    l_graphicsItemInterfaceFactoryInterface: i64 = jm_get_1__hS(GraphicItemFactory__uget_graphicItems(v_this), l_itemName);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_graphicsItemInterfaceFactoryInterface == 0) {
+        l_graphicsItemInterfaceFactoryInterface = GraphicItemFactory__uget_DEFAULT(v_this);
+    }
+    return l_graphicsItemInterfaceFactoryInterface;
+}
+fn GraphicItemFactory__m_getInstance_1__pO(i64 v_this, i64 p_graphicItemNodeList) -> i64 {
+    l_graphicItemNodeList: i64 = p_graphicItemNodeList;
+    l_numberOfItems: i64 = jm_size_0(l_graphicItemNodeList);
+    if jexc != 0 {
+        return 0;
+    }
+    l_graphicItemHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) {
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69971: i64 = 1;
+        while true {
+            if v_jfirst_N69971 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69971 = 0;
+            if jt(l_index < l_numberOfItems) == 0 {
+                break;
+            }
+            l_graphicItem: i64 = GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList, l_index));
+            if jexc != 0 {
+                break;
+            }
+            jm_put_2__hUO(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_graphicItemHashMap;
+}
+

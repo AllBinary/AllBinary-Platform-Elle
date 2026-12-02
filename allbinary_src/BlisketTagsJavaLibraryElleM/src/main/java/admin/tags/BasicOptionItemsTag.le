@@ -1,0 +1,41 @@
+// jpackage admin.tags
+// jclass BasicOptionItemsTag extends TableTag
+// jfield BasicOptionItemsTag propertiesHashMap
+let BasicOptionItemsTag__sinit: i64 = 0;
+fn BasicOptionItemsTag__clinit() -> i64 {
+    if BasicOptionItemsTag__sinit != 0 {
+        return 0;
+    }
+    BasicOptionItemsTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn BasicOptionItemsTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicOptionItemsTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicOptionItemsTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, BasicOptionItemsHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, BasicOptionItemsRequestHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicOptionItemsTag__new_0() -> i64 {
+    BasicOptionItemsTag__clinit();
+    v_this: i64 = jnew(jcid_BasicOptionItemsTag, jsize_BasicOptionItemsTag);
+    BasicOptionItemsTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

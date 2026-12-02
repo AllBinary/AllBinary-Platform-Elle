@@ -1,0 +1,80 @@
+// jpackage org.allbinary.graphics.form
+// jclass FormTypeFactory extends Object
+// jfield FormTypeFactory UNK NULL_FORM_TYPE TEMP_HORIZONTAL_FORM HORIZONTAL_FORM VERTICAL_CENTER_FORM
+let FormTypeFactory__sinit: i64 = 0;
+let FormTypeFactory__sv_instance: i64 = 0;
+fn FormTypeFactory__sget_instance() -> i64 {
+    FormTypeFactory__clinit();
+    return FormTypeFactory__sv_instance;
+}
+fn FormTypeFactory__sset_instance(i64 v_v) -> i64 {
+    FormTypeFactory__clinit();
+    FormTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn FormTypeFactory__clinit() -> i64 {
+    if FormTypeFactory__sinit != 0 {
+        return 0;
+    }
+    FormTypeFactory__sinit = 1;
+    Object__clinit();
+    FormTypeFactory__sv_instance = FormTypeFactory__new_0();
+    return 0;
+}
+fn FormTypeFactory__initFields(i64 v_this) -> i64 {
+    FormTypeFactory__uset_UNK(v_this, jr_str(jr_lit("Unknown FormType")));
+    if jexc != 0 {
+        return 0;
+    }
+    FormTypeFactory__uset_NULL_FORM_TYPE(v_this, FormType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    FormTypeFactory__uset_TEMP_HORIZONTAL_FORM(v_this, FormType__new_1(jr_str(jr_lit("TempHorizontal"))));
+    if jexc != 0 {
+        return 0;
+    }
+    FormTypeFactory__uset_HORIZONTAL_FORM(v_this, FormType__new_1(jr_str(jr_lit("Horizontal"))));
+    if jexc != 0 {
+        return 0;
+    }
+    FormTypeFactory__uset_VERTICAL_CENTER_FORM(v_this, FormType__new_1(jr_str(jr_lit("Vertical"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FormTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return FormTypeFactory__initFields(v_this);
+}
+fn FormTypeFactory__new_0() -> i64 {
+    FormTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory);
+    FormTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FormTypeFactory__s_getInstance_0() -> i64 {
+    FormTypeFactory__clinit();
+    return FormTypeFactory__sget_instance();
+}
+fn FormTypeFactory__m_getFormType_0(i64 v_this) -> i64 {
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_formType: i64 = 0;
+    if jt(jm_isPortrait_0(l_displayInfo)) {
+        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(v_this);
+    } else {
+        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(v_this);
+    }
+    return l_formType;
+}
+

@@ -1,0 +1,48 @@
+// jpackage org.allbinary.game.input
+// jclass GameKey extends Input
+let GameKey__sinit: i64 = 0;
+let GameKey__sv_NULL_GAME_KEY: i64 = 0;
+fn GameKey__sget_NULL_GAME_KEY() -> i64 {
+    GameKey__clinit();
+    return GameKey__sv_NULL_GAME_KEY;
+}
+fn GameKey__sset_NULL_GAME_KEY(i64 v_v) -> i64 {
+    GameKey__clinit();
+    GameKey__sv_NULL_GAME_KEY = v_v;
+    return v_v;
+}
+fn GameKey__clinit() -> i64 {
+    if GameKey__sinit != 0 {
+        return 0;
+    }
+    GameKey__sinit = 1;
+    Input__clinit();
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2((-1), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+}
+fn GameKey__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameKey__init_2(i64 v_this, i64 p_key, i64 p_name) -> i64 {
+    l_key: i64 = p_key;
+    l_name: i64 = p_name;
+    Input__init_2(v_this, l_key, l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    GameKey__initFields(v_this);
+    return 0;
+}
+fn GameKey__new_2(i64 p_key, i64 p_name) -> i64 {
+    GameKey__clinit();
+    v_this: i64 = jnew(jcid_GameKey, jsize_GameKey);
+    GameKey__init_2(v_this, p_key, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameKey__m_toString_0(i64 v_this) -> i64 {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("GameKey "))), Input__m_toString_0(v_this)));
+}
+

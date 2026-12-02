@@ -1,0 +1,79 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass GameFeatureChoiceGroups extends Object
+// jfield GameFeatureChoiceGroups hashtable
+let GameFeatureChoiceGroups__sinit: i64 = 0;
+let GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive: i64 = 0;
+fn GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive() -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive;
+}
+fn GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(i64 v_v) -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v_v;
+    return v_v;
+}
+let GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple: i64 = 0;
+fn GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple;
+}
+fn GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(i64 v_v) -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v_v;
+    return v_v;
+}
+fn GameFeatureChoiceGroups__clinit() -> i64 {
+    if GameFeatureChoiceGroups__sinit != 0 {
+        return 0;
+    }
+    GameFeatureChoiceGroups__sinit = 1;
+    Object__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = GameFeatureChoiceGroups__new_0();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = GameFeatureChoiceGroups__new_0();
+    return 0;
+}
+fn GameFeatureChoiceGroups__initFields(i64 v_this) -> i64 {
+    GameFeatureChoiceGroups__uset_hashtable(v_this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameFeatureChoiceGroups__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameFeatureChoiceGroups__initFields(v_this);
+    return 0;
+}
+fn GameFeatureChoiceGroups__new_0() -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    v_this: i64 = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups);
+    GameFeatureChoiceGroups__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameFeatureChoiceGroups__s_getExclusiveInstance_0() -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
+}
+fn GameFeatureChoiceGroups__s_getMultipleInstance_0() -> i64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
+}
+fn GameFeatureChoiceGroups__m_get_0(i64 v_this) -> i64 {
+    return GameFeatureChoiceGroups__uget_hashtable(v_this);
+}
+fn GameFeatureChoiceGroups__m_add_2__pSO(i64 v_this, i64 p_name, i64 p_list) -> i64 {
+    l_name: i64 = p_name;
+    l_list: i64 = p_list;
+    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(v_this), l_name, l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

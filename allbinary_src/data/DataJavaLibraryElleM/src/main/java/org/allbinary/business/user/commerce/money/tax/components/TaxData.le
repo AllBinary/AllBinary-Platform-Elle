@@ -1,0 +1,54 @@
+// jpackage org.allbinary.business.user.commerce.money.tax.components
+// jclass TaxData extends Object
+let TaxData__sinit: i64 = 0;
+let TaxData__sv_NAME: i64 = 0;
+fn TaxData__sget_NAME() -> i64 {
+    TaxData__clinit();
+    return TaxData__sv_NAME;
+}
+fn TaxData__sset_NAME(i64 v_v) -> i64 {
+    TaxData__clinit();
+    TaxData__sv_NAME = v_v;
+    return v_v;
+}
+let TaxData__sv_RATE: i64 = 0;
+fn TaxData__sget_RATE() -> i64 {
+    TaxData__clinit();
+    return TaxData__sv_RATE;
+}
+fn TaxData__sset_RATE(i64 v_v) -> i64 {
+    TaxData__clinit();
+    TaxData__sv_RATE = v_v;
+    return v_v;
+}
+fn TaxData__clinit() -> i64 {
+    if TaxData__sinit != 0 {
+        return 0;
+    }
+    TaxData__sinit = 1;
+    Object__clinit();
+    TaxData__sv_NAME = jr_str(jr_lit("TAX_NAME"));
+    TaxData__sv_RATE = jr_str(jr_lit("TAX_RATE"));
+    return 0;
+}
+fn TaxData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TaxData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TaxData__initFields(v_this);
+    return 0;
+}
+fn TaxData__new_0() -> i64 {
+    TaxData__clinit();
+    v_this: i64 = jnew(jcid_TaxData, jsize_TaxData);
+    TaxData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

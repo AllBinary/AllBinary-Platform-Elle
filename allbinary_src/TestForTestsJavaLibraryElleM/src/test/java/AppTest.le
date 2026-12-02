@@ -1,0 +1,57 @@
+// jclass AppTest extends Object
+let AppTest__sinit: i64 = 0;
+fn AppTest__clinit() -> i64 {
+    if AppTest__sinit != 0 {
+        return 0;
+    }
+    AppTest__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AppTest__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AppTest__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AppTest__initFields(v_this);
+}
+fn AppTest__new_0() -> i64 {
+    AppTest__clinit();
+    v_this: i64 = jnew(jcid_AppTest, jsize_AppTest);
+    AppTest__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AppTest__m_testAddition_0(i64 v_this) -> i64 {
+    Assertions__s_assertEquals_2__hII(2, ji(2));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AppTest__m_testStringEquality_0(i64 v_this) -> i64 {
+    l_expected: i64 = jr_str(jr_lit("Hello World!"));
+    l_actual: i64 = jr_str(jr_lit("Hello World!"));
+    Assertions__s_assertEquals_2__hSS(l_expected, l_actual);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AppTest__m_testBooleanAssertions_0(i64 v_this) -> i64 {
+    Assertions__s_assertTrue_1__hZ(1);
+    if jexc != 0 {
+        return 0;
+    }
+    Assertions__s_assertFalse_1__hZ(0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

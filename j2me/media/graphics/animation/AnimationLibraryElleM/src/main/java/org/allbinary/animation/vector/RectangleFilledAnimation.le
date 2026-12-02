@@ -1,0 +1,80 @@
+// jpackage org.allbinary.animation.vector
+// jclass RectangleFilledAnimation extends Animation implements ColorCompositeInterface
+// jfield RectangleFilledAnimation widthP heightP
+let RectangleFilledAnimation__sinit: i64 = 0;
+fn RectangleFilledAnimation__clinit() -> i64 {
+    if RectangleFilledAnimation__sinit != 0 {
+        return 0;
+    }
+    RectangleFilledAnimation__sinit = 1;
+    Animation__clinit();
+    return 0;
+}
+fn RectangleFilledAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RectangleFilledAnimation__init_3(i64 v_this, i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_basicColor: i64 = p_basicColor;
+    Animation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RectangleFilledAnimation__initFields(v_this);
+    RectangleFilledAnimation__uset_widthP(v_this, l_width);
+    RectangleFilledAnimation__uset_heightP(v_this, l_height);
+    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RectangleFilledAnimation__new_3(i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    RectangleFilledAnimation__clinit();
+    v_this: i64 = jnew(jcid_RectangleFilledAnimation, jsize_RectangleFilledAnimation);
+    RectangleFilledAnimation__init_3(v_this, p_width, p_height, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RectangleFilledAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn RectangleFilledAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOOI(RectangleFilledAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_fillRect_4__hIIII(l_graphics, l_x, l_y, RectangleFilledAnimation__uget_widthP(v_this), RectangleFilledAnimation__uget_heightP(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RectangleFilledAnimation__m_setWidth_1__pI(i64 v_this, i64 p_width) -> i64 {
+    l_width: i64 = p_width;
+    RectangleFilledAnimation__uset_widthP(v_this, l_width);
+    return 0;
+}
+fn RectangleFilledAnimation__m_setHeight_1__pI(i64 v_this, i64 p_height) -> i64 {
+    l_height: i64 = p_height;
+    RectangleFilledAnimation__uset_heightP(v_this, l_height);
+    return 0;
+}
+fn RectangleFilledAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
+    return Animation__m_getBasicColorP_0(v_this);
+}
+fn RectangleFilledAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    Animation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

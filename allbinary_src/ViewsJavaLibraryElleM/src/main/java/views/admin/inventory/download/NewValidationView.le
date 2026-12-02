@@ -1,0 +1,65 @@
+// jpackage views.admin.inventory.download
+// jclass NewValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
+let NewValidationView__sinit: i64 = 0;
+fn NewValidationView__clinit() -> i64 {
+    if NewValidationView__sinit != 0 {
+        return 0;
+    }
+    NewValidationView__sinit = 1;
+    DownloadableInventoryItemView__clinit();
+    return 0;
+}
+fn NewValidationView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NewValidationView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    DownloadableInventoryItemView__init_2(v_this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    NewValidationView__initFields(v_this);
+    NewValidationView__uset_itemInterface(v_this, BasicItem__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    NewValidationView__uset_downloadableItem(v_this, DownloadableItem__new_1(jm_getId_0(NewValidationView__uget_itemInterface(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NewValidationView__new_1(i64 p_transformInfoInterface) -> i64 {
+    NewValidationView__clinit();
+    v_this: i64 = jnew(jcid_NewValidationView, jsize_NewValidationView);
+    NewValidationView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NewValidationView__m_isValid_0(i64 v_this) -> i64 {
+    while true {
+        return 1;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        return 0;
+    }
+    return 0;
+}
+fn NewValidationView__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NewValidationView__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn NewValidationView__m_validationInfo_0(i64 v_this) -> i64 {
+    return jr_str(jr_lit("Error Creating New Downloadable Item"));
+}
+fn NewValidationView__m_getTransformInfoInterface_0(i64 v_this) -> i64 {
+    return DownloadableInventoryItemView__m_getTransformInfoInterface_0(v_this);
+}
+

@@ -1,0 +1,32 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlHiddenInput extends Object
+let HtmlHiddenInput__sinit: i64 = 0;
+fn HtmlHiddenInput__clinit() -> i64 {
+    if HtmlHiddenInput__sinit != 0 {
+        return 0;
+    }
+    HtmlHiddenInput__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HtmlHiddenInput__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HtmlHiddenInput__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlHiddenInput__initFields(v_this);
+    return 0;
+}
+fn HtmlHiddenInput__new_0() -> i64 {
+    HtmlHiddenInput__clinit();
+    v_this: i64 = jnew(jcid_HtmlHiddenInput, jsize_HtmlHiddenInput);
+    HtmlHiddenInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

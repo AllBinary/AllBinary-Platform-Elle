@@ -1,0 +1,70 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlLengthInput extends HtmlValueInput
+// jfield HtmlLengthInput MAXLENGTH SIZE length size
+let HtmlLengthInput__sinit: i64 = 0;
+fn HtmlLengthInput__clinit() -> i64 {
+    if HtmlLengthInput__sinit != 0 {
+        return 0;
+    }
+    HtmlLengthInput__sinit = 1;
+    HtmlValueInput__clinit();
+    return 0;
+}
+fn HtmlLengthInput__initFields(i64 v_this) -> i64 {
+    HtmlLengthInput__uset_MAXLENGTH(v_this, jr_str(jr_lit("MAXLENGTH")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlLengthInput__uset_SIZE(v_this, jr_str(jr_lit("SIZE")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlLengthInput__init_5(i64 v_this, i64 p_before, i64 p_type, i64 p_name, i64 p_value, i64 p_after) -> i64 {
+    l_before: i64 = p_before;
+    l_type: i64 = p_type;
+    l_name: i64 = p_name;
+    l_value: i64 = p_value;
+    l_after: i64 = p_after;
+    HtmlValueInput__init_5(v_this, l_before, l_type, l_name, l_value, l_after);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlLengthInput__initFields(v_this);
+    return 0;
+}
+fn HtmlLengthInput__new_5(i64 p_before, i64 p_type, i64 p_name, i64 p_value, i64 p_after) -> i64 {
+    HtmlLengthInput__clinit();
+    v_this: i64 = jnew(jcid_HtmlLengthInput, jsize_HtmlLengthInput);
+    HtmlLengthInput__init_5(v_this, p_before, p_type, p_name, p_value, p_after);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlLengthInput__m_setMaxLength_1__pO(i64 v_this, i64 p_length) -> i64 {
+    l_length: i64 = p_length;
+    HtmlLengthInput__uset_length(v_this, jr_newString1(jm_toString_0(l_length)));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSI(v_this, HtmlLengthInput__uget_MAXLENGTH(v_this), jr_alen(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlLengthInput__m_setSize_1__pO(i64 v_this, i64 p_size) -> i64 {
+    l_size: i64 = p_size;
+    HtmlLengthInput__uset_size(v_this, jr_newString1(jm_toString_0(l_size)));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSO(v_this, HtmlLengthInput__uget_MAXLENGTH(v_this), HtmlLengthInput__uget_size(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

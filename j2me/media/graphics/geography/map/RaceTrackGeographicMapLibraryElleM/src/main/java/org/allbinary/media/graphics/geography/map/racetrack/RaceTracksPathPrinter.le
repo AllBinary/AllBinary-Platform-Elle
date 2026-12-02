@@ -1,0 +1,95 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass RaceTracksPathPrinter extends Object
+let RaceTracksPathPrinter__sinit: i64 = 0;
+fn RaceTracksPathPrinter__clinit() -> i64 {
+    if RaceTracksPathPrinter__sinit != 0 {
+        return 0;
+    }
+    RaceTracksPathPrinter__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RaceTracksPathPrinter__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RaceTracksPathPrinter__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RaceTracksPathPrinter__initFields(v_this);
+}
+fn RaceTracksPathPrinter__new_0() -> i64 {
+    RaceTracksPathPrinter__clinit();
+    v_this: i64 = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter);
+    RaceTracksPathPrinter__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RaceTracksPathPrinter__m_printPath_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67053: i64 = 1;
+        while true {
+            if v_jfirst_N67053 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67053 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_anyType: i64 = jm_get_1__hI(l_list, l_index);
+            if jexc != 0 {
+                break;
+            }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("pathList.add(cellPositionFactory.getInstance"))), jm_toString_0(l_anyType)), jr_str(jr_lit(");")))), v_this, jr_str(jr_lit("printPath")));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RaceTracksPathPrinter__m_printPaths_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67383: i64 = 1;
+        while true {
+            if v_jfirst_N67383 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67383 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(" Path "))), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
+            if jexc != 0 {
+                break;
+            }
+            jm_printPath_1__hO(v_this, jm_get_1__hI(l_list, l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

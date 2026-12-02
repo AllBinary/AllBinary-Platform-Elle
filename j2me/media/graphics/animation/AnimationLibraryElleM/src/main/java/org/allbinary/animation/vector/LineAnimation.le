@@ -1,0 +1,128 @@
+// jpackage org.allbinary.animation.vector
+// jclass LineAnimation extends Animation implements ColorCompositeInterface PositionInterface
+// jfield LineAnimation newLine tempLine line
+let LineAnimation__sinit: i64 = 0;
+fn LineAnimation__clinit() -> i64 {
+    if LineAnimation__sinit != 0 {
+        return 0;
+    }
+    LineAnimation__sinit = 1;
+    Animation__clinit();
+    return 0;
+}
+fn LineAnimation__initFields(i64 v_this) -> i64 {
+    LineAnimation__uset_newLine(v_this, jr_newArray2(2, 2));
+    if jexc != 0 {
+        return 0;
+    }
+    LineAnimation__uset_tempLine(v_this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    LineAnimation__uset_line(v_this, jr_newArray2(2, 2));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LineAnimation__init_1(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    Animation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LineAnimation__initFields(v_this);
+    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LineAnimation__new_1(i64 p_basicColor) -> i64 {
+    LineAnimation__clinit();
+    v_this: i64 = jnew(jcid_LineAnimation, jsize_LineAnimation);
+    LineAnimation__init_1(v_this, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LineAnimation__m_init_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 0), 0, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 0), 1, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 1), 0, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 1), 1, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    LineAnimation__uset_tempLine(v_this, LineAnimation__uget_line(v_this));
+    LineAnimation__uset_line(v_this, LineAnimation__uget_newLine(v_this));
+    LineAnimation__uset_newLine(v_this, LineAnimation__uget_tempLine(v_this));
+    return 0;
+}
+fn LineAnimation__m_setPosition_3__pIII(i64 v_this, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 0), 0, jr_aget(jr_aget(LineAnimation__uget_line(v_this), 1), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 0), 1, jr_aget(jr_aget(LineAnimation__uget_line(v_this), 1), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 1), 0, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(jr_aget(LineAnimation__uget_newLine(v_this), 1), 1, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    LineAnimation__uset_tempLine(v_this, LineAnimation__uget_line(v_this));
+    LineAnimation__uset_line(v_this, LineAnimation__uget_newLine(v_this));
+    LineAnimation__uset_newLine(v_this, LineAnimation__uget_tempLine(v_this));
+    return 0;
+}
+fn LineAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_currentLine: i64 = LineAnimation__uget_line(v_this);
+    jm_setBasicColorP3_3__hOOI(LineAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_drawLine_4__hUUUU(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LineAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn LineAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
+    return Animation__m_getBasicColorP_0(v_this);
+}
+fn LineAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    Animation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

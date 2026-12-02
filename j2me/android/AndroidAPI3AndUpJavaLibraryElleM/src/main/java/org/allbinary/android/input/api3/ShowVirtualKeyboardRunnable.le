@@ -1,0 +1,79 @@
+// jpackage org.allbinary.android.input.api3
+// jclass ShowVirtualKeyboardRunnable extends Object implements Runnable
+// jfield ShowVirtualKeyboardRunnable logUtil activity
+let ShowVirtualKeyboardRunnable__sinit: i64 = 0;
+fn ShowVirtualKeyboardRunnable__clinit() -> i64 {
+    if ShowVirtualKeyboardRunnable__sinit != 0 {
+        return 0;
+    }
+    ShowVirtualKeyboardRunnable__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ShowVirtualKeyboardRunnable__initFields(i64 v_this) -> i64 {
+    ShowVirtualKeyboardRunnable__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ShowVirtualKeyboardRunnable__init_1(i64 v_this, i64 p_activity) -> i64 {
+    l_activity: i64 = p_activity;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ShowVirtualKeyboardRunnable__initFields(v_this);
+    ShowVirtualKeyboardRunnable__uset_activity(v_this, l_activity);
+    return 0;
+}
+fn ShowVirtualKeyboardRunnable__new_1(i64 p_activity) -> i64 {
+    ShowVirtualKeyboardRunnable__clinit();
+    v_this: i64 = jnew(jcid_ShowVirtualKeyboardRunnable, jsize_ShowVirtualKeyboardRunnable);
+    ShowVirtualKeyboardRunnable__init_1(v_this, p_activity);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ShowVirtualKeyboardRunnable__m_run_0(i64 v_this) -> i64 {
+    while true {
+        l_inputMethodManager: i64 = jm_getSystemService_1__hU(ShowVirtualKeyboardRunnable__uget_activity(v_this), Context__sget_INPUT_METHOD_SERVICE());
+        if jexc != 0 {
+            break;
+        }
+        l_viewCompositeInterface: i64 = ShowVirtualKeyboardRunnable__uget_activity(v_this);
+        if jt(l_viewCompositeInterface == 0) {
+            ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("Activity Null")), v_this);
+            if jexc != 0 {
+                break;
+            }
+        }
+        l_view: i64 = jm_getView_0(l_viewCompositeInterface);
+        if jexc != 0 {
+            break;
+        }
+        jm_toggleSoftInputFromWindow_3__hUUI(l_inputMethodManager, jm_getWindowToken_0(l_view), InputMethodManager__sget_SHOW_FORCED(), 0);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(ShowVirtualKeyboardRunnable__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_RUN(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

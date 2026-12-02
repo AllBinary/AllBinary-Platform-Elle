@@ -1,0 +1,86 @@
+// jpackage org.allbinary.logic.io
+// jclass FileStreamFactory extends Object
+// jfield FileStreamFactory context
+let FileStreamFactory__sinit: i64 = 0;
+let FileStreamFactory__sv_SINGLETON: i64 = 0;
+fn FileStreamFactory__sget_SINGLETON() -> i64 {
+    FileStreamFactory__clinit();
+    return FileStreamFactory__sv_SINGLETON;
+}
+fn FileStreamFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    FileStreamFactory__clinit();
+    FileStreamFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn FileStreamFactory__clinit() -> i64 {
+    if FileStreamFactory__sinit != 0 {
+        return 0;
+    }
+    FileStreamFactory__sinit = 1;
+    Object__clinit();
+    FileStreamFactory__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn FileStreamFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FileStreamFactory__s_getInstance_0() -> i64 {
+    FileStreamFactory__clinit();
+    if jt(FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return FileStreamFactory__sget_SINGLETON();
+}
+fn FileStreamFactory__init_1(i64 v_this, i64 p_context) -> i64 {
+    l_context: i64 = p_context;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FileStreamFactory__initFields(v_this);
+    FileStreamFactory__uset_context(v_this, l_context);
+    return 0;
+}
+fn FileStreamFactory__new_1(i64 p_context) -> i64 {
+    FileStreamFactory__clinit();
+    v_this: i64 = jnew(jcid_FileStreamFactory, jsize_FileStreamFactory);
+    FileStreamFactory__init_1(v_this, p_context);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FileStreamFactory__m_getFileInputStreamInstance_2__pSS(i64 v_this, i64 p_path, i64 p_fileName) -> i64 {
+    l_path: i64 = p_path;
+    l_fileName: i64 = p_fileName;
+    return AbFileInputStream__new_1(jm_openFileInput_1__hS(jm_getContext_0(v_this), l_fileName));
+}
+fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(i64 v_this, i64 p_path, i64 p_fileName) -> i64 {
+    l_path: i64 = p_path;
+    l_fileName: i64 = p_fileName;
+    l_context: i64 = jm_getContext_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_deleteFile_1__hS(l_context, l_fileName);
+    if jexc != 0 {
+        return 0;
+    }
+    return AbFileOutputStream__new_1(jm_openFileOutput_2__hSI(l_context, l_fileName, 0));
+}
+fn FileStreamFactory__m_delete_2__pSS(i64 v_this, i64 p_path, i64 p_fileName) -> i64 {
+    l_path: i64 = p_path;
+    l_fileName: i64 = p_fileName;
+    jm_deleteFile_1__hS(jm_getContext_0(v_this), l_fileName);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileStreamFactory__m_getContext_0(i64 v_this) -> i64 {
+    return FileStreamFactory__uget_context(v_this);
+}
+

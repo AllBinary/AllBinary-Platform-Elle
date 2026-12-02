@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game.layer
+// jclass RTSLayerInfoPaintable extends InitUpdatePaintable
+// jfield RTSLayerInfoPaintable initUpdatePaintable
+let RTSLayerInfoPaintable__sinit: i64 = 0;
+fn RTSLayerInfoPaintable__clinit() -> i64 {
+    if RTSLayerInfoPaintable__sinit != 0 {
+        return 0;
+    }
+    RTSLayerInfoPaintable__sinit = 1;
+    InitUpdatePaintable__clinit();
+    return 0;
+}
+fn RTSLayerInfoPaintable__initFields(i64 v_this) -> i64 {
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(v_this, NullInitUpdatePaintable__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayerInfoPaintable__init_0(i64 v_this) -> i64 {
+    InitUpdatePaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RTSLayerInfoPaintable__initFields(v_this);
+    return 0;
+}
+fn RTSLayerInfoPaintable__new_0() -> i64 {
+    RTSLayerInfoPaintable__clinit();
+    v_this: i64 = jnew(jcid_RTSLayerInfoPaintable, jsize_RTSLayerInfoPaintable);
+    RTSLayerInfoPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RTSLayerInfoPaintable__m_update_0(i64 v_this) -> i64 {
+    jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayerInfoPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(v_this), l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(i64 v_this, i64 p_hudPaintable) -> i64 {
+    l_hudPaintable: i64 = p_hudPaintable;
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(v_this, l_hudPaintable);
+    return 0;
+}
+fn RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(i64 v_this, i64 p_hudPaintable) -> i64 {
+    l_hudPaintable: i64 = p_hudPaintable;
+    jm_updateSelectionInfo_0(l_hudPaintable);
+    if jexc != 0 {
+        return 0;
+    }
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(v_this, l_hudPaintable);
+    return 0;
+}
+

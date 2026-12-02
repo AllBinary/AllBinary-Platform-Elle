@@ -1,0 +1,134 @@
+// jpackage org.allbinary.data.generator
+// jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
+// jfield UniqueIdGenerator logUtil idGeneratorEntity name
+let UniqueIdGenerator__sinit: i64 = 0;
+let UniqueIdGenerator__sv_EXT: i64 = 0;
+fn UniqueIdGenerator__sget_EXT() -> i64 {
+    UniqueIdGenerator__clinit();
+    return UniqueIdGenerator__sv_EXT;
+}
+fn UniqueIdGenerator__sset_EXT(i64 v_v) -> i64 {
+    UniqueIdGenerator__clinit();
+    UniqueIdGenerator__sv_EXT = v_v;
+    return v_v;
+}
+fn UniqueIdGenerator__clinit() -> i64 {
+    if UniqueIdGenerator__sinit != 0 {
+        return 0;
+    }
+    UniqueIdGenerator__sinit = 1;
+    Object__clinit();
+    UniqueIdGenerator__sv_EXT = jr_str(jr_lit(".unq"));
+    return 0;
+}
+fn UniqueIdGenerator__initFields(i64 v_this) -> i64 {
+    UniqueIdGenerator__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UniqueIdGenerator__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UniqueIdGenerator__initFields(v_this);
+    UniqueIdGenerator__uset_idGeneratorEntity(v_this, IdGeneratorEntityFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UniqueIdGenerator__new_0() -> i64 {
+    UniqueIdGenerator__clinit();
+    v_this: i64 = jnew(jcid_UniqueIdGenerator, jsize_UniqueIdGenerator);
+    UniqueIdGenerator__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UniqueIdGenerator__m_initialize_1__pI(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    while true {
+        l_vector: i64 = BasicArrayListD__new_0();
+        if jexc != 0 {
+            break;
+        }
+        jm_add_1__hS(l_vector, UniqueIdGenerator__uget_name(v_this));
+        if jexc != 0 {
+            break;
+        }
+        jm_add_1__hS(l_vector, jm_toString_0(Long__s_valueOf_1__hI(l_value)));
+        if jexc != 0 {
+            break;
+        }
+        jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(v_this), l_vector);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("initialize")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UniqueIdGenerator__m_setFile_2__pSS(i64 v_this, i64 p_filePathName, i64 p_name) -> i64 {
+    l_filePathName: i64 = p_filePathName;
+    l_name: i64 = p_name;
+    UniqueIdGenerator__uset_name(v_this, l_name);
+    return 0;
+}
+fn UniqueIdGenerator__m_getNext_0(i64 v_this) -> i64 {
+    while true {
+        l_idLong: i64 = jm_get_1__hS(UniqueIdGenerator__uget_idGeneratorEntity(v_this), UniqueIdGenerator__uget_name(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_newValue: i64 = Long__s_valueOf_1__hL(jladd(jm_longValue_0(l_idLong), 1));
+        if jexc != 0 {
+            break;
+        }
+        jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(v_this), UniqueIdGenerator__uget_name(v_this), l_newValue);
+        if jexc != 0 {
+            break;
+        }
+        return jm_toString_0(l_idLong);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("getNext")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit("Error"));
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

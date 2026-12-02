@@ -1,0 +1,166 @@
+// jpackage admin.taghelpers
+// jclass WorkFlowRequestHelper extends ModifyTable
+// jfield WorkFlowRequestHelper logUtil abeClientInformation workFlowInterface
+let WorkFlowRequestHelper__sinit: i64 = 0;
+fn WorkFlowRequestHelper__clinit() -> i64 {
+    if WorkFlowRequestHelper__sinit != 0 {
+        return 0;
+    }
+    WorkFlowRequestHelper__sinit = 1;
+    ModifyTable__clinit();
+    return 0;
+}
+fn WorkFlowRequestHelper__initFields(i64 v_this) -> i64 {
+    WorkFlowRequestHelper__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowRequestHelper__uset_abeClientInformation(v_this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowRequestHelper__init_2(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    ModifyTable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowRequestHelper__initFields(v_this);
+    WorkFlowRequestHelper__uset_workFlowInterface(v_this, jm_getInstance_3__hOOO(NewWorkFlowFactory__s_getInstance_0(), WorkFlowRequestHelper__uget_abeClientInformation(v_this), l_hashMap, l_pageContext));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowRequestHelper__new_2(i64 p_hashMap, i64 p_pageContext) -> i64 {
+    WorkFlowRequestHelper__clinit();
+    v_this: i64 = jnew(jcid_WorkFlowRequestHelper, jsize_WorkFlowRequestHelper);
+    WorkFlowRequestHelper__init_2(v_this, p_hashMap, p_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WorkFlowRequestHelper__m_delete_0(i64 v_this) -> i64 {
+    while true {
+        l_stringUtil: i64 = StringUtil__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        jm_delete_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(v_this)), jgetf_EMPTY_STRING(l_stringUtil));
+        if jexc != 0 {
+            break;
+        }
+        l_success: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("Successfully Removed the workflow with ")), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str(jr_lit("= "))), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(v_this))), jr_str(jr_lit(" from ")));
+        if jexc != 0 {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(v_this), l_success, v_this, jr_str(jr_lit("delete()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        while true {
+            l_error: i64 = jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("Failed to remove workflow with ")), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str(jr_lit("= "))), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(v_this))), jr_str(jr_lit(" from ")));
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("delete()")), l_e);
+                if jexc != 0 {
+                    break;
+                }
+            }
+            jthrow(Exception__new_1(l_e));
+            if jexc != 0 {
+                break;
+            }
+            break;
+        }
+        if jexc != 0 && jr_catch(jcid_Exception) {
+            l_e2: i64 = jexc;
+            jexc = 0;
+            l_error_d1: i64 = jr_str(jr_lit("Failed to get data from workflowinterface to set error string"));
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("delete()")), l_e2);
+                if jexc != 0 {
+                    return 0;
+                }
+            }
+            return l_error_d1;
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowRequestHelper__m_insert_0(i64 v_this) -> i64 {
+    while true {
+        l_success: i64 = jr_str(jr_lit("New User Successfully added to the Users Table"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(v_this), l_success, v_this, jr_str(jr_lit("add()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_error: i64 = jr_str(jr_lit("Failed to add User"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("add()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowRequestHelper__m_update_0(i64 v_this) -> i64 {
+    while true {
+        l_success: i64 = jr_str(jr_lit("Updated WorkFlow Successfully"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(v_this), l_success, v_this, jr_str(jr_lit("update()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return l_success;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_error: i64 = jr_str(jr_lit("Failed to update WorkFlow"));
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(v_this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("update()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,51 @@
+// jpackage org.allbinary.graphics.threed
+// jclass GLHolder extends Object
+// jfield GLHolder isCreated
+let GLHolder__sinit: i64 = 0;
+fn GLHolder__clinit() -> i64 {
+    if GLHolder__sinit != 0 {
+        return 0;
+    }
+    GLHolder__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GLHolder__initFields(i64 v_this) -> i64 {
+    GLHolder__uset_isCreated(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GLHolder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GLHolder__initFields(v_this);
+    return 0;
+}
+fn GLHolder__new_0() -> i64 {
+    GLHolder__clinit();
+    v_this: i64 = jnew(jcid_GLHolder, jsize_GLHolder);
+    GLHolder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GLHolder__m_runOnSurfaceCreated_1__pO(i64 v_this, i64 p_renderer) -> i64 {
+    l_renderer: i64 = p_renderer;
+    return 0;
+}
+fn GLHolder__m_runOnSurfaceChanged_3__pOII(i64 v_this, i64 p_renderer, i64 p_width, i64 p_height) -> i64 {
+    l_renderer: i64 = p_renderer;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    return 0;
+}
+fn GLHolder__m_run_1__pO(i64 v_this, i64 p_renderer) -> i64 {
+    l_renderer: i64 = p_renderer;
+    return 0;
+}
+

@@ -1,0 +1,68 @@
+// jpackage org.allbinary.game.midlet
+// jclass GameMidletStateFactory extends Object
+// jfield GameMidletStateFactory logUtil currentGameState
+let GameMidletStateFactory__sinit: i64 = 0;
+let GameMidletStateFactory__sv_INSTANCE: i64 = 0;
+fn GameMidletStateFactory__sget_INSTANCE() -> i64 {
+    GameMidletStateFactory__clinit();
+    return GameMidletStateFactory__sv_INSTANCE;
+}
+fn GameMidletStateFactory__sset_INSTANCE(i64 v_v) -> i64 {
+    GameMidletStateFactory__clinit();
+    GameMidletStateFactory__sv_INSTANCE = v_v;
+    return v_v;
+}
+fn GameMidletStateFactory__clinit() -> i64 {
+    if GameMidletStateFactory__sinit != 0 {
+        return 0;
+    }
+    GameMidletStateFactory__sinit = 1;
+    Object__clinit();
+    GameMidletStateFactory__sv_INSTANCE = GameMidletStateFactory__new_0();
+    return 0;
+}
+fn GameMidletStateFactory__initFields(i64 v_this) -> i64 {
+    GameMidletStateFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameMidletStateFactory__uset_currentGameState(v_this, jgetf_NO_GAME_STATE(GameStateFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameMidletStateFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameMidletStateFactory__initFields(v_this);
+    return 0;
+}
+fn GameMidletStateFactory__new_0() -> i64 {
+    GameMidletStateFactory__clinit();
+    v_this: i64 = jnew(jcid_GameMidletStateFactory, jsize_GameMidletStateFactory);
+    GameMidletStateFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameMidletStateFactory__s_getInstance_0() -> i64 {
+    GameMidletStateFactory__clinit();
+    return GameMidletStateFactory__sget_INSTANCE();
+}
+fn GameMidletStateFactory__m_getCurrentGameState_0(i64 v_this) -> i64 {
+    return GameMidletStateFactory__uget_currentGameState(v_this);
+}
+fn GameMidletStateFactory__m_setCurrentGameState_1__pO(i64 v_this, i64 p_currentGameState) -> i64 {
+    l_currentGameState: i64 = p_currentGameState;
+    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit(" GameState: "))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), v_this, jr_str(jr_lit("setCurrentGameState")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameMidletStateFactory__uset_currentGameState(v_this, l_currentGameState);
+    return 0;
+}
+

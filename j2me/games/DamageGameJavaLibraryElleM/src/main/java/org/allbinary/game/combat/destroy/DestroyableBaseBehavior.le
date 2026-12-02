@@ -1,0 +1,60 @@
+// jpackage org.allbinary.game.combat.destroy
+// jclass DestroyableBaseBehavior extends Object implements DestroyableInterface
+let DestroyableBaseBehavior__sinit: i64 = 0;
+let DestroyableBaseBehavior__sv_instance: i64 = 0;
+fn DestroyableBaseBehavior__sget_instance() -> i64 {
+    DestroyableBaseBehavior__clinit();
+    return DestroyableBaseBehavior__sv_instance;
+}
+fn DestroyableBaseBehavior__sset_instance(i64 v_v) -> i64 {
+    DestroyableBaseBehavior__clinit();
+    DestroyableBaseBehavior__sv_instance = v_v;
+    return v_v;
+}
+fn DestroyableBaseBehavior__clinit() -> i64 {
+    if DestroyableBaseBehavior__sinit != 0 {
+        return 0;
+    }
+    DestroyableBaseBehavior__sinit = 1;
+    Object__clinit();
+    DestroyableBaseBehavior__sv_instance = DestroyableBaseBehavior__new_0();
+    return 0;
+}
+fn DestroyableBaseBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DestroyableBaseBehavior__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DestroyableBaseBehavior__initFields(v_this);
+}
+fn DestroyableBaseBehavior__new_0() -> i64 {
+    DestroyableBaseBehavior__clinit();
+    v_this: i64 = jnew(jcid_DestroyableBaseBehavior, jsize_DestroyableBaseBehavior);
+    DestroyableBaseBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DestroyableBaseBehavior__s_getInstance_0() -> i64 {
+    DestroyableBaseBehavior__clinit();
+    return DestroyableBaseBehavior__sget_instance();
+}
+fn DestroyableBaseBehavior__m_getName_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+fn DestroyableBaseBehavior__m_isDestroyed_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DestroyableBaseBehavior__m_setDestroyed_1__pZ(i64 v_this, i64 p_destroyed) -> i64 {
+    l_destroyed: i64 = p_destroyed;
+    return 0;
+}
+

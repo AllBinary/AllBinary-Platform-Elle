@@ -1,0 +1,61 @@
+// jpackage org.allbinary.graphics
+// jclass GPointCircularPool extends BaseCircularPool
+let GPointCircularPool__sinit: i64 = 0;
+fn GPointCircularPool__clinit() -> i64 {
+    if GPointCircularPool__sinit != 0 {
+        return 0;
+    }
+    GPointCircularPool__sinit = 1;
+    BaseCircularPool__clinit();
+    return 0;
+}
+fn GPointCircularPool__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GPointCircularPool__init_1(i64 v_this, i64 p_size) -> i64 {
+    l_size: i64 = p_size;
+    BaseCircularPool__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GPointCircularPool__initFields(v_this);
+    GPointCircularPool__uset_circularIndexUtil(v_this, CircularIndexUtil__s_createInstance_1__hI(l_size));
+    if jexc != 0 {
+        return 0;
+    }
+    GPointCircularPool__uset_OBJECT_ARRAY(v_this, jr_newArray(l_size));
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(l_size - 1);
+        v_jfirst_N66444: i64 = 1;
+        while true {
+            if v_jfirst_N66444 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N66444 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(v_this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GPointCircularPool__new_1(i64 p_size) -> i64 {
+    GPointCircularPool__clinit();
+    v_this: i64 = jnew(jcid_GPointCircularPool, jsize_GPointCircularPool);
+    GPointCircularPool__init_1(v_this, p_size);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

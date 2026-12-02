@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.io
+// jclass InputTypeData extends Object
+// jfield InputTypeData NAME
+let InputTypeData__sinit: i64 = 0;
+let InputTypeData__sv_instance: i64 = 0;
+fn InputTypeData__sget_instance() -> i64 {
+    InputTypeData__clinit();
+    return InputTypeData__sv_instance;
+}
+fn InputTypeData__sset_instance(i64 v_v) -> i64 {
+    InputTypeData__clinit();
+    InputTypeData__sv_instance = v_v;
+    return v_v;
+}
+fn InputTypeData__clinit() -> i64 {
+    if InputTypeData__sinit != 0 {
+        return 0;
+    }
+    InputTypeData__sinit = 1;
+    Object__clinit();
+    InputTypeData__sv_instance = InputTypeData__new_0();
+    return 0;
+}
+fn InputTypeData__initFields(i64 v_this) -> i64 {
+    InputTypeData__uset_NAME(v_this, jr_str(jr_lit("INPUT_TYPE_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputTypeData__s_getInstance_0() -> i64 {
+    InputTypeData__clinit();
+    return InputTypeData__sget_instance();
+}
+fn InputTypeData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputTypeData__initFields(v_this);
+    return 0;
+}
+fn InputTypeData__new_0() -> i64 {
+    InputTypeData__clinit();
+    v_this: i64 = jnew(jcid_InputTypeData, jsize_InputTypeData);
+    InputTypeData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

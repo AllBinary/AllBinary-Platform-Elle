@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.input
+// jclass NullPlayerGameInputComposite extends Object implements PlayerGameInputCompositeInterface
+let NullPlayerGameInputComposite__sinit: i64 = 0;
+let NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE: i64 = 0;
+fn NullPlayerGameInputComposite__sget_NULL_PLAYER_GAME_INPUT_COMPOSITE() -> i64 {
+    NullPlayerGameInputComposite__clinit();
+    return NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE;
+}
+fn NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE(i64 v_v) -> i64 {
+    NullPlayerGameInputComposite__clinit();
+    NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = v_v;
+    return v_v;
+}
+fn NullPlayerGameInputComposite__clinit() -> i64 {
+    if NullPlayerGameInputComposite__sinit != 0 {
+        return 0;
+    }
+    NullPlayerGameInputComposite__sinit = 1;
+    Object__clinit();
+    NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = NullPlayerGameInputComposite__new_0();
+    return 0;
+}
+fn NullPlayerGameInputComposite__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullPlayerGameInputComposite__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullPlayerGameInputComposite__initFields(v_this);
+}
+fn NullPlayerGameInputComposite__new_0() -> i64 {
+    NullPlayerGameInputComposite__clinit();
+    v_this: i64 = jnew(jcid_NullPlayerGameInputComposite, jsize_NullPlayerGameInputComposite);
+    NullPlayerGameInputComposite__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullPlayerGameInputComposite__m_getName_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn NullPlayerGameInputComposite__m_processInput_1__pO(i64 v_this, i64 p_layerManager) -> i64 {
+    l_layerManager: i64 = p_layerManager;
+    return 0;
+}
+fn NullPlayerGameInputComposite__m_initInputProcessors_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullPlayerGameInputComposite__m_getPlayerGameInput_0(i64 v_this) -> i64 {
+    return NoPlayerGameInput__s_getInstance_0();
+}
+

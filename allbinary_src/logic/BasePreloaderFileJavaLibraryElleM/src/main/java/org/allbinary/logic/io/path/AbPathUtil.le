@@ -1,0 +1,51 @@
+// jpackage org.allbinary.logic.io.path
+// jclass AbPathUtil extends Object
+// jfield AbPathUtil NO_ABPATH
+let AbPathUtil__sinit: i64 = 0;
+let AbPathUtil__sv_instance: i64 = 0;
+fn AbPathUtil__sget_instance() -> i64 {
+    AbPathUtil__clinit();
+    return AbPathUtil__sv_instance;
+}
+fn AbPathUtil__sset_instance(i64 v_v) -> i64 {
+    AbPathUtil__clinit();
+    AbPathUtil__sv_instance = v_v;
+    return v_v;
+}
+fn AbPathUtil__clinit() -> i64 {
+    if AbPathUtil__sinit != 0 {
+        return 0;
+    }
+    AbPathUtil__sinit = 1;
+    Object__clinit();
+    AbPathUtil__sv_instance = AbPathUtil__new_0();
+    return 0;
+}
+fn AbPathUtil__initFields(i64 v_this) -> i64 {
+    AbPathUtil__uset_NO_ABPATH(v_this, AbPath__s_createAbPath_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbPathUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AbPathUtil__initFields(v_this);
+}
+fn AbPathUtil__new_0() -> i64 {
+    AbPathUtil__clinit();
+    v_this: i64 = jnew(jcid_AbPathUtil, jsize_AbPathUtil);
+    AbPathUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbPathUtil__s_getInstance_0() -> i64 {
+    AbPathUtil__clinit();
+    return AbPathUtil__sget_instance();
+}
+

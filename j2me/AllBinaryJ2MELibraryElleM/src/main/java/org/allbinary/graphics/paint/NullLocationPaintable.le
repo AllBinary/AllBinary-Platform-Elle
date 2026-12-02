@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.paint
+// jclass NullLocationPaintable extends LocationPaintable
+let NullLocationPaintable__sinit: i64 = 0;
+let NullLocationPaintable__sv_instanceC: i64 = 0;
+fn NullLocationPaintable__sget_instanceC() -> i64 {
+    NullLocationPaintable__clinit();
+    return NullLocationPaintable__sv_instanceC;
+}
+fn NullLocationPaintable__sset_instanceC(i64 v_v) -> i64 {
+    NullLocationPaintable__clinit();
+    NullLocationPaintable__sv_instanceC = v_v;
+    return v_v;
+}
+fn NullLocationPaintable__clinit() -> i64 {
+    if NullLocationPaintable__sinit != 0 {
+        return 0;
+    }
+    NullLocationPaintable__sinit = 1;
+    LocationPaintable__clinit();
+    NullLocationPaintable__sv_instanceC = NullLocationPaintable__new_0();
+    return 0;
+}
+fn NullLocationPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullLocationPaintable__init_0(i64 v_this) -> i64 {
+    LocationPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullLocationPaintable__initFields(v_this);
+}
+fn NullLocationPaintable__new_0() -> i64 {
+    NullLocationPaintable__clinit();
+    v_this: i64 = jnew(jcid_NullLocationPaintable, jsize_NullLocationPaintable);
+    NullLocationPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullLocationPaintable__s_getInstance_0() -> i64 {
+    NullLocationPaintable__clinit();
+    return NullLocationPaintable__sget_instanceC();
+}
+

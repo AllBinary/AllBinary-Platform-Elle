@@ -1,0 +1,111 @@
+// jpackage org.allbinary.business.category
+// jclass CategoryView extends Object implements DomNodeInterface
+// jfield CategoryView logUtil categoryInterface
+let CategoryView__sinit: i64 = 0;
+fn CategoryView__clinit() -> i64 {
+    if CategoryView__sinit != 0 {
+        return 0;
+    }
+    CategoryView__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CategoryView__initFields(i64 v_this) -> i64 {
+    CategoryView__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CategoryView__init_1(i64 v_this, i64 p_categoryInterface) -> i64 {
+    l_categoryInterface: i64 = p_categoryInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryView__initFields(v_this);
+    CategoryView__uset_categoryInterface(v_this, l_categoryInterface);
+    return 0;
+}
+fn CategoryView__new_1(i64 p_categoryInterface) -> i64 {
+    CategoryView__clinit();
+    v_this: i64 = jnew(jcid_CategoryView, jsize_CategoryView);
+    CategoryView__init_1(v_this, p_categoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryView__m_getCategoryInterface_0(i64 v_this) -> i64 {
+    return CategoryView__uget_categoryInterface(v_this);
+}
+fn CategoryView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_node: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    l_childCategoryVector: i64 = jm_getChildNodes_0(CategoryView__uget_categoryInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CategoryView__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Number Of Children: ")), jr_strOfLong(jm_size_0(l_childCategoryVector))), v_this, jr_str(jr_lit("toXmlNode")));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_size: i64 = jm_size_0(l_childCategoryVector);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_i: i64 = 0;
+        v_jfirst_N69977: i64 = 1;
+        while true {
+            if v_jfirst_N69977 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N69977 = 0;
+            if jt(l_i < l_size) == 0 {
+                break;
+            }
+            l_anyType: i64 = jm_get_1__hI(l_childCategoryVector, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_categoryPropertiesInterface: i64 = 0;
+            if jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str(jr_lit("CategoryPropertiesInterface")), l_anyType)) {
+                l_categoryPropertiesInterface = l_anyType;
+            } else if jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str(jr_lit("CategoryInterface")), l_anyType)) {
+                l_categoryInterface: i64 = l_anyType;
+                l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface);
+                if jexc != 0 {
+                    break;
+                }
+            } else {
+                l_isImpl: i64 = InterfaceUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+                if jexc != 0 {
+                    break;
+                }
+                jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jr_lit("CategoryView found unknown object.~000A")), jr_str(jr_lit("Show Testing:"))), l_isImpl)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+            l_childCategoryNode: i64 = jm_toXmlNode_1__hO(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document);
+            if jexc != 0 {
+                break;
+            }
+            jm_appendChild_1__hO(l_node, l_childCategoryNode);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_node;
+}
+

@@ -1,0 +1,75 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.types
+// jclass AuthorizationTypeFactory extends Object
+// jfield AuthorizationTypeFactory NONE VOICE RETINAL IMAGE DNA PRINT CHIP
+let AuthorizationTypeFactory__sinit: i64 = 0;
+let AuthorizationTypeFactory__sv_instance: i64 = 0;
+fn AuthorizationTypeFactory__sget_instance() -> i64 {
+    AuthorizationTypeFactory__clinit();
+    return AuthorizationTypeFactory__sv_instance;
+}
+fn AuthorizationTypeFactory__sset_instance(i64 v_v) -> i64 {
+    AuthorizationTypeFactory__clinit();
+    AuthorizationTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AuthorizationTypeFactory__clinit() -> i64 {
+    if AuthorizationTypeFactory__sinit != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__sinit = 1;
+    Object__clinit();
+    AuthorizationTypeFactory__sv_instance = AuthorizationTypeFactory__new_0();
+    return 0;
+}
+fn AuthorizationTypeFactory__initFields(i64 v_this) -> i64 {
+    AuthorizationTypeFactory__uset_NONE(v_this, AuthorizationType__new_1(jr_str(jr_lit("None"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_VOICE(v_this, AuthorizationType__new_1(jr_str(jr_lit("Voice"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_RETINAL(v_this, AuthorizationType__new_1(jr_str(jr_lit("Retinal"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_IMAGE(v_this, AuthorizationType__new_1(jr_str(jr_lit("Image"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_DNA(v_this, AuthorizationType__new_1(jr_str(jr_lit("DNA"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_PRINT(v_this, AuthorizationType__new_1(jr_str(jr_lit("Print"))));
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizationTypeFactory__uset_CHIP(v_this, AuthorizationType__new_1(jr_str(jr_lit("Chip"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AuthorizationTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AuthorizationTypeFactory__initFields(v_this);
+}
+fn AuthorizationTypeFactory__new_0() -> i64 {
+    AuthorizationTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_AuthorizationTypeFactory, jsize_AuthorizationTypeFactory);
+    AuthorizationTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AuthorizationTypeFactory__s_getInstance_0() -> i64 {
+    AuthorizationTypeFactory__clinit();
+    return AuthorizationTypeFactory__sget_instance();
+}
+

@@ -1,0 +1,59 @@
+// jpackage org.allbinary.logic.communication.http
+// jclass AcceptableResponseFactory extends Object
+// jfield AcceptableResponseFactory HTML WML VXML
+let AcceptableResponseFactory__sinit: i64 = 0;
+let AcceptableResponseFactory__sv_instance: i64 = 0;
+fn AcceptableResponseFactory__sget_instance() -> i64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sv_instance;
+}
+fn AcceptableResponseFactory__sset_instance(i64 v_v) -> i64 {
+    AcceptableResponseFactory__clinit();
+    AcceptableResponseFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AcceptableResponseFactory__clinit() -> i64 {
+    if AcceptableResponseFactory__sinit != 0 {
+        return 0;
+    }
+    AcceptableResponseFactory__sinit = 1;
+    Object__clinit();
+    AcceptableResponseFactory__sv_instance = AcceptableResponseFactory__new_0();
+    return 0;
+}
+fn AcceptableResponseFactory__initFields(i64 v_this) -> i64 {
+    AcceptableResponseFactory__uset_HTML(v_this, AcceptableResponse__new_3(jr_str(jr_lit("text/html")), jr_str(jr_lit("html")), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    AcceptableResponseFactory__uset_WML(v_this, AcceptableResponse__new_3(jr_str(jr_lit("text/wml")), jr_str(jr_lit("wml")), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    AcceptableResponseFactory__uset_VXML(v_this, AcceptableResponse__new_3(jr_str(jr_lit("text/vxml")), jr_str(jr_lit("vxml")), 2));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AcceptableResponseFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AcceptableResponseFactory__initFields(v_this);
+}
+fn AcceptableResponseFactory__new_0() -> i64 {
+    AcceptableResponseFactory__clinit();
+    v_this: i64 = jnew(jcid_AcceptableResponseFactory, jsize_AcceptableResponseFactory);
+    AcceptableResponseFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AcceptableResponseFactory__s_getInstance_0() -> i64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sget_instance();
+}
+

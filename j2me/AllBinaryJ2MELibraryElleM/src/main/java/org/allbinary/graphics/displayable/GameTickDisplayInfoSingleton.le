@@ -1,0 +1,98 @@
+// jpackage org.allbinary.graphics.displayable
+// jclass GameTickDisplayInfoSingleton extends Object
+// jfield GameTickDisplayInfoSingleton displayInfoSingleton lastWidth lastHeight lastHalfWidth lastHalfHeight
+let GameTickDisplayInfoSingleton__sinit: i64 = 0;
+let GameTickDisplayInfoSingleton__sv_instance: i64 = 0;
+fn GameTickDisplayInfoSingleton__sget_instance() -> i64 {
+    GameTickDisplayInfoSingleton__clinit();
+    return GameTickDisplayInfoSingleton__sv_instance;
+}
+fn GameTickDisplayInfoSingleton__sset_instance(i64 v_v) -> i64 {
+    GameTickDisplayInfoSingleton__clinit();
+    GameTickDisplayInfoSingleton__sv_instance = v_v;
+    return v_v;
+}
+fn GameTickDisplayInfoSingleton__clinit() -> i64 {
+    if GameTickDisplayInfoSingleton__sinit != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__sinit = 1;
+    Object__clinit();
+    GameTickDisplayInfoSingleton__sv_instance = GameTickDisplayInfoSingleton__new_0();
+    return 0;
+}
+fn GameTickDisplayInfoSingleton__initFields(i64 v_this) -> i64 {
+    GameTickDisplayInfoSingleton__uset_displayInfoSingleton(v_this, DisplayInfoSingleton__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastWidth(v_this, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHeight(v_this, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHalfWidth(v_this, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHalfHeight(v_this, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameTickDisplayInfoSingleton__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameTickDisplayInfoSingleton__initFields(v_this);
+}
+fn GameTickDisplayInfoSingleton__new_0() -> i64 {
+    GameTickDisplayInfoSingleton__clinit();
+    v_this: i64 = jnew(jcid_GameTickDisplayInfoSingleton, jsize_GameTickDisplayInfoSingleton);
+    GameTickDisplayInfoSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameTickDisplayInfoSingleton__s_getInstance_0() -> i64 {
+    GameTickDisplayInfoSingleton__clinit();
+    return GameTickDisplayInfoSingleton__sget_instance();
+}
+fn GameTickDisplayInfoSingleton__m_update_0(i64 v_this) -> i64 {
+    GameTickDisplayInfoSingleton__uset_lastWidth(v_this, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHeight(v_this, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHalfWidth(v_this, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTickDisplayInfoSingleton__uset_lastHalfHeight(v_this, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameTickDisplayInfoSingleton__m_getLastWidth_0(i64 v_this) -> i64 {
+    return GameTickDisplayInfoSingleton__uget_lastWidth(v_this);
+}
+fn GameTickDisplayInfoSingleton__m_getLastHeight_0(i64 v_this) -> i64 {
+    return GameTickDisplayInfoSingleton__uget_lastHeight(v_this);
+}
+fn GameTickDisplayInfoSingleton__m_getLastHalfWidth_0(i64 v_this) -> i64 {
+    return GameTickDisplayInfoSingleton__uget_lastHalfWidth(v_this);
+}
+fn GameTickDisplayInfoSingleton__m_getLastHalfHeight_0(i64 v_this) -> i64 {
+    return GameTickDisplayInfoSingleton__uget_lastHalfHeight(v_this);
+}
+

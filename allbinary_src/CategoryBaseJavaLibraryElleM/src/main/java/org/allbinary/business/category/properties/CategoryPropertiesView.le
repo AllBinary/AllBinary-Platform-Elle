@@ -1,0 +1,48 @@
+// jpackage org.allbinary.business.category.properties
+// jclass CategoryPropertiesView extends Object implements DomNodeInterface
+// jfield CategoryPropertiesView categoryPropertiesInterface
+let CategoryPropertiesView__sinit: i64 = 0;
+fn CategoryPropertiesView__clinit() -> i64 {
+    if CategoryPropertiesView__sinit != 0 {
+        return 0;
+    }
+    CategoryPropertiesView__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CategoryPropertiesView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CategoryPropertiesView__init_1(i64 v_this, i64 p_categoryPropertiesInterface) -> i64 {
+    l_categoryPropertiesInterface: i64 = p_categoryPropertiesInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryPropertiesView__initFields(v_this);
+    CategoryPropertiesView__uset_categoryPropertiesInterface(v_this, l_categoryPropertiesInterface);
+    return 0;
+}
+fn CategoryPropertiesView__new_1(i64 p_categoryPropertiesInterface) -> i64 {
+    CategoryPropertiesView__clinit();
+    v_this: i64 = jnew(jcid_CategoryPropertiesView, jsize_CategoryPropertiesView);
+    CategoryPropertiesView__init_1(v_this, p_categoryPropertiesInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryPropertiesView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_categoryNode: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    l_newCategoryNode: i64 = l_categoryNode;
+    jm_setAttribute_2__hSS(l_newCategoryNode, jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getValue_0(CategoryPropertiesView__uget_categoryPropertiesInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_categoryNode;
+}
+

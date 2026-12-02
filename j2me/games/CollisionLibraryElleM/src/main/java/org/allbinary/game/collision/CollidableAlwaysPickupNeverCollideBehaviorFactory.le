@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.collision
+// jclass CollidableAlwaysPickupNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
+// jfield CollidableAlwaysPickupNeverCollideBehaviorFactory instance
+let CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit: i64 = 0;
+let CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC: i64 = 0;
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC() -> i64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC;
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC(i64 v_v) -> i64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v_v;
+    return v_v;
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit() -> i64 {
+    if CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0 {
+        return 0;
+    }
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1;
+    CollidableBaseBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0();
+    return 0;
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(i64 v_this) -> i64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance(v_this, CollidableAlwaysPickupNeverCollideBehavior__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(i64 v_this) -> i64 {
+    CollidableBaseBehaviorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(v_this);
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0() -> i64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    v_this: i64 = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory);
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0() -> i64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC();
+}
+fn CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0(i64 v_this) -> i64 {
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(v_this);
+}
+

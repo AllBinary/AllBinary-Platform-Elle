@@ -1,0 +1,50 @@
+// jpackage org.allbinary.game
+// jclass PlayerType extends Object
+// jfield PlayerType id name
+let PlayerType__sinit: i64 = 0;
+fn PlayerType__clinit() -> i64 {
+    if PlayerType__sinit != 0 {
+        return 0;
+    }
+    PlayerType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PlayerType__initFields(i64 v_this) -> i64 {
+    PlayerType__uset_name(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PlayerType__init_2(i64 v_this, i64 p_name, i64 p_value) -> i64 {
+    l_name: i64 = p_name;
+    l_value: i64 = p_value;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PlayerType__initFields(v_this);
+    PlayerType__uset_name(v_this, l_name);
+    PlayerType__uset_id(v_this, l_value);
+    return 0;
+}
+fn PlayerType__new_2(i64 p_name, i64 p_value) -> i64 {
+    PlayerType__clinit();
+    v_this: i64 = jnew(jcid_PlayerType, jsize_PlayerType);
+    PlayerType__init_2(v_this, p_name, p_value);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PlayerType__m_getId_0(i64 v_this) -> i64 {
+    return PlayerType__uget_id(v_this);
+}
+fn PlayerType__m_getName_0(i64 v_this) -> i64 {
+    return PlayerType__uget_name(v_this);
+}
+fn PlayerType__m_toString_0(i64 v_this) -> i64 {
+    return jm_getName_0(v_this);
+}
+

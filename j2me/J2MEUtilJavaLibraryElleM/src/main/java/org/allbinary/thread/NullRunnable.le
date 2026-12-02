@@ -1,0 +1,47 @@
+// jpackage org.allbinary.thread
+// jclass NullRunnable extends ARunnable
+let NullRunnable__sinit: i64 = 0;
+let NullRunnable__sv_instance: i64 = 0;
+fn NullRunnable__sget_instance() -> i64 {
+    NullRunnable__clinit();
+    return NullRunnable__sv_instance;
+}
+fn NullRunnable__sset_instance(i64 v_v) -> i64 {
+    NullRunnable__clinit();
+    NullRunnable__sv_instance = v_v;
+    return v_v;
+}
+fn NullRunnable__clinit() -> i64 {
+    if NullRunnable__sinit != 0 {
+        return 0;
+    }
+    NullRunnable__sinit = 1;
+    ARunnable__clinit();
+    NullRunnable__sv_instance = NullRunnable__new_0();
+    return 0;
+}
+fn NullRunnable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullRunnable__s_getInstance_0() -> i64 {
+    NullRunnable__clinit();
+    return NullRunnable__sget_instance();
+}
+fn NullRunnable__init_0(i64 v_this) -> i64 {
+    ARunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NullRunnable__initFields(v_this);
+    return 0;
+}
+fn NullRunnable__new_0() -> i64 {
+    NullRunnable__clinit();
+    v_this: i64 = jnew(jcid_NullRunnable, jsize_NullRunnable);
+    NullRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

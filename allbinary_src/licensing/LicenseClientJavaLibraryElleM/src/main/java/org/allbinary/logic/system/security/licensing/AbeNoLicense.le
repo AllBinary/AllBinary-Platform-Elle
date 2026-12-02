@@ -1,0 +1,74 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass AbeNoLicense extends Object implements AbeLicenseInterface
+// jfield AbeNoLicense serverVector
+let AbeNoLicense__sinit: i64 = 0;
+let AbeNoLicense__sv_abeNoLicense: i64 = 0;
+fn AbeNoLicense__sget_abeNoLicense() -> i64 {
+    AbeNoLicense__clinit();
+    return AbeNoLicense__sv_abeNoLicense;
+}
+fn AbeNoLicense__sset_abeNoLicense(i64 v_v) -> i64 {
+    AbeNoLicense__clinit();
+    AbeNoLicense__sv_abeNoLicense = v_v;
+    return v_v;
+}
+fn AbeNoLicense__clinit() -> i64 {
+    if AbeNoLicense__sinit != 0 {
+        return 0;
+    }
+    AbeNoLicense__sinit = 1;
+    Object__clinit();
+    AbeNoLicense__sv_abeNoLicense = AbeNoLicense__new_0();
+    return 0;
+}
+fn AbeNoLicense__initFields(i64 v_this) -> i64 {
+    AbeNoLicense__uset_serverVector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbeNoLicense__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeNoLicense__initFields(v_this);
+    return 0;
+}
+fn AbeNoLicense__new_0() -> i64 {
+    AbeNoLicense__clinit();
+    v_this: i64 = jnew(jcid_AbeNoLicense, jsize_AbeNoLicense);
+    AbeNoLicense__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbeNoLicense__s_getInstance_0() -> i64 {
+    AbeNoLicense__clinit();
+    return AbeNoLicense__sget_abeNoLicense();
+}
+fn AbeNoLicense__m_hasKey_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbeNoLicense__m_getKey_1__pS(i64 v_this, i64 p_keyName) -> i64 {
+    l_keyName: i64 = p_keyName;
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn AbeNoLicense__m_getLicenseId_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn AbeNoLicense__m_getSpecial_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn AbeNoLicense__m_getServers_0(i64 v_this) -> i64 {
+    return AbeNoLicense__uget_serverVector(v_this);
+}
+fn AbeNoLicense__m_isValid_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbeNoLicense__m_getLicenseType_0(i64 v_this) -> i64 {
+    return jgetf_UNKNOWN(LicenseTypeFactory__s_getInstance_0());
+}
+

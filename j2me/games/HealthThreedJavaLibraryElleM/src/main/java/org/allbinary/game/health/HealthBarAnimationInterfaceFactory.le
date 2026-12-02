@@ -1,0 +1,49 @@
+// jpackage org.allbinary.game.health
+// jclass HealthBarAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+let HealthBarAnimationInterfaceFactory__sinit: i64 = 0;
+fn HealthBarAnimationInterfaceFactory__clinit() -> i64 {
+    if HealthBarAnimationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    HealthBarAnimationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HealthBarAnimationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HealthBarAnimationInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HealthBarAnimationInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn HealthBarAnimationInterfaceFactory__new_0() -> i64 {
+    HealthBarAnimationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_HealthBarAnimationInterfaceFactory, jsize_HealthBarAnimationInterfaceFactory);
+    HealthBarAnimationInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_location) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_location: i64 = p_location;
+    return HealthBarThreedAnimation__new_2(l_layerInterface, l_location);
+}
+fn HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    return 0;
+}
+fn HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    return 0;
+}
+fn HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+    l_scaleProperties: i64 = p_scaleProperties;
+    return 0;
+}
+

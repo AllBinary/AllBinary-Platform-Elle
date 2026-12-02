@@ -1,0 +1,67 @@
+// jpackage org.allbinary.game
+// jclass GameTypeFactory extends Object
+// jfield GameTypeFactory NULL_GAME_TYPE_ARRAY NONE SINGLE_PLAYER MULTI_PLAYER BOT
+let GameTypeFactory__sinit: i64 = 0;
+let GameTypeFactory__sv_instance: i64 = 0;
+fn GameTypeFactory__sget_instance() -> i64 {
+    GameTypeFactory__clinit();
+    return GameTypeFactory__sv_instance;
+}
+fn GameTypeFactory__sset_instance(i64 v_v) -> i64 {
+    GameTypeFactory__clinit();
+    GameTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GameTypeFactory__clinit() -> i64 {
+    if GameTypeFactory__sinit != 0 {
+        return 0;
+    }
+    GameTypeFactory__sinit = 1;
+    Object__clinit();
+    GameTypeFactory__sv_instance = GameTypeFactory__new_0();
+    return 0;
+}
+fn GameTypeFactory__initFields(i64 v_this) -> i64 {
+    GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(v_this, jr_newArray(0));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTypeFactory__uset_NONE(v_this, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTypeFactory__uset_SINGLE_PLAYER(v_this, GameType__new_1(jr_str(jr_lit("Single Player"))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTypeFactory__uset_MULTI_PLAYER(v_this, GameType__new_1(jr_str(jr_lit("Multi Player"))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameTypeFactory__uset_BOT(v_this, GameType__new_1(jr_str(jr_lit("Artificial Player"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameTypeFactory__initFields(v_this);
+}
+fn GameTypeFactory__new_0() -> i64 {
+    GameTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory);
+    GameTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameTypeFactory__s_getInstance_0() -> i64 {
+    GameTypeFactory__clinit();
+    return GameTypeFactory__sget_instance();
+}
+

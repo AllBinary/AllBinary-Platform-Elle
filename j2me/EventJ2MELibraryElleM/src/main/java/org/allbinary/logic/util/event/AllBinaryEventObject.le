@@ -1,0 +1,54 @@
+// jpackage org.allbinary.logic.util.event
+// jclass AllBinaryEventObject extends Object
+// jfield AllBinaryEventObject source
+let AllBinaryEventObject__sinit: i64 = 0;
+let AllBinaryEventObject__sv_NULL_EVENT: i64 = 0;
+fn AllBinaryEventObject__sget_NULL_EVENT() -> i64 {
+    AllBinaryEventObject__clinit();
+    return AllBinaryEventObject__sv_NULL_EVENT;
+}
+fn AllBinaryEventObject__sset_NULL_EVENT(i64 v_v) -> i64 {
+    AllBinaryEventObject__clinit();
+    AllBinaryEventObject__sv_NULL_EVENT = v_v;
+    return v_v;
+}
+fn AllBinaryEventObject__clinit() -> i64 {
+    if AllBinaryEventObject__sinit != 0 {
+        return 0;
+    }
+    AllBinaryEventObject__sinit = 1;
+    Object__clinit();
+    AllBinaryEventObject__sv_NULL_EVENT = AllBinaryEventObject__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    return 0;
+}
+fn AllBinaryEventObject__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllBinaryEventObject__init_1(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryEventObject__initFields(v_this);
+    AllBinaryEventObject__uset_source(v_this, l_anyType);
+    return 0;
+}
+fn AllBinaryEventObject__new_1(i64 p_anyType) -> i64 {
+    AllBinaryEventObject__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryEventObject, jsize_AllBinaryEventObject);
+    AllBinaryEventObject__init_1(v_this, p_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryEventObject__m_getSource_0(i64 v_this) -> i64 {
+    return AllBinaryEventObject__uget_source(v_this);
+}
+fn AllBinaryEventObject__m_setSource_1__pO(i64 v_this, i64 p_source) -> i64 {
+    l_source: i64 = p_source;
+    AllBinaryEventObject__uset_source(v_this, l_source);
+    return 0;
+}
+

@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass PaymentTransactionResultHelperFactory extends Object implements TagHelperFactoryInterface
+let PaymentTransactionResultHelperFactory__sinit: i64 = 0;
+let PaymentTransactionResultHelperFactory__sv_CLASSNAME: i64 = 0;
+fn PaymentTransactionResultHelperFactory__sget_CLASSNAME() -> i64 {
+    PaymentTransactionResultHelperFactory__clinit();
+    return PaymentTransactionResultHelperFactory__sv_CLASSNAME;
+}
+fn PaymentTransactionResultHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    PaymentTransactionResultHelperFactory__clinit();
+    PaymentTransactionResultHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let PaymentTransactionResultHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn PaymentTransactionResultHelperFactory__sget_FACTORYNAME() -> i64 {
+    PaymentTransactionResultHelperFactory__clinit();
+    return PaymentTransactionResultHelperFactory__sv_FACTORYNAME;
+}
+fn PaymentTransactionResultHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    PaymentTransactionResultHelperFactory__clinit();
+    PaymentTransactionResultHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn PaymentTransactionResultHelperFactory__clinit() -> i64 {
+    if PaymentTransactionResultHelperFactory__sinit != 0 {
+        return 0;
+    }
+    PaymentTransactionResultHelperFactory__sinit = 1;
+    Object__clinit();
+    PaymentTransactionResultHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.PaymentTransactionResultHelper"));
+    PaymentTransactionResultHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("PaymentTransactionResultFactory"));
+    return 0;
+}
+fn PaymentTransactionResultHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentTransactionResultHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentTransactionResultHelperFactory__initFields(v_this);
+    return 0;
+}
+fn PaymentTransactionResultHelperFactory__new_0() -> i64 {
+    PaymentTransactionResultHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_PaymentTransactionResultHelperFactory, jsize_PaymentTransactionResultHelperFactory);
+    PaymentTransactionResultHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentTransactionResultHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(PaymentTransactionResultHelperFactory__uget_FACTORYNAME(v_this), PaymentTransactionResultHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

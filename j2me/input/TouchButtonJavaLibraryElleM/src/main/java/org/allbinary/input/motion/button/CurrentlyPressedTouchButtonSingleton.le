@@ -1,0 +1,79 @@
+// jpackage org.allbinary.input.motion.button
+// jclass CurrentlyPressedTouchButtonSingleton extends Object
+// jfield CurrentlyPressedTouchButtonSingleton list
+let CurrentlyPressedTouchButtonSingleton__sinit: i64 = 0;
+let CurrentlyPressedTouchButtonSingleton__sv_instance: i64 = 0;
+fn CurrentlyPressedTouchButtonSingleton__sget_instance() -> i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    return CurrentlyPressedTouchButtonSingleton__sv_instance;
+}
+fn CurrentlyPressedTouchButtonSingleton__sset_instance(i64 v_v) -> i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    CurrentlyPressedTouchButtonSingleton__sv_instance = v_v;
+    return v_v;
+}
+fn CurrentlyPressedTouchButtonSingleton__clinit() -> i64 {
+    if CurrentlyPressedTouchButtonSingleton__sinit != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingleton__sinit = 1;
+    Object__clinit();
+    CurrentlyPressedTouchButtonSingleton__sv_instance = CurrentlyPressedTouchButtonSingleton__new_0();
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingleton__initFields(i64 v_this) -> i64 {
+    CurrentlyPressedTouchButtonSingleton__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingleton__s_getInstance_0() -> i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    return CurrentlyPressedTouchButtonSingleton__sget_instance();
+}
+fn CurrentlyPressedTouchButtonSingleton__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingleton__initFields(v_this);
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingleton__new_0() -> i64 {
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    v_this: i64 = jnew(jcid_CurrentlyPressedTouchButtonSingleton, jsize_CurrentlyPressedTouchButtonSingleton);
+    CurrentlyPressedTouchButtonSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CurrentlyPressedTouchButtonSingleton__m_size_0(i64 v_this) -> i64 {
+    return jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(v_this));
+}
+fn CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(v_this), l_index);
+}
+fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(v_this), l_touchButtonInput);
+}
+fn CurrentlyPressedTouchButtonSingleton__m_get_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(v_this)), l_index);
+}
+fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(v_this), l_touchButtonInput);
+}
+fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

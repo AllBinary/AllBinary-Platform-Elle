@@ -1,0 +1,74 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass Log extends Object
+// jfield Log logFormatUtil specialMessage anyType functionName exception
+let Log__sinit: i64 = 0;
+fn Log__clinit() -> i64 {
+    if Log__sinit != 0 {
+        return 0;
+    }
+    Log__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Log__initFields(i64 v_this) -> i64 {
+    Log__uset_logFormatUtil(v_this, LogFormatUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Log__init_4(i64 v_this, i64 p_specialMessage, i64 p_anyType, i64 p_functionName, i64 p_exception) -> i64 {
+    l_specialMessage: i64 = p_specialMessage;
+    l_anyType: i64 = p_anyType;
+    l_functionName: i64 = p_functionName;
+    l_exception: i64 = p_exception;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Log__initFields(v_this);
+    Log__uset_specialMessage(v_this, l_specialMessage);
+    Log__uset_anyType(v_this, l_anyType);
+    Log__uset_functionName(v_this, l_functionName);
+    Log__uset_exception(v_this, l_exception);
+    return 0;
+}
+fn Log__new_4(i64 p_specialMessage, i64 p_anyType, i64 p_functionName, i64 p_exception) -> i64 {
+    Log__clinit();
+    v_this: i64 = jnew(jcid_Log, jsize_Log);
+    Log__init_4(v_this, p_specialMessage, p_anyType, p_functionName, p_exception);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Log__m_getSpecialMessage_0(i64 v_this) -> i64 {
+    return Log__uget_specialMessage(v_this);
+}
+fn Log__m_getObject_0(i64 v_this) -> i64 {
+    return Log__uget_anyType(v_this);
+}
+fn Log__m_getFunctionName_0(i64 v_this) -> i64 {
+    return Log__uget_functionName(v_this);
+}
+fn Log__m_getThrowable_0(i64 v_this) -> i64 {
+    return Log__uget_exception(v_this);
+}
+fn Log__m_toString_0(i64 v_this) -> i64 {
+    l_className: i64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_clazz: i64 = jr_classNameOf(Log__uget_anyType(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_getName_0(l_clazz) != 0) {
+        l_className = jm_getName_0(l_clazz);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return jm_get_4__hSSSO(Log__uget_logFormatUtil(v_this), l_className, Log__uget_functionName(v_this), Log__uget_specialMessage(v_this), Log__uget_exception(v_this));
+}
+

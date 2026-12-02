@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass WorkFlowHelperFactory extends Object implements TagHelperFactoryInterface
+let WorkFlowHelperFactory__sinit: i64 = 0;
+let WorkFlowHelperFactory__sv_CLASSNAME: i64 = 0;
+fn WorkFlowHelperFactory__sget_CLASSNAME() -> i64 {
+    WorkFlowHelperFactory__clinit();
+    return WorkFlowHelperFactory__sv_CLASSNAME;
+}
+fn WorkFlowHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    WorkFlowHelperFactory__clinit();
+    WorkFlowHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let WorkFlowHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn WorkFlowHelperFactory__sget_FACTORYNAME() -> i64 {
+    WorkFlowHelperFactory__clinit();
+    return WorkFlowHelperFactory__sv_FACTORYNAME;
+}
+fn WorkFlowHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    WorkFlowHelperFactory__clinit();
+    WorkFlowHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn WorkFlowHelperFactory__clinit() -> i64 {
+    if WorkFlowHelperFactory__sinit != 0 {
+        return 0;
+    }
+    WorkFlowHelperFactory__sinit = 1;
+    Object__clinit();
+    WorkFlowHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.WorkFlowHelper"));
+    WorkFlowHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("WorkFlowHelperFactory"));
+    return 0;
+}
+fn WorkFlowHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WorkFlowHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowHelperFactory__initFields(v_this);
+    return 0;
+}
+fn WorkFlowHelperFactory__new_0() -> i64 {
+    WorkFlowHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_WorkFlowHelperFactory, jsize_WorkFlowHelperFactory);
+    WorkFlowHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WorkFlowHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(WorkFlowHelperFactory__uget_FACTORYNAME(v_this), WorkFlowHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

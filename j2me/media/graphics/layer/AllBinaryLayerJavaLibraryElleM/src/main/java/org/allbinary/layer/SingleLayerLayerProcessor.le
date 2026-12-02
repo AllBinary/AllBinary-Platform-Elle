@@ -1,0 +1,44 @@
+// jpackage org.allbinary.layer
+// jclass SingleLayerLayerProcessor extends LayerProcessor
+let SingleLayerLayerProcessor__sinit: i64 = 0;
+fn SingleLayerLayerProcessor__clinit() -> i64 {
+    if SingleLayerLayerProcessor__sinit != 0 {
+        return 0;
+    }
+    SingleLayerLayerProcessor__sinit = 1;
+    LayerProcessor__clinit();
+    return 0;
+}
+fn SingleLayerLayerProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SingleLayerLayerProcessor__init_0(i64 v_this) -> i64 {
+    LayerProcessor__init_1(v_this, SingleLayerLayerManager__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    SingleLayerLayerProcessor__initFields(v_this);
+    return 0;
+}
+fn SingleLayerLayerProcessor__new_0() -> i64 {
+    SingleLayerLayerProcessor__clinit();
+    v_this: i64 = jnew(jcid_SingleLayerLayerProcessor, jsize_SingleLayerLayerProcessor);
+    SingleLayerLayerProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SingleLayerLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    l_layerManager: i64 = jm_getLayerManager_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_processAt_3__hOOI(v_this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

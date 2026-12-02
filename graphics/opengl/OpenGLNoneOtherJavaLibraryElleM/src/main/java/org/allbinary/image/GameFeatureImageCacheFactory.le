@@ -1,0 +1,51 @@
+// jpackage org.allbinary.image
+// jclass GameFeatureImageCacheFactory extends Object
+let GameFeatureImageCacheFactory__sinit: i64 = 0;
+fn GameFeatureImageCacheFactory__clinit() -> i64 {
+    if GameFeatureImageCacheFactory__sinit != 0 {
+        return 0;
+    }
+    GameFeatureImageCacheFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameFeatureImageCacheFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameFeatureImageCacheFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameFeatureImageCacheFactory__initFields(v_this);
+}
+fn GameFeatureImageCacheFactory__new_0() -> i64 {
+    GameFeatureImageCacheFactory__clinit();
+    v_this: i64 = jnew(jcid_GameFeatureImageCacheFactory, jsize_GameFeatureImageCacheFactory);
+    GameFeatureImageCacheFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameFeatureImageCacheFactory__s_getInstance_0() -> i64 {
+    GameFeatureImageCacheFactory__clinit();
+    return ImageCacheFactory__s_getInstance_0();
+}
+fn GameFeatureImageCacheFactory__s_init_0() -> i64 {
+    GameFeatureImageCacheFactory__clinit();
+    ImageCacheFactory__s_init_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameFeatureImageCacheFactory__s_releaseAll_0() -> i64 {
+    GameFeatureImageCacheFactory__clinit();
+    jm_releaseAll_0(ImageCacheFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

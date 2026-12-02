@@ -1,0 +1,34 @@
+// jpackage org.allbinary.game.input
+// jclass DesktopGameInputMapping extends PCGameInputMapping
+let DesktopGameInputMapping__sinit: i64 = 0;
+fn DesktopGameInputMapping__clinit() -> i64 {
+    if DesktopGameInputMapping__sinit != 0 {
+        return 0;
+    }
+    DesktopGameInputMapping__sinit = 1;
+    PCGameInputMapping__clinit();
+    return 0;
+}
+fn DesktopGameInputMapping__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DesktopGameInputMapping__init_0(i64 v_this) -> i64 {
+    PCGameInputMapping__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DesktopGameInputMapping__initFields(v_this);
+}
+fn DesktopGameInputMapping__new_0() -> i64 {
+    DesktopGameInputMapping__clinit();
+    v_this: i64 = jnew(jcid_DesktopGameInputMapping, jsize_DesktopGameInputMapping);
+    DesktopGameInputMapping__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DesktopGameInputMapping__m_getDefault_0(i64 v_this) -> i64 {
+    return jm_getInputMapping_0(DesktopDefaultGameInputMapping__new_0());
+}
+

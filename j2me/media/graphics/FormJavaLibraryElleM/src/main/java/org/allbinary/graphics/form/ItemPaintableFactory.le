@@ -1,0 +1,50 @@
+// jpackage org.allbinary.graphics.form
+// jclass ItemPaintableFactory extends ItemPaintable
+let ItemPaintableFactory__sinit: i64 = 0;
+let ItemPaintableFactory__sv_instance: i64 = 0;
+fn ItemPaintableFactory__sget_instance() -> i64 {
+    ItemPaintableFactory__clinit();
+    return ItemPaintableFactory__sv_instance;
+}
+fn ItemPaintableFactory__sset_instance(i64 v_v) -> i64 {
+    ItemPaintableFactory__clinit();
+    ItemPaintableFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ItemPaintableFactory__clinit() -> i64 {
+    if ItemPaintableFactory__sinit != 0 {
+        return 0;
+    }
+    ItemPaintableFactory__sinit = 1;
+    ItemPaintable__clinit();
+    ItemPaintableFactory__sv_instance = ItemPaintableFactory__new_0();
+    return 0;
+}
+fn ItemPaintableFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ItemPaintableFactory__init_0(i64 v_this) -> i64 {
+    ItemPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ItemPaintableFactory__initFields(v_this);
+}
+fn ItemPaintableFactory__new_0() -> i64 {
+    ItemPaintableFactory__clinit();
+    v_this: i64 = jnew(jcid_ItemPaintableFactory, jsize_ItemPaintableFactory);
+    ItemPaintableFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ItemPaintableFactory__s_getInstance_0() -> i64 {
+    ItemPaintableFactory__clinit();
+    return ItemPaintableFactory__sget_instance();
+}
+fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(i64 v_this, i64 p_paintableForm) -> i64 {
+    l_paintableForm: i64 = p_paintableForm;
+    return ItemPaintableFactory__sget_instance();
+}
+

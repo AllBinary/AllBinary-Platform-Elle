@@ -1,0 +1,66 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass CompositeShaderUpdater extends ShaderUpdater
+// jfield CompositeShaderUpdater commonSeps
+let CompositeShaderUpdater__sinit: i64 = 0;
+let CompositeShaderUpdater__sv_instanceC: i64 = 0;
+fn CompositeShaderUpdater__sget_instanceC() -> i64 {
+    CompositeShaderUpdater__clinit();
+    return CompositeShaderUpdater__sv_instanceC;
+}
+fn CompositeShaderUpdater__sset_instanceC(i64 v_v) -> i64 {
+    CompositeShaderUpdater__clinit();
+    CompositeShaderUpdater__sv_instanceC = v_v;
+    return v_v;
+}
+fn CompositeShaderUpdater__clinit() -> i64 {
+    if CompositeShaderUpdater__sinit != 0 {
+        return 0;
+    }
+    CompositeShaderUpdater__sinit = 1;
+    ShaderUpdater__clinit();
+    CompositeShaderUpdater__sv_instanceC = CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()));
+    return 0;
+}
+fn CompositeShaderUpdater__initFields(i64 v_this) -> i64 {
+    CompositeShaderUpdater__uset_commonSeps(v_this, CommonSeps__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CompositeShaderUpdater__s_getInstance_0() -> i64 {
+    CompositeShaderUpdater__clinit();
+    return CompositeShaderUpdater__sget_instanceC();
+}
+fn CompositeShaderUpdater__init_4(i64 v_this, i64 p_uniformBlockArray, i64 p_uniformArray, i64 p_attributeArray, i64 p_attributeHandleArray) -> i64 {
+    l_uniformBlockArray: i64 = p_uniformBlockArray;
+    l_uniformArray: i64 = p_uniformArray;
+    l_attributeArray: i64 = p_attributeArray;
+    l_attributeHandleArray: i64 = p_attributeHandleArray;
+    ShaderUpdater__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CompositeShaderUpdater__initFields(v_this);
+    return 0;
+}
+fn CompositeShaderUpdater__new_4(i64 p_uniformBlockArray, i64 p_uniformArray, i64 p_attributeArray, i64 p_attributeHandleArray) -> i64 {
+    CompositeShaderUpdater__clinit();
+    v_this: i64 = jnew(jcid_CompositeShaderUpdater, jsize_CompositeShaderUpdater);
+    CompositeShaderUpdater__init_4(v_this, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(i64 v_this, i64 p_gl, i64 p_eglConfig, i64 p_programHandle) -> i64 {
+    l_gl: i64 = p_gl;
+    l_eglConfig: i64 = p_eglConfig;
+    l_programHandle: i64 = p_programHandle;
+    return 0;
+}
+fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(i64 v_this, i64 p_gl) -> i64 {
+    l_gl: i64 = p_gl;
+    return 0;
+}
+

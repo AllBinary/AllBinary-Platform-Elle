@@ -1,0 +1,68 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.name
+// jclass HtmlNameMathData extends Object
+// jfield HtmlNameMathData EQUALS PLUS MINUS DIVIDE MULTIPLY
+let HtmlNameMathData__sinit: i64 = 0;
+let HtmlNameMathData__sv_instance: i64 = 0;
+fn HtmlNameMathData__sget_instance() -> i64 {
+    HtmlNameMathData__clinit();
+    return HtmlNameMathData__sv_instance;
+}
+fn HtmlNameMathData__sset_instance(i64 v_v) -> i64 {
+    HtmlNameMathData__clinit();
+    HtmlNameMathData__sv_instance = v_v;
+    return v_v;
+}
+fn HtmlNameMathData__clinit() -> i64 {
+    if HtmlNameMathData__sinit != 0 {
+        return 0;
+    }
+    HtmlNameMathData__sinit = 1;
+    Object__clinit();
+    HtmlNameMathData__sv_instance = HtmlNameMathData__new_0();
+    return 0;
+}
+fn HtmlNameMathData__initFields(i64 v_this) -> i64 {
+    HtmlNameMathData__uset_EQUALS(v_this, jr_str(jr_lit("_EQUALS_")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlNameMathData__uset_PLUS(v_this, jr_str(jr_lit("_PLUS_")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlNameMathData__uset_MINUS(v_this, jr_str(jr_lit("_MINUS_")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlNameMathData__uset_DIVIDE(v_this, jr_str(jr_lit("_DIVIDE_")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlNameMathData__uset_MULTIPLY(v_this, jr_str(jr_lit("_MULTIPLY_")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlNameMathData__s_getInstance_0() -> i64 {
+    HtmlNameMathData__clinit();
+    return HtmlNameMathData__sget_instance();
+}
+fn HtmlNameMathData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlNameMathData__initFields(v_this);
+    return 0;
+}
+fn HtmlNameMathData__new_0() -> i64 {
+    HtmlNameMathData__clinit();
+    v_this: i64 = jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData);
+    HtmlNameMathData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

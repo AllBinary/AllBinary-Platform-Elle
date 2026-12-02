@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user.group
+// jclass GroupData extends Object
+let GroupData__sinit: i64 = 0;
+let GroupData__sv_NAME: i64 = 0;
+fn GroupData__sget_NAME() -> i64 {
+    GroupData__clinit();
+    return GroupData__sv_NAME;
+}
+fn GroupData__sset_NAME(i64 v_v) -> i64 {
+    GroupData__clinit();
+    GroupData__sv_NAME = v_v;
+    return v_v;
+}
+fn GroupData__clinit() -> i64 {
+    if GroupData__sinit != 0 {
+        return 0;
+    }
+    GroupData__sinit = 1;
+    Object__clinit();
+    GroupData__sv_NAME = jr_str(jr_lit("GROUP_NAME"));
+    return 0;
+}
+fn GroupData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GroupData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GroupData__initFields(v_this);
+    return 0;
+}
+fn GroupData__new_0() -> i64 {
+    GroupData__clinit();
+    v_this: i64 = jnew(jcid_GroupData, jsize_GroupData);
+    GroupData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

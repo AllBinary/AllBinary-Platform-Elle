@@ -1,0 +1,70 @@
+// jpackage org.allbinary.logic.java.anyType
+// jclass ParamsUtil extends Object
+let ParamsUtil__sinit: i64 = 0;
+fn ParamsUtil__clinit() -> i64 {
+    if ParamsUtil__sinit != 0 {
+        return 0;
+    }
+    ParamsUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ParamsUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ParamsUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ParamsUtil__initFields(v_this);
+    return 0;
+}
+fn ParamsUtil__new_0() -> i64 {
+    ParamsUtil__clinit();
+    v_this: i64 = jnew(jcid_ParamsUtil, jsize_ParamsUtil);
+    ParamsUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ParamsUtil__s_viewParams_1__pA(i64 p_params) -> i64 {
+    ParamsUtil__clinit();
+    l_params: i64 = p_params;
+    if jt(l_params != 0) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N66550: i64 = 1;
+            while true {
+                if v_jfirst_N66550 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N66550 = 0;
+                if jt(l_index < jr_alen(l_params)) == 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" ")));
+                if jexc != 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_params, l_index)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+        return jm_toString_0(l_stringBuffer);
+    } else {
+        return jr_str(jr_lit("Params Null"));
+    }
+    return 0;
+}
+

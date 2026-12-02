@@ -1,0 +1,88 @@
+// jpackage org.allbinary.logic.control.search
+// jclass SearchRequest extends AbContext
+// jfield SearchRequest xslFile pageName contentType searchParams storeFront
+let SearchRequest__sinit: i64 = 0;
+fn SearchRequest__clinit() -> i64 {
+    if SearchRequest__sinit != 0 {
+        return 0;
+    }
+    SearchRequest__sinit = 1;
+    AbContext__clinit();
+    return 0;
+}
+fn SearchRequest__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SearchRequest__init_6(i64 v_this, i64 p_storeFront, i64 p_searchParams, i64 p_xslFile, i64 p_contentType, i64 p_propertiesHashMap, i64 p_pageContext) -> i64 {
+    l_storeFront: i64 = p_storeFront;
+    l_searchParams: i64 = p_searchParams;
+    l_xslFile: i64 = p_xslFile;
+    l_contentType: i64 = p_contentType;
+    l_propertiesHashMap: i64 = p_propertiesHashMap;
+    l_pageContext: i64 = p_pageContext;
+    AbContext__init_2(v_this, l_propertiesHashMap, l_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    SearchRequest__initFields(v_this);
+    SearchRequest__uset_storeFront(v_this, l_storeFront);
+    SearchRequest__uset_searchParams(v_this, l_searchParams);
+    SearchRequest__uset_xslFile(v_this, l_xslFile);
+    SearchRequest__uset_pageName(v_this, SearchRequest__uget_pageName(v_this));
+    SearchRequest__uset_contentType(v_this, l_contentType);
+    return 0;
+}
+fn SearchRequest__new_6(i64 p_storeFront, i64 p_searchParams, i64 p_xslFile, i64 p_contentType, i64 p_propertiesHashMap, i64 p_pageContext) -> i64 {
+    SearchRequest__clinit();
+    v_this: i64 = jnew(jcid_SearchRequest, jsize_SearchRequest);
+    SearchRequest__init_6(v_this, p_storeFront, p_searchParams, p_xslFile, p_contentType, p_propertiesHashMap, p_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SearchRequest__m_setStoreFront_1__pO(i64 v_this, i64 p_storeFront) -> i64 {
+    l_storeFront: i64 = p_storeFront;
+    SearchRequest__uset_storeFront(v_this, l_storeFront);
+    return 0;
+}
+fn SearchRequest__m_setParams_1__pO(i64 v_this, i64 p_searchParams) -> i64 {
+    l_searchParams: i64 = p_searchParams;
+    SearchRequest__uset_searchParams(v_this, l_searchParams);
+    return 0;
+}
+fn SearchRequest__m_setXslFile_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    SearchRequest__uset_xslFile(v_this, l_value);
+    return 0;
+}
+fn SearchRequest__m_setFileBaseName_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    SearchRequest__uset_pageName(v_this, l_value);
+    return 0;
+}
+fn SearchRequest__m_setContentType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    SearchRequest__uset_contentType(v_this, l_value);
+    return 0;
+}
+fn SearchRequest__m_getStoreFront_0(i64 v_this) -> i64 {
+    return SearchRequest__uget_storeFront(v_this);
+}
+fn SearchRequest__m_getParams_0(i64 v_this) -> i64 {
+    return SearchRequest__uget_searchParams(v_this);
+}
+fn SearchRequest__m_getXslFile_0(i64 v_this) -> i64 {
+    return SearchRequest__uget_xslFile(v_this);
+}
+fn SearchRequest__m_getFileBaseName_0(i64 v_this) -> i64 {
+    return SearchRequest__uget_pageName(v_this);
+}
+fn SearchRequest__m_getContentType_0(i64 v_this) -> i64 {
+    return SearchRequest__uget_contentType(v_this);
+}
+fn SearchRequest__m_getFileBaseNameNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(v_this));
+}
+

@@ -1,0 +1,47 @@
+// jpackage org.allbinary.input.motion.button
+// jclass BaseTouchInput extends Object
+// jfield BaseTouchInput commonStrings basicArrayListUtil
+let BaseTouchInput__sinit: i64 = 0;
+fn BaseTouchInput__clinit() -> i64 {
+    if BaseTouchInput__sinit != 0 {
+        return 0;
+    }
+    BaseTouchInput__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BaseTouchInput__initFields(i64 v_this) -> i64 {
+    BaseTouchInput__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BaseTouchInput__uset_basicArrayListUtil(v_this, BasicArrayListUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BaseTouchInput__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BaseTouchInput__initFields(v_this);
+    return 0;
+}
+fn BaseTouchInput__new_0() -> i64 {
+    BaseTouchInput__clinit();
+    v_this: i64 = jnew(jcid_BaseTouchInput, jsize_BaseTouchInput);
+    BaseTouchInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseTouchInput__m_getList_0(i64 v_this) -> i64 {
+    return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(v_this));
+}
+fn BaseTouchInput__m_toString_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+

@@ -1,0 +1,55 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImageExclusionUtil extends Object
+// jfield OpenGLESImageExclusionUtil list
+let OpenGLESImageExclusionUtil__sinit: i64 = 0;
+let OpenGLESImageExclusionUtil__sv_instance: i64 = 0;
+fn OpenGLESImageExclusionUtil__sget_instance() -> i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    return OpenGLESImageExclusionUtil__sv_instance;
+}
+fn OpenGLESImageExclusionUtil__sset_instance(i64 v_v) -> i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    OpenGLESImageExclusionUtil__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLESImageExclusionUtil__clinit() -> i64 {
+    if OpenGLESImageExclusionUtil__sinit != 0 {
+        return 0;
+    }
+    OpenGLESImageExclusionUtil__sinit = 1;
+    Object__clinit();
+    OpenGLESImageExclusionUtil__sv_instance = OpenGLESImageExclusionUtil__new_0();
+    return 0;
+}
+fn OpenGLESImageExclusionUtil__initFields(i64 v_this) -> i64 {
+    OpenGLESImageExclusionUtil__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESImageExclusionUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLESImageExclusionUtil__initFields(v_this);
+}
+fn OpenGLESImageExclusionUtil__new_0() -> i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESImageExclusionUtil, jsize_OpenGLESImageExclusionUtil);
+    OpenGLESImageExclusionUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESImageExclusionUtil__s_getInstance_0() -> i64 {
+    OpenGLESImageExclusionUtil__clinit();
+    return OpenGLESImageExclusionUtil__sget_instance();
+}
+fn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(i64 v_this, i64 p_image) -> i64 {
+    l_image: i64 = p_image;
+    return 0;
+}
+

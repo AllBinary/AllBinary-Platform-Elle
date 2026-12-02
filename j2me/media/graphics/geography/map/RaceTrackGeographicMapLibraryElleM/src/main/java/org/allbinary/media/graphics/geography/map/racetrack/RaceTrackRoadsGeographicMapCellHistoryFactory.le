@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass RaceTrackRoadsGeographicMapCellHistoryFactory extends Object
+let RaceTrackRoadsGeographicMapCellHistoryFactory__sinit: i64 = 0;
+let RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory: i64 = 0;
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory() -> i64 {
+    RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    return RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__sset_geographicMapCellHistory(i64 v_v) -> i64 {
+    RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = v_v;
+    return v_v;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__clinit() -> i64 {
+    if RaceTrackRoadsGeographicMapCellHistoryFactory__sinit != 0 {
+        return 0;
+    }
+    RaceTrackRoadsGeographicMapCellHistoryFactory__sinit = 1;
+    Object__clinit();
+    RaceTrackRoadsGeographicMapCellHistoryFactory__sv_geographicMapCellHistory = GeographicMapCellHistory__new_0();
+    return 0;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RaceTrackRoadsGeographicMapCellHistoryFactory__initFields(v_this);
+    return 0;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__new_0() -> i64 {
+    RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    v_this: i64 = jnew(jcid_RaceTrackRoadsGeographicMapCellHistoryFactory, jsize_RaceTrackRoadsGeographicMapCellHistoryFactory);
+    RaceTrackRoadsGeographicMapCellHistoryFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0() -> i64 {
+    RaceTrackRoadsGeographicMapCellHistoryFactory__clinit();
+    return RaceTrackRoadsGeographicMapCellHistoryFactory__sget_geographicMapCellHistory();
+}
+

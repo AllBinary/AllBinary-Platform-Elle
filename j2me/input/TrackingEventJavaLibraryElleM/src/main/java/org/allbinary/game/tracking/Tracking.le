@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.tracking
+// jclass Tracking extends Object
+let Tracking__sinit: i64 = 0;
+fn Tracking__clinit() -> i64 {
+    if Tracking__sinit != 0 {
+        return 0;
+    }
+    Tracking__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Tracking__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Tracking__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Tracking__initFields(v_this);
+    return 0;
+}
+fn Tracking__new_0() -> i64 {
+    Tracking__clinit();
+    v_this: i64 = jnew(jcid_Tracking, jsize_Tracking);
+    Tracking__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Tracking__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

@@ -1,0 +1,36 @@
+// jpackage org.allbinary.logic.math
+// jclass PrimitiveFloatUtil extends Object
+let PrimitiveFloatUtil__sinit: i64 = 0;
+fn PrimitiveFloatUtil__clinit() -> i64 {
+    if PrimitiveFloatUtil__sinit != 0 {
+        return 0;
+    }
+    PrimitiveFloatUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PrimitiveFloatUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PrimitiveFloatUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PrimitiveFloatUtil__initFields(v_this);
+    return 0;
+}
+fn PrimitiveFloatUtil__new_0() -> i64 {
+    PrimitiveFloatUtil__clinit();
+    v_this: i64 = jnew(jcid_PrimitiveFloatUtil, jsize_PrimitiveFloatUtil);
+    PrimitiveFloatUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PrimitiveFloatUtil__s_getArrayInstance_0() -> i64 {
+    PrimitiveFloatUtil__clinit();
+    return jr_newArray(0);
+}
+

@@ -1,0 +1,62 @@
+// jpackage views.admin.payment.gateway
+// jclass PaymentGatewayViewAbstract extends TransformInfoHttpComposite
+// jfield PaymentGatewayViewAbstract paymentGatewayPrimaryKey
+let PaymentGatewayViewAbstract__sinit: i64 = 0;
+fn PaymentGatewayViewAbstract__clinit() -> i64 {
+    if PaymentGatewayViewAbstract__sinit != 0 {
+        return 0;
+    }
+    PaymentGatewayViewAbstract__sinit = 1;
+    TransformInfoHttpComposite__clinit();
+    return 0;
+}
+fn PaymentGatewayViewAbstract__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentGatewayViewAbstract__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    TransformInfoHttpComposite__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentGatewayViewAbstract__initFields(v_this);
+    jm_getFormData_1__hO(v_this, jm_getRequest_0(jm_getPageContext_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaymentGatewayViewAbstract__new_1(i64 p_transformInfoInterface) -> i64 {
+    PaymentGatewayViewAbstract__clinit();
+    v_this: i64 = jnew(jcid_PaymentGatewayViewAbstract, jsize_PaymentGatewayViewAbstract);
+    PaymentGatewayViewAbstract__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentGatewayViewAbstract__m_getFormData_1__pO(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    l_storeName: i64 = jm_getStoreName_0(jm_getWeblisketSession_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_gatewayName: i64 = jm_getParameter_1__hS(l_request, jm_toString_0(PaymentGatewayData__sget_NAME()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setPaymentGatewayPrimaryKey_1__hO(v_this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0(i64 v_this) -> i64 {
+    return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(v_this);
+}
+fn PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(i64 v_this, i64 p_paymentGatewayPrimaryKey) -> i64 {
+    l_paymentGatewayPrimaryKey: i64 = p_paymentGatewayPrimaryKey;
+    PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(v_this, l_paymentGatewayPrimaryKey);
+    return 0;
+}
+

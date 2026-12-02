@@ -1,0 +1,60 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+// jclass HtmlMetaData extends Object
+// jfield HtmlMetaData NAME LABEL VALUE
+let HtmlMetaData__sinit: i64 = 0;
+let HtmlMetaData__sv_instance: i64 = 0;
+fn HtmlMetaData__sget_instance() -> i64 {
+    HtmlMetaData__clinit();
+    return HtmlMetaData__sv_instance;
+}
+fn HtmlMetaData__sset_instance(i64 v_v) -> i64 {
+    HtmlMetaData__clinit();
+    HtmlMetaData__sv_instance = v_v;
+    return v_v;
+}
+fn HtmlMetaData__clinit() -> i64 {
+    if HtmlMetaData__sinit != 0 {
+        return 0;
+    }
+    HtmlMetaData__sinit = 1;
+    Object__clinit();
+    HtmlMetaData__sv_instance = HtmlMetaData__new_0();
+    return 0;
+}
+fn HtmlMetaData__initFields(i64 v_this) -> i64 {
+    HtmlMetaData__uset_NAME(v_this, jr_str(jr_lit("HTMLMETA_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlMetaData__uset_LABEL(v_this, jr_str(jr_lit("HTMLMETA_LABEL")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlMetaData__uset_VALUE(v_this, jr_str(jr_lit("meta")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlMetaData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlMetaData__initFields(v_this);
+    return 0;
+}
+fn HtmlMetaData__new_0() -> i64 {
+    HtmlMetaData__clinit();
+    v_this: i64 = jnew(jcid_HtmlMetaData, jsize_HtmlMetaData);
+    HtmlMetaData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlMetaData__s_getInstance_0() -> i64 {
+    HtmlMetaData__clinit();
+    return HtmlMetaData__sget_instance();
+}
+

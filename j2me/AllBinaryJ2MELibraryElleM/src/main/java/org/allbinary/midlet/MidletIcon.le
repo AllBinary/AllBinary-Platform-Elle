@@ -1,0 +1,42 @@
+// jpackage org.allbinary.midlet
+// jclass MidletIcon extends Object
+let MidletIcon__sinit: i64 = 0;
+let MidletIcon__sv_RESOURCE: i64 = 0;
+fn MidletIcon__sget_RESOURCE() -> i64 {
+    MidletIcon__clinit();
+    return MidletIcon__sv_RESOURCE;
+}
+fn MidletIcon__sset_RESOURCE(i64 v_v) -> i64 {
+    MidletIcon__clinit();
+    MidletIcon__sv_RESOURCE = v_v;
+    return v_v;
+}
+fn MidletIcon__clinit() -> i64 {
+    if MidletIcon__sinit != 0 {
+        return 0;
+    }
+    MidletIcon__sinit = 1;
+    Object__clinit();
+    MidletIcon__sv_RESOURCE = jr_str(jr_lit("icon"));
+    return 0;
+}
+fn MidletIcon__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MidletIcon__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MidletIcon__initFields(v_this);
+}
+fn MidletIcon__new_0() -> i64 {
+    MidletIcon__clinit();
+    v_this: i64 = jnew(jcid_MidletIcon, jsize_MidletIcon);
+    MidletIcon__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

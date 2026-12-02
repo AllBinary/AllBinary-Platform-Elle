@@ -1,0 +1,103 @@
+// jpackage org.allbinary.game.collision
+// jclass CollidableBaseBehavior extends Object implements CollidableInterface
+// jfield CollidableBaseBehavior logUtil commonStrings layerCollisionUtil collidable
+let CollidableBaseBehavior__sinit: i64 = 0;
+fn CollidableBaseBehavior__clinit() -> i64 {
+    if CollidableBaseBehavior__sinit != 0 {
+        return 0;
+    }
+    CollidableBaseBehavior__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CollidableBaseBehavior__initFields(i64 v_this) -> i64 {
+    CollidableBaseBehavior__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableBaseBehavior__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableBaseBehavior__uset_layerCollisionUtil(v_this, LayerCollisionUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableBaseBehavior__uset_collidable(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableBaseBehavior__init_1(i64 v_this, i64 p_collidable) -> i64 {
+    l_collidable: i64 = p_collidable;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableBaseBehavior__initFields(v_this);
+    CollidableBaseBehavior__uset_collidable(v_this, l_collidable);
+    return 0;
+}
+fn CollidableBaseBehavior__new_1(i64 p_collidable) -> i64 {
+    CollidableBaseBehavior__clinit();
+    v_this: i64 = jnew(jcid_CollidableBaseBehavior, jsize_CollidableBaseBehavior);
+    CollidableBaseBehavior__init_1(v_this, p_collidable);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollidableBaseBehavior__m_update_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn CollidableBaseBehavior__m_getName_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+fn CollidableBaseBehavior__m_setCollidable_1__pZ(i64 v_this, i64 p_collidable) -> i64 {
+    l_collidable: i64 = p_collidable;
+    CollidableBaseBehavior__uset_collidable(v_this, l_collidable);
+    return 0;
+}
+fn CollidableBaseBehavior__m_isCollidable_1__pO(i64 v_this, i64 p_ownerLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    return CollidableBaseBehavior__uget_collidable(v_this);
+}
+fn CollidableBaseBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(v_this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(v_this)))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableBaseBehavior__m_isCollision_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collisionLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collisionLayer: i64 = p_collisionLayer;
+    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(v_this), l_ownerLayer, l_collisionLayer);
+}
+fn CollidableBaseBehavior__m_isCollisionInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(v_this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+}
+fn CollidableBaseBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableBaseBehavior__m_paint_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_graphics) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+fn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());
+}
+

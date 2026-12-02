@@ -1,0 +1,87 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+// jclass MouseActionScriptInputData extends Object
+let MouseActionScriptInputData__sinit: i64 = 0;
+let MouseActionScriptInputData__sv_NAME: i64 = 0;
+fn MouseActionScriptInputData__sget_NAME() -> i64 {
+    MouseActionScriptInputData__clinit();
+    return MouseActionScriptInputData__sv_NAME;
+}
+fn MouseActionScriptInputData__sset_NAME(i64 v_v) -> i64 {
+    MouseActionScriptInputData__clinit();
+    MouseActionScriptInputData__sv_NAME = v_v;
+    return v_v;
+}
+let MouseActionScriptInputData__sv_BUTTONS: i64 = 0;
+fn MouseActionScriptInputData__sget_BUTTONS() -> i64 {
+    MouseActionScriptInputData__clinit();
+    return MouseActionScriptInputData__sv_BUTTONS;
+}
+fn MouseActionScriptInputData__sset_BUTTONS(i64 v_v) -> i64 {
+    MouseActionScriptInputData__clinit();
+    MouseActionScriptInputData__sv_BUTTONS = v_v;
+    return v_v;
+}
+let MouseActionScriptInputData__sv_MOVE: i64 = 0;
+fn MouseActionScriptInputData__sget_MOVE() -> i64 {
+    MouseActionScriptInputData__clinit();
+    return MouseActionScriptInputData__sv_MOVE;
+}
+fn MouseActionScriptInputData__sset_MOVE(i64 v_v) -> i64 {
+    MouseActionScriptInputData__clinit();
+    MouseActionScriptInputData__sv_MOVE = v_v;
+    return v_v;
+}
+let MouseActionScriptInputData__sv_MOVE_X: i64 = 0;
+fn MouseActionScriptInputData__sget_MOVE_X() -> i64 {
+    MouseActionScriptInputData__clinit();
+    return MouseActionScriptInputData__sv_MOVE_X;
+}
+fn MouseActionScriptInputData__sset_MOVE_X(i64 v_v) -> i64 {
+    MouseActionScriptInputData__clinit();
+    MouseActionScriptInputData__sv_MOVE_X = v_v;
+    return v_v;
+}
+let MouseActionScriptInputData__sv_MOVE_Y: i64 = 0;
+fn MouseActionScriptInputData__sget_MOVE_Y() -> i64 {
+    MouseActionScriptInputData__clinit();
+    return MouseActionScriptInputData__sv_MOVE_Y;
+}
+fn MouseActionScriptInputData__sset_MOVE_Y(i64 v_v) -> i64 {
+    MouseActionScriptInputData__clinit();
+    MouseActionScriptInputData__sv_MOVE_Y = v_v;
+    return v_v;
+}
+fn MouseActionScriptInputData__clinit() -> i64 {
+    if MouseActionScriptInputData__sinit != 0 {
+        return 0;
+    }
+    MouseActionScriptInputData__sinit = 1;
+    Object__clinit();
+    MouseActionScriptInputData__sv_NAME = jr_str(jr_lit("MOUSE_ACTION_INPUT_NAME"));
+    MouseActionScriptInputData__sv_BUTTONS = jr_str(jr_lit("MOUSE_ACTION_INPUT_BUTTONS"));
+    MouseActionScriptInputData__sv_MOVE = jr_str(jr_lit("MOUSE_ACTION_INPUT_MOVE"));
+    MouseActionScriptInputData__sv_MOVE_X = jr_str(jr_lit("MOUSE_ACTION_INPUT_MOVE_X"));
+    MouseActionScriptInputData__sv_MOVE_Y = jr_str(jr_lit("MOUSE_ACTION_INPUT_MOVE_Y"));
+    return 0;
+}
+fn MouseActionScriptInputData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MouseActionScriptInputData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MouseActionScriptInputData__initFields(v_this);
+    return 0;
+}
+fn MouseActionScriptInputData__new_0() -> i64 {
+    MouseActionScriptInputData__clinit();
+    v_this: i64 = jnew(jcid_MouseActionScriptInputData, jsize_MouseActionScriptInputData);
+    MouseActionScriptInputData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,175 @@
+// jpackage org.allbinary.logic.control.workflow
+// jclass TagWorkFlowFactory extends Object
+// jfield TagWorkFlowFactory logUtil
+let TagWorkFlowFactory__sinit: i64 = 0;
+let TagWorkFlowFactory__sv_instance: i64 = 0;
+fn TagWorkFlowFactory__sget_instance() -> i64 {
+    TagWorkFlowFactory__clinit();
+    return TagWorkFlowFactory__sv_instance;
+}
+fn TagWorkFlowFactory__sset_instance(i64 v_v) -> i64 {
+    TagWorkFlowFactory__clinit();
+    TagWorkFlowFactory__sv_instance = v_v;
+    return v_v;
+}
+fn TagWorkFlowFactory__clinit() -> i64 {
+    if TagWorkFlowFactory__sinit != 0 {
+        return 0;
+    }
+    TagWorkFlowFactory__sinit = 1;
+    Object__clinit();
+    TagWorkFlowFactory__sv_instance = TagWorkFlowFactory__new_0();
+    return 0;
+}
+fn TagWorkFlowFactory__initFields(i64 v_this) -> i64 {
+    TagWorkFlowFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TagWorkFlowFactory__s_getInstance_0() -> i64 {
+    TagWorkFlowFactory__clinit();
+    return TagWorkFlowFactory__sget_instance();
+}
+fn TagWorkFlowFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TagWorkFlowFactory__initFields(v_this);
+    return 0;
+}
+fn TagWorkFlowFactory__new_0() -> i64 {
+    TagWorkFlowFactory__clinit();
+    v_this: i64 = jnew(jcid_TagWorkFlowFactory, jsize_TagWorkFlowFactory);
+    TagWorkFlowFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TagWorkFlowFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_abeClientInformation, i64 p_propertiesHashMap, i64 p_pageContext) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_propertiesHashMap: i64 = p_propertiesHashMap;
+    l_pageContext: i64 = p_pageContext;
+    while true {
+        l_workFlowClassName: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+        if jexc != 0 {
+            break;
+        }
+        l_params: i64 = jr_newArray(2);
+        if jexc != 0 {
+            break;
+        }
+        l_classes: i64 = jr_newArray(2);
+        if jexc != 0 {
+            break;
+        }
+        jr_aset(l_classes, 0, jr_classNameOf(l_propertiesHashMap));
+        if jexc != 0 {
+            break;
+        }
+        jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jr_lit("javax.servlet.jsp.PageContext"))));
+        if jexc != 0 {
+            break;
+        }
+        jr_aset(l_params, 0, l_propertiesHashMap);
+        if jexc != 0 {
+            break;
+        }
+        jr_aset(l_params, 1, l_pageContext);
+        if jexc != 0 {
+            break;
+        }
+        return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params);
+    }
+    if jexc != 0 && jr_catch(jcid_LicensingException) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_workFlowClassName_d1: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            if jexc != 0 {
+                return 0;
+            }
+            l_stringBuffer: i64 = StringMaker__new_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Failed To Get Instance: ")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, l_workFlowClassName_d1);
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("->")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(TagWorkFlowFactory__sget_instance()));
+            if jexc != 0 {
+                return 0;
+            }
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSOSU(TagWorkFlowFactory__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), v_this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e_d1: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_workFlowClassName_d2: i64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            if jexc != 0 {
+                return 0;
+            }
+            l_stringBuffer_d1: i64 = StringMaker__new_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer_d1, jr_str(jr_lit("Failed To Get Instance: ")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer_d1, l_workFlowClassName_d2);
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer_d1, jr_str(jr_lit("->")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer_d1, jr_classNameOf(TagWorkFlowFactory__sget_instance()));
+            if jexc != 0 {
+                return 0;
+            }
+            l_commonStrings_d1: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSOSU(TagWorkFlowFactory__uget_logUtil(v_this), jm_toString_0(l_stringBuffer_d1), v_this, jgetf_GET_INSTANCE(l_commonStrings_d1), l_e_d1);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e_d1);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

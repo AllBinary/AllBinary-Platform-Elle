@@ -1,0 +1,64 @@
+// jpackage org.allbinary.android.activity
+// jclass NullKeyInputViewComposite extends Object implements KeyInputViewCompositeInterface
+let NullKeyInputViewComposite__sinit: i64 = 0;
+let NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE: i64 = 0;
+fn NullKeyInputViewComposite__sget_NULL_KEY_INPUT_VIEW_COMPOSITE() -> i64 {
+    NullKeyInputViewComposite__clinit();
+    return NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE;
+}
+fn NullKeyInputViewComposite__sset_NULL_KEY_INPUT_VIEW_COMPOSITE(i64 v_v) -> i64 {
+    NullKeyInputViewComposite__clinit();
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = v_v;
+    return v_v;
+}
+fn NullKeyInputViewComposite__clinit() -> i64 {
+    if NullKeyInputViewComposite__sinit != 0 {
+        return 0;
+    }
+    NullKeyInputViewComposite__sinit = 1;
+    Object__clinit();
+    NullKeyInputViewComposite__sv_NULL_KEY_INPUT_VIEW_COMPOSITE = NullKeyInputViewComposite__new_0();
+    return 0;
+}
+fn NullKeyInputViewComposite__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullKeyInputViewComposite__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullKeyInputViewComposite__initFields(v_this);
+}
+fn NullKeyInputViewComposite__new_0() -> i64 {
+    NullKeyInputViewComposite__clinit();
+    v_this: i64 = jnew(jcid_NullKeyInputViewComposite, jsize_NullKeyInputViewComposite);
+    NullKeyInputViewComposite__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullKeyInputViewComposite__m_setKeyInputView_1__pO(i64 v_this, i64 p_keyInputView) -> i64 {
+    l_keyInputView: i64 = p_keyInputView;
+    return 0;
+}
+fn NullKeyInputViewComposite__m_getRootView_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullKeyInputViewComposite__m_getView_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullKeyInputViewComposite__m_runOnUiThread_1__pO(i64 v_this, i64 p_action) -> i64 {
+    l_action: i64 = p_action;
+    return 0;
+}
+

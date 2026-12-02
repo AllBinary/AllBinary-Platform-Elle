@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.terrain
+// jclass BasicTerrainInfo extends Object
+// jfield BasicTerrainInfo angle
+let BasicTerrainInfo__sinit: i64 = 0;
+let BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO: i64 = 0;
+fn BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO() -> i64 {
+    BasicTerrainInfo__clinit();
+    return BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO;
+}
+fn BasicTerrainInfo__sset_NULL_BASIC_TERRAIN_INFO(i64 v_v) -> i64 {
+    BasicTerrainInfo__clinit();
+    BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = v_v;
+    return v_v;
+}
+fn BasicTerrainInfo__clinit() -> i64 {
+    if BasicTerrainInfo__sinit != 0 {
+        return 0;
+    }
+    BasicTerrainInfo__sinit = 1;
+    Object__clinit();
+    BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = BasicTerrainInfo__new_1(jgetf_NOT_ANGLE(AngleFactory__s_getInstance_0()));
+    return 0;
+}
+fn BasicTerrainInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicTerrainInfo__init_1(i64 v_this, i64 p_angle) -> i64 {
+    l_angle: i64 = p_angle;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTerrainInfo__initFields(v_this);
+    BasicTerrainInfo__uset_angle(v_this, l_angle);
+    return 0;
+}
+fn BasicTerrainInfo__new_1(i64 p_angle) -> i64 {
+    BasicTerrainInfo__clinit();
+    v_this: i64 = jnew(jcid_BasicTerrainInfo, jsize_BasicTerrainInfo);
+    BasicTerrainInfo__init_1(v_this, p_angle);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicTerrainInfo__m_getAngle_0(i64 v_this) -> i64 {
+    return BasicTerrainInfo__uget_angle(v_this);
+}
+fn BasicTerrainInfo__m_setAngle_1__pO(i64 v_this, i64 p_angle) -> i64 {
+    l_angle: i64 = p_angle;
+    BasicTerrainInfo__uset_angle(v_this, l_angle);
+    return 0;
+}
+

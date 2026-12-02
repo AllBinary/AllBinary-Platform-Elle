@@ -1,0 +1,12 @@
+// jpackage org.allbinary.graphics.font
+// jinterface UpdateMyFontInterface
+// jabstract UpdateMyFontInterface updateMeasurement_1
+let UpdateMyFontInterface__sinit: i64 = 0;
+fn UpdateMyFontInterface__clinit() -> i64 {
+    if UpdateMyFontInterface__sinit != 0 {
+        return 0;
+    }
+    UpdateMyFontInterface__sinit = 1;
+    return 0;
+}
+

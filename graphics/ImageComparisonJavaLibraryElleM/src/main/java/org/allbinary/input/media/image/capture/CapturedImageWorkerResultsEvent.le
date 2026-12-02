@@ -1,0 +1,52 @@
+// jpackage org.allbinary.input.media.image.capture
+// jclass CapturedImageWorkerResultsEvent extends AllBinaryEventObject
+// jfield CapturedImageWorkerResultsEvent frame bufferedImage
+let CapturedImageWorkerResultsEvent__sinit: i64 = 0;
+fn CapturedImageWorkerResultsEvent__clinit() -> i64 {
+    if CapturedImageWorkerResultsEvent__sinit != 0 {
+        return 0;
+    }
+    CapturedImageWorkerResultsEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn CapturedImageWorkerResultsEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CapturedImageWorkerResultsEvent__init_3(i64 v_this, i64 p_anyType, i64 p_frame, i64 p_bufferedImage) -> i64 {
+    l_anyType: i64 = p_anyType;
+    l_frame: i64 = p_frame;
+    l_bufferedImage: i64 = p_bufferedImage;
+    AllBinaryEventObject__init_1(v_this, l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    CapturedImageWorkerResultsEvent__initFields(v_this);
+    CapturedImageWorkerResultsEvent__uset_frame(v_this, l_frame);
+    jm_setBufferedImage_1__hO(v_this, l_bufferedImage);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CapturedImageWorkerResultsEvent__new_3(i64 p_anyType, i64 p_frame, i64 p_bufferedImage) -> i64 {
+    CapturedImageWorkerResultsEvent__clinit();
+    v_this: i64 = jnew(jcid_CapturedImageWorkerResultsEvent, jsize_CapturedImageWorkerResultsEvent);
+    CapturedImageWorkerResultsEvent__init_3(v_this, p_anyType, p_frame, p_bufferedImage);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CapturedImageWorkerResultsEvent__m_getBufferedImage_0(i64 v_this) -> i64 {
+    return CapturedImageWorkerResultsEvent__uget_bufferedImage(v_this);
+}
+fn CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO(i64 v_this, i64 p_bufferedImage) -> i64 {
+    l_bufferedImage: i64 = p_bufferedImage;
+    CapturedImageWorkerResultsEvent__uset_bufferedImage(v_this, l_bufferedImage);
+    return 0;
+}
+fn CapturedImageWorkerResultsEvent__m_getFrame_0(i64 v_this) -> i64 {
+    return CapturedImageWorkerResultsEvent__uget_frame(v_this);
+}
+

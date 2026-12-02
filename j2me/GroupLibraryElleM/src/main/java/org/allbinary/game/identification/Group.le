@@ -1,0 +1,90 @@
+// jpackage org.allbinary.game.identification
+// jclass Group extends Object implements GroupInterface
+// jfield Group name teamId string
+let Group__sinit: i64 = 0;
+fn Group__clinit() -> i64 {
+    if Group__sinit != 0 {
+        return 0;
+    }
+    Group__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Group__initFields(i64 v_this) -> i64 {
+    Group__uset_name(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    Group__uset_string(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Group__init_2(i64 v_this, i64 p_teamName, i64 p_teamId) -> i64 {
+    l_teamName: i64 = p_teamName;
+    l_teamId: i64 = p_teamId;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Group__initFields(v_this);
+    Group__uset_teamId(v_this, l_teamId);
+    jm_setName_1__hS(v_this, l_teamName);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Group__new_2(i64 p_teamName, i64 p_teamId) -> i64 {
+    Group__clinit();
+    v_this: i64 = jnew(jcid_Group, jsize_Group);
+    Group__init_2(v_this, p_teamName, p_teamId);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Group__m_getGroupName_0(i64 v_this) -> i64 {
+    return Group__uget_name(v_this);
+}
+fn Group__m_setName_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    Group__uset_name(v_this, l_name);
+    l_groupCommonFactory: i64 = GroupCommonFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Group__uget_name(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    Group__uset_string(v_this, jm_toString_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Group__m_getGroupId_0(i64 v_this) -> i64 {
+    return Group__uget_teamId(v_this);
+}
+fn Group__m_toString_0(i64 v_this) -> i64 {
+    return Group__uget_string(v_this);
+}
+

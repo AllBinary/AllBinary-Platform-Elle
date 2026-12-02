@@ -1,0 +1,58 @@
+// jpackage org.allbinary.game.combat.damage
+// jclass DamageableBaseBehavior extends Object implements DamageableInterface
+let DamageableBaseBehavior__sinit: i64 = 0;
+let DamageableBaseBehavior__sv_instance: i64 = 0;
+fn DamageableBaseBehavior__sget_instance() -> i64 {
+    DamageableBaseBehavior__clinit();
+    return DamageableBaseBehavior__sv_instance;
+}
+fn DamageableBaseBehavior__sset_instance(i64 v_v) -> i64 {
+    DamageableBaseBehavior__clinit();
+    DamageableBaseBehavior__sv_instance = v_v;
+    return v_v;
+}
+fn DamageableBaseBehavior__clinit() -> i64 {
+    if DamageableBaseBehavior__sinit != 0 {
+        return 0;
+    }
+    DamageableBaseBehavior__sinit = 1;
+    Object__clinit();
+    DamageableBaseBehavior__sv_instance = DamageableBaseBehavior__new_0();
+    return 0;
+}
+fn DamageableBaseBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DamageableBaseBehavior__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DamageableBaseBehavior__initFields(v_this);
+}
+fn DamageableBaseBehavior__new_0() -> i64 {
+    DamageableBaseBehavior__clinit();
+    v_this: i64 = jnew(jcid_DamageableBaseBehavior, jsize_DamageableBaseBehavior);
+    DamageableBaseBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DamageableBaseBehavior__s_getInstance_0() -> i64 {
+    DamageableBaseBehavior__clinit();
+    return DamageableBaseBehavior__sget_instance();
+}
+fn DamageableBaseBehavior__m_getName_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+fn DamageableBaseBehavior__m_damage_2__pII(i64 v_this, i64 p_damage, i64 p_damageType) -> i64 {
+    l_damage: i64 = p_damage;
+    l_damageType: i64 = p_damageType;
+    return 0;
+}
+fn DamageableBaseBehavior__m_getDamage_1__pI(i64 v_this, i64 p_damageType) -> i64 {
+    l_damageType: i64 = p_damageType;
+    return 6000;
+}
+

@@ -1,0 +1,167 @@
+// jpackage org.allbinary.animation
+// jclass VectorRotationGenerator extends Object
+// jfield VectorRotationGenerator logUtil vectorAnimationUtil angleFactory
+let VectorRotationGenerator__sinit: i64 = 0;
+let VectorRotationGenerator__sv_instance: i64 = 0;
+fn VectorRotationGenerator__sget_instance() -> i64 {
+    VectorRotationGenerator__clinit();
+    return VectorRotationGenerator__sv_instance;
+}
+fn VectorRotationGenerator__sset_instance(i64 v_v) -> i64 {
+    VectorRotationGenerator__clinit();
+    VectorRotationGenerator__sv_instance = v_v;
+    return v_v;
+}
+fn VectorRotationGenerator__clinit() -> i64 {
+    if VectorRotationGenerator__sinit != 0 {
+        return 0;
+    }
+    VectorRotationGenerator__sinit = 1;
+    Object__clinit();
+    VectorRotationGenerator__sv_instance = VectorRotationGenerator__new_0();
+    return 0;
+}
+fn VectorRotationGenerator__initFields(i64 v_this) -> i64 {
+    VectorRotationGenerator__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorRotationGenerator__uset_vectorAnimationUtil(v_this, VectorAnimationUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorRotationGenerator__uset_angleFactory(v_this, AngleFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VectorRotationGenerator__s_getInstance_0() -> i64 {
+    VectorRotationGenerator__clinit();
+    return VectorRotationGenerator__sget_instance();
+}
+fn VectorRotationGenerator__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    VectorRotationGenerator__initFields(v_this);
+    return 0;
+}
+fn VectorRotationGenerator__new_0() -> i64 {
+    VectorRotationGenerator__clinit();
+    v_this: i64 = jnew(jcid_VectorRotationGenerator, jsize_VectorRotationGenerator);
+    VectorRotationGenerator__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn VectorRotationGenerator__m_getInstance_1__pO(i64 v_this, i64 p_vectorRotationInfo) -> i64 {
+    l_vectorRotationInfo: i64 = p_vectorRotationInfo;
+    return jm_getInstanceFrames_4__hIIUI(v_this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
+}
+fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(i64 v_this, i64 p_width, i64 p_height, i64 p_points, i64 p_frames) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_points: i64 = p_points;
+    l_frames: i64 = p_frames;
+    while true {
+        l_totalAngle: i64 = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(v_this));
+        l_angleIncrement: i64 = jidiv(l_totalAngle, l_frames);
+        l_pointsBasicArrayList: i64 = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement));
+        if jexc != 0 {
+            break;
+        }
+        l_pointBasicArrayList: i64 = BasicArrayListS__new_1(jr_alen(l_points));
+        if jexc != 0 {
+            break;
+        }
+        l_pointFactory: i64 = PointFactory__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        l_size: i64 = jr_alen(l_points);
+        {
+            l_index: i64 = 0;
+            v_jfirst_N69311: i64 = 1;
+            while true {
+                if v_jfirst_N69311 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N69311 = 0;
+                if jt(l_index < l_size) == 0 {
+                    break;
+                }
+                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        l_index_d1: i64 = 0;
+        while jt(l_index_d1 < l_totalAngle) {
+            jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(v_this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(v_this), l_index_d1)));
+            if jexc != 0 {
+                break;
+            }
+            l_index_d1 = ji(l_index_d1 + l_angleIncrement);
+        }
+        if jexc != 0 {
+            break;
+        }
+        l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(v_this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        if jexc != 0 {
+            break;
+        }
+        return l_newPoints;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(VectorRotationGenerator__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO(i64 v_this, i64 p_width, i64 p_height, i64 p_pointBasicArrayList, i64 p_angle) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_pointBasicArrayList: i64 = p_pointBasicArrayList;
+    l_angle: i64 = p_angle;
+    l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_createMatrix_0(l_graphicsPipe);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, ji(0 - jishr(l_width, 1)), ji(0 - jishr(l_height, 1)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, jishr(l_width, 1), jishr(l_height, 1));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getMatrix_0(l_graphicsPipe);
+}
+

@@ -1,0 +1,59 @@
+// jpackage org.allbinary.logic.communication.http.file.upload
+// jclass FileUploadData extends Object
+// jfield FileUploadData FILE UPLOAD_TO_FILE_PATH FILE_DATA
+let FileUploadData__sinit: i64 = 0;
+let FileUploadData__sv_instance: i64 = 0;
+fn FileUploadData__sget_instance() -> i64 {
+    FileUploadData__clinit();
+    return FileUploadData__sv_instance;
+}
+fn FileUploadData__sset_instance(i64 v_v) -> i64 {
+    FileUploadData__clinit();
+    FileUploadData__sv_instance = v_v;
+    return v_v;
+}
+fn FileUploadData__clinit() -> i64 {
+    if FileUploadData__sinit != 0 {
+        return 0;
+    }
+    FileUploadData__sinit = 1;
+    Object__clinit();
+    FileUploadData__sv_instance = FileUploadData__new_0();
+    return 0;
+}
+fn FileUploadData__initFields(i64 v_this) -> i64 {
+    FileUploadData__uset_FILE(v_this, jr_str(jr_lit("download_file_permissions.xml")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileUploadData__uset_UPLOAD_TO_FILE_PATH(v_this, jr_str(jr_lit("FILE_UPLOAD_UPLOAD_TO_FILE_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileUploadData__uset_FILE_DATA(v_this, jr_str(jr_lit("FILE_UPLOAD_FILE_DATA")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileUploadData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return FileUploadData__initFields(v_this);
+}
+fn FileUploadData__new_0() -> i64 {
+    FileUploadData__clinit();
+    v_this: i64 = jnew(jcid_FileUploadData, jsize_FileUploadData);
+    FileUploadData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FileUploadData__s_getInstance_0() -> i64 {
+    FileUploadData__clinit();
+    return FileUploadData__sget_instance();
+}
+

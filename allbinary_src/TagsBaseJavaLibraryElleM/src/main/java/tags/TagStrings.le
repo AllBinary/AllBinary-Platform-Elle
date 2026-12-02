@@ -1,0 +1,51 @@
+// jpackage tags
+// jclass TagStrings extends Object
+// jfield TagStrings DO_START_TAG
+let TagStrings__sinit: i64 = 0;
+let TagStrings__sv_instance: i64 = 0;
+fn TagStrings__sget_instance() -> i64 {
+    TagStrings__clinit();
+    return TagStrings__sv_instance;
+}
+fn TagStrings__sset_instance(i64 v_v) -> i64 {
+    TagStrings__clinit();
+    TagStrings__sv_instance = v_v;
+    return v_v;
+}
+fn TagStrings__clinit() -> i64 {
+    if TagStrings__sinit != 0 {
+        return 0;
+    }
+    TagStrings__sinit = 1;
+    Object__clinit();
+    TagStrings__sv_instance = TagStrings__new_0();
+    return 0;
+}
+fn TagStrings__initFields(i64 v_this) -> i64 {
+    TagStrings__uset_DO_START_TAG(v_this, jr_str(jr_lit("doStartTag")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TagStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TagStrings__initFields(v_this);
+}
+fn TagStrings__new_0() -> i64 {
+    TagStrings__clinit();
+    v_this: i64 = jnew(jcid_TagStrings, jsize_TagStrings);
+    TagStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TagStrings__s_getInstance_0() -> i64 {
+    TagStrings__clinit();
+    return TagStrings__sget_instance();
+}
+

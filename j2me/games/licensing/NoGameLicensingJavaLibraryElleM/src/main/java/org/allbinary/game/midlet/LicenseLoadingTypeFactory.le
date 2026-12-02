@@ -1,0 +1,63 @@
+// jpackage org.allbinary.game.midlet
+// jclass LicenseLoadingTypeFactory extends Object
+// jfield LicenseLoadingTypeFactory INITIAL_LOADING GAME_START LOGIN OTHER
+let LicenseLoadingTypeFactory__sinit: i64 = 0;
+let LicenseLoadingTypeFactory__sv_instance: i64 = 0;
+fn LicenseLoadingTypeFactory__sget_instance() -> i64 {
+    LicenseLoadingTypeFactory__clinit();
+    return LicenseLoadingTypeFactory__sv_instance;
+}
+fn LicenseLoadingTypeFactory__sset_instance(i64 v_v) -> i64 {
+    LicenseLoadingTypeFactory__clinit();
+    LicenseLoadingTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn LicenseLoadingTypeFactory__clinit() -> i64 {
+    if LicenseLoadingTypeFactory__sinit != 0 {
+        return 0;
+    }
+    LicenseLoadingTypeFactory__sinit = 1;
+    Object__clinit();
+    LicenseLoadingTypeFactory__sv_instance = LicenseLoadingTypeFactory__new_0();
+    return 0;
+}
+fn LicenseLoadingTypeFactory__initFields(i64 v_this) -> i64 {
+    LicenseLoadingTypeFactory__uset_INITIAL_LOADING(v_this, LicenseLoadingType__new_1(jr_str(jr_lit("Initial Loading"))));
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseLoadingTypeFactory__uset_GAME_START(v_this, LicenseLoadingType__new_1(jr_str(jr_lit("Game Start"))));
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseLoadingTypeFactory__uset_LOGIN(v_this, LicenseLoadingType__new_1(jr_str(jr_lit("Login"))));
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseLoadingTypeFactory__uset_OTHER(v_this, LicenseLoadingType__new_1(jr_str(jr_lit("Other/Usually The First Non Demo Level"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LicenseLoadingTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LicenseLoadingTypeFactory__initFields(v_this);
+}
+fn LicenseLoadingTypeFactory__new_0() -> i64 {
+    LicenseLoadingTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory);
+    LicenseLoadingTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseLoadingTypeFactory__s_getIntance_0() -> i64 {
+    LicenseLoadingTypeFactory__clinit();
+    return LicenseLoadingTypeFactory__sget_instance();
+}
+

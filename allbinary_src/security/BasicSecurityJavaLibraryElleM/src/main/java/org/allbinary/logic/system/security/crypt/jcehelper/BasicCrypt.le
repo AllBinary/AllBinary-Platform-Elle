@@ -1,0 +1,132 @@
+// jpackage org.allbinary.logic.system.security.crypt.jcehelper
+// jclass BasicCrypt extends Object implements CryptInterface
+// jfield BasicCrypt byteUtil key
+let BasicCrypt__sinit: i64 = 0;
+fn BasicCrypt__clinit() -> i64 {
+    if BasicCrypt__sinit != 0 {
+        return 0;
+    }
+    BasicCrypt__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BasicCrypt__initFields(i64 v_this) -> i64 {
+    BasicCrypt__uset_byteUtil(v_this, ByteUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicCrypt__init_1(i64 v_this, i64 p_keyAsString) -> i64 {
+    l_keyAsString: i64 = p_keyAsString;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicCrypt__initFields(v_this);
+    l_key: i64 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    while true {
+        l_key = jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("AbCrypt(alg,key)")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    BasicCrypt__uset_key(v_this, l_key);
+    return 0;
+}
+fn BasicCrypt__new_1(i64 p_keyAsString) -> i64 {
+    BasicCrypt__clinit();
+    v_this: i64 = jnew(jcid_BasicCrypt, jsize_BasicCrypt);
+    BasicCrypt__init_1(v_this, p_keyAsString);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicCrypt__m_encrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+    l_array: i64 = p_array;
+    while true {
+        return jm_mutilate_1__hA(v_this, l_array);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("Encrypt Failed")), v_this, jr_str(jr_lit("encrypt")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicCrypt__m_decrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+    l_array: i64 = p_array;
+    while true {
+        return jm_mutilate_1__hA(v_this, l_array);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("decrypt Failed")), v_this, jr_str(jr_lit("decrypt")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicCrypt__m_mutilate_1__pA(i64 v_this, i64 p_array) -> i64 {
+    l_array: i64 = p_array;
+    l_value: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67760: i64 = 1;
+        while true {
+            if v_jfirst_N67760 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67760 = 0;
+            if jt(l_index < jr_alen(BasicCrypt__uget_key(v_this))) == 0 {
+                break;
+            }
+            l_value = jr_aget(BasicCrypt__uget_key(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(v_this), l_array, l_value);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_array;
+}
+

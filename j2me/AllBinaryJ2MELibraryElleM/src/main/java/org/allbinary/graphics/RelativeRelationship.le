@@ -1,0 +1,76 @@
+// jpackage org.allbinary.graphics
+// jclass RelativeRelationship extends Object
+// jfield RelativeRelationship typesAllowedList x y z
+let RelativeRelationship__sinit: i64 = 0;
+let RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP: i64 = 0;
+fn RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP() -> i64 {
+    RelativeRelationship__clinit();
+    return RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP;
+}
+fn RelativeRelationship__sset_NULL_RELATIVE_RELATIONSHIP(i64 v_v) -> i64 {
+    RelativeRelationship__clinit();
+    RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = v_v;
+    return v_v;
+}
+fn RelativeRelationship__clinit() -> i64 {
+    if RelativeRelationship__sinit != 0 {
+        return 0;
+    }
+    RelativeRelationship__sinit = 1;
+    Object__clinit();
+    RelativeRelationship__sv_NULL_RELATIVE_RELATIONSHIP = RelativeRelationship__new_2(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    return 0;
+}
+fn RelativeRelationship__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RelativeRelationship__init_2(i64 v_this, i64 p_point, i64 p_typesAllowedList) -> i64 {
+    l_point: i64 = p_point;
+    l_typesAllowedList: i64 = p_typesAllowedList;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RelativeRelationship__initFields(v_this);
+    RelativeRelationship__uset_x(v_this, jm_getX_0(l_point));
+    if jexc != 0 {
+        return 0;
+    }
+    RelativeRelationship__uset_y(v_this, jm_getY_0(l_point));
+    if jexc != 0 {
+        return 0;
+    }
+    RelativeRelationship__uset_z(v_this, jm_getZ_0(l_point));
+    if jexc != 0 {
+        return 0;
+    }
+    RelativeRelationship__uset_typesAllowedList(v_this, l_typesAllowedList);
+    return 0;
+}
+fn RelativeRelationship__new_2(i64 p_point, i64 p_typesAllowedList) -> i64 {
+    RelativeRelationship__clinit();
+    v_this: i64 = jnew(jcid_RelativeRelationship, jsize_RelativeRelationship);
+    RelativeRelationship__init_2(v_this, p_point, p_typesAllowedList);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RelativeRelationship__m_getX_0(i64 v_this) -> i64 {
+    return RelativeRelationship__uget_x(v_this);
+}
+fn RelativeRelationship__m_getY_0(i64 v_this) -> i64 {
+    return RelativeRelationship__uget_y(v_this);
+}
+fn RelativeRelationship__m_getZ_0(i64 v_this) -> i64 {
+    return RelativeRelationship__uget_z(v_this);
+}
+fn RelativeRelationship__m_getTypesAllowedList_0(i64 v_this) -> i64 {
+    return RelativeRelationship__uget_typesAllowedList(v_this);
+}
+fn RelativeRelationship__m_setTypesAllowedList_1__pO(i64 v_this, i64 p_typesAllowedList) -> i64 {
+    l_typesAllowedList: i64 = p_typesAllowedList;
+    RelativeRelationship__uset_typesAllowedList(v_this, l_typesAllowedList);
+    return 0;
+}
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.score.remote
+// jclass RemoteHighScoresSubmissionProcessorFactory extends Object
+let RemoteHighScoresSubmissionProcessorFactory__sinit: i64 = 0;
+let RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON: i64 = 0;
+fn RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON() -> i64 {
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    return RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON;
+}
+fn RemoteHighScoresSubmissionProcessorFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn RemoteHighScoresSubmissionProcessorFactory__clinit() -> i64 {
+    if RemoteHighScoresSubmissionProcessorFactory__sinit != 0 {
+        return 0;
+    }
+    RemoteHighScoresSubmissionProcessorFactory__sinit = 1;
+    Object__clinit();
+    RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON = RemoteHighScoresSubmissionProcessor__new_0();
+    return 0;
+}
+fn RemoteHighScoresSubmissionProcessorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RemoteHighScoresSubmissionProcessorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RemoteHighScoresSubmissionProcessorFactory__initFields(v_this);
+}
+fn RemoteHighScoresSubmissionProcessorFactory__new_0() -> i64 {
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    v_this: i64 = jnew(jcid_RemoteHighScoresSubmissionProcessorFactory, jsize_RemoteHighScoresSubmissionProcessorFactory);
+    RemoteHighScoresSubmissionProcessorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0() -> i64 {
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    return RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON();
+}
+

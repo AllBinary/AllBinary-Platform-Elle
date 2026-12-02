@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business
+// jclass DynamicObjectData extends Object
+let DynamicObjectData__sinit: i64 = 0;
+let DynamicObjectData__sv_NAME: i64 = 0;
+fn DynamicObjectData__sget_NAME() -> i64 {
+    DynamicObjectData__clinit();
+    return DynamicObjectData__sv_NAME;
+}
+fn DynamicObjectData__sset_NAME(i64 v_v) -> i64 {
+    DynamicObjectData__clinit();
+    DynamicObjectData__sv_NAME = v_v;
+    return v_v;
+}
+fn DynamicObjectData__clinit() -> i64 {
+    if DynamicObjectData__sinit != 0 {
+        return 0;
+    }
+    DynamicObjectData__sinit = 1;
+    Object__clinit();
+    DynamicObjectData__sv_NAME = jr_str(jr_lit("DYNAMICCOMPONENT_NAME"));
+    return 0;
+}
+fn DynamicObjectData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DynamicObjectData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DynamicObjectData__initFields(v_this);
+    return 0;
+}
+fn DynamicObjectData__new_0() -> i64 {
+    DynamicObjectData__clinit();
+    v_this: i64 = jnew(jcid_DynamicObjectData, jsize_DynamicObjectData);
+    DynamicObjectData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

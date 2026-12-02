@@ -1,0 +1,59 @@
+// jpackage org.allbinary.canvas
+// jclass GameGlobalsFactory extends Object
+// jfield GameGlobalsFactory newCanvas newDisplaybleTime point
+let GameGlobalsFactory__sinit: i64 = 0;
+let GameGlobalsFactory__sv_instance: i64 = 0;
+fn GameGlobalsFactory__sget_instance() -> i64 {
+    GameGlobalsFactory__clinit();
+    return GameGlobalsFactory__sv_instance;
+}
+fn GameGlobalsFactory__sset_instance(i64 v_v) -> i64 {
+    GameGlobalsFactory__clinit();
+    GameGlobalsFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GameGlobalsFactory__clinit() -> i64 {
+    if GameGlobalsFactory__sinit != 0 {
+        return 0;
+    }
+    GameGlobalsFactory__sinit = 1;
+    Object__clinit();
+    GameGlobalsFactory__sv_instance = GameGlobalsFactory__new_0();
+    return 0;
+}
+fn GameGlobalsFactory__initFields(i64 v_this) -> i64 {
+    GameGlobalsFactory__uset_newCanvas(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    GameGlobalsFactory__uset_newDisplaybleTime(v_this, Integer__sget_MIN_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    GameGlobalsFactory__uset_point(v_this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameGlobalsFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameGlobalsFactory__initFields(v_this);
+}
+fn GameGlobalsFactory__new_0() -> i64 {
+    GameGlobalsFactory__clinit();
+    v_this: i64 = jnew(jcid_GameGlobalsFactory, jsize_GameGlobalsFactory);
+    GameGlobalsFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameGlobalsFactory__s_getInstance_0() -> i64 {
+    GameGlobalsFactory__clinit();
+    return GameGlobalsFactory__sget_instance();
+}
+

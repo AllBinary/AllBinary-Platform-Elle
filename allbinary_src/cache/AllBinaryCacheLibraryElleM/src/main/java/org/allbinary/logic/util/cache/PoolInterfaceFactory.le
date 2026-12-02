@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass PoolInterfaceFactory extends Object
+let PoolInterfaceFactory__sinit: i64 = 0;
+fn PoolInterfaceFactory__clinit() -> i64 {
+    if PoolInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    PoolInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PoolInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PoolInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PoolInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn PoolInterfaceFactory__new_0() -> i64 {
+    PoolInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory);
+    PoolInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PoolInterfaceFactory__s_getInstance_3__pOOO(i64 p_cacheableInterfaceFactoryInterface, i64 p_poolType, i64 p_cachePolicy) -> i64 {
+    PoolInterfaceFactory__clinit();
+    l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
+    l_poolType: i64 = p_poolType;
+    l_cachePolicy: i64 = p_cachePolicy;
+    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("No Such PoolType: ")), jm_toString_0(l_poolType))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

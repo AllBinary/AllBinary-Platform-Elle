@@ -1,0 +1,45 @@
+// jpackage org.allbinary.graph
+// jclass E extends Object
+let E__sinit: i64 = 0;
+let E__sv_e: i64 = 0;
+fn E__sget_e() -> i64 {
+    E__clinit();
+    return E__sv_e;
+}
+fn E__sset_e(i64 v_v) -> i64 {
+    E__clinit();
+    E__sv_e = v_v;
+    return v_v;
+}
+fn E__clinit() -> i64 {
+    if E__sinit != 0 {
+        return 0;
+    }
+    E__sinit = 1;
+    Object__clinit();
+    E__sv_e = E__new_0();
+    return 0;
+}
+fn E__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn E__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return E__initFields(v_this);
+}
+fn E__new_0() -> i64 {
+    E__clinit();
+    v_this: i64 = jnew(jcid_E, jsize_E);
+    E__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn E__m_newInstance_0(i64 v_this) -> i64 {
+    return E__sget_e();
+}
+

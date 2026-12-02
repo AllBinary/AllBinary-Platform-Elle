@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass UpdateOrderTag extends TableTag
+let UpdateOrderTag__sinit: i64 = 0;
+fn UpdateOrderTag__clinit() -> i64 {
+    if UpdateOrderTag__sinit != 0 {
+        return 0;
+    }
+    UpdateOrderTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn UpdateOrderTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UpdateOrderTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UpdateOrderTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, UpdateOrderHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, UpdateOrderHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UpdateOrderTag__new_0() -> i64 {
+    UpdateOrderTag__clinit();
+    v_this: i64 = jnew(jcid_UpdateOrderTag, jsize_UpdateOrderTag);
+    UpdateOrderTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

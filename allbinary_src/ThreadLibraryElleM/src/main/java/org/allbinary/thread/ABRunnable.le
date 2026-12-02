@@ -1,0 +1,54 @@
+// jpackage org.allbinary.thread
+// jclass ABRunnable extends Object implements RunnableInterface
+// jfield ABRunnable running
+let ABRunnable__sinit: i64 = 0;
+fn ABRunnable__clinit() -> i64 {
+    if ABRunnable__sinit != 0 {
+        return 0;
+    }
+    ABRunnable__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ABRunnable__initFields(i64 v_this) -> i64 {
+    ABRunnable__uset_running(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ABRunnable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ABRunnable__initFields(v_this);
+}
+fn ABRunnable__new_0() -> i64 {
+    ABRunnable__clinit();
+    v_this: i64 = jnew(jcid_ABRunnable, jsize_ABRunnable);
+    ABRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ABRunnable__m_setThread_1__pO(i64 v_this, i64 p_thread) -> i64 {
+    l_thread: i64 = p_thread;
+    return 0;
+}
+fn ABRunnable__m_isRunning_0(i64 v_this) -> i64 {
+    return ABRunnable__uget_running(v_this);
+}
+fn ABRunnable__m_setRunning_1__pZ(i64 v_this, i64 p_running) -> i64 {
+    l_running: i64 = p_running;
+    ABRunnable__uset_running(v_this, l_running);
+    return 0;
+}
+fn ABRunnable__m_run_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ABRunnable__m_getType_0(i64 v_this) -> i64 {
+    return (-1);
+}
+

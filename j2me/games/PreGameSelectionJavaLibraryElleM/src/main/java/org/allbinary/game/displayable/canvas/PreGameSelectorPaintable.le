@@ -1,0 +1,75 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass PreGameSelectorPaintable extends InitUpdatePaintable
+// jfield PreGameSelectorPaintable title canvasDrawLineString preGameScrollSelectionForm
+let PreGameSelectorPaintable__sinit: i64 = 0;
+fn PreGameSelectorPaintable__clinit() -> i64 {
+    if PreGameSelectorPaintable__sinit != 0 {
+        return 0;
+    }
+    PreGameSelectorPaintable__sinit = 1;
+    InitUpdatePaintable__clinit();
+    return 0;
+}
+fn PreGameSelectorPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PreGameSelectorPaintable__init_2(i64 v_this, i64 p_title, i64 p_preGameScrollSelectionForm) -> i64 {
+    l_title: i64 = p_title;
+    l_preGameScrollSelectionForm: i64 = p_preGameScrollSelectionForm;
+    InitUpdatePaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PreGameSelectorPaintable__initFields(v_this);
+    PreGameSelectorPaintable__uset_title(v_this, l_title);
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    PreGameSelectorPaintable__uset_canvasDrawLineString(v_this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    PreGameSelectorPaintable__uset_preGameScrollSelectionForm(v_this, l_preGameScrollSelectionForm);
+    return 0;
+}
+fn PreGameSelectorPaintable__new_2(i64 p_title, i64 p_preGameScrollSelectionForm) -> i64 {
+    PreGameSelectorPaintable__clinit();
+    v_this: i64 = jnew(jcid_PreGameSelectorPaintable, jsize_PreGameSelectorPaintable);
+    PreGameSelectorPaintable__init_2(v_this, p_title, p_preGameScrollSelectionForm);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PreGameSelectorPaintable__m_update_0(i64 v_this) -> i64 {
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    PreGameSelectorPaintable__uset_canvasDrawLineString(v_this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PreGameSelectorPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(v_this), l_graphics, PreGameSelectorPaintable__uget_title(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_paint_1__hO(jm_getPreGameSelectionForm_0(v_this), l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PreGameSelectorPaintable__m_getPreGameSelectionForm_0(i64 v_this) -> i64 {
+    return PreGameSelectorPaintable__uget_preGameScrollSelectionForm(v_this);
+}
+

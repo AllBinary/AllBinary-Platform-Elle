@@ -1,0 +1,89 @@
+// jpackage org.allbinary.game.paint
+// jclass BasicGameDemoPaintable extends StatePaintable
+// jfield BasicGameDemoPaintable mainDemoStatePaintable ownershipPaintable helpPaintableInterface currentStatePaintable
+let BasicGameDemoPaintable__sinit: i64 = 0;
+fn BasicGameDemoPaintable__clinit() -> i64 {
+    if BasicGameDemoPaintable__sinit != 0 {
+        return 0;
+    }
+    BasicGameDemoPaintable__sinit = 1;
+    StatePaintable__clinit();
+    return 0;
+}
+fn BasicGameDemoPaintable__initFields(i64 v_this) -> i64 {
+    BasicGameDemoPaintable__uset_currentStatePaintable(v_this, NullPaintable__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicGameDemoPaintable__init_3(i64 v_this, i64 p_mainDemoStatePaintable, i64 p_ownershipPaintable, i64 p_helpPaintableInterface) -> i64 {
+    l_mainDemoStatePaintable: i64 = p_mainDemoStatePaintable;
+    l_ownershipPaintable: i64 = p_ownershipPaintable;
+    l_helpPaintableInterface: i64 = p_helpPaintableInterface;
+    StatePaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicGameDemoPaintable__initFields(v_this);
+    BasicGameDemoPaintable__uset_mainDemoStatePaintable(v_this, l_mainDemoStatePaintable);
+    jm_setCurrentStatePaintable_1__hU(v_this, NullPaintable__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BasicGameDemoPaintable__uset_ownershipPaintable(v_this, l_ownershipPaintable);
+    BasicGameDemoPaintable__uset_helpPaintableInterface(v_this, l_helpPaintableInterface);
+    return 0;
+}
+fn BasicGameDemoPaintable__new_3(i64 p_mainDemoStatePaintable, i64 p_ownershipPaintable, i64 p_helpPaintableInterface) -> i64 {
+    BasicGameDemoPaintable__clinit();
+    v_this: i64 = jnew(jcid_BasicGameDemoPaintable, jsize_BasicGameDemoPaintable);
+    BasicGameDemoPaintable__init_3(v_this, p_mainDemoStatePaintable, p_ownershipPaintable, p_helpPaintableInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicGameDemoPaintable__m_setState_1__pI(i64 v_this, i64 p_state) -> i64 {
+    l_state: i64 = p_state;
+    if jt(l_state == 0) {
+        jm_setCurrentStatePaintable_1__hO(v_this, jm_getMainDemoStatePaintable_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(l_state == 1) {
+        jm_setCurrentStatePaintable_1__hO(v_this, BasicGameDemoPaintable__uget_helpPaintableInterface(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        jm_setCurrentStatePaintable_1__hO(v_this, BasicGameDemoPaintable__uget_ownershipPaintable(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn BasicGameDemoPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(jm_getCurrentStatePaintable_0(v_this), l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicGameDemoPaintable__m_getHelpPaintableInterface_0(i64 v_this) -> i64 {
+    return BasicGameDemoPaintable__uget_helpPaintableInterface(v_this);
+}
+fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(i64 v_this, i64 p_currentStatePaintable) -> i64 {
+    l_currentStatePaintable: i64 = p_currentStatePaintable;
+    BasicGameDemoPaintable__uset_currentStatePaintable(v_this, l_currentStatePaintable);
+    return 0;
+}
+fn BasicGameDemoPaintable__m_getCurrentStatePaintable_0(i64 v_this) -> i64 {
+    return BasicGameDemoPaintable__uget_currentStatePaintable(v_this);
+}
+fn BasicGameDemoPaintable__m_getMainDemoStatePaintable_0(i64 v_this) -> i64 {
+    return BasicGameDemoPaintable__uget_mainDemoStatePaintable(v_this);
+}
+

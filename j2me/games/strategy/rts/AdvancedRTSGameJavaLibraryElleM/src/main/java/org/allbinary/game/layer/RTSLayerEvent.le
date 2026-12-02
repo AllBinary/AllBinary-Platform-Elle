@@ -1,0 +1,65 @@
+// jpackage org.allbinary.game.layer
+// jclass RTSLayerEvent extends AllBinaryEventObject
+// jfield RTSLayerEvent rtsLayer
+let RTSLayerEvent__sinit: i64 = 0;
+fn RTSLayerEvent__clinit() -> i64 {
+    if RTSLayerEvent__sinit != 0 {
+        return 0;
+    }
+    RTSLayerEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn RTSLayerEvent__initFields(i64 v_this) -> i64 {
+    RTSLayerEvent__uset_rtsLayer(v_this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RTSLayerEvent__init_1(i64 v_this, i64 p_rtsLayer) -> i64 {
+    l_rtsLayer: i64 = p_rtsLayer;
+    AllBinaryEventObject__init_1(v_this, l_rtsLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    RTSLayerEvent__initFields(v_this);
+    return 0;
+}
+fn RTSLayerEvent__new_1(i64 p_rtsLayer) -> i64 {
+    RTSLayerEvent__clinit();
+    v_this: i64 = jnew(jcid_RTSLayerEvent, jsize_RTSLayerEvent);
+    RTSLayerEvent__init_1(v_this, p_rtsLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RTSLayerEvent__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("RTSLayerEvent: ~000A")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("RTSLayer: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+fn RTSLayerEvent__m_getRtsLayer_0(i64 v_this) -> i64 {
+    return RTSLayerEvent__uget_rtsLayer(v_this);
+}
+fn RTSLayerEvent__m_setRtsLayer_1__pO(i64 v_this, i64 p_rtsLayer) -> i64 {
+    l_rtsLayer: i64 = p_rtsLayer;
+    RTSLayerEvent__uset_rtsLayer(v_this, l_rtsLayer);
+    return 0;
+}
+

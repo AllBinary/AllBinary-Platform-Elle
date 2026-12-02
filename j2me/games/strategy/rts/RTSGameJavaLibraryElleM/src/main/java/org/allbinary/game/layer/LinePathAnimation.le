@@ -1,0 +1,57 @@
+// jpackage org.allbinary.game.layer
+// jclass LinePathAnimation extends Object
+let LinePathAnimation__sinit: i64 = 0;
+let LinePathAnimation__sv_instance: i64 = 0;
+fn LinePathAnimation__sget_instance() -> i64 {
+    LinePathAnimation__clinit();
+    return LinePathAnimation__sv_instance;
+}
+fn LinePathAnimation__sset_instance(i64 v_v) -> i64 {
+    LinePathAnimation__clinit();
+    LinePathAnimation__sv_instance = v_v;
+    return v_v;
+}
+fn LinePathAnimation__clinit() -> i64 {
+    if LinePathAnimation__sinit != 0 {
+        return 0;
+    }
+    LinePathAnimation__sinit = 1;
+    Object__clinit();
+    LinePathAnimation__sv_instance = LinePathAnimation__new_0();
+    return 0;
+}
+fn LinePathAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LinePathAnimation__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LinePathAnimation__initFields(v_this);
+}
+fn LinePathAnimation__new_0() -> i64 {
+    LinePathAnimation__clinit();
+    v_this: i64 = jnew(jcid_LinePathAnimation, jsize_LinePathAnimation);
+    LinePathAnimation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LinePathAnimation__s_getInstance_0() -> i64 {
+    LinePathAnimation__clinit();
+    return LinePathAnimation__sget_instance();
+}
+fn LinePathAnimation__m_paint_4__pOOOO(i64 v_this, i64 p_graphics, i64 p_point, i64 p_nextPoint, i64 p_tiledLayer) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_point: i64 = p_point;
+    l_nextPoint: i64 = p_nextPoint;
+    l_tiledLayer: i64 = p_tiledLayer;
+    jm_drawLine_4__hIIII(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

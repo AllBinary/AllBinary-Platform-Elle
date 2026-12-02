@@ -1,0 +1,46 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LicenseType extends Object
+// jfield LicenseType name
+let LicenseType__sinit: i64 = 0;
+fn LicenseType__clinit() -> i64 {
+    if LicenseType__sinit != 0 {
+        return 0;
+    }
+    LicenseType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LicenseType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LicenseType__init_1(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseType__initFields(v_this);
+    jm_setName_1__hS(v_this, l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LicenseType__new_1(i64 p_name) -> i64 {
+    LicenseType__clinit();
+    v_this: i64 = jnew(jcid_LicenseType, jsize_LicenseType);
+    LicenseType__init_1(v_this, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseType__m_setName_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    LicenseType__uset_name(v_this, l_name);
+    return 0;
+}
+fn LicenseType__m_getName_0(i64 v_this) -> i64 {
+    return LicenseType__uget_name(v_this);
+}
+

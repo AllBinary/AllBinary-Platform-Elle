@@ -1,0 +1,80 @@
+// jpackage org.allbinary.game.layer.drop
+// jclass DropLayerFactory extends Object
+// jfield DropLayerFactory list basicArrayListUtil
+let DropLayerFactory__sinit: i64 = 0;
+let DropLayerFactory__sv_DROP_LAYER_FACTORY: i64 = 0;
+fn DropLayerFactory__sget_DROP_LAYER_FACTORY() -> i64 {
+    DropLayerFactory__clinit();
+    return DropLayerFactory__sv_DROP_LAYER_FACTORY;
+}
+fn DropLayerFactory__sset_DROP_LAYER_FACTORY(i64 v_v) -> i64 {
+    DropLayerFactory__clinit();
+    DropLayerFactory__sv_DROP_LAYER_FACTORY = v_v;
+    return v_v;
+}
+fn DropLayerFactory__clinit() -> i64 {
+    if DropLayerFactory__sinit != 0 {
+        return 0;
+    }
+    DropLayerFactory__sinit = 1;
+    Object__clinit();
+    DropLayerFactory__sv_DROP_LAYER_FACTORY = DropLayerFactory__new_0();
+    return 0;
+}
+fn DropLayerFactory__initFields(i64 v_this) -> i64 {
+    DropLayerFactory__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DropLayerFactory__uset_basicArrayListUtil(v_this, BasicArrayListUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DropLayerFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DropLayerFactory__initFields(v_this);
+    return 0;
+}
+fn DropLayerFactory__new_0() -> i64 {
+    DropLayerFactory__clinit();
+    v_this: i64 = jnew(jcid_DropLayerFactory, jsize_DropLayerFactory);
+    DropLayerFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DropLayerFactory__m_clear_0(i64 v_this) -> i64 {
+    jm_clear_0(DropLayerFactory__uget_list(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DropLayerFactory__s_getInstance_0() -> i64 {
+    DropLayerFactory__clinit();
+    return DropLayerFactory__sget_DROP_LAYER_FACTORY();
+}
+fn DropLayerFactory__m_getSize_0(i64 v_this) -> i64 {
+    return jm_size_0(DropLayerFactory__uget_list(v_this));
+}
+fn DropLayerFactory__m_getRandomInstance_0(i64 v_this) -> i64 {
+    return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(v_this), DropLayerFactory__uget_list(v_this));
+}
+fn DropLayerFactory__m_add_1__pO(i64 v_this, i64 p_layerInterfaceFactoryInterface) -> i64 {
+    l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
+    jm_add_1__hO(DropLayerFactory__uget_list(v_this), l_layerInterfaceFactoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DropLayerFactory__m_getList_0(i64 v_this) -> i64 {
+    return DropLayerFactory__uget_list(v_this);
+}
+

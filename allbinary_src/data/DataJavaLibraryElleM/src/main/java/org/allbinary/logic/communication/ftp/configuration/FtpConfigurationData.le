@@ -1,0 +1,87 @@
+// jpackage org.allbinary.logic.communication.ftp.configuration
+// jclass FtpConfigurationData extends Object
+let FtpConfigurationData__sinit: i64 = 0;
+let FtpConfigurationData__sv_NAME: i64 = 0;
+fn FtpConfigurationData__sget_NAME() -> i64 {
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_NAME;
+}
+fn FtpConfigurationData__sset_NAME(i64 v_v) -> i64 {
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_NAME = v_v;
+    return v_v;
+}
+let FtpConfigurationData__sv_SERVER: i64 = 0;
+fn FtpConfigurationData__sget_SERVER() -> i64 {
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_SERVER;
+}
+fn FtpConfigurationData__sset_SERVER(i64 v_v) -> i64 {
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_SERVER = v_v;
+    return v_v;
+}
+let FtpConfigurationData__sv_PATH: i64 = 0;
+fn FtpConfigurationData__sget_PATH() -> i64 {
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_PATH;
+}
+fn FtpConfigurationData__sset_PATH(i64 v_v) -> i64 {
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_PATH = v_v;
+    return v_v;
+}
+let FtpConfigurationData__sv_USERNAME: i64 = 0;
+fn FtpConfigurationData__sget_USERNAME() -> i64 {
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_USERNAME;
+}
+fn FtpConfigurationData__sset_USERNAME(i64 v_v) -> i64 {
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_USERNAME = v_v;
+    return v_v;
+}
+let FtpConfigurationData__sv_PASSWORD: i64 = 0;
+fn FtpConfigurationData__sget_PASSWORD() -> i64 {
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_PASSWORD;
+}
+fn FtpConfigurationData__sset_PASSWORD(i64 v_v) -> i64 {
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_PASSWORD = v_v;
+    return v_v;
+}
+fn FtpConfigurationData__clinit() -> i64 {
+    if FtpConfigurationData__sinit != 0 {
+        return 0;
+    }
+    FtpConfigurationData__sinit = 1;
+    Object__clinit();
+    FtpConfigurationData__sv_NAME = jr_str(jr_lit("FTP_NAME"));
+    FtpConfigurationData__sv_SERVER = jr_str(jr_lit("FTP_SERVER"));
+    FtpConfigurationData__sv_PATH = jr_str(jr_lit("FTP_PATH"));
+    FtpConfigurationData__sv_USERNAME = jr_str(jr_lit("FTP_USERNAME"));
+    FtpConfigurationData__sv_PASSWORD = jr_str(jr_lit("FTP_PASSWORD"));
+    return 0;
+}
+fn FtpConfigurationData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FtpConfigurationData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FtpConfigurationData__initFields(v_this);
+    return 0;
+}
+fn FtpConfigurationData__new_0() -> i64 {
+    FtpConfigurationData__clinit();
+    v_this: i64 = jnew(jcid_FtpConfigurationData, jsize_FtpConfigurationData);
+    FtpConfigurationData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

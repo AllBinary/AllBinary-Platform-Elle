@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.configuration.persistance
+// jclass NullRecordFilter extends Object implements RecordFilter
+let NullRecordFilter__sinit: i64 = 0;
+let NullRecordFilter__sv_NULL_RECORD_FILTER: i64 = 0;
+fn NullRecordFilter__sget_NULL_RECORD_FILTER() -> i64 {
+    NullRecordFilter__clinit();
+    return NullRecordFilter__sv_NULL_RECORD_FILTER;
+}
+fn NullRecordFilter__sset_NULL_RECORD_FILTER(i64 v_v) -> i64 {
+    NullRecordFilter__clinit();
+    NullRecordFilter__sv_NULL_RECORD_FILTER = v_v;
+    return v_v;
+}
+fn NullRecordFilter__clinit() -> i64 {
+    if NullRecordFilter__sinit != 0 {
+        return 0;
+    }
+    NullRecordFilter__sinit = 1;
+    Object__clinit();
+    NullRecordFilter__sv_NULL_RECORD_FILTER = NullRecordFilter__new_0();
+    return 0;
+}
+fn NullRecordFilter__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullRecordFilter__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullRecordFilter__initFields(v_this);
+}
+fn NullRecordFilter__new_0() -> i64 {
+    NullRecordFilter__clinit();
+    v_this: i64 = jnew(jcid_NullRecordFilter, jsize_NullRecordFilter);
+    NullRecordFilter__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullRecordFilter__m_matches_1__pA(i64 v_this, i64 p_candidate) -> i64 {
+    l_candidate: i64 = p_candidate;
+    return 1;
+}
+

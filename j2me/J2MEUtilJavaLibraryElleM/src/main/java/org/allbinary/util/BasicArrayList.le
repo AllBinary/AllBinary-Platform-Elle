@@ -1,0 +1,611 @@
+// jpackage org.allbinary.util
+// jclass BasicArrayList extends Object
+// jfield BasicArrayList arrayUtil objectArray currentIndex
+let BasicArrayList__sinit: i64 = 0;
+let BasicArrayList__sv_SIZE: i64 = 0;
+fn BasicArrayList__sget_SIZE() -> i64 {
+    BasicArrayList__clinit();
+    return BasicArrayList__sv_SIZE;
+}
+fn BasicArrayList__sset_SIZE(i64 v_v) -> i64 {
+    BasicArrayList__clinit();
+    BasicArrayList__sv_SIZE = v_v;
+    return v_v;
+}
+fn BasicArrayList__clinit() -> i64 {
+    if BasicArrayList__sinit != 0 {
+        return 0;
+    }
+    BasicArrayList__sinit = 1;
+    Object__clinit();
+    BasicArrayList__sv_SIZE = jr_str(jr_lit(", Size: "));
+    return 0;
+}
+fn BasicArrayList__initFields(i64 v_this) -> i64 {
+    BasicArrayList__uset_arrayUtil(v_this, ArrayUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayList__uset_currentIndex(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicArrayList__init_1(i64 v_this, i64 p_objectArray) -> i64 {
+    l_objectArray: i64 = p_objectArray;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayList__initFields(v_this);
+    BasicArrayList__uset_objectArray(v_this, l_objectArray);
+    return 0;
+}
+fn BasicArrayList__new_1(i64 p_objectArray) -> i64 {
+    BasicArrayList__clinit();
+    v_this: i64 = jnew(jcid_BasicArrayList, jsize_BasicArrayList);
+    BasicArrayList__init_1(v_this, p_objectArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicArrayList__m_addAt_2__pIO(i64 v_this, i64 p_index, i64 p_element) -> i64 {
+    l_index: i64 = p_index;
+    l_element: i64 = p_element;
+    if jt(jt(l_index > BasicArrayList__uget_currentIndex(v_this)) || jt(l_index < 0)) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(IndexOutOfBoundsException__new_1(jm_toString_0(l_stringBuffer)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_ensureCapacity_1__hI(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_arraycopy(BasicArrayList__uget_objectArray(v_this), l_index, BasicArrayList__uget_objectArray(v_this), ji(l_index + 1), ji(BasicArrayList__uget_currentIndex(v_this) - l_index));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(BasicArrayList__uget_objectArray(v_this), l_index, l_element);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + 1));
+    return 0;
+}
+fn BasicArrayList__m_add_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    jm_ensureCapacity_1__hI(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(BasicArrayList__uget_objectArray(v_this), ji(BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + 1)) - 1), l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return 1;
+}
+fn BasicArrayList__m_removeAt_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    if jt(l_index >= BasicArrayList__uget_currentIndex(v_this)) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(IndexOutOfBoundsException__new_1(jm_toString_0(l_stringBuffer)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_oldValue: i64 = jr_aget(BasicArrayList__uget_objectArray(v_this), l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    l_numMoved: i64 = ji(ji(BasicArrayList__uget_currentIndex(v_this) - l_index) - 1);
+    if jt(l_numMoved > 0) {
+        jr_arraycopy(BasicArrayList__uget_objectArray(v_this), ji(l_index + 1), BasicArrayList__uget_objectArray(v_this), l_index, l_numMoved);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jr_aset(BasicArrayList__uget_objectArray(v_this), BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) - 1)), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_oldValue;
+}
+fn BasicArrayList__m_remove_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    if jt(l_anyType == 0) {
+        {
+            l_index: i64 = 0;
+            v_jfirst_N69308: i64 = 1;
+            while true {
+                if v_jfirst_N69308 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N69308 = 0;
+                if jt(l_index < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                    break;
+                }
+                if jt(jr_aget(BasicArrayList__uget_objectArray(v_this), l_index) == 0) {
+                    l_numMoved: i64 = ji(ji(BasicArrayList__uget_currentIndex(v_this) - l_index) - 1);
+                    if jt(l_numMoved > 0) {
+                        jr_arraycopy(BasicArrayList__uget_objectArray(v_this), ji(l_index + 1), BasicArrayList__uget_objectArray(v_this), l_index, l_numMoved);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    jr_aset(BasicArrayList__uget_objectArray(v_this), BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) - 1)), 0);
+                    if jexc != 0 {
+                        break;
+                    }
+                    return 1;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        {
+            l_index_d1: i64 = 0;
+            v_jfirst_N68906: i64 = 1;
+            while true {
+                if v_jfirst_N68906 == 0 {
+                    l_index_d1 = ji(l_index_d1 + 1);
+                }
+                v_jfirst_N68906 = 0;
+                if jt(l_index_d1 < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                    break;
+                }
+                if jt(jt(l_anyType == jr_aget(BasicArrayList__uget_objectArray(v_this), l_index_d1)) || jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(v_this), l_index_d1)))) {
+                    l_numMoved_d1: i64 = ji(ji(BasicArrayList__uget_currentIndex(v_this) - l_index_d1) - 1);
+                    if jt(l_numMoved_d1 > 0) {
+                        jr_arraycopy(BasicArrayList__uget_objectArray(v_this), ji(l_index_d1 + 1), BasicArrayList__uget_objectArray(v_this), l_index_d1, l_numMoved_d1);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    jr_aset(BasicArrayList__uget_objectArray(v_this), BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) - 1)), 0);
+                    if jexc != 0 {
+                        break;
+                    }
+                    return 1;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn BasicArrayList__m_removeAll2_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_result: i64 = 1;
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69795: i64 = 1;
+        while true {
+            if v_jfirst_N69795 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69795 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            if jt(jm_remove_1__hO(v_this, jm_get_1__hI(l_list, l_index))) {
+            } else {
+                l_result = 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_result;
+}
+fn BasicArrayList__m_addAll2_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    jm_ensureCapacity_1__hU(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + jgetf_currentIndex(l_list)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_listSize: i64 = jgetf_currentIndex(l_list);
+    {
+        l_index: i64 = 0;
+        v_jfirst_N70110: i64 = 1;
+        while true {
+            if v_jfirst_N70110 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N70110 = 0;
+            if jt(l_index < l_listSize) == 0 {
+                break;
+            }
+            jr_aset(BasicArrayList__uget_objectArray(v_this), ji(BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + 1)) - 1), jr_aget(jgetf_objectArray(l_list), l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 1;
+}
+fn BasicArrayList__m_addAllList_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_newObjectArray: i64 = jm_toArray_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_addAll_1__hA(v_this, l_newObjectArray);
+}
+fn BasicArrayList__m_addAll_1__pA(i64 v_this, i64 p_newObjectArray) -> i64 {
+    l_newObjectArray: i64 = p_newObjectArray;
+    l_numSize: i64 = jr_alen(l_newObjectArray);
+    jm_ensureCapacity_1__hI(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + l_numSize));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_arraycopy(l_newObjectArray, 0, BasicArrayList__uget_objectArray(v_this), BasicArrayList__uget_currentIndex(v_this), l_numSize);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayList__uset_currentIndex(v_this, ji(BasicArrayList__uget_currentIndex(v_this) + l_numSize));
+    return l_numSize != 0;
+}
+fn BasicArrayList__m_ensureCapacity_1__pI(i64 v_this, i64 p_minSize) -> i64 {
+    l_minSize: i64 = p_minSize;
+    l_oldCapacity: i64 = jr_alen(BasicArrayList__uget_objectArray(v_this));
+    if jt(l_minSize > l_oldCapacity) {
+        l_newCapacity: i64 = ji(jishr(ji(l_oldCapacity * 3), 1) + 1);
+        if jt(l_newCapacity < l_minSize) {
+            l_newCapacity = l_minSize;
+        }
+        BasicArrayList__uset_objectArray(v_this, jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(v_this), BasicArrayList__uget_objectArray(v_this), l_newCapacity));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn BasicArrayList__m_trimToSize_0(i64 v_this) -> i64 {
+    l_oldCapacity: i64 = jr_alen(BasicArrayList__uget_objectArray(v_this));
+    if jt(BasicArrayList__uget_currentIndex(v_this) < l_oldCapacity) {
+        BasicArrayList__uset_objectArray(v_this, jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(v_this), BasicArrayList__uget_objectArray(v_this), BasicArrayList__uget_currentIndex(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn BasicArrayList__m_indexOf_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    if jt(l_anyType == 0) {
+        {
+            l_i: i64 = 0;
+            v_jfirst_N71421: i64 = 1;
+            while true {
+                if v_jfirst_N71421 == 0 {
+                    l_i = ji(l_i + 1);
+                }
+                v_jfirst_N71421 = 0;
+                if jt(l_i < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                    break;
+                }
+                if jt(jr_aget(BasicArrayList__uget_objectArray(v_this), l_i) == 0) {
+                    return l_i;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        {
+            l_i_d1: i64 = 0;
+            v_jfirst_N71272: i64 = 1;
+            while true {
+                if v_jfirst_N71272 == 0 {
+                    l_i_d1 = ji(l_i_d1 + 1);
+                }
+                v_jfirst_N71272 = 0;
+                if jt(l_i_d1 < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                    break;
+                }
+                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(v_this), l_i_d1))) {
+                    return l_i_d1;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return (-1);
+}
+fn BasicArrayList__m_lastIndexOf_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    if jt(l_anyType == 0) {
+        {
+            l_i: i64 = ji(BasicArrayList__uget_currentIndex(v_this) - 1);
+            v_jfirst_N71814: i64 = 1;
+            while true {
+                if v_jfirst_N71814 == 0 {
+                    l_i = ji(l_i - 1);
+                }
+                v_jfirst_N71814 = 0;
+                if jt(l_i >= 0) == 0 {
+                    break;
+                }
+                if jt(jr_aget(BasicArrayList__uget_objectArray(v_this), l_i) == 0) {
+                    return l_i;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        {
+            l_i_d1: i64 = ji(BasicArrayList__uget_currentIndex(v_this) - 1);
+            v_jfirst_N71656: i64 = 1;
+            while true {
+                if v_jfirst_N71656 == 0 {
+                    l_i_d1 = ji(l_i_d1 - 1);
+                }
+                v_jfirst_N71656 = 0;
+                if jt(l_i_d1 >= 0) == 0 {
+                    break;
+                }
+                if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(v_this), l_i_d1))) {
+                    return l_i_d1;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return (-1);
+}
+fn BasicArrayList__m_get_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    if jt(l_index >= BasicArrayList__uget_currentIndex(v_this)) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(IndexOutOfBoundsException__new_1(jm_toString_0(l_stringBuffer)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return jr_aget(BasicArrayList__uget_objectArray(v_this), l_index);
+}
+fn BasicArrayList__m_set_2__pIO(i64 v_this, i64 p_index, i64 p_element) -> i64 {
+    l_index: i64 = p_index;
+    l_element: i64 = p_element;
+    if jt(l_index >= BasicArrayList__uget_currentIndex(v_this)) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(IndexOutOfBoundsException__new_1(jm_toString_0(l_stringBuffer)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_oldValue: i64 = jr_aget(BasicArrayList__uget_objectArray(v_this), l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(BasicArrayList__uget_objectArray(v_this), l_index, l_element);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_oldValue;
+}
+fn BasicArrayList__m_clear_0(i64 v_this) -> i64 {
+    {
+        l_i: i64 = 0;
+        v_jfirst_N72856: i64 = 1;
+        while true {
+            if v_jfirst_N72856 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N72856 = 0;
+            if jt(l_i < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                break;
+            }
+            jr_aset(BasicArrayList__uget_objectArray(v_this), l_i, 0);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayList__uset_currentIndex(v_this, 0);
+    return 0;
+}
+fn BasicArrayList__m_size_0(i64 v_this) -> i64 {
+    return BasicArrayList__uget_currentIndex(v_this);
+}
+fn BasicArrayList__m_isEmpty_0(i64 v_this) -> i64 {
+    return BasicArrayList__uget_currentIndex(v_this) == 0;
+}
+fn BasicArrayList__m_contains_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    return jm_indexOf_1__hO(v_this, l_anyType) >= 0;
+}
+fn BasicArrayList__m_toArray_0(i64 v_this) -> i64 {
+    return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(v_this), BasicArrayList__uget_objectArray(v_this), BasicArrayList__uget_currentIndex(v_this));
+}
+fn BasicArrayList__m_toArrayType_1__pA(i64 v_this, i64 p_objectArray) -> i64 {
+    l_objectArray: i64 = p_objectArray;
+    if jt(jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(v_this)) {
+        return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(v_this), BasicArrayList__uget_objectArray(v_this), BasicArrayList__uget_currentIndex(v_this), jr_classNameOf(l_objectArray));
+    }
+    jr_arraycopy(BasicArrayList__uget_objectArray(v_this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jr_alen(l_objectArray) > BasicArrayList__uget_currentIndex(v_this)) {
+        jr_aset(l_objectArray, BasicArrayList__uget_currentIndex(v_this), 0);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_objectArray;
+}
+fn BasicArrayList__m_clone_0(i64 v_this) -> i64 {
+    l_size: i64 = jm_size_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_list: i64 = BasicArrayListS__new_1(l_size);
+    if jexc != 0 {
+        return 0;
+    }
+    l_anyType: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N73795: i64 = 1;
+        while true {
+            if v_jfirst_N73795 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N73795 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_anyType = jr_aget(BasicArrayList__uget_objectArray(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_add_1__hO(l_list, l_anyType);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_list;
+}
+fn BasicArrayList__m_toString_0(i64 v_this) -> i64 {
+    l_COMMA_SEP: i64 = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N74097: i64 = 1;
+        while true {
+            if v_jfirst_N74097 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N74097 = 0;
+            if jt(l_index < BasicArrayList__uget_currentIndex(v_this)) == 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(BasicArrayList__uget_objectArray(v_this), l_index)));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_COMMA_SEP);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

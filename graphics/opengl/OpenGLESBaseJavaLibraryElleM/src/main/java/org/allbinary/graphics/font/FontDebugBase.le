@@ -1,0 +1,70 @@
+// jpackage org.allbinary.graphics.font
+// jclass FontDebugBase extends Object
+// jfield FontDebugBase SET_FONT
+let FontDebugBase__sinit: i64 = 0;
+let FontDebugBase__sv_instanceBase: i64 = 0;
+fn FontDebugBase__sget_instanceBase() -> i64 {
+    FontDebugBase__clinit();
+    return FontDebugBase__sv_instanceBase;
+}
+fn FontDebugBase__sset_instanceBase(i64 v_v) -> i64 {
+    FontDebugBase__clinit();
+    FontDebugBase__sv_instanceBase = v_v;
+    return v_v;
+}
+fn FontDebugBase__clinit() -> i64 {
+    if FontDebugBase__sinit != 0 {
+        return 0;
+    }
+    FontDebugBase__sinit = 1;
+    Object__clinit();
+    FontDebugBase__sv_instanceBase = FontDebugBase__new_0();
+    return 0;
+}
+fn FontDebugBase__initFields(i64 v_this) -> i64 {
+    FontDebugBase__uset_SET_FONT(v_this, jr_str(jr_lit("setFont")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FontDebugBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return FontDebugBase__initFields(v_this);
+}
+fn FontDebugBase__new_0() -> i64 {
+    FontDebugBase__clinit();
+    v_this: i64 = jnew(jcid_FontDebugBase, jsize_FontDebugBase);
+    FontDebugBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FontDebugBase__s_getInstance_0() -> i64 {
+    FontDebugBase__clinit();
+    return FontDebugBase__sget_instanceBase();
+}
+fn FontDebugBase__m_debugMetrics_4__pODOO(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_displayMetrics, i64 p_stringBuffer) -> i64 {
+    l_currentFont: i64 = p_currentFont;
+    l_convertedTextSize: i64 = p_convertedTextSize;
+    l_displayMetrics: i64 = p_displayMetrics;
+    l_stringBuffer: i64 = p_stringBuffer;
+    return 0;
+}
+fn FontDebugBase__m_debugDpi_2__pIO(i64 v_this, i64 p_densityDpi, i64 p_stringBuffer) -> i64 {
+    l_densityDpi: i64 = p_densityDpi;
+    l_stringBuffer: i64 = p_stringBuffer;
+    return 0;
+}
+fn FontDebugBase__m_debugDimension_4__pODIO(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_longestDimensionTotalPixels, i64 p_stringBuffer) -> i64 {
+    l_currentFont: i64 = p_currentFont;
+    l_convertedTextSize: i64 = p_convertedTextSize;
+    l_longestDimensionTotalPixels: i64 = p_longestDimensionTotalPixels;
+    l_stringBuffer: i64 = p_stringBuffer;
+    return 0;
+}
+

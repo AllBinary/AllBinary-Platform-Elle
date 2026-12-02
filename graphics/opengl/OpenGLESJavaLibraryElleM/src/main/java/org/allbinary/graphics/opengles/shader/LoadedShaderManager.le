@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass LoadedShaderManager extends Object
+let LoadedShaderManager__sinit: i64 = 0;
+let LoadedShaderManager__sv_instance: i64 = 0;
+fn LoadedShaderManager__sget_instance() -> i64 {
+    LoadedShaderManager__clinit();
+    return LoadedShaderManager__sv_instance;
+}
+fn LoadedShaderManager__sset_instance(i64 v_v) -> i64 {
+    LoadedShaderManager__clinit();
+    LoadedShaderManager__sv_instance = v_v;
+    return v_v;
+}
+fn LoadedShaderManager__clinit() -> i64 {
+    if LoadedShaderManager__sinit != 0 {
+        return 0;
+    }
+    LoadedShaderManager__sinit = 1;
+    Object__clinit();
+    LoadedShaderManager__sv_instance = ShaderManager__new_2((-1), (-1));
+    return 0;
+}
+fn LoadedShaderManager__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LoadedShaderManager__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LoadedShaderManager__initFields(v_this);
+}
+fn LoadedShaderManager__new_0() -> i64 {
+    LoadedShaderManager__clinit();
+    v_this: i64 = jnew(jcid_LoadedShaderManager, jsize_LoadedShaderManager);
+    LoadedShaderManager__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LoadedShaderManager__s_getInstance_0() -> i64 {
+    LoadedShaderManager__clinit();
+    return LoadedShaderManager__sget_instance();
+}
+

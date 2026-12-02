@@ -1,0 +1,79 @@
+// jpackage views.admin.payment.gateway
+// jclass GatewayView extends PaymentGatewayViewAbstract
+// jfield GatewayView logUtil
+let GatewayView__sinit: i64 = 0;
+fn GatewayView__clinit() -> i64 {
+    if GatewayView__sinit != 0 {
+        return 0;
+    }
+    GatewayView__sinit = 1;
+    PaymentGatewayViewAbstract__clinit();
+    return 0;
+}
+fn GatewayView__initFields(i64 v_this) -> i64 {
+    GatewayView__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GatewayView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    PaymentGatewayViewAbstract__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    GatewayView__initFields(v_this);
+    return 0;
+}
+fn GatewayView__new_1(i64 p_transformInfoInterface) -> i64 {
+    GatewayView__clinit();
+    v_this: i64 = jnew(jcid_GatewayView, jsize_GatewayView);
+    GatewayView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GatewayView__m_getFormData_1__pO(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    PaymentGatewayViewAbstract__m_getFormData_1__hO(v_this, l_request);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(v_this)))) {
+        jm_setName_1__hS(jm_getPaymentGatewayPrimaryKey_0(v_this), jm_getPaymentMethod_0(jm_getWeblisketSession_0(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn GatewayView__m_view_0(i64 v_this) -> i64 {
+    while true {
+        l_paymentGatewayInterface: i64 = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(v_this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(v_this))));
+        if jexc != 0 {
+            break;
+        }
+        return jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(v_this), l_paymentGatewayInterface));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(GatewayView__uget_logUtil(v_this), jgetf_EXCEPTION(GatewayView__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("edit()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass DemoLimitedCommandTextItemArrayFactory extends Object
+// jfield DemoLimitedCommandTextItemArrayFactory commandTextItemArrayFactory
+let DemoLimitedCommandTextItemArrayFactory__sinit: i64 = 0;
+let DemoLimitedCommandTextItemArrayFactory__sv_instance: i64 = 0;
+fn DemoLimitedCommandTextItemArrayFactory__sget_instance() -> i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    return DemoLimitedCommandTextItemArrayFactory__sv_instance;
+}
+fn DemoLimitedCommandTextItemArrayFactory__sset_instance(i64 v_v) -> i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    DemoLimitedCommandTextItemArrayFactory__sv_instance = v_v;
+    return v_v;
+}
+fn DemoLimitedCommandTextItemArrayFactory__clinit() -> i64 {
+    if DemoLimitedCommandTextItemArrayFactory__sinit != 0 {
+        return 0;
+    }
+    DemoLimitedCommandTextItemArrayFactory__sinit = 1;
+    Object__clinit();
+    DemoLimitedCommandTextItemArrayFactory__sv_instance = DemoLimitedCommandTextItemArrayFactory__new_0();
+    return 0;
+}
+fn DemoLimitedCommandTextItemArrayFactory__initFields(i64 v_this) -> i64 {
+    DemoLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(v_this, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DemoLimitedCommandTextItemArrayFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DemoLimitedCommandTextItemArrayFactory__initFields(v_this);
+}
+fn DemoLimitedCommandTextItemArrayFactory__new_0() -> i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    v_this: i64 = jnew(jcid_DemoLimitedCommandTextItemArrayFactory, jsize_DemoLimitedCommandTextItemArrayFactory);
+    DemoLimitedCommandTextItemArrayFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DemoLimitedCommandTextItemArrayFactory__s_getInstance_0() -> i64 {
+    DemoLimitedCommandTextItemArrayFactory__clinit();
+    return DemoLimitedCommandTextItemArrayFactory__sget_instance();
+}
+fn DemoLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0(i64 v_this) -> i64 {
+    return DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(v_this);
+}
+

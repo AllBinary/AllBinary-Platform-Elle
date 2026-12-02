@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass PaymentProcessHelperFactory extends Object implements TagHelperFactoryInterface
+let PaymentProcessHelperFactory__sinit: i64 = 0;
+let PaymentProcessHelperFactory__sv_CLASSNAME: i64 = 0;
+fn PaymentProcessHelperFactory__sget_CLASSNAME() -> i64 {
+    PaymentProcessHelperFactory__clinit();
+    return PaymentProcessHelperFactory__sv_CLASSNAME;
+}
+fn PaymentProcessHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    PaymentProcessHelperFactory__clinit();
+    PaymentProcessHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let PaymentProcessHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn PaymentProcessHelperFactory__sget_FACTORYNAME() -> i64 {
+    PaymentProcessHelperFactory__clinit();
+    return PaymentProcessHelperFactory__sv_FACTORYNAME;
+}
+fn PaymentProcessHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    PaymentProcessHelperFactory__clinit();
+    PaymentProcessHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn PaymentProcessHelperFactory__clinit() -> i64 {
+    if PaymentProcessHelperFactory__sinit != 0 {
+        return 0;
+    }
+    PaymentProcessHelperFactory__sinit = 1;
+    Object__clinit();
+    PaymentProcessHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.PaymentProcessHelper"));
+    PaymentProcessHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("PaymentProcessFactory"));
+    return 0;
+}
+fn PaymentProcessHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentProcessHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentProcessHelperFactory__initFields(v_this);
+    return 0;
+}
+fn PaymentProcessHelperFactory__new_0() -> i64 {
+    PaymentProcessHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_PaymentProcessHelperFactory, jsize_PaymentProcessHelperFactory);
+    PaymentProcessHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentProcessHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(PaymentProcessHelperFactory__uget_FACTORYNAME(v_this), PaymentProcessHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

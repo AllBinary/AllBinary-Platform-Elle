@@ -1,0 +1,151 @@
+// jpackage org.allbinary.animation.image.sprite
+// jclass AllBinarySpriteRotationAnimationFactory extends BaseImageAnimationFactory implements ProceduralAnimationInterfaceFactoryInterface
+// jfield AllBinarySpriteRotationAnimationFactory animationFactorySpriteScaleUtil
+let AllBinarySpriteRotationAnimationFactory__sinit: i64 = 0;
+fn AllBinarySpriteRotationAnimationFactory__clinit() -> i64 {
+    if AllBinarySpriteRotationAnimationFactory__sinit != 0 {
+        return 0;
+    }
+    AllBinarySpriteRotationAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__initFields(i64 v_this) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__uset_animationFactorySpriteScaleUtil(v_this, AnimationFactorySpriteScaleUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__pOIIO(i64 p_image, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    l_spriteRotationAnimationFactory: i64 = AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jishr(jm_getHeight_0(l_image), 2), jishr(jm_getHeight_0(l_image), 2), 0, 0, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_initWH_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_spriteRotationAnimationFactory;
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(i64 p_image, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(i64 p_image, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    l_spriteRotationAnimationFactory: i64 = AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_spriteRotationAnimationFactory;
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createDXYQ_4__pOIIO(i64 p_image, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    l_spriteRotationAnimationFactory: i64 = AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jishr(jm_getHeight_0(l_image), 2), jishr(jm_getHeight_0(l_image), 2), 0, 0, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_spriteRotationAnimationFactory;
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createQ_2__pOO(i64 p_image, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    return AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jishr(jm_getHeight_0(l_image), 2), jishr(jm_getHeight_0(l_image), 2), 0, 0, l_animationBehaviorFactory);
+}
+fn AllBinarySpriteRotationAnimationFactory__s_createWHF_2__pOO(i64 p_image, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    return AllBinarySpriteRotationAnimationFactory__new_7(l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getHeight_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory);
+}
+fn AllBinarySpriteRotationAnimationFactory__init_7(i64 v_this, i64 p_image, i64 p_sequenceArray, i64 p_width, i64 p_height, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_sequenceArray: i64 = p_sequenceArray;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(v_this, l_image, l_sequenceArray, l_width, l_height, l_dx, l_dy, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinarySpriteRotationAnimationFactory__initFields(v_this);
+    if jt(l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()) {
+        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("Using default AnimationBehaviorFactory with IndexedAnimationFactory")), v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__new_7(i64 p_image, i64 p_sequenceArray, i64 p_width, i64 p_height, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinarySpriteRotationAnimationFactory__clinit();
+    v_this: i64 = jnew(jcid_AllBinarySpriteRotationAnimationFactory, jsize_AllBinarySpriteRotationAnimationFactory);
+    AllBinarySpriteRotationAnimationFactory__init_7(v_this, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinarySpriteRotationAnimationFactory__m_init_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    jsetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_dx);
+    jsetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_dy);
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__m_initWH_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    jm_init_2__hII(v_this, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    jsetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), ji(jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)) + jidiv(ji(0 - jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this))), 5)));
+    jsetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), ji(jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)) + jidiv(ji(0 - jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this))), 5)));
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    l_sprite: i64 = jm_createImage_5__hUIIII(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(v_this), jm_getImage_0(v_this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(v_this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)) != 0) || jt(jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)) != 0)) {
+        return AllBinaryAdjustedSpriteRotationAnimation__new_5(l_sprite, jm_getImage_0(v_this), jgetf_dx(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jgetf_dy(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)), jm_getOrCreateInstance_0(AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory(v_this)));
+    } else {
+        return AllBinarySpriteRotationAnimation__new_3(l_sprite, jm_getImage_0(v_this), jm_getOrCreateInstance_0(AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory(v_this)));
+    }
+    return 0;
+}
+fn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    return jm_getInstance_1__hI(v_this, 0);
+}
+

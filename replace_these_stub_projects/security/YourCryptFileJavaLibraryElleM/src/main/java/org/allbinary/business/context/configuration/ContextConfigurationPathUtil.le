@@ -1,0 +1,50 @@
+// jpackage org.allbinary.business.context.configuration
+// jclass ContextConfigurationPathUtil extends Object
+let ContextConfigurationPathUtil__sinit: i64 = 0;
+fn ContextConfigurationPathUtil__clinit() -> i64 {
+    if ContextConfigurationPathUtil__sinit != 0 {
+        return 0;
+    }
+    ContextConfigurationPathUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ContextConfigurationPathUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ContextConfigurationPathUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ContextConfigurationPathUtil__initFields(v_this);
+}
+fn ContextConfigurationPathUtil__new_0() -> i64 {
+    ContextConfigurationPathUtil__clinit();
+    v_this: i64 = jnew(jcid_ContextConfigurationPathUtil, jsize_ContextConfigurationPathUtil);
+    ContextConfigurationPathUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ContextConfigurationPathUtil__s_getAbFile_1__pS(i64 p_contextName) -> i64 {
+    ContextConfigurationPathUtil__clinit();
+    l_contextName: i64 = p_contextName;
+    return 0;
+}
+fn ContextConfigurationPathUtil__s_getAbPath_1__pS(i64 p_contextName) -> i64 {
+    ContextConfigurationPathUtil__clinit();
+    l_contextName: i64 = p_contextName;
+    return 0;
+}
+fn ContextConfigurationPathUtil__s_getPath_0() -> i64 {
+    ContextConfigurationPathUtil__clinit();
+    return 0;
+}
+fn ContextConfigurationPathUtil__s_getFileName_1__pS(i64 p_contextName) -> i64 {
+    ContextConfigurationPathUtil__clinit();
+    l_contextName: i64 = p_contextName;
+    return 0;
+}
+

@@ -1,0 +1,56 @@
+// jpackage org.allbinary.game.layer
+// jclass SensorActionFactory extends Object
+// jfield SensorActionFactory ATTACK EVADE
+let SensorActionFactory__sinit: i64 = 0;
+let SensorActionFactory__sv_instance: i64 = 0;
+fn SensorActionFactory__sget_instance() -> i64 {
+    SensorActionFactory__clinit();
+    return SensorActionFactory__sv_instance;
+}
+fn SensorActionFactory__sset_instance(i64 v_v) -> i64 {
+    SensorActionFactory__clinit();
+    SensorActionFactory__sv_instance = v_v;
+    return v_v;
+}
+fn SensorActionFactory__clinit() -> i64 {
+    if SensorActionFactory__sinit != 0 {
+        return 0;
+    }
+    SensorActionFactory__sinit = 1;
+    Object__clinit();
+    SensorActionFactory__sv_instance = SensorActionFactory__new_0();
+    return 0;
+}
+fn SensorActionFactory__initFields(i64 v_this) -> i64 {
+    SensorActionFactory__uset_ATTACK(v_this, SensorAction__new_1(jr_str(jr_lit("Attack"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorActionFactory__uset_EVADE(v_this, SensorAction__new_1(jr_str(jr_lit("Evade"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SensorActionFactory__s_getInstance_0() -> i64 {
+    SensorActionFactory__clinit();
+    return SensorActionFactory__sget_instance();
+}
+fn SensorActionFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SensorActionFactory__initFields(v_this);
+    return 0;
+}
+fn SensorActionFactory__new_0() -> i64 {
+    SensorActionFactory__clinit();
+    v_this: i64 = jnew(jcid_SensorActionFactory, jsize_SensorActionFactory);
+    SensorActionFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

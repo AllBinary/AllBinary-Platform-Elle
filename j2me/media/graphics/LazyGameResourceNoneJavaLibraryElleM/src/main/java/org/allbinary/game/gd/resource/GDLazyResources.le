@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.gd.resource
+// jclass GDLazyResources extends Object
+// jfield GDLazyResources imageResourceWidthArray imageResourceHeightArray requiredResourcesBeforeLoadingArray
+let GDLazyResources__sinit: i64 = 0;
+let GDLazyResources__sv_instance: i64 = 0;
+fn GDLazyResources__sget_instance() -> i64 {
+    GDLazyResources__clinit();
+    return GDLazyResources__sv_instance;
+}
+fn GDLazyResources__sset_instance(i64 v_v) -> i64 {
+    GDLazyResources__clinit();
+    GDLazyResources__sv_instance = v_v;
+    return v_v;
+}
+fn GDLazyResources__clinit() -> i64 {
+    if GDLazyResources__sinit != 0 {
+        return 0;
+    }
+    GDLazyResources__sinit = 1;
+    Object__clinit();
+    GDLazyResources__sv_instance = GDLazyResources__new_0();
+    return 0;
+}
+fn GDLazyResources__initFields(i64 v_this) -> i64 {
+    GDLazyResources__uset_imageResourceWidthArray(v_this, jr_newArray(0));
+    if jexc != 0 {
+        return 0;
+    }
+    GDLazyResources__uset_imageResourceHeightArray(v_this, jr_newArray(0));
+    if jexc != 0 {
+        return 0;
+    }
+    GDLazyResources__uset_requiredResourcesBeforeLoadingArray(v_this, jr_newArray(0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GDLazyResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GDLazyResources__initFields(v_this);
+}
+fn GDLazyResources__new_0() -> i64 {
+    GDLazyResources__clinit();
+    v_this: i64 = jnew(jcid_GDLazyResources, jsize_GDLazyResources);
+    GDLazyResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GDLazyResources__s_getInstance_0() -> i64 {
+    GDLazyResources__clinit();
+    return GDLazyResources__sget_instance();
+}
+

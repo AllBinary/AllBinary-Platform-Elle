@@ -1,0 +1,34 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass BasicArrayListCacheable extends BasicArrayListD implements CacheableInterface
+let BasicArrayListCacheable__sinit: i64 = 0;
+fn BasicArrayListCacheable__clinit() -> i64 {
+    if BasicArrayListCacheable__sinit != 0 {
+        return 0;
+    }
+    BasicArrayListCacheable__sinit = 1;
+    BasicArrayListD__clinit();
+    return 0;
+}
+fn BasicArrayListCacheable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicArrayListCacheable__init_0(i64 v_this) -> i64 {
+    BasicArrayListD__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicArrayListCacheable__initFields(v_this);
+}
+fn BasicArrayListCacheable__new_0() -> i64 {
+    BasicArrayListCacheable__clinit();
+    v_this: i64 = jnew(jcid_BasicArrayListCacheable, jsize_BasicArrayListCacheable);
+    BasicArrayListCacheable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicArrayListCacheable__m_getKey_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+

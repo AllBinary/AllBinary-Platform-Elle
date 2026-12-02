@@ -1,0 +1,86 @@
+// jpackage admin.tags
+// jclass ParentInventoryTagHelper extends Object
+let ParentInventoryTagHelper__sinit: i64 = 0;
+let ParentInventoryTagHelper__sv_instance: i64 = 0;
+fn ParentInventoryTagHelper__sget_instance() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    return ParentInventoryTagHelper__sv_instance;
+}
+fn ParentInventoryTagHelper__sset_instance(i64 v_v) -> i64 {
+    ParentInventoryTagHelper__clinit();
+    ParentInventoryTagHelper__sv_instance = v_v;
+    return v_v;
+}
+fn ParentInventoryTagHelper__clinit() -> i64 {
+    if ParentInventoryTagHelper__sinit != 0 {
+        return 0;
+    }
+    ParentInventoryTagHelper__sinit = 1;
+    Object__clinit();
+    ParentInventoryTagHelper__sv_instance = ParentInventoryTagHelper__new_0();
+    return 0;
+}
+fn ParentInventoryTagHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ParentInventoryTagHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ParentInventoryTagHelper__initFields(v_this);
+}
+fn ParentInventoryTagHelper__new_0() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    v_this: i64 = jnew(jcid_ParentInventoryTagHelper, jsize_ParentInventoryTagHelper);
+    ParentInventoryTagHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ParentInventoryTagHelper__s_getInstance_0() -> i64 {
+    ParentInventoryTagHelper__clinit();
+    return ParentInventoryTagHelper__sget_instance();
+}
+fn ParentInventoryTagHelper__m_isValid_2__pOO(i64 v_this, i64 p_tagClass, i64 p_parentTag) -> i64 {
+    l_tagClass: i64 = p_tagClass;
+    l_parentTag: i64 = p_parentTag;
+    if jt(l_parentTag == 0) {
+        jthrow(Exception__new_1(jr_str(jr_lit("Must have parent tag."))));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(jnot(jisa(jclass(l_parentTag), jcid_HelperTag))) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Must have at least a ")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("tags.HelperTag")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" as parent")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("and not: ")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_parentTag));
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

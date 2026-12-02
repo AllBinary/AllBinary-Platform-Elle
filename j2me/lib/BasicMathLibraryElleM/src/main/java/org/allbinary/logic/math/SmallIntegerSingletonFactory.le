@@ -1,0 +1,275 @@
+// jpackage org.allbinary.logic.math
+// jclass SmallIntegerSingletonFactory extends Object
+// jfield SmallIntegerSingletonFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+let SmallIntegerSingletonFactory__sinit: i64 = 0;
+let SmallIntegerSingletonFactory__sv_instance: i64 = 0;
+fn SmallIntegerSingletonFactory__sget_instance() -> i64 {
+    SmallIntegerSingletonFactory__clinit();
+    return SmallIntegerSingletonFactory__sv_instance;
+}
+fn SmallIntegerSingletonFactory__sset_instance(i64 v_v) -> i64 {
+    SmallIntegerSingletonFactory__clinit();
+    SmallIntegerSingletonFactory__sv_instance = v_v;
+    return v_v;
+}
+fn SmallIntegerSingletonFactory__clinit() -> i64 {
+    if SmallIntegerSingletonFactory__sinit != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__sinit = 1;
+    Object__clinit();
+    SmallIntegerSingletonFactory__sv_instance = SmallIntegerSingletonFactory__new_0();
+    return 0;
+}
+fn SmallIntegerSingletonFactory__initFields(i64 v_this) -> i64 {
+    SmallIntegerSingletonFactory__uset_NEGATIVE_MAX(v_this, 500);
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_POSITIVE_MAX(v_this, 721);
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_INTEGER_ARRAY(v_this, jr_newArray(ji(SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this) + SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_STRING_ARRAY(v_this, jr_newArray(ji(SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this) + SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_MIN(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_lastMin(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__uset_lastNegativeMin(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SmallIntegerSingletonFactory__s_getInstance_0() -> i64 {
+    SmallIntegerSingletonFactory__clinit();
+    return SmallIntegerSingletonFactory__sget_instance();
+}
+fn SmallIntegerSingletonFactory__m_getMin_0(i64 v_this) -> i64 {
+    l_minAllowed: i64 = jm_getMinAllowed_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(SmallIntegerSingletonFactory__uget_MIN(v_this) <= l_minAllowed) {
+        if jt(J2MEUtil__s_isJ2ME_0()) {
+        } else if jt(AndroidUtil__s_isAndroid_0()) {
+            l_logUtil: i64 = LogUtil__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Android InputFactory was initialized before GameMidlet: "))), SmallIntegerSingletonFactory__uget_MIN(v_this))), v_this, jr_str(jr_lit("getMin")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_initWithRange_2__hII(v_this, 657, 6);
+            if jexc != 0 {
+                return 0;
+            }
+        } else {
+            l_logUtil_d1: i64 = LogUtil__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_putF_3__hSOS(l_logUtil_d1, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("InputFactory was initialized before GameMidlet or KeyFactoryInitializer - Currently this is occurs on JS build by TouchMotionGestureFactory constructor: "))), SmallIntegerSingletonFactory__uget_MIN(v_this))), v_this, jr_str(jr_lit("getMin")));
+            if jexc != 0 {
+                return 0;
+            }
+            jm_initWithRange_2__hII(v_this, 720, 6);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jt(SmallIntegerSingletonFactory__uget_MIN(v_this) <= l_minAllowed) {
+        l_logUtil_d2: i64 = LogUtil__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSO(l_logUtil_d2, jr_str(jr_lit("This means you loaded the InputFactory before determining the platform input size requirements.")), v_this, jr_str(jr_lit("getMin")), Exception__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return SmallIntegerSingletonFactory__uget_MIN(v_this);
+}
+fn SmallIntegerSingletonFactory__m_getMinAllowed_0(i64 v_this) -> i64 {
+    if jt(J2MEUtil__s_isJ2ME_0()) {
+        return 0;
+    } else {
+        if jt(AndroidUtil__s_isAndroid_0()) {
+            return 257;
+        } else {
+            return 23;
+        }
+    }
+    return 0;
+}
+fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(i64 v_this, i64 p_value, i64 p_negativeValue) -> i64 {
+    l_value: i64 = p_value;
+    l_negativeValue: i64 = p_negativeValue;
+    {
+        l_index: i64 = ji(l_value - 1);
+        v_jfirst_N68466: i64 = 1;
+        while true {
+            if v_jfirst_N68466 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N68466 = 0;
+            if jt(l_index >= SmallIntegerSingletonFactory__uget_lastMin(v_this)) == 0 {
+                break;
+            }
+            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)), Integer__new_1(l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index_d1: i64 = ji(l_negativeValue - 1);
+        v_jfirst_N68627: i64 = 1;
+        while true {
+            if v_jfirst_N68627 == 0 {
+                l_index_d1 = ji(l_index_d1 - 1);
+            }
+            v_jfirst_N68627 = 0;
+            if jt(l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this)) == 0 {
+                break;
+            }
+            jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), l_index_d1, Integer__new_1(ji(0 - l_index_d1)));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(SmallIntegerSingletonFactory__uget_lastMin(v_this) < l_value) {
+        SmallIntegerSingletonFactory__uset_lastMin(v_this, l_value);
+        SmallIntegerSingletonFactory__uset_MIN(v_this, l_value);
+    }
+    if jt(SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this) < l_negativeValue) {
+        SmallIntegerSingletonFactory__uset_lastNegativeMin(v_this, l_negativeValue);
+    }
+    return 0;
+}
+fn SmallIntegerSingletonFactory__m_init_0(i64 v_this) -> i64 {
+    if jt(jt(SmallIntegerSingletonFactory__uget_lastMin(v_this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this)) || jt(SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this))) {
+        {
+            l_index: i64 = ji(SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this) - 1);
+            v_jfirst_N69052: i64 = 1;
+            while true {
+                if v_jfirst_N69052 == 0 {
+                    l_index = ji(l_index - 1);
+                }
+                v_jfirst_N69052 = 0;
+                if jt(l_index >= SmallIntegerSingletonFactory__uget_lastMin(v_this)) == 0 {
+                    break;
+                }
+                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)), Integer__new_1(l_index));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+        {
+            l_index_d1: i64 = ji(SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this) - 1);
+            v_jfirst_N69216: i64 = 1;
+            while true {
+                if v_jfirst_N69216 == 0 {
+                    l_index_d1 = ji(l_index_d1 - 1);
+                }
+                v_jfirst_N69216 = 0;
+                if jt(l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this)) == 0 {
+                    break;
+                }
+                jr_aset(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), l_index_d1, Integer__new_1(ji(0 - l_index_d1)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+        SmallIntegerSingletonFactory__uset_lastMin(v_this, SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this));
+        SmallIntegerSingletonFactory__uset_MIN(v_this, SmallIntegerSingletonFactory__uget_lastMin(v_this));
+        SmallIntegerSingletonFactory__uset_lastNegativeMin(v_this, SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this));
+    }
+    return 0;
+}
+fn SmallIntegerSingletonFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SmallIntegerSingletonFactory__initFields(v_this);
+    jm_initWithRange_2__hII(v_this, 23, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SmallIntegerSingletonFactory__new_0() -> i64 {
+    SmallIntegerSingletonFactory__clinit();
+    v_this: i64 = jnew(jcid_SmallIntegerSingletonFactory, jsize_SmallIntegerSingletonFactory);
+    SmallIntegerSingletonFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SmallIntegerSingletonFactory__m_getAt_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)));
+}
+fn SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    if jt(ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)) > ji(jr_alen(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this)) - 1)) {
+        return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), ji((-1) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)));
+    }
+    return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this)));
+}
+fn SmallIntegerSingletonFactory__m_createInstance_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    l_integer: i64 = jm_getAt_1__hI(v_this, l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_integer == 0) {
+        l_integer = Integer__new_1(l_index);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_integer;
+}
+fn SmallIntegerSingletonFactory__m_getString_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    l_i: i64 = ji(l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this));
+    if jt(jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(v_this), l_i) == 0) {
+        jr_aset(SmallIntegerSingletonFactory__uget_STRING_ARRAY(v_this), l_i, jm_toString_0(jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(v_this), l_i)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(v_this), l_i);
+}
+

@@ -1,0 +1,51 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LockedResources extends Object
+// jfield LockedResources LOCKED_DEMO_GAME_FEATURE_RESOURCE
+let LockedResources__sinit: i64 = 0;
+let LockedResources__sv_instance: i64 = 0;
+fn LockedResources__sget_instance() -> i64 {
+    LockedResources__clinit();
+    return LockedResources__sv_instance;
+}
+fn LockedResources__sset_instance(i64 v_v) -> i64 {
+    LockedResources__clinit();
+    LockedResources__sv_instance = v_v;
+    return v_v;
+}
+fn LockedResources__clinit() -> i64 {
+    if LockedResources__sinit != 0 {
+        return 0;
+    }
+    LockedResources__sinit = 1;
+    Object__clinit();
+    LockedResources__sv_instance = LockedResources__new_0();
+    return 0;
+}
+fn LockedResources__initFields(i64 v_this) -> i64 {
+    LockedResources__uset_LOCKED_DEMO_GAME_FEATURE_RESOURCE(v_this, jr_str(jr_lit("/locked_demo_game_feature_64_by_64.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LockedResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LockedResources__initFields(v_this);
+}
+fn LockedResources__new_0() -> i64 {
+    LockedResources__clinit();
+    v_this: i64 = jnew(jcid_LockedResources, jsize_LockedResources);
+    LockedResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LockedResources__s_getInstance_0() -> i64 {
+    LockedResources__clinit();
+    return LockedResources__sget_instance();
+}
+

@@ -1,0 +1,66 @@
+// jpackage org.allbinary.logic.control.contraints.display.browser
+// jclass DisplayInBrowserContraints extends Object implements DisplayInBrowserContraintsInterface
+// jfield DisplayInBrowserContraints frameable mountable quickFrameable mountedLink
+let DisplayInBrowserContraints__sinit: i64 = 0;
+fn DisplayInBrowserContraints__clinit() -> i64 {
+    if DisplayInBrowserContraints__sinit != 0 {
+        return 0;
+    }
+    DisplayInBrowserContraints__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DisplayInBrowserContraints__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DisplayInBrowserContraints__init_1(i64 v_this, i64 p_node) -> i64 {
+    l_node: i64 = p_node;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DisplayInBrowserContraints__initFields(v_this);
+    return 0;
+}
+fn DisplayInBrowserContraints__new_1(i64 p_node) -> i64 {
+    DisplayInBrowserContraints__clinit();
+    v_this: i64 = jnew(jcid_DisplayInBrowserContraints, jsize_DisplayInBrowserContraints);
+    DisplayInBrowserContraints__init_1(v_this, p_node);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DisplayInBrowserContraints__m_isMountable_0(i64 v_this) -> i64 {
+    return DisplayInBrowserContraints__uget_mountable(v_this);
+}
+fn DisplayInBrowserContraints__m_setMountable_1__pZ(i64 v_this, i64 p_mountable) -> i64 {
+    l_mountable: i64 = p_mountable;
+    DisplayInBrowserContraints__uset_mountable(v_this, l_mountable);
+    return 0;
+}
+fn DisplayInBrowserContraints__m_isFrameable_0(i64 v_this) -> i64 {
+    return DisplayInBrowserContraints__uget_frameable(v_this);
+}
+fn DisplayInBrowserContraints__m_setFrameable_1__pZ(i64 v_this, i64 p_frameable) -> i64 {
+    l_frameable: i64 = p_frameable;
+    DisplayInBrowserContraints__uset_frameable(v_this, l_frameable);
+    return 0;
+}
+fn DisplayInBrowserContraints__m_isQuickFrameable_0(i64 v_this) -> i64 {
+    return DisplayInBrowserContraints__uget_quickFrameable(v_this);
+}
+fn DisplayInBrowserContraints__m_setQuickFrameable_1__pZ(i64 v_this, i64 p_quickFrameable) -> i64 {
+    l_quickFrameable: i64 = p_quickFrameable;
+    DisplayInBrowserContraints__uset_quickFrameable(v_this, l_quickFrameable);
+    return 0;
+}
+fn DisplayInBrowserContraints__m_getMountedLink_0(i64 v_this) -> i64 {
+    return DisplayInBrowserContraints__uget_mountedLink(v_this);
+}
+fn DisplayInBrowserContraints__m_setMountedLink_1__pS(i64 v_this, i64 p_mountedLink) -> i64 {
+    l_mountedLink: i64 = p_mountedLink;
+    DisplayInBrowserContraints__uset_mountedLink(v_this, l_mountedLink);
+    return 0;
+}
+

@@ -1,0 +1,38 @@
+// jpackage org.allbinary.game.layer.resources
+// jclass OnDemandResourcesFactory extends Object
+let OnDemandResourcesFactory__sinit: i64 = 0;
+fn OnDemandResourcesFactory__clinit() -> i64 {
+    if OnDemandResourcesFactory__sinit != 0 {
+        return 0;
+    }
+    OnDemandResourcesFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn OnDemandResourcesFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OnDemandResourcesFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OnDemandResourcesFactory__initFields(v_this);
+}
+fn OnDemandResourcesFactory__new_0() -> i64 {
+    OnDemandResourcesFactory__clinit();
+    v_this: i64 = jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory);
+    OnDemandResourcesFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OnDemandResourcesFactory__m_size_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn OnDemandResourcesFactory__m_remove_1__pI(i64 v_this, i64 p_layerId) -> i64 {
+    l_layerId: i64 = p_layerId;
+    return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES();
+}
+

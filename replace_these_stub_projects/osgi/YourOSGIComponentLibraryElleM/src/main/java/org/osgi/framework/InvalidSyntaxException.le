@@ -1,0 +1,31 @@
+// jpackage org.osgi.framework
+// jclass InvalidSyntaxException extends Exception
+let InvalidSyntaxException__sinit: i64 = 0;
+fn InvalidSyntaxException__clinit() -> i64 {
+    if InvalidSyntaxException__sinit != 0 {
+        return 0;
+    }
+    InvalidSyntaxException__sinit = 1;
+    Exception__clinit();
+    return 0;
+}
+fn InvalidSyntaxException__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InvalidSyntaxException__init_0(i64 v_this) -> i64 {
+    Exception__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return InvalidSyntaxException__initFields(v_this);
+}
+fn InvalidSyntaxException__new_0() -> i64 {
+    InvalidSyntaxException__clinit();
+    v_this: i64 = jnew(jcid_InvalidSyntaxException, jsize_InvalidSyntaxException);
+    InvalidSyntaxException__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

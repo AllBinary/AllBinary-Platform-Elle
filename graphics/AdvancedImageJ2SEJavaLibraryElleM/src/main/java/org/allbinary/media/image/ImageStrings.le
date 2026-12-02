@@ -1,0 +1,55 @@
+// jpackage org.allbinary.media.image
+// jclass ImageStrings extends Object
+// jfield ImageStrings PNG PNG_EXTENSION
+let ImageStrings__sinit: i64 = 0;
+let ImageStrings__sv_instance: i64 = 0;
+fn ImageStrings__sget_instance() -> i64 {
+    ImageStrings__clinit();
+    return ImageStrings__sv_instance;
+}
+fn ImageStrings__sset_instance(i64 v_v) -> i64 {
+    ImageStrings__clinit();
+    ImageStrings__sv_instance = v_v;
+    return v_v;
+}
+fn ImageStrings__clinit() -> i64 {
+    if ImageStrings__sinit != 0 {
+        return 0;
+    }
+    ImageStrings__sinit = 1;
+    Object__clinit();
+    ImageStrings__sv_instance = ImageStrings__new_0();
+    return 0;
+}
+fn ImageStrings__initFields(i64 v_this) -> i64 {
+    ImageStrings__uset_PNG(v_this, jr_str(jr_lit("PNG")));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageStrings__uset_PNG_EXTENSION(v_this, jr_str(jr_lit(".png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageStrings__initFields(v_this);
+}
+fn ImageStrings__new_0() -> i64 {
+    ImageStrings__clinit();
+    v_this: i64 = jnew(jcid_ImageStrings, jsize_ImageStrings);
+    ImageStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageStrings__s_getInstance_0() -> i64 {
+    ImageStrings__clinit();
+    return ImageStrings__sget_instance();
+}
+

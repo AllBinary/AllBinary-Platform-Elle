@@ -1,0 +1,49 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass ShaderManagerFactory extends Object
+let ShaderManagerFactory__sinit: i64 = 0;
+let ShaderManagerFactory__sv_instance: i64 = 0;
+fn ShaderManagerFactory__sget_instance() -> i64 {
+    ShaderManagerFactory__clinit();
+    return ShaderManagerFactory__sv_instance;
+}
+fn ShaderManagerFactory__sset_instance(i64 v_v) -> i64 {
+    ShaderManagerFactory__clinit();
+    ShaderManagerFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ShaderManagerFactory__clinit() -> i64 {
+    if ShaderManagerFactory__sinit != 0 {
+        return 0;
+    }
+    ShaderManagerFactory__sinit = 1;
+    Object__clinit();
+    ShaderManagerFactory__sv_instance = ShaderManagerFactory__new_0();
+    return 0;
+}
+fn ShaderManagerFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShaderManagerFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ShaderManagerFactory__initFields(v_this);
+}
+fn ShaderManagerFactory__new_0() -> i64 {
+    ShaderManagerFactory__clinit();
+    v_this: i64 = jnew(jcid_ShaderManagerFactory, jsize_ShaderManagerFactory);
+    ShaderManagerFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ShaderManagerFactory__s_getInstance_0() -> i64 {
+    ShaderManagerFactory__clinit();
+    return ShaderManagerFactory__sget_instance();
+}
+fn ShaderManagerFactory__m_create_0(i64 v_this) -> i64 {
+    return ShaderManager__s_getInstance_0();
+}
+

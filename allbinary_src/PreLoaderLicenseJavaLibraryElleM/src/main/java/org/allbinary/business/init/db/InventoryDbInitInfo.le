@@ -1,0 +1,61 @@
+// jpackage org.allbinary.business.init.db
+// jclass InventoryDbInitInfo extends DbInitInfo
+let InventoryDbInitInfo__sinit: i64 = 0;
+let InventoryDbInitInfo__sv_INITFILE: i64 = 0;
+fn InventoryDbInitInfo__sget_INITFILE() -> i64 {
+    InventoryDbInitInfo__clinit();
+    return InventoryDbInitInfo__sv_INITFILE;
+}
+fn InventoryDbInitInfo__sset_INITFILE(i64 v_v) -> i64 {
+    InventoryDbInitInfo__clinit();
+    InventoryDbInitInfo__sv_INITFILE = v_v;
+    return v_v;
+}
+fn InventoryDbInitInfo__clinit() -> i64 {
+    if InventoryDbInitInfo__sinit != 0 {
+        return 0;
+    }
+    InventoryDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    InventoryDbInitInfo__sv_INITFILE = jr_str(jr_lit("inventorydbinitdata.dat"));
+    return 0;
+}
+fn InventoryDbInitInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InventoryDbInitInfo__init_0(i64 v_this) -> i64 {
+    DbInitInfo__init_2(v_this, InventoryDbInitInfo__uget_INITFILE(v_this), 1);
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn InventoryDbInitInfo__new_0() -> i64 {
+    InventoryDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_InventoryDbInitInfo, jsize_InventoryDbInitInfo);
+    InventoryDbInitInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InventoryDbInitInfo__init_1(i64 v_this, i64 p_read) -> i64 {
+    l_read: i64 = p_read;
+    DbInitInfo__init_2(v_this, InventoryDbInitInfo__uget_INITFILE(v_this), l_read);
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn InventoryDbInitInfo__new_1(i64 p_read) -> i64 {
+    InventoryDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_InventoryDbInitInfo, jsize_InventoryDbInitInfo);
+    InventoryDbInitInfo__init_1(v_this, p_read);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

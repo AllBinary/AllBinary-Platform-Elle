@@ -1,0 +1,78 @@
+// jpackage org.allbinary.business.init.db
+// jclass InitDbHelperFactory extends Object
+let InitDbHelperFactory__sinit: i64 = 0;
+let InitDbHelperFactory__sv_CLASSNAME: i64 = 0;
+fn InitDbHelperFactory__sget_CLASSNAME() -> i64 {
+    InitDbHelperFactory__clinit();
+    return InitDbHelperFactory__sv_CLASSNAME;
+}
+fn InitDbHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    InitDbHelperFactory__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+fn InitDbHelperFactory__clinit() -> i64 {
+    if InitDbHelperFactory__sinit != 0 {
+        return 0;
+    }
+    InitDbHelperFactory__sinit = 1;
+    Object__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = jr_str(jr_lit("org.allbinary.business.installer.InitDbCrypted"));
+    return 0;
+}
+fn InitDbHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InitDbHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InitDbHelperFactory__initFields(v_this);
+    return 0;
+}
+fn InitDbHelperFactory__new_0() -> i64 {
+    InitDbHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_InitDbHelperFactory, jsize_InitDbHelperFactory);
+    InitDbHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InitDbHelperFactory__s_getInstance_2__pOO(i64 p_abeClientInformation, i64 p_databaseConnectionInfoInterface) -> i64 {
+    InitDbHelperFactory__clinit();
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
+    l_params: i64 = jr_newArray(1);
+    if jexc != 0 {
+        return 0;
+    }
+    l_classes: i64 = jr_newArray(1);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_classes, 0, jr_str(jr_lit("DatabaseConnectionInfoInterface")));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_params, 0, l_databaseConnectionInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_anyType: i64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_anyType;
+}
+fn InitDbHelperFactory__s_getInstance_1__pO(i64 p_abeClientInformation) -> i64 {
+    InitDbHelperFactory__clinit();
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_anyType: i64 = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_anyType;
+}
+

@@ -1,0 +1,56 @@
+// jpackage org.allbinary.business.error
+// jclass ErrorData extends Object
+// jfield ErrorData NAME TEXT
+let ErrorData__sinit: i64 = 0;
+let ErrorData__sv_instance: i64 = 0;
+fn ErrorData__sget_instance() -> i64 {
+    ErrorData__clinit();
+    return ErrorData__sv_instance;
+}
+fn ErrorData__sset_instance(i64 v_v) -> i64 {
+    ErrorData__clinit();
+    ErrorData__sv_instance = v_v;
+    return v_v;
+}
+fn ErrorData__clinit() -> i64 {
+    if ErrorData__sinit != 0 {
+        return 0;
+    }
+    ErrorData__sinit = 1;
+    Object__clinit();
+    ErrorData__sv_instance = ErrorData__new_0();
+    return 0;
+}
+fn ErrorData__initFields(i64 v_this) -> i64 {
+    ErrorData__uset_NAME(v_this, jr_str(jr_lit("ERROR_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    ErrorData__uset_TEXT(v_this, jr_str(jr_lit("ERROR_TEXT")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ErrorData__s_getInstance_0() -> i64 {
+    ErrorData__clinit();
+    return ErrorData__sget_instance();
+}
+fn ErrorData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ErrorData__initFields(v_this);
+    return 0;
+}
+fn ErrorData__new_0() -> i64 {
+    ErrorData__clinit();
+    v_this: i64 = jnew(jcid_ErrorData, jsize_ErrorData);
+    ErrorData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

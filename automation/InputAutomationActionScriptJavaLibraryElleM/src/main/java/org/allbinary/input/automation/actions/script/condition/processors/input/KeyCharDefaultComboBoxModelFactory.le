@@ -1,0 +1,76 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+// jclass KeyCharDefaultComboBoxModelFactory extends Object
+let KeyCharDefaultComboBoxModelFactory__sinit: i64 = 0;
+fn KeyCharDefaultComboBoxModelFactory__clinit() -> i64 {
+    if KeyCharDefaultComboBoxModelFactory__sinit != 0 {
+        return 0;
+    }
+    KeyCharDefaultComboBoxModelFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn KeyCharDefaultComboBoxModelFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn KeyCharDefaultComboBoxModelFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    KeyCharDefaultComboBoxModelFactory__initFields(v_this);
+    return 0;
+}
+fn KeyCharDefaultComboBoxModelFactory__new_0() -> i64 {
+    KeyCharDefaultComboBoxModelFactory__clinit();
+    v_this: i64 = jnew(jcid_KeyCharDefaultComboBoxModelFactory, jsize_KeyCharDefaultComboBoxModelFactory);
+    KeyCharDefaultComboBoxModelFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn KeyCharDefaultComboBoxModelFactory__s_getInstance_0() -> i64 {
+    KeyCharDefaultComboBoxModelFactory__clinit();
+    l_defaultComboBoxModel: i64 = DefaultComboBoxModel__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_keyArray: i64 = KeySingletonFactory__s_getArray_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N66921: i64 = 1;
+        while true {
+            if v_jfirst_N66921 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N66921 = 0;
+            if jt(l_index < jr_alen(l_keyArray)) == 0 {
+                break;
+            }
+            l_nextKey: i64 = jr_aget(l_keyArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_keyStroke: i64 = KeyStroke__s_getKeyStroke_2__hII(jm_intValue_0(l_nextKey), 0);
+            if jexc != 0 {
+                break;
+            }
+            l_keyChar: i64 = KeyStrokeMap__s_getChar_1__hO(l_keyStroke);
+            if jexc != 0 {
+                break;
+            }
+            jm_addElement_1__hS(l_defaultComboBoxModel, jr_strOfChar(l_keyChar));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_defaultComboBoxModel;
+}
+

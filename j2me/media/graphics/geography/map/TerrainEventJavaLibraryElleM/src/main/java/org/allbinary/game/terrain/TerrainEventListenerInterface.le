@@ -1,0 +1,12 @@
+// jpackage org.allbinary.game.terrain
+// jinterface TerrainEventListenerInterface extends EventListenerInterface
+// jabstract TerrainEventListenerInterface onTerrainEvent_1
+let TerrainEventListenerInterface__sinit: i64 = 0;
+fn TerrainEventListenerInterface__clinit() -> i64 {
+    if TerrainEventListenerInterface__sinit != 0 {
+        return 0;
+    }
+    TerrainEventListenerInterface__sinit = 1;
+    return 0;
+}
+

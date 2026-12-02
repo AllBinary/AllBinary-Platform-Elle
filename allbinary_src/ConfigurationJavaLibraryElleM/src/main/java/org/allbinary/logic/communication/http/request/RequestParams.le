@@ -1,0 +1,273 @@
+// jpackage org.allbinary.logic.communication.http.request
+// jclass RequestParams extends Object
+// jfield RequestParams logUtil commonStrings map KEY VALUE
+let RequestParams__sinit: i64 = 0;
+fn RequestParams__clinit() -> i64 {
+    if RequestParams__sinit != 0 {
+        return 0;
+    }
+    RequestParams__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RequestParams__initFields(i64 v_this) -> i64 {
+    RequestParams__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__uset_KEY(v_this, jr_str(jr_lit("Key: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__uset_VALUE(v_this, jr_str(jr_lit(" Value: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestParams__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__initFields(v_this);
+    jm_putF_3__hSOS(RequestParams__uget_logUtil(v_this), jr_str(jr_lit("New RequestParams Size: 0")), v_this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestParams__new_0() -> i64 {
+    RequestParams__clinit();
+    v_this: i64 = jnew(jcid_RequestParams, jsize_RequestParams);
+    RequestParams__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RequestParams__init_1(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__initFields(v_this);
+    RequestParams__uset_map(v_this, jm_getParameterMap_0(l_request));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(RequestParams__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("RequestParams Size: ")), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(v_this))))), v_this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestParams__new_1(i64 p_request) -> i64 {
+    RequestParams__clinit();
+    v_this: i64 = jnew(jcid_RequestParams, jsize_RequestParams);
+    RequestParams__init_1(v_this, p_request);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RequestParams__init_b_1(i64 v_this, i64 p_pageContext) -> i64 {
+    l_pageContext: i64 = p_pageContext;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RequestParams__initFields(v_this);
+    RequestParams__uset_map(v_this, jm_getParameterMap_0(jm_getRequest_0(l_pageContext)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(RequestParams__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Request Params Size: ")), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(v_this))))), v_this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestParams__new_b_1(i64 p_pageContext) -> i64 {
+    RequestParams__clinit();
+    v_this: i64 = jnew(jcid_RequestParams, jsize_RequestParams);
+    RequestParams__init_b_1(v_this, p_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RequestParams__m_setMap_1__pO(i64 v_this, i64 p_map) -> i64 {
+    l_map: i64 = p_map;
+    RequestParams__uset_map(v_this, l_map);
+    return 0;
+}
+fn RequestParams__m_getMap_0(i64 v_this) -> i64 {
+    return RequestParams__uget_map(v_this);
+}
+fn RequestParams__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    while true {
+        l_node: i64 = jm_createElement_1__hS(l_document, RequestData__sget_REQUEST());
+        if jexc != 0 {
+            break;
+        }
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            break;
+        }
+        l_keys: i64 = jm_keySet_0(RequestParams__uget_map(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_keyArray: i64 = jm_toArray_0(l_keys);
+        if jexc != 0 {
+            break;
+        }
+        l_size: i64 = jr_alen(l_keyArray);
+        {
+            l_i: i64 = 0;
+            v_jfirst_N70374: i64 = 1;
+            while true {
+                if v_jfirst_N70374 == 0 {
+                    l_i = ji(l_i + 1);
+                }
+                v_jfirst_N70374 = 0;
+                if jt(l_i < l_size) == 0 {
+                    break;
+                }
+                l_key: i64 = jr_aget(l_keyArray, l_i);
+                if jexc != 0 {
+                    break;
+                }
+                l_values: i64 = jm_get_1__hS(RequestParams__uget_map(v_this), l_key);
+                if jexc != 0 {
+                    break;
+                }
+                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+                if jexc != 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, RequestParams__uget_KEY(v_this));
+                if jexc != 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, l_key);
+                if jexc != 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, RequestParams__uget_VALUE(v_this));
+                if jexc != 0 {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0));
+                if jexc != 0 {
+                    break;
+                }
+                jm_putF_3__hSOS(RequestParams__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), v_this, jr_str(jr_lit("toXmlNode(document)")));
+                if jexc != 0 {
+                    break;
+                }
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        return l_node;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(RequestParams__uget_logUtil(v_this), jgetf_EXCEPTION(RequestParams__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("toXmlNode(document)")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestParams__m_toHashMap_0(i64 v_this) -> i64 {
+    l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_keys: i64 = jm_keySet_0(RequestParams__uget_map(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_keyArray: i64 = jm_toArray_0(l_keys);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_keyArray);
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_i: i64 = 0;
+        v_jfirst_N71326: i64 = 1;
+        while true {
+            if v_jfirst_N71326 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N71326 = 0;
+            if jt(l_i < l_size) == 0 {
+                break;
+            }
+            l_key: i64 = jr_aget(l_keyArray, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_values: i64 = jm_get_1__hS(RequestParams__uget_map(v_this), l_key);
+            if jexc != 0 {
+                break;
+            }
+            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("RequestParams: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(RequestParams__uget_map(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("~000AtoHashMap: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(RequestParams__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), v_this, jr_str(jr_lit("toHashMap()")));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_hashMap;
+}
+

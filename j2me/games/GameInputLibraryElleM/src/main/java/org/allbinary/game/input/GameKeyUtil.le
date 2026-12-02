@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.input
+// jclass GameKeyUtil extends Object
+let GameKeyUtil__sinit: i64 = 0;
+let GameKeyUtil__sv_instance: i64 = 0;
+fn GameKeyUtil__sget_instance() -> i64 {
+    GameKeyUtil__clinit();
+    return GameKeyUtil__sv_instance;
+}
+fn GameKeyUtil__sset_instance(i64 v_v) -> i64 {
+    GameKeyUtil__clinit();
+    GameKeyUtil__sv_instance = v_v;
+    return v_v;
+}
+fn GameKeyUtil__clinit() -> i64 {
+    if GameKeyUtil__sinit != 0 {
+        return 0;
+    }
+    GameKeyUtil__sinit = 1;
+    Object__clinit();
+    GameKeyUtil__sv_instance = GameKeyUtil__new_0();
+    return 0;
+}
+fn GameKeyUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameKeyUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameKeyUtil__initFields(v_this);
+}
+fn GameKeyUtil__new_0() -> i64 {
+    GameKeyUtil__clinit();
+    v_this: i64 = jnew(jcid_GameKeyUtil, jsize_GameKeyUtil);
+    GameKeyUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameKeyUtil__m_isDirectionKey_1__pI(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    if jt(jt(jt(jt(l_key == Canvas__sget_UP()) || jt(l_key == Canvas__sget_DOWN())) || jt(l_key == Canvas__sget_LEFT())) || jt(l_key == Canvas__sget_RIGHT())) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyUtil__s_getInstance_0() -> i64 {
+    GameKeyUtil__clinit();
+    return GameKeyUtil__sget_instance();
+}
+

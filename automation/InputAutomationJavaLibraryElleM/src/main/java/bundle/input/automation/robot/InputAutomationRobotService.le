@@ -1,0 +1,46 @@
+// jpackage bundle.input.automation.robot
+// jclass InputAutomationRobotService extends Object implements InputAutomationRobotServiceInterface
+// jfield InputAutomationRobotService inputRobotInterfaceArray
+let InputAutomationRobotService__sinit: i64 = 0;
+fn InputAutomationRobotService__clinit() -> i64 {
+    if InputAutomationRobotService__sinit != 0 {
+        return 0;
+    }
+    InputAutomationRobotService__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputAutomationRobotService__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationRobotService__init_1(i64 v_this, i64 p_inputRobotInterfaceArray) -> i64 {
+    l_inputRobotInterfaceArray: i64 = p_inputRobotInterfaceArray;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationRobotService__initFields(v_this);
+    jm_setInputRobotInterfaceArray_1__hA(v_this, l_inputRobotInterfaceArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationRobotService__new_1(i64 p_inputRobotInterfaceArray) -> i64 {
+    InputAutomationRobotService__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationRobotService, jsize_InputAutomationRobotService);
+    InputAutomationRobotService__init_1(v_this, p_inputRobotInterfaceArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationRobotService__m_getInputRobotInterfaceArray_0(i64 v_this) -> i64 {
+    return InputAutomationRobotService__uget_inputRobotInterfaceArray(v_this);
+}
+fn InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(i64 v_this, i64 p_inputRobotInterfaceArray) -> i64 {
+    l_inputRobotInterfaceArray: i64 = p_inputRobotInterfaceArray;
+    InputAutomationRobotService__uset_inputRobotInterfaceArray(v_this, l_inputRobotInterfaceArray);
+    return 0;
+}
+

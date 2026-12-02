@@ -1,0 +1,43 @@
+// jpackage org.allbinary.graphics.form
+// jclass ScrollSelectionFormTempHorizontalPaintable extends ItemIndexPaintable
+// jfield ScrollSelectionFormTempHorizontalPaintable scrollSelectionForm
+let ScrollSelectionFormTempHorizontalPaintable__sinit: i64 = 0;
+fn ScrollSelectionFormTempHorizontalPaintable__clinit() -> i64 {
+    if ScrollSelectionFormTempHorizontalPaintable__sinit != 0 {
+        return 0;
+    }
+    ScrollSelectionFormTempHorizontalPaintable__sinit = 1;
+    ItemIndexPaintable__clinit();
+    return 0;
+}
+fn ScrollSelectionFormTempHorizontalPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScrollSelectionFormTempHorizontalPaintable__init_1(i64 v_this, i64 p_scrollSelectionForm) -> i64 {
+    l_scrollSelectionForm: i64 = p_scrollSelectionForm;
+    ItemIndexPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ScrollSelectionFormTempHorizontalPaintable__initFields(v_this);
+    ScrollSelectionFormTempHorizontalPaintable__uset_scrollSelectionForm(v_this, l_scrollSelectionForm);
+    return 0;
+}
+fn ScrollSelectionFormTempHorizontalPaintable__new_1(i64 p_scrollSelectionForm) -> i64 {
+    ScrollSelectionFormTempHorizontalPaintable__clinit();
+    v_this: i64 = jnew(jcid_ScrollSelectionFormTempHorizontalPaintable, jsize_ScrollSelectionFormTempHorizontalPaintable);
+    ScrollSelectionFormTempHorizontalPaintable__init_1(v_this, p_scrollSelectionForm);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_index: i64 = p_index;
+    l_item: i64 = p_item;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    return jm_paintItemTempHorizontal_5__hOIOII(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(v_this), l_graphics, l_index, l_item, l_dx, l_dy);
+}
+

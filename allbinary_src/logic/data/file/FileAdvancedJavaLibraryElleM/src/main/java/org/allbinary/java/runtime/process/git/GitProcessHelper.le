@@ -1,0 +1,160 @@
+// jpackage org.allbinary.java.runtime.process.git
+// jclass GitProcessHelper extends Object
+// jfield GitProcessHelper trackedStrings
+let GitProcessHelper__sinit: i64 = 0;
+let GitProcessHelper__sv_instance: i64 = 0;
+fn GitProcessHelper__sget_instance() -> i64 {
+    GitProcessHelper__clinit();
+    return GitProcessHelper__sv_instance;
+}
+fn GitProcessHelper__sset_instance(i64 v_v) -> i64 {
+    GitProcessHelper__clinit();
+    GitProcessHelper__sv_instance = v_v;
+    return v_v;
+}
+fn GitProcessHelper__clinit() -> i64 {
+    if GitProcessHelper__sinit != 0 {
+        return 0;
+    }
+    GitProcessHelper__sinit = 1;
+    Object__clinit();
+    GitProcessHelper__sv_instance = GitProcessHelper__new_0();
+    return 0;
+}
+fn GitProcessHelper__initFields(i64 v_this) -> i64 {
+    GitProcessHelper__uset_trackedStrings(v_this, TrackedStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GitProcessHelper__s_getInstance_0() -> i64 {
+    GitProcessHelper__clinit();
+    return GitProcessHelper__sget_instance();
+}
+fn GitProcessHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GitProcessHelper__initFields(v_this);
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_THIS_IS_SLOW: i64 = jr_str(jr_lit("This is slow consider path exclusion instead"));
+    jm_putF_3__hSOS(l_logUtil, l_THIS_IS_SLOW, v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GitProcessHelper__new_0() -> i64 {
+    GitProcessHelper__clinit();
+    v_this: i64 = jnew(jcid_GitProcessHelper, jsize_GitProcessHelper);
+    GitProcessHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GitProcessHelper__m_trackedFiles_2__pSS(i64 v_this, i64 p_rootAsString, i64 p_pathspec) -> i64 {
+    l_rootAsString: i64 = p_rootAsString;
+    l_pathspec: i64 = p_pathspec;
+    return jm_trackedFiles_3__hSSS(v_this, l_rootAsString, l_pathspec, jr_str(jr_lit(".java")));
+}
+fn GitProcessHelper__m_trackedFiles_3__pSSS(i64 v_this, i64 p_rootAsString, i64 p_pathspec, i64 p_suffix) -> i64 {
+    l_rootAsString: i64 = p_rootAsString;
+    l_pathspec: i64 = p_pathspec;
+    l_suffix: i64 = p_suffix;
+    l_process: i64 = jm_start_0(jm_redirectError_1__hU(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(v_this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(v_this)), l_pathspec), jgetf_INHERIT(ProcessBuilder__sget_Redirect())));
+    if jexc != 0 {
+        return 0;
+    }
+    l_output: i64 = jm_readAllBytes_0(jm_getInputStream_0(l_process));
+    if jexc != 0 {
+        return 0;
+    }
+    l_exitCode: i64 = jm_waitFor_0(l_process);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_exitCode != 0) {
+        jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("git ls-files failed for "))), l_rootAsString), jr_str(jr_lit(" with exit code "))), l_exitCode))));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_files: i64 = ArrayList__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_start: i64 = 0;
+    l_relativePath: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N78428: i64 = 1;
+        while true {
+            if v_jfirst_N78428 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N78428 = 0;
+            if jt(l_index < jr_alen(l_output)) == 0 {
+                break;
+            }
+            if jt(jr_aget(l_output, l_index) == 0) {
+                l_relativePath = jr_newString1(l_output);
+                if jexc != 0 {
+                    break;
+                }
+                if jt(jm_endsWith_1__hS(l_relativePath, l_suffix)) {
+                    jm_add_1__hS(l_files, l_relativePath);
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+                l_start = ji(l_index + 1);
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_files;
+}
+fn GitProcessHelper__m_isTracked_1__pO(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    while true {
+        l_nativeFile: i64 = AbFileNativeUtil__s_get_1__hO(l_file);
+        if jexc != 0 {
+            break;
+        }
+        l_parentFile: i64 = jm_getParentFile_0(l_nativeFile);
+        if jexc != 0 {
+            break;
+        }
+        l_process: i64 = jm_start_0(jm_redirectErrorStream_1__hZ(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(v_this)), jm_getPath_0(l_parentFile), jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_ERROR_UNMATCH_OPTION(GitProcessHelper__uget_trackedStrings(v_this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(v_this)), jm_getName_0(l_nativeFile)), 1));
+        if jexc != 0 {
+            break;
+        }
+        jm_readAllBytes_0(jm_getInputStream_0(l_process));
+        if jexc != 0 {
+            break;
+        }
+        return jm_waitFor_0(l_process) == 0;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,84 @@
+// jpackage org.allbinary.game.tracking
+// jclass TrackingEvent extends AllBinaryEventObject
+// jfield TrackingEvent layerInterface
+let TrackingEvent__sinit: i64 = 0;
+fn TrackingEvent__clinit() -> i64 {
+    if TrackingEvent__sinit != 0 {
+        return 0;
+    }
+    TrackingEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn TrackingEvent__initFields(i64 v_this) -> i64 {
+    TrackingEvent__uset_layerInterface(v_this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrackingEvent__init_1(i64 v_this, i64 p_allBinaryLayerInterface) -> i64 {
+    l_allBinaryLayerInterface: i64 = p_allBinaryLayerInterface;
+    AllBinaryEventObject__init_1(v_this, l_allBinaryLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    TrackingEvent__initFields(v_this);
+    if jt(l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()) {
+        jm_setLayerInterface_1__hO(v_this, l_allBinaryLayerInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn TrackingEvent__new_1(i64 p_allBinaryLayerInterface) -> i64 {
+    TrackingEvent__clinit();
+    v_this: i64 = jnew(jcid_TrackingEvent, jsize_TrackingEvent);
+    TrackingEvent__init_1(v_this, p_allBinaryLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TrackingEvent__m_init_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    jm_setSource_1__hO(v_this, l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TrackingEvent__m_getLayerInterface_0(i64 v_this) -> i64 {
+    return TrackingEvent__uget_layerInterface(v_this);
+}
+fn TrackingEvent__m_setLayerInterface_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    TrackingEvent__uset_layerInterface(v_this, l_layerInterface);
+    return 0;
+}
+fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    TrackingEvent__uset_layerInterface(v_this, l_layerInterface);
+    return 0;
+}
+fn TrackingEvent__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("TrackingEvent: ~000A")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("LayerInterface: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

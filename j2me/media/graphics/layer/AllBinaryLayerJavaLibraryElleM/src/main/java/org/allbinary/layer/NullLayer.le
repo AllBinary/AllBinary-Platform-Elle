@@ -1,0 +1,51 @@
+// jpackage org.allbinary.layer
+// jclass NullLayer extends Layer
+let NullLayer__sinit: i64 = 0;
+let NullLayer__sv_instance: i64 = 0;
+fn NullLayer__sget_instance() -> i64 {
+    NullLayer__clinit();
+    return NullLayer__sv_instance;
+}
+fn NullLayer__sset_instance(i64 v_v) -> i64 {
+    NullLayer__clinit();
+    NullLayer__sv_instance = v_v;
+    return v_v;
+}
+fn NullLayer__clinit() -> i64 {
+    if NullLayer__sinit != 0 {
+        return 0;
+    }
+    NullLayer__sinit = 1;
+    Layer__clinit();
+    NullLayer__sv_instance = NullLayer__new_0();
+    return 0;
+}
+fn NullLayer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullLayer__s_getInstance_0() -> i64 {
+    NullLayer__clinit();
+    return NullLayer__sget_instance();
+}
+fn NullLayer__init_0(i64 v_this) -> i64 {
+    Layer__init_2(v_this, 0, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    NullLayer__initFields(v_this);
+    return 0;
+}
+fn NullLayer__new_0() -> i64 {
+    NullLayer__clinit();
+    v_this: i64 = jnew(jcid_NullLayer, jsize_NullLayer);
+    NullLayer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

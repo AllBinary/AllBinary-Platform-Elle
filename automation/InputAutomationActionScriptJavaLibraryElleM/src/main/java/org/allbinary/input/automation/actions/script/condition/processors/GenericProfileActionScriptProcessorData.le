@@ -1,0 +1,43 @@
+// jpackage org.allbinary.input.automation.actions.script.condition.processors
+// jclass GenericProfileActionScriptProcessorData extends Object
+let GenericProfileActionScriptProcessorData__sinit: i64 = 0;
+let GenericProfileActionScriptProcessorData__sv_NAME: i64 = 0;
+fn GenericProfileActionScriptProcessorData__sget_NAME() -> i64 {
+    GenericProfileActionScriptProcessorData__clinit();
+    return GenericProfileActionScriptProcessorData__sv_NAME;
+}
+fn GenericProfileActionScriptProcessorData__sset_NAME(i64 v_v) -> i64 {
+    GenericProfileActionScriptProcessorData__clinit();
+    GenericProfileActionScriptProcessorData__sv_NAME = v_v;
+    return v_v;
+}
+fn GenericProfileActionScriptProcessorData__clinit() -> i64 {
+    if GenericProfileActionScriptProcessorData__sinit != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptProcessorData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionScriptProcessorData__sv_NAME = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_PROCESSOR_NAME"));
+    return 0;
+}
+fn GenericProfileActionScriptProcessorData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericProfileActionScriptProcessorData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptProcessorData__initFields(v_this);
+    return 0;
+}
+fn GenericProfileActionScriptProcessorData__new_0() -> i64 {
+    GenericProfileActionScriptProcessorData__clinit();
+    v_this: i64 = jnew(jcid_GenericProfileActionScriptProcessorData, jsize_GenericProfileActionScriptProcessorData);
+    GenericProfileActionScriptProcessorData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass StaticPagesHelperFactory extends Object implements TagHelperFactoryInterface
+let StaticPagesHelperFactory__sinit: i64 = 0;
+let StaticPagesHelperFactory__sv_CLASSNAME: i64 = 0;
+fn StaticPagesHelperFactory__sget_CLASSNAME() -> i64 {
+    StaticPagesHelperFactory__clinit();
+    return StaticPagesHelperFactory__sv_CLASSNAME;
+}
+fn StaticPagesHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    StaticPagesHelperFactory__clinit();
+    StaticPagesHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let StaticPagesHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn StaticPagesHelperFactory__sget_FACTORYNAME() -> i64 {
+    StaticPagesHelperFactory__clinit();
+    return StaticPagesHelperFactory__sv_FACTORYNAME;
+}
+fn StaticPagesHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    StaticPagesHelperFactory__clinit();
+    StaticPagesHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn StaticPagesHelperFactory__clinit() -> i64 {
+    if StaticPagesHelperFactory__sinit != 0 {
+        return 0;
+    }
+    StaticPagesHelperFactory__sinit = 1;
+    Object__clinit();
+    StaticPagesHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.StaticPagesHelper"));
+    StaticPagesHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("StaticPagesHelperFactory"));
+    return 0;
+}
+fn StaticPagesHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn StaticPagesHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StaticPagesHelperFactory__initFields(v_this);
+    return 0;
+}
+fn StaticPagesHelperFactory__new_0() -> i64 {
+    StaticPagesHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_StaticPagesHelperFactory, jsize_StaticPagesHelperFactory);
+    StaticPagesHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StaticPagesHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(StaticPagesHelperFactory__uget_FACTORYNAME(v_this), StaticPagesHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

@@ -1,0 +1,235 @@
+// jpackage org.allbinary.input.motion.button
+// jclass CurrentlyPressedTouchButtonSingletonDebug extends CurrentlyPressedTouchButtonSingleton
+// jfield CurrentlyPressedTouchButtonSingletonDebug string listString appendText PRESSED_AND_FIRED PRESSED_AND_NOT_FIRED ASSOCIATED_RELEASED_AND_FIRED RELEASED_AND_FIRED RELEASED_AND_FIRED_2 RELEASED_AND_NOT_FIRED
+let CurrentlyPressedTouchButtonSingletonDebug__sinit: i64 = 0;
+let CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC: i64 = 0;
+fn CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC() -> i64 {
+    CurrentlyPressedTouchButtonSingletonDebug__clinit();
+    return CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__sset_instanceC(i64 v_v) -> i64 {
+    CurrentlyPressedTouchButtonSingletonDebug__clinit();
+    CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = v_v;
+    return v_v;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__clinit() -> i64 {
+    if CurrentlyPressedTouchButtonSingletonDebug__sinit != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__sinit = 1;
+    CurrentlyPressedTouchButtonSingleton__clinit();
+    CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC = CurrentlyPressedTouchButtonSingletonDebug__new_0();
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__initFields(i64 v_this) -> i64 {
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_listString(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_PRESSED_AND_FIRED(v_this, jr_str(jr_lit("pressed & fired")));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_PRESSED_AND_NOT_FIRED(v_this, jr_str(jr_lit("pressed in button but not fired")));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_ASSOCIATED_RELEASED_AND_FIRED(v_this, jr_str(jr_lit("assoc. rel & fired")));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_FIRED(v_this, jr_str(jr_lit("rel & fired 1")));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_FIRED_2(v_this, jr_str(jr_lit("rel & fired 2")));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_NOT_FIRED(v_this, jr_str(jr_lit("rel & not fired")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__init_0(i64 v_this) -> i64 {
+    CurrentlyPressedTouchButtonSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CurrentlyPressedTouchButtonSingletonDebug__initFields(v_this);
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__new_0() -> i64 {
+    CurrentlyPressedTouchButtonSingletonDebug__clinit();
+    v_this: i64 = jnew(jcid_CurrentlyPressedTouchButtonSingletonDebug, jsize_CurrentlyPressedTouchButtonSingletonDebug);
+    CurrentlyPressedTouchButtonSingletonDebug__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() -> i64 {
+    CurrentlyPressedTouchButtonSingletonDebug__clinit();
+    return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC();
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(i64 v_this, i64 p_append, i64 p_touchButtonInput) -> i64 {
+    l_append: i64 = p_append;
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_touchButtonInput));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_append);
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(v_this, jm_toString_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_append_1__pS(i64 v_this, i64 p_append) -> i64 {
+    l_append: i64 = p_append;
+    CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this)), l_append)));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_clearLog_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GPoint__s_toStringStatic_3__hIII(l_x, l_y, 0)), jgetf_SPACE(CommonSeps__s_getInstance_0()))));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(i64 v_this) -> i64 {
+    jm_append_1__hS(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_NOT_FIRED(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_appendTouchButtonInput_2__hSO(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_appendTouchButtonInput_2__hSO(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_appendTouchButtonInput_2__hSO(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_appendTouchButtonInput_2__hSO(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    jm_appendTouchButtonInput_2__hSO(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(v_this), l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    l_touchButtonInput: i64 = CurrentlyPressedTouchButtonSingleton__m_removeAt_1__hI(v_this, l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_listString(v_this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_touchButtonInput;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    l_isRemoved: i64 = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(v_this, l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_listString(v_this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_isRemoved;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+    l_touchButtonInput: i64 = p_touchButtonInput;
+    CurrentlyPressedTouchButtonSingleton__m_add_1__hO(v_this, l_touchButtonInput);
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_listString(v_this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    CurrentlyPressedTouchButtonSingletonDebug__uset_string(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(v_this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CurrentlyPressedTouchButtonSingletonDebug__m_toString_0(i64 v_this) -> i64 {
+    return CurrentlyPressedTouchButtonSingletonDebug__uget_string(v_this);
+}
+

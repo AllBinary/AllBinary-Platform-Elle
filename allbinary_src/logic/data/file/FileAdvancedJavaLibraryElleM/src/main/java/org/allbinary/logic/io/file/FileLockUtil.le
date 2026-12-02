@@ -1,0 +1,228 @@
+// jpackage org.allbinary.logic.io.file
+// jclass FileLockUtil extends Object
+// jfield FileLockUtil logUtil
+let FileLockUtil__sinit: i64 = 0;
+let FileLockUtil__sv_instance: i64 = 0;
+fn FileLockUtil__sget_instance() -> i64 {
+    FileLockUtil__clinit();
+    return FileLockUtil__sv_instance;
+}
+fn FileLockUtil__sset_instance(i64 v_v) -> i64 {
+    FileLockUtil__clinit();
+    FileLockUtil__sv_instance = v_v;
+    return v_v;
+}
+fn FileLockUtil__clinit() -> i64 {
+    if FileLockUtil__sinit != 0 {
+        return 0;
+    }
+    FileLockUtil__sinit = 1;
+    Object__clinit();
+    FileLockUtil__sv_instance = FileLockUtil__new_0();
+    return 0;
+}
+fn FileLockUtil__initFields(i64 v_this) -> i64 {
+    FileLockUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileLockUtil__s_getInstance_0() -> i64 {
+    FileLockUtil__clinit();
+    return FileLockUtil__sget_instance();
+}
+fn FileLockUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FileLockUtil__initFields(v_this);
+    return 0;
+}
+fn FileLockUtil__new_0() -> i64 {
+    FileLockUtil__clinit();
+    v_this: i64 = jnew(jcid_FileLockUtil, jsize_FileLockUtil);
+    FileLockUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FileLockUtil__m_getAll_2__pOZ(i64 v_this, i64 p_vector, i64 p_isReturnOnFailure) -> i64 {
+    l_vector: i64 = p_vector;
+    l_isReturnOnFailure: i64 = p_isReturnOnFailure;
+    l_fileLockVector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_vector);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69532: i64 = 1;
+        while true {
+            if v_jfirst_N69532 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69532 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_file: i64 = jm_get_1__hI(l_vector, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_fileLock: i64 = jm_getLock_1__hO(v_this, l_file);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_fileLock != 0) {
+                jm_putF_3__hSOS(FileLockUtil__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("File Lock Obtained: ")), jm_getAbsolutePath_0(l_file)), v_this, jr_str(jr_lit("getAll")));
+                if jexc != 0 {
+                    break;
+                }
+                jm_add_1__hO(l_fileLockVector, l_fileLock);
+                if jexc != 0 {
+                    break;
+                }
+            } else if jt(l_isReturnOnFailure) {
+                jm_putF_3__hSOS(FileLockUtil__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Total Locks Obtained: ")), jr_strOfLong(jm_size_0(l_fileLockVector))), v_this, jr_str(jr_lit("getAll")));
+                if jexc != 0 {
+                    break;
+                }
+                return l_fileLockVector;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(FileLockUtil__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Total Locks Obtained: ")), jr_strOfLong(jm_size_0(l_fileLockVector))), v_this, jr_str(jr_lit("getAll")));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_fileLockVector;
+}
+fn FileLockUtil__m_getAllPossible_1__pO(i64 v_this, i64 p_vector) -> i64 {
+    l_vector: i64 = p_vector;
+    return jm_getAll_2__hOZ(v_this, l_vector, 0);
+}
+fn FileLockUtil__m_getAllOrNone_1__pO(i64 v_this, i64 p_vector) -> i64 {
+    l_vector: i64 = p_vector;
+    l_fileLockVector: i64 = jm_getAll_2__hOZ(v_this, l_vector, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_size_0(l_vector) != jm_size_0(l_fileLockVector)) {
+        return BasicArrayListD__new_0();
+    } else {
+        return l_fileLockVector;
+    }
+    return 0;
+}
+fn FileLockUtil__m_getLock_1__pO(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    while true {
+        return jm_getLock_1__hU(v_this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(v_this), jr_str(jr_lit("Exception returns null")), v_this, jr_str(jr_lit("getLock")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    {
+        v_jsave_N70358: i64 = jexc;
+        jexc = 0;
+        if jexc == 0 {
+            jexc = v_jsave_N70358;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileLockUtil__m_getLock_1__pO(i64 v_this, i64 p_fileOutputStream) -> i64 {
+    l_fileOutputStream: i64 = p_fileOutputStream;
+    while true {
+        l_fileLock: i64 = jm_getLock_1__hU(v_this, jm_getChannel_0(l_fileOutputStream));
+        if jexc != 0 {
+            break;
+        }
+        return l_fileLock;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(v_this), jr_str(jr_lit("Exception returns null")), v_this, jr_str(jr_lit("getLock")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    {
+        v_jsave_N70565: i64 = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(FileLockUtil__uget_logUtil(v_this), jr_str(jr_lit("Finally - Closing FileOutputStream")), v_this, jr_str(jr_lit("getLock")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+        if jexc != 0 {
+            return 0;
+        }
+        if jexc == 0 {
+            jexc = v_jsave_N70565;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileLockUtil__m_getLock_1__pO(i64 v_this, i64 p_fileChannel) -> i64 {
+    l_fileChannel: i64 = p_fileChannel;
+    while true {
+        l_fileLock: i64 = jm_tryLock_0(l_fileChannel);
+        if jexc != 0 {
+            break;
+        }
+        return l_fileLock;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(FileLockUtil__uget_logUtil(v_this), jr_str(jr_lit("Exception returns null")), v_this, jr_str(jr_lit("getLock")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    {
+        v_jsave_N70872: i64 = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(FileLockUtil__uget_logUtil(v_this), jr_str(jr_lit("Finally - Closing FileChannel")), v_this, jr_str(jr_lit("getLock")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_close_0(l_fileChannel);
+        if jexc != 0 {
+            return 0;
+        }
+        if jexc == 0 {
+            jexc = v_jsave_N70872;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

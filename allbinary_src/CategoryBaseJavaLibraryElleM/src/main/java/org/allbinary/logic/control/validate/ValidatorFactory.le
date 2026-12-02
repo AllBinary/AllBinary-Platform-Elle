@@ -1,0 +1,32 @@
+// jpackage org.allbinary.logic.control.validate
+// jclass ValidatorFactory extends Object
+let ValidatorFactory__sinit: i64 = 0;
+fn ValidatorFactory__clinit() -> i64 {
+    if ValidatorFactory__sinit != 0 {
+        return 0;
+    }
+    ValidatorFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ValidatorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ValidatorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ValidatorFactory__initFields(v_this);
+    return 0;
+}
+fn ValidatorFactory__new_0() -> i64 {
+    ValidatorFactory__clinit();
+    v_this: i64 = jnew(jcid_ValidatorFactory, jsize_ValidatorFactory);
+    ValidatorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

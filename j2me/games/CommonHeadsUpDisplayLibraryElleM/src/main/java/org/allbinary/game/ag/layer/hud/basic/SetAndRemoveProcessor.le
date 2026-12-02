@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic
+// jclass SetAndRemoveProcessor extends Processor
+// jfield SetAndRemoveProcessor updateMeasurementProcessor
+let SetAndRemoveProcessor__sinit: i64 = 0;
+fn SetAndRemoveProcessor__clinit() -> i64 {
+    if SetAndRemoveProcessor__sinit != 0 {
+        return 0;
+    }
+    SetAndRemoveProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+}
+fn SetAndRemoveProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SetAndRemoveProcessor__init_1(i64 v_this, i64 p_updateMeasurementProcessor) -> i64 {
+    l_updateMeasurementProcessor: i64 = p_updateMeasurementProcessor;
+    Processor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SetAndRemoveProcessor__initFields(v_this);
+    SetAndRemoveProcessor__uset_updateMeasurementProcessor(v_this, l_updateMeasurementProcessor);
+    return 0;
+}
+fn SetAndRemoveProcessor__new_1(i64 p_updateMeasurementProcessor) -> i64 {
+    SetAndRemoveProcessor__clinit();
+    v_this: i64 = jnew(jcid_SetAndRemoveProcessor, jsize_SetAndRemoveProcessor);
+    SetAndRemoveProcessor__init_1(v_this, p_updateMeasurementProcessor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SetAndRemoveProcessor__m_process_0(i64 v_this) -> i64 {
+    jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

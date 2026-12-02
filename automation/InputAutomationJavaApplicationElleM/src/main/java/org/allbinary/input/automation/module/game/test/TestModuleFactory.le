@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.automation.module.game.test
+// jclass TestModuleFactory extends AbstractInputAutomationFactory
+// jfield TestModuleFactory blankModuleConfigurationJPanel
+let TestModuleFactory__sinit: i64 = 0;
+let TestModuleFactory__sv_NAME: i64 = 0;
+fn TestModuleFactory__sget_NAME() -> i64 {
+    TestModuleFactory__clinit();
+    return TestModuleFactory__sv_NAME;
+}
+fn TestModuleFactory__sset_NAME(i64 v_v) -> i64 {
+    TestModuleFactory__clinit();
+    TestModuleFactory__sv_NAME = v_v;
+    return v_v;
+}
+fn TestModuleFactory__clinit() -> i64 {
+    if TestModuleFactory__sinit != 0 {
+        return 0;
+    }
+    TestModuleFactory__sinit = 1;
+    AbstractInputAutomationFactory__clinit();
+    TestModuleFactory__sv_NAME = jr_concat(jr_str(jr_lit("Test New Game")), InputAutomationModuleData__sget_MODULE_NAME_END());
+    return 0;
+}
+fn TestModuleFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TestModuleFactory__init_0(i64 v_this) -> i64 {
+    AbstractInputAutomationFactory__init_2(v_this, TestModuleFactory__uget_NAME(v_this), BlankModuleConfigurationJPanel__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TestModuleFactory__initFields(v_this);
+    return 0;
+}
+fn TestModuleFactory__new_0() -> i64 {
+    TestModuleFactory__clinit();
+    v_this: i64 = jnew(jcid_TestModuleFactory, jsize_TestModuleFactory);
+    TestModuleFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TestModuleFactory__m_getName_0(i64 v_this) -> i64 {
+    return TestModuleFactory__sget_NAME();
+}
+fn TestModuleFactory__m_getConfigurationJPanel_0(i64 v_this) -> i64 {
+    return TestModuleFactory__uget_blankModuleConfigurationJPanel(v_this);
+}
+fn TestModuleFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return 0;
+}
+

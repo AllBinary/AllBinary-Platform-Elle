@@ -1,0 +1,60 @@
+// jpackage org.allbinary.platform.graphics
+// jclass PlatformBitmapBase extends Object
+// jfield PlatformBitmapBase alpha basicColor
+let PlatformBitmapBase__sinit: i64 = 0;
+let PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE: i64 = 0;
+fn PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE() -> i64 {
+    PlatformBitmapBase__clinit();
+    return PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE;
+}
+fn PlatformBitmapBase__sset_NULL_PLATFORM_BITMAP_BASE(i64 v_v) -> i64 {
+    PlatformBitmapBase__clinit();
+    PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = v_v;
+    return v_v;
+}
+fn PlatformBitmapBase__clinit() -> i64 {
+    if PlatformBitmapBase__sinit != 0 {
+        return 0;
+    }
+    PlatformBitmapBase__sinit = 1;
+    Object__clinit();
+    PlatformBitmapBase__sv_NULL_PLATFORM_BITMAP_BASE = PlatformBitmapBase__new_0();
+    return 0;
+}
+fn PlatformBitmapBase__initFields(i64 v_this) -> i64 {
+    PlatformBitmapBase__uset_alpha(v_this, 255);
+    if jexc != 0 {
+        return 0;
+    }
+    PlatformBitmapBase__uset_basicColor(v_this, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PlatformBitmapBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PlatformBitmapBase__initFields(v_this);
+}
+fn PlatformBitmapBase__new_0() -> i64 {
+    PlatformBitmapBase__clinit();
+    v_this: i64 = jnew(jcid_PlatformBitmapBase, jsize_PlatformBitmapBase);
+    PlatformBitmapBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PlatformBitmapBase__m_getWidth_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn PlatformBitmapBase__m_getHeight_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn PlatformBitmapBase__m_getImage_0(i64 v_this) -> i64 {
+    return NullImage__sget_NULL_IMAGE();
+}
+

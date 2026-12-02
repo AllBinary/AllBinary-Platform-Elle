@@ -1,0 +1,71 @@
+// jpackage org.allbinary.input.automation.osgi
+// jclass InputAutomationServiceFactory extends Object implements ServiceFactory
+// jfield InputAutomationServiceFactory logUtil commonStrings
+let InputAutomationServiceFactory__sinit: i64 = 0;
+let InputAutomationServiceFactory__sv_inputAutomationServiceFactory: i64 = 0;
+fn InputAutomationServiceFactory__sget_inputAutomationServiceFactory() -> i64 {
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sv_inputAutomationServiceFactory;
+}
+fn InputAutomationServiceFactory__sset_inputAutomationServiceFactory(i64 v_v) -> i64 {
+    InputAutomationServiceFactory__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v_v;
+    return v_v;
+}
+fn InputAutomationServiceFactory__clinit() -> i64 {
+    if InputAutomationServiceFactory__sinit != 0 {
+        return 0;
+    }
+    InputAutomationServiceFactory__sinit = 1;
+    Object__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = InputAutomationServiceFactory__new_0();
+    return 0;
+}
+fn InputAutomationServiceFactory__initFields(i64 v_this) -> i64 {
+    InputAutomationServiceFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationServiceFactory__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationServiceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationServiceFactory__initFields(v_this);
+    return 0;
+}
+fn InputAutomationServiceFactory__new_0() -> i64 {
+    InputAutomationServiceFactory__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationServiceFactory, jsize_InputAutomationServiceFactory);
+    InputAutomationServiceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationServiceFactory__s_getInstance_0() -> i64 {
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sget_inputAutomationServiceFactory();
+}
+fn InputAutomationServiceFactory__m_getService_2__pOO(i64 v_this, i64 p_bundle, i64 p_registration) -> i64 {
+    l_bundle: i64 = p_bundle;
+    l_registration: i64 = p_registration;
+    jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(v_this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getService")));
+    if jexc != 0 {
+        return 0;
+    }
+    return InputAutomationJFrame__s_getInstance_0();
+}
+fn InputAutomationServiceFactory__m_ungetService_3__pOOO(i64 v_this, i64 p_bundle, i64 p_registration, i64 p_service) -> i64 {
+    l_bundle: i64 = p_bundle;
+    l_registration: i64 = p_registration;
+    l_service: i64 = p_service;
+    return 0;
+}
+

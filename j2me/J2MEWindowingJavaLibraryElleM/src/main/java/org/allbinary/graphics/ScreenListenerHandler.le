@@ -1,0 +1,71 @@
+// jpackage org.allbinary.graphics
+// jclass ScreenListenerHandler extends Object
+// jfield ScreenListenerHandler screenListenerInterface
+let ScreenListenerHandler__sinit: i64 = 0;
+let ScreenListenerHandler__sv_instance: i64 = 0;
+fn ScreenListenerHandler__sget_instance() -> i64 {
+    ScreenListenerHandler__clinit();
+    return ScreenListenerHandler__sv_instance;
+}
+fn ScreenListenerHandler__sset_instance(i64 v_v) -> i64 {
+    ScreenListenerHandler__clinit();
+    ScreenListenerHandler__sv_instance = v_v;
+    return v_v;
+}
+fn ScreenListenerHandler__clinit() -> i64 {
+    if ScreenListenerHandler__sinit != 0 {
+        return 0;
+    }
+    ScreenListenerHandler__sinit = 1;
+    Object__clinit();
+    ScreenListenerHandler__sv_instance = ScreenListenerHandler__new_0();
+    return 0;
+}
+fn ScreenListenerHandler__initFields(i64 v_this) -> i64 {
+    ScreenListenerHandler__uset_screenListenerInterface(v_this, ScreenEmptyListener__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScreenListenerHandler__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ScreenListenerHandler__initFields(v_this);
+}
+fn ScreenListenerHandler__new_0() -> i64 {
+    ScreenListenerHandler__clinit();
+    v_this: i64 = jnew(jcid_ScreenListenerHandler, jsize_ScreenListenerHandler);
+    ScreenListenerHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScreenListenerHandler__s_getInstance_0() -> i64 {
+    ScreenListenerHandler__clinit();
+    return ScreenListenerHandler__sget_instance();
+}
+fn ScreenListenerHandler__m_setListener_1__pO(i64 v_this, i64 p_screenListenerInterface) -> i64 {
+    l_screenListenerInterface: i64 = p_screenListenerInterface;
+    ScreenListenerHandler__uset_screenListenerInterface(v_this, l_screenListenerInterface);
+    return 0;
+}
+fn ScreenListenerHandler__m_fireWithState_1__pZ(i64 v_this, i64 p_isFullScreen) -> i64 {
+    l_isFullScreen: i64 = p_isFullScreen;
+    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(v_this), l_isFullScreen);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScreenListenerHandler__m_fire_0(i64 v_this) -> i64 {
+    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

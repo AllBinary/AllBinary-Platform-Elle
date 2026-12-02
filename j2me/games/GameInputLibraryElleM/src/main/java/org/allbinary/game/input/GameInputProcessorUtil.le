@@ -1,0 +1,70 @@
+// jpackage org.allbinary.game.input
+// jclass GameInputProcessorUtil extends Object
+let GameInputProcessorUtil__sinit: i64 = 0;
+fn GameInputProcessorUtil__clinit() -> i64 {
+    if GameInputProcessorUtil__sinit != 0 {
+        return 0;
+    }
+    GameInputProcessorUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameInputProcessorUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameInputProcessorUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameInputProcessorUtil__initFields(v_this);
+}
+fn GameInputProcessorUtil__new_0() -> i64 {
+    GameInputProcessorUtil__clinit();
+    v_this: i64 = jnew(jcid_GameInputProcessorUtil, jsize_GameInputProcessorUtil);
+    GameInputProcessorUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameInputProcessorUtil__s_init_1__pA(i64 p_inputProcessorArray) -> i64 {
+    GameInputProcessorUtil__clinit();
+    l_inputProcessorArray: i64 = p_inputProcessorArray;
+    l_noInputProcessor: i64 = GameInputProcessor__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_total: i64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N66597: i64 = 1;
+        while true {
+            if v_jfirst_N66597 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N66597 = 0;
+            if jt(l_index < l_total) == 0 {
+                break;
+            }
+            l_inputProcessorCanBeNull: i64 = jr_aget(l_inputProcessorArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_inputProcessorCanBeNull == 0) {
+                jr_aset(l_inputProcessorArray, l_index, l_noInputProcessor);
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

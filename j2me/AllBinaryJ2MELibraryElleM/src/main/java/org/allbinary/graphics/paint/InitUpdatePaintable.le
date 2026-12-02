@@ -1,0 +1,38 @@
+// jpackage org.allbinary.graphics.paint
+// jclass InitUpdatePaintable extends Paintable implements InitUpdatePaintableInterface
+let InitUpdatePaintable__sinit: i64 = 0;
+fn InitUpdatePaintable__clinit() -> i64 {
+    if InitUpdatePaintable__sinit != 0 {
+        return 0;
+    }
+    InitUpdatePaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+}
+fn InitUpdatePaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InitUpdatePaintable__init_0(i64 v_this) -> i64 {
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InitUpdatePaintable__initFields(v_this);
+    return 0;
+}
+fn InitUpdatePaintable__new_0() -> i64 {
+    InitUpdatePaintable__clinit();
+    v_this: i64 = jnew(jcid_InitUpdatePaintable, jsize_InitUpdatePaintable);
+    InitUpdatePaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InitUpdatePaintable__m_init_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn InitUpdatePaintable__m_update_0(i64 v_this) -> i64 {
+    return 0;
+}
+

@@ -1,0 +1,42 @@
+// jpackage org.allbinary.thread
+// jclass NullThread extends Object
+let NullThread__sinit: i64 = 0;
+let NullThread__sv_NULL_THREAD: i64 = 0;
+fn NullThread__sget_NULL_THREAD() -> i64 {
+    NullThread__clinit();
+    return NullThread__sv_NULL_THREAD;
+}
+fn NullThread__sset_NULL_THREAD(i64 v_v) -> i64 {
+    NullThread__clinit();
+    NullThread__sv_NULL_THREAD = v_v;
+    return v_v;
+}
+fn NullThread__clinit() -> i64 {
+    if NullThread__sinit != 0 {
+        return 0;
+    }
+    NullThread__sinit = 1;
+    Object__clinit();
+    NullThread__sv_NULL_THREAD = Thread__new_2(NullRunnable__s_getInstance_0(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+}
+fn NullThread__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullThread__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullThread__initFields(v_this);
+}
+fn NullThread__new_0() -> i64 {
+    NullThread__clinit();
+    v_this: i64 = jnew(jcid_NullThread, jsize_NullThread);
+    NullThread__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

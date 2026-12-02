@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.style
+// jclass StylesData extends Object
+// jfield StylesData NAME
+let StylesData__sinit: i64 = 0;
+let StylesData__sv_instance: i64 = 0;
+fn StylesData__sget_instance() -> i64 {
+    StylesData__clinit();
+    return StylesData__sv_instance;
+}
+fn StylesData__sset_instance(i64 v_v) -> i64 {
+    StylesData__clinit();
+    StylesData__sv_instance = v_v;
+    return v_v;
+}
+fn StylesData__clinit() -> i64 {
+    if StylesData__sinit != 0 {
+        return 0;
+    }
+    StylesData__sinit = 1;
+    Object__clinit();
+    StylesData__sv_instance = StylesData__new_0();
+    return 0;
+}
+fn StylesData__initFields(i64 v_this) -> i64 {
+    StylesData__uset_NAME(v_this, jr_str(jr_lit("STYLES_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StylesData__s_getInstance_0() -> i64 {
+    StylesData__clinit();
+    return StylesData__sget_instance();
+}
+fn StylesData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StylesData__initFields(v_this);
+    return 0;
+}
+fn StylesData__new_0() -> i64 {
+    StylesData__clinit();
+    v_this: i64 = jnew(jcid_StylesData, jsize_StylesData);
+    StylesData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

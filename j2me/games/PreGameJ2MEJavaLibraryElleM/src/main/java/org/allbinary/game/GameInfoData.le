@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game
+// jclass GameInfoData extends Object
+// jfield GameInfoData GAME_TYPE GAME_MODE PLAYER_TYPE HIGHEST_LEVEL CURRENT_LEVEL SOFTWARE_INFORMATION
+let GameInfoData__sinit: i64 = 0;
+let GameInfoData__sv_instance: i64 = 0;
+fn GameInfoData__sget_instance() -> i64 {
+    GameInfoData__clinit();
+    return GameInfoData__sv_instance;
+}
+fn GameInfoData__sset_instance(i64 v_v) -> i64 {
+    GameInfoData__clinit();
+    GameInfoData__sv_instance = v_v;
+    return v_v;
+}
+fn GameInfoData__clinit() -> i64 {
+    if GameInfoData__sinit != 0 {
+        return 0;
+    }
+    GameInfoData__sinit = 1;
+    Object__clinit();
+    GameInfoData__sv_instance = GameInfoData__new_0();
+    return 0;
+}
+fn GameInfoData__initFields(i64 v_this) -> i64 {
+    GameInfoData__uset_GAME_TYPE(v_this, jr_str(jr_lit("GAME_TYPE")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__uset_GAME_MODE(v_this, jr_str(jr_lit("GAME_MODE")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__uset_PLAYER_TYPE(v_this, jr_str(jr_lit("PLAYER_TYPE")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__uset_HIGHEST_LEVEL(v_this, jr_str(jr_lit("HIGHEST_LEVEL")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__uset_CURRENT_LEVEL(v_this, jr_str(jr_lit("CURRENT_LEVEL")));
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__uset_SOFTWARE_INFORMATION(v_this, jr_str(jr_lit("SOFTWARE_INFORMATION")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameInfoData__s_getInstance_0() -> i64 {
+    GameInfoData__clinit();
+    return GameInfoData__sget_instance();
+}
+fn GameInfoData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameInfoData__initFields(v_this);
+    return 0;
+}
+fn GameInfoData__new_0() -> i64 {
+    GameInfoData__clinit();
+    v_this: i64 = jnew(jcid_GameInfoData, jsize_GameInfoData);
+    GameInfoData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

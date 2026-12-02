@@ -1,0 +1,39 @@
+// jpackage org.allbinary.logic.control.crypt.file
+// jclass CryptFileWriter extends Object
+let CryptFileWriter__sinit: i64 = 0;
+fn CryptFileWriter__clinit() -> i64 {
+    if CryptFileWriter__sinit != 0 {
+        return 0;
+    }
+    CryptFileWriter__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CryptFileWriter__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CryptFileWriter__init_2(i64 v_this, i64 p_decryptedExtension, i64 p_encryptedExtension) -> i64 {
+    l_decryptedExtension: i64 = p_decryptedExtension;
+    l_encryptedExtension: i64 = p_encryptedExtension;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CryptFileWriter__initFields(v_this);
+    return 0;
+}
+fn CryptFileWriter__new_2(i64 p_decryptedExtension, i64 p_encryptedExtension) -> i64 {
+    CryptFileWriter__clinit();
+    v_this: i64 = jnew(jcid_CryptFileWriter, jsize_CryptFileWriter);
+    CryptFileWriter__init_2(v_this, p_decryptedExtension, p_encryptedExtension);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CryptFileWriter__m_write_2__pOO(i64 v_this, i64 p_fileAbPath, i64 p_document) -> i64 {
+    l_fileAbPath: i64 = p_fileAbPath;
+    l_document: i64 = p_document;
+    return 0;
+}
+

@@ -1,0 +1,65 @@
+// jpackage org.allbinary.business.user.modules.configuration
+// jclass UserConfigurationData extends Object
+let UserConfigurationData__sinit: i64 = 0;
+let UserConfigurationData__sv_NAME: i64 = 0;
+fn UserConfigurationData__sget_NAME() -> i64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_NAME;
+}
+fn UserConfigurationData__sset_NAME(i64 v_v) -> i64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_NAME = v_v;
+    return v_v;
+}
+let UserConfigurationData__sv_UNCRYPTED_EXTENSION: i64 = 0;
+fn UserConfigurationData__sget_UNCRYPTED_EXTENSION() -> i64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_UNCRYPTED_EXTENSION;
+}
+fn UserConfigurationData__sset_UNCRYPTED_EXTENSION(i64 v_v) -> i64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = v_v;
+    return v_v;
+}
+let UserConfigurationData__sv_ENCRYPTED_EXTENSION: i64 = 0;
+fn UserConfigurationData__sget_ENCRYPTED_EXTENSION() -> i64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_ENCRYPTED_EXTENSION;
+}
+fn UserConfigurationData__sset_ENCRYPTED_EXTENSION(i64 v_v) -> i64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = v_v;
+    return v_v;
+}
+fn UserConfigurationData__clinit() -> i64 {
+    if UserConfigurationData__sinit != 0 {
+        return 0;
+    }
+    UserConfigurationData__sinit = 1;
+    Object__clinit();
+    UserConfigurationData__sv_NAME = jr_str(jr_lit("USER_CONFIGURATION_NAME"));
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    return 0;
+}
+fn UserConfigurationData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UserConfigurationData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserConfigurationData__initFields(v_this);
+    return 0;
+}
+fn UserConfigurationData__new_0() -> i64 {
+    UserConfigurationData__clinit();
+    v_this: i64 = jnew(jcid_UserConfigurationData, jsize_UserConfigurationData);
+    UserConfigurationData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

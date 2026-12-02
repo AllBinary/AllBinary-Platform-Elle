@@ -1,0 +1,53 @@
+// jpackage org.allbinary.game.layer
+// jclass BasicLayerPlacement extends Object
+// jfield BasicLayerPlacement layerType width height
+let BasicLayerPlacement__sinit: i64 = 0;
+fn BasicLayerPlacement__clinit() -> i64 {
+    if BasicLayerPlacement__sinit != 0 {
+        return 0;
+    }
+    BasicLayerPlacement__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BasicLayerPlacement__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicLayerPlacement__init_3(i64 v_this, i64 p_layerType, i64 p_width, i64 p_height) -> i64 {
+    l_layerType: i64 = p_layerType;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicLayerPlacement__initFields(v_this);
+    BasicLayerPlacement__uset_layerType(v_this, l_layerType);
+    BasicLayerPlacement__uset_width(v_this, l_width);
+    BasicLayerPlacement__uset_height(v_this, l_height);
+    return 0;
+}
+fn BasicLayerPlacement__new_3(i64 p_layerType, i64 p_width, i64 p_height) -> i64 {
+    BasicLayerPlacement__clinit();
+    v_this: i64 = jnew(jcid_BasicLayerPlacement, jsize_BasicLayerPlacement);
+    BasicLayerPlacement__init_3(v_this, p_layerType, p_width, p_height);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicLayerPlacement__m_getWidth_0(i64 v_this) -> i64 {
+    return BasicLayerPlacement__uget_width(v_this);
+}
+fn BasicLayerPlacement__m_getHeight_0(i64 v_this) -> i64 {
+    return BasicLayerPlacement__uget_height(v_this);
+}
+fn BasicLayerPlacement__m_getLayerType_0(i64 v_this) -> i64 {
+    return BasicLayerPlacement__uget_layerType(v_this);
+}
+fn BasicLayerPlacement__m_setLayerType_1__pO(i64 v_this, i64 p_layerType) -> i64 {
+    l_layerType: i64 = p_layerType;
+    BasicLayerPlacement__uset_layerType(v_this, l_layerType);
+    return 0;
+}
+

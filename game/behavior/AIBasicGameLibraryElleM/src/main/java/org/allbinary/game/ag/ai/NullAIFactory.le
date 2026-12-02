@@ -1,0 +1,52 @@
+// jpackage org.allbinary.game.ag.ai
+// jclass NullAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+let NullAIFactory__sinit: i64 = 0;
+let NullAIFactory__sv_NULL_AI: i64 = 0;
+fn NullAIFactory__sget_NULL_AI() -> i64 {
+    NullAIFactory__clinit();
+    return NullAIFactory__sv_NULL_AI;
+}
+fn NullAIFactory__sset_NULL_AI(i64 v_v) -> i64 {
+    NullAIFactory__clinit();
+    NullAIFactory__sv_NULL_AI = v_v;
+    return v_v;
+}
+fn NullAIFactory__clinit() -> i64 {
+    if NullAIFactory__sinit != 0 {
+        return 0;
+    }
+    NullAIFactory__sinit = 1;
+    Object__clinit();
+    NullAIFactory__sv_NULL_AI = NullAI__new_0();
+    return 0;
+}
+fn NullAIFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullAIFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullAIFactory__initFields(v_this);
+}
+fn NullAIFactory__new_0() -> i64 {
+    NullAIFactory__clinit();
+    v_this: i64 = jnew(jcid_NullAIFactory, jsize_NullAIFactory);
+    NullAIFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullAIFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_hashtable, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+    l_hashtable: i64 = p_hashtable;
+    l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    l_gameInput: i64 = p_gameInput;
+    return NullAIFactory__sget_NULL_AI();
+}
+fn NullAIFactory__s_getInstance_0() -> i64 {
+    NullAIFactory__clinit();
+    return NullAIFactory__sget_NULL_AI();
+}
+

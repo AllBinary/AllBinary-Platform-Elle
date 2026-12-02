@@ -1,0 +1,77 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonsListBuilder extends BaseTouchInput
+// jfield TouchButtonsListBuilder baseTouchInputList
+let TouchButtonsListBuilder__sinit: i64 = 0;
+fn TouchButtonsListBuilder__clinit() -> i64 {
+    if TouchButtonsListBuilder__sinit != 0 {
+        return 0;
+    }
+    TouchButtonsListBuilder__sinit = 1;
+    BaseTouchInput__clinit();
+    return 0;
+}
+fn TouchButtonsListBuilder__initFields(i64 v_this) -> i64 {
+    TouchButtonsListBuilder__uset_baseTouchInputList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchButtonsListBuilder__init_0(i64 v_this) -> i64 {
+    BaseTouchInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TouchButtonsListBuilder__initFields(v_this);
+}
+fn TouchButtonsListBuilder__new_0() -> i64 {
+    TouchButtonsListBuilder__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonsListBuilder, jsize_TouchButtonsListBuilder);
+    TouchButtonsListBuilder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchButtonsListBuilder__m_addList_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_size: i64 = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_baseTouchInput: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N66811: i64 = 1;
+        while true {
+            if v_jfirst_N66811 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N66811 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_baseTouchInput = jm_get_1__hI(TouchButtonsListBuilder__uget_baseTouchInputList(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchButtonsListBuilder__m_add_1__pO(i64 v_this, i64 p_baseTouchInput) -> i64 {
+    l_baseTouchInput: i64 = p_baseTouchInput;
+    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(v_this), l_baseTouchInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

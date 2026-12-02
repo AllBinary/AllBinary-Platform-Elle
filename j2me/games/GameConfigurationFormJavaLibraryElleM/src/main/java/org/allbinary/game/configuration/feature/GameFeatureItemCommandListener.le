@@ -1,0 +1,76 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass GameFeatureItemCommandListener extends Object implements ItemCommandListener
+// jfield GameFeatureItemCommandListener logUtil gameOptionsForm
+let GameFeatureItemCommandListener__sinit: i64 = 0;
+fn GameFeatureItemCommandListener__clinit() -> i64 {
+    if GameFeatureItemCommandListener__sinit != 0 {
+        return 0;
+    }
+    GameFeatureItemCommandListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameFeatureItemCommandListener__initFields(i64 v_this) -> i64 {
+    GameFeatureItemCommandListener__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameFeatureItemCommandListener__init_1(i64 v_this, i64 p_gameOptionsForm) -> i64 {
+    l_gameOptionsForm: i64 = p_gameOptionsForm;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameFeatureItemCommandListener__initFields(v_this);
+    GameFeatureItemCommandListener__uset_gameOptionsForm(v_this, l_gameOptionsForm);
+    return 0;
+}
+fn GameFeatureItemCommandListener__new_1(i64 p_gameOptionsForm) -> i64 {
+    GameFeatureItemCommandListener__clinit();
+    v_this: i64 = jnew(jcid_GameFeatureItemCommandListener, jsize_GameFeatureItemCommandListener);
+    GameFeatureItemCommandListener__init_1(v_this, p_gameOptionsForm);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameFeatureItemCommandListener__m_commandAction_2__pOO(i64 v_this, i64 p_command, i64 p_item) -> i64 {
+    l_command: i64 = p_command;
+    l_item: i64 = p_item;
+    while true {
+        l_itemLabel: i64 = jm_getLabel_0(l_item);
+        if jexc != 0 {
+            break;
+        }
+        jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), v_this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        if jt(jisa(jclass(l_item), jcid_GameConfigurationGauge)) {
+            jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(v_this), l_item);
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

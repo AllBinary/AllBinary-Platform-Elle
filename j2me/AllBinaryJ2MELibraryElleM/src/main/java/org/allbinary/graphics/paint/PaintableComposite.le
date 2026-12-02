@@ -1,0 +1,83 @@
+// jpackage org.allbinary.graphics.paint
+// jclass PaintableComposite extends Paintable
+// jfield PaintableComposite paintableArray
+let PaintableComposite__sinit: i64 = 0;
+fn PaintableComposite__clinit() -> i64 {
+    if PaintableComposite__sinit != 0 {
+        return 0;
+    }
+    PaintableComposite__sinit = 1;
+    Paintable__clinit();
+    return 0;
+}
+fn PaintableComposite__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaintableComposite__init_1(i64 v_this, i64 p_paintableArray) -> i64 {
+    l_paintableArray: i64 = p_paintableArray;
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaintableComposite__initFields(v_this);
+    PaintableComposite__uset_paintableArray(v_this, l_paintableArray);
+    return 0;
+}
+fn PaintableComposite__new_1(i64 p_paintableArray) -> i64 {
+    PaintableComposite__clinit();
+    v_this: i64 = jnew(jcid_PaintableComposite, jsize_PaintableComposite);
+    PaintableComposite__init_1(v_this, p_paintableArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaintableComposite__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    {
+        l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(v_this)) - 1);
+        v_jfirst_N66519: i64 = 1;
+        while true {
+            if v_jfirst_N66519 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N66519 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaintableComposite__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    {
+        l_index: i64 = ji(jr_alen(PaintableComposite__uget_paintableArray(v_this)) - 1);
+        v_jfirst_N66722: i64 = 1;
+        while true {
+            if v_jfirst_N66722 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N66722 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

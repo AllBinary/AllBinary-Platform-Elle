@@ -1,0 +1,206 @@
+// jpackage org.allbinary.business.installer
+// jclass InitializeCloud extends Object
+// jfield InitializeCloud logUtil
+let InitializeCloud__sinit: i64 = 0;
+let InitializeCloud__sv_CLOUD: i64 = 0;
+fn InitializeCloud__sget_CLOUD() -> i64 {
+    InitializeCloud__clinit();
+    return InitializeCloud__sv_CLOUD;
+}
+fn InitializeCloud__sset_CLOUD(i64 v_v) -> i64 {
+    InitializeCloud__clinit();
+    InitializeCloud__sv_CLOUD = v_v;
+    return v_v;
+}
+let InitializeCloud__sv_CLOUD_UPDATE: i64 = 0;
+fn InitializeCloud__sget_CLOUD_UPDATE() -> i64 {
+    InitializeCloud__clinit();
+    return InitializeCloud__sv_CLOUD_UPDATE;
+}
+fn InitializeCloud__sset_CLOUD_UPDATE(i64 v_v) -> i64 {
+    InitializeCloud__clinit();
+    InitializeCloud__sv_CLOUD_UPDATE = v_v;
+    return v_v;
+}
+fn InitializeCloud__clinit() -> i64 {
+    if InitializeCloud__sinit != 0 {
+        return 0;
+    }
+    InitializeCloud__sinit = 1;
+    Object__clinit();
+    InitializeCloud__sv_CLOUD = jr_str(jr_lit("cloud/"));
+    InitializeCloud__sv_CLOUD_UPDATE = jr_str(jr_lit("cloudupdate/"));
+    return 0;
+}
+fn InitializeCloud__initFields(i64 v_this) -> i64 {
+    InitializeCloud__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InitializeCloud__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InitializeCloud__initFields(v_this);
+    return 0;
+}
+fn InitializeCloud__new_0() -> i64 {
+    InitializeCloud__clinit();
+    v_this: i64 = jnew(jcid_InitializeCloud, jsize_InitializeCloud);
+    InitializeCloud__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InitializeCloud__m_initialize_5__pSZZII(i64 v_this, i64 p_cloud, i64 p_overwriteNewer, i64 p_overwriteAll, i64 p_current, i64 p_total) -> i64 {
+    l_cloud: i64 = p_cloud;
+    l_overwriteNewer: i64 = p_overwriteNewer;
+    l_overwriteAll: i64 = p_overwriteAll;
+    l_current: i64 = p_current;
+    l_total: i64 = p_total;
+    while true {
+        if jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit("com.vobject.appengine.java.io")))) {
+            l_stringBuffer: i64 = StringMaker__new_0();
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_cloud);
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()));
+            if jexc != 0 {
+                break;
+            }
+            l_path: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if jexc != 0 {
+                break;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+            if jexc != 0 {
+                break;
+            }
+            l_realPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if jexc != 0 {
+                break;
+            }
+            l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+            if jexc != 0 {
+                break;
+            }
+            l_fileBasicArrayList: i64 = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+            if jexc != 0 {
+                break;
+            }
+            l_size: i64 = jm_size_0(l_fileBasicArrayList);
+            if jexc != 0 {
+                break;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Searched: ")));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" BasicArrayList: ")));
+            if jexc != 0 {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_size);
+            if jexc != 0 {
+                break;
+            }
+            l_portion: i64 = ji(jidiv(l_size, l_total) + 1);
+            l_start: i64 = ji(l_portion * l_current);
+            l_end: i64 = ji(l_start + l_portion);
+            if jt(l_end > l_size) {
+                l_end = l_size;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" Section: ")));
+            if jexc != 0 {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_start);
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" - ")));
+            if jexc != 0 {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_end);
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), v_this, jr_str(jr_lit("initialize()")));
+            if jexc != 0 {
+                break;
+            }
+            l_nextFile: i64 = 0;
+            {
+                l_index: i64 = l_start;
+                v_jfirst_N71550: i64 = 1;
+                while true {
+                    if v_jfirst_N71550 == 0 {
+                        l_index = ji(l_index + 1);
+                    }
+                    v_jfirst_N71550 = 0;
+                    if jt(l_index < l_end) == 0 {
+                        break;
+                    }
+                    l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index);
+                    if jexc != 0 {
+                        break;
+                    }
+                    if jt(jm_isDirectory_0(l_nextFile)) {
+                    } else {
+                        jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(v_this), jr_str(jr_lit("Copied Files To Cloud")), v_this, jr_str(jr_lit("initialize()")));
+            if jexc != 0 {
+                break;
+            }
+        }
+        return 1;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(InitializeCloud__uget_logUtil(v_this), jr_str(jr_lit("Unable to copy installer files into cloud")), v_this, jr_str(jr_lit("initialize()")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

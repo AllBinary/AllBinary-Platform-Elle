@@ -1,0 +1,230 @@
+// jpackage org.allbinary.game.health
+// jclass Health extends Object implements HealthInterface
+// jfield Health health maxHealth healthListenerInterface
+let Health__sinit: i64 = 0;
+let Health__sv_NULL_HEALTH: i64 = 0;
+fn Health__sget_NULL_HEALTH() -> i64 {
+    Health__clinit();
+    return Health__sv_NULL_HEALTH;
+}
+fn Health__sset_NULL_HEALTH(i64 v_v) -> i64 {
+    Health__clinit();
+    Health__sv_NULL_HEALTH = v_v;
+    return v_v;
+}
+let Health__sv_NAME: i64 = 0;
+fn Health__sget_NAME() -> i64 {
+    Health__clinit();
+    return Health__sv_NAME;
+}
+fn Health__sset_NAME(i64 v_v) -> i64 {
+    Health__clinit();
+    Health__sv_NAME = v_v;
+    return v_v;
+}
+let Health__sv_HEALTH_LABEL: i64 = 0;
+fn Health__sget_HEALTH_LABEL() -> i64 {
+    Health__clinit();
+    return Health__sv_HEALTH_LABEL;
+}
+fn Health__sset_HEALTH_LABEL(i64 v_v) -> i64 {
+    Health__clinit();
+    Health__sv_HEALTH_LABEL = v_v;
+    return v_v;
+}
+let Health__sv_MAX_HEALTH_LABEL: i64 = 0;
+fn Health__sget_MAX_HEALTH_LABEL() -> i64 {
+    Health__clinit();
+    return Health__sv_MAX_HEALTH_LABEL;
+}
+fn Health__sset_MAX_HEALTH_LABEL(i64 v_v) -> i64 {
+    Health__clinit();
+    Health__sv_MAX_HEALTH_LABEL = v_v;
+    return v_v;
+}
+fn Health__clinit() -> i64 {
+    if Health__sinit != 0 {
+        return 0;
+    }
+    Health__sinit = 1;
+    Object__clinit();
+    Health__sv_NULL_HEALTH = Health__new_1(0);
+    Health__sv_NAME = jr_str(jr_lit("Health Resource"));
+    Health__sv_HEALTH_LABEL = jr_str(jr_lit("Health: "));
+    Health__sv_MAX_HEALTH_LABEL = jr_str(jr_lit(" Max: "));
+    return 0;
+}
+fn Health__initFields(i64 v_this) -> i64 {
+    Health__uset_healthListenerInterface(v_this, NullHealthListener__sget_NULL_HEALTH_LISTENER());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Health__init_1(i64 v_this, i64 p_maxHealth) -> i64 {
+    l_maxHealth: i64 = p_maxHealth;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Health__initFields(v_this);
+    jm_setMaxHealth_1__hI(v_this, l_maxHealth);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHealth_1__hI(v_this, l_maxHealth);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Health__new_1(i64 p_maxHealth) -> i64 {
+    Health__clinit();
+    v_this: i64 = jnew(jcid_Health, jsize_Health);
+    Health__init_1(v_this, p_maxHealth);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Health__m_heal_1__pI(i64 v_this, i64 p_ahealth) -> i64 {
+    l_ahealth: i64 = p_ahealth;
+    l_newHealth: i64 = ji(jm_getHealth_0(v_this) + l_ahealth);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_newHealth > jm_getMaxHealth_0(v_this)) {
+        jm_setHealth_1__hI(v_this, jm_getMaxHealth_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        jm_setHealth_1__hI(v_this, l_newHealth);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn Health__m_healMax_0(i64 v_this) -> i64 {
+    jm_setHealth_1__hI(v_this, jm_getMaxHealth_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Health__m_isDamaged_0(i64 v_this) -> i64 {
+    if jt(jm_getHealth_0(v_this) != jm_getMaxHealth_0(v_this)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn Health__m_damage_1__pI(i64 v_this, i64 p_ahealth) -> i64 {
+    l_ahealth: i64 = p_ahealth;
+    if jt(l_ahealth < 0) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("******* Trying to heal when damaging. Damage: ")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, l_ahealth);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    l_health: i64 = ji(jm_getHealth_0(v_this) - l_ahealth);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHealth_1__hI(v_this, l_health);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Health__m_isAlive_0(i64 v_this) -> i64 {
+    if jt(jm_getHealth_0(v_this) <= 0) {
+        return 0;
+    } else {
+        return 1;
+    }
+    return 0;
+}
+fn Health__m_getMaxHealth_0(i64 v_this) -> i64 {
+    return Health__uget_maxHealth(v_this);
+}
+fn Health__m_setMaxHealth_1__pI(i64 v_this, i64 p_maxHealth) -> i64 {
+    l_maxHealth: i64 = p_maxHealth;
+    Health__uset_maxHealth(v_this, l_maxHealth);
+    return 0;
+}
+fn Health__m_setHealth_1__pI(i64 v_this, i64 p_health) -> i64 {
+    l_health: i64 = p_health;
+    if jt(l_health > jm_getMaxHealth_0(v_this)) {
+        Health__uset_health(v_this, jm_getMaxHealth_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(l_health < 0) {
+        Health__uset_health(v_this, 0);
+    } else {
+        Health__uset_health(v_this, l_health);
+    }
+    if jt(Health__uget_healthListenerInterface(v_this) != 0) {
+        jm_onHealthChange_0(Health__uget_healthListenerInterface(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn Health__m_getHealth_0(i64 v_this) -> i64 {
+    return Health__uget_health(v_this);
+}
+fn Health__m_addListener_1__pO(i64 v_this, i64 p_healthGraphic) -> i64 {
+    l_healthGraphic: i64 = p_healthGraphic;
+    Health__uset_healthListenerInterface(v_this, l_healthGraphic);
+    return 0;
+}
+fn Health__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, Health__uget_health(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

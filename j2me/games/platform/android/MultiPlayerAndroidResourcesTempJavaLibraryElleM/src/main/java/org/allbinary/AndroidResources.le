@@ -1,0 +1,67 @@
+// jpackage org.allbinary
+// jclass AndroidResources extends Object
+// jfield AndroidResources drawable id layout raw string
+let AndroidResources__sinit: i64 = 0;
+let AndroidResources__sv_instance: i64 = 0;
+fn AndroidResources__sget_instance() -> i64 {
+    AndroidResources__clinit();
+    return AndroidResources__sv_instance;
+}
+fn AndroidResources__sset_instance(i64 v_v) -> i64 {
+    AndroidResources__clinit();
+    AndroidResources__sv_instance = v_v;
+    return v_v;
+}
+fn AndroidResources__clinit() -> i64 {
+    if AndroidResources__sinit != 0 {
+        return 0;
+    }
+    AndroidResources__sinit = 1;
+    Object__clinit();
+    AndroidResources__sv_instance = AndroidResources__new_0();
+    return 0;
+}
+fn AndroidResources__initFields(i64 v_this) -> i64 {
+    AndroidResources__uset_drawable(v_this, drawable__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AndroidResources__uset_id(v_this, id__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AndroidResources__uset_layout(v_this, layout__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AndroidResources__uset_raw(v_this, raw__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AndroidResources__uset_string(v_this, string__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AndroidResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AndroidResources__initFields(v_this);
+}
+fn AndroidResources__new_0() -> i64 {
+    AndroidResources__clinit();
+    v_this: i64 = jnew(jcid_AndroidResources, jsize_AndroidResources);
+    AndroidResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AndroidResources__s_getInstance_0() -> i64 {
+    AndroidResources__clinit();
+    return AndroidResources__sget_instance();
+}
+

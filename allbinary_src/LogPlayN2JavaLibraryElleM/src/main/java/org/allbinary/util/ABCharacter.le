@@ -1,0 +1,36 @@
+// jpackage org.allbinary.util
+// jclass ABCharacter extends Object
+let ABCharacter__sinit: i64 = 0;
+fn ABCharacter__clinit() -> i64 {
+    if ABCharacter__sinit != 0 {
+        return 0;
+    }
+    ABCharacter__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ABCharacter__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ABCharacter__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ABCharacter__initFields(v_this);
+}
+fn ABCharacter__new_0() -> i64 {
+    ABCharacter__clinit();
+    v_this: i64 = jnew(jcid_ABCharacter, jsize_ABCharacter);
+    ABCharacter__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ABCharacter__s_toString_1__pC(i64 p_ch) -> i64 {
+    ABCharacter__clinit();
+    l_ch: i64 = p_ch;
+    return jr_strOfChar(l_ch);
+}
+

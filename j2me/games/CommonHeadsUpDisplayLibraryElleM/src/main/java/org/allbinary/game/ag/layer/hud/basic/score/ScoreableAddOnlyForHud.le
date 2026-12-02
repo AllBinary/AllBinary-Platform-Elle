@@ -1,0 +1,58 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.score
+// jclass ScoreableAddOnlyForHud extends Scoreable
+// jfield ScoreableAddOnlyForHud scoreHudWidget
+let ScoreableAddOnlyForHud__sinit: i64 = 0;
+fn ScoreableAddOnlyForHud__clinit() -> i64 {
+    if ScoreableAddOnlyForHud__sinit != 0 {
+        return 0;
+    }
+    ScoreableAddOnlyForHud__sinit = 1;
+    Scoreable__clinit();
+    return 0;
+}
+fn ScoreableAddOnlyForHud__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScoreableAddOnlyForHud__init_1(i64 v_this, i64 p_scoreVectorGraphic) -> i64 {
+    l_scoreVectorGraphic: i64 = p_scoreVectorGraphic;
+    Scoreable__init_1(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    ScoreableAddOnlyForHud__initFields(v_this);
+    ScoreableAddOnlyForHud__uset_scoreHudWidget(v_this, l_scoreVectorGraphic);
+    jm_set_1__hI(jm_getScoreHudWidget_0(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScoreableAddOnlyForHud__new_1(i64 p_scoreVectorGraphic) -> i64 {
+    ScoreableAddOnlyForHud__clinit();
+    v_this: i64 = jnew(jcid_ScoreableAddOnlyForHud, jsize_ScoreableAddOnlyForHud);
+    ScoreableAddOnlyForHud__init_1(v_this, p_scoreVectorGraphic);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScoreableAddOnlyForHud__m_removePoints_1__pI(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    return 0;
+}
+fn ScoreableAddOnlyForHud__m_addPoints_1__pI(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    Scoreable__m_addPoints_1__hI(v_this, l_points);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hI(jm_getScoreHudWidget_0(v_this), l_points);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScoreableAddOnlyForHud__m_getScoreHudWidget_0(i64 v_this) -> i64 {
+    return ScoreableAddOnlyForHud__uget_scoreHudWidget(v_this);
+}
+

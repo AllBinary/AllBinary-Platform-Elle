@@ -1,0 +1,46 @@
+// jpackage org.allbinary.image.opengles
+// jclass ModifierOpenGLESImageProcessor extends OpenGLESImageProcessor
+let ModifierOpenGLESImageProcessor__sinit: i64 = 0;
+let ModifierOpenGLESImageProcessor__sv_instanceC: i64 = 0;
+fn ModifierOpenGLESImageProcessor__sget_instanceC() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sv_instanceC;
+}
+fn ModifierOpenGLESImageProcessor__sset_instanceC(i64 v_v) -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = v_v;
+    return v_v;
+}
+fn ModifierOpenGLESImageProcessor__clinit() -> i64 {
+    if ModifierOpenGLESImageProcessor__sinit != 0 {
+        return 0;
+    }
+    ModifierOpenGLESImageProcessor__sinit = 1;
+    OpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = ModifierOpenGLESImageProcessor__new_0();
+    return 0;
+}
+fn ModifierOpenGLESImageProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ModifierOpenGLESImageProcessor__init_0(i64 v_this) -> i64 {
+    OpenGLESImageProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ModifierOpenGLESImageProcessor__initFields(v_this);
+}
+fn ModifierOpenGLESImageProcessor__new_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    v_this: i64 = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor);
+    ModifierOpenGLESImageProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ModifierOpenGLESImageProcessor__s_getInstance_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sget_instanceC();
+}
+

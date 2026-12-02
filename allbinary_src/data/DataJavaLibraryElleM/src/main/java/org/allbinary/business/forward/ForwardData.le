@@ -1,0 +1,60 @@
+// jpackage org.allbinary.business.forward
+// jclass ForwardData extends Object
+// jfield ForwardData PAGE NAME VALUE
+let ForwardData__sinit: i64 = 0;
+let ForwardData__sv_instance: i64 = 0;
+fn ForwardData__sget_instance() -> i64 {
+    ForwardData__clinit();
+    return ForwardData__sv_instance;
+}
+fn ForwardData__sset_instance(i64 v_v) -> i64 {
+    ForwardData__clinit();
+    ForwardData__sv_instance = v_v;
+    return v_v;
+}
+fn ForwardData__clinit() -> i64 {
+    if ForwardData__sinit != 0 {
+        return 0;
+    }
+    ForwardData__sinit = 1;
+    Object__clinit();
+    ForwardData__sv_instance = ForwardData__new_0();
+    return 0;
+}
+fn ForwardData__initFields(i64 v_this) -> i64 {
+    ForwardData__uset_PAGE(v_this, jr_str(jr_lit("FORWARD_PAGE")));
+    if jexc != 0 {
+        return 0;
+    }
+    ForwardData__uset_NAME(v_this, jr_str(jr_lit("FORWARD_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    ForwardData__uset_VALUE(v_this, jr_str(jr_lit("FORWARD_VALUE")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ForwardData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ForwardData__initFields(v_this);
+    return 0;
+}
+fn ForwardData__new_0() -> i64 {
+    ForwardData__clinit();
+    v_this: i64 = jnew(jcid_ForwardData, jsize_ForwardData);
+    ForwardData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ForwardData__s_getInstance_0() -> i64 {
+    ForwardData__clinit();
+    return ForwardData__sget_instance();
+}
+

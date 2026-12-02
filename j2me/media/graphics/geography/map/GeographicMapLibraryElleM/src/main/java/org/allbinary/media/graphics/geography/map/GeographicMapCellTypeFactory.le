@@ -1,0 +1,91 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass GeographicMapCellTypeFactory extends Object
+// jfield GeographicMapCellTypeFactory logUtil geographicMapCellTypeArray
+let GeographicMapCellTypeFactory__sinit: i64 = 0;
+let GeographicMapCellTypeFactory__sv_instance: i64 = 0;
+fn GeographicMapCellTypeFactory__sget_instance() -> i64 {
+    GeographicMapCellTypeFactory__clinit();
+    return GeographicMapCellTypeFactory__sv_instance;
+}
+fn GeographicMapCellTypeFactory__sset_instance(i64 v_v) -> i64 {
+    GeographicMapCellTypeFactory__clinit();
+    GeographicMapCellTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GeographicMapCellTypeFactory__clinit() -> i64 {
+    if GeographicMapCellTypeFactory__sinit != 0 {
+        return 0;
+    }
+    GeographicMapCellTypeFactory__sinit = 1;
+    Object__clinit();
+    GeographicMapCellTypeFactory__sv_instance = GeographicMapCellTypeFactory__new_0();
+    return 0;
+}
+fn GeographicMapCellTypeFactory__initFields(i64 v_this) -> i64 {
+    GeographicMapCellTypeFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray(v_this, jr_newArray(512));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GeographicMapCellTypeFactory__initFields(v_this);
+}
+fn GeographicMapCellTypeFactory__new_0() -> i64 {
+    GeographicMapCellTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_GeographicMapCellTypeFactory, jsize_GeographicMapCellTypeFactory);
+    GeographicMapCellTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GeographicMapCellTypeFactory__s_getInstance_0() -> i64 {
+    GeographicMapCellTypeFactory__clinit();
+    return GeographicMapCellTypeFactory__sget_instance();
+}
+fn GeographicMapCellTypeFactory__m_get_1__pI(i64 v_this, i64 p_type) -> i64 {
+    l_type: i64 = p_type;
+    return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(v_this), l_type);
+}
+fn GeographicMapCellTypeFactory__m_getGeographicMapCellTypeArray_0(i64 v_this) -> i64 {
+    return GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(v_this);
+}
+fn GeographicMapCellTypeFactory__m_getStartType_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellTypeFactory__m_getEndType_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellTypeFactory__m_getEmptyType_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellTypeFactory__m_isPath_1__pO(i64 v_this, i64 p_cellType) -> i64 {
+    l_cellType: i64 = p_cellType;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

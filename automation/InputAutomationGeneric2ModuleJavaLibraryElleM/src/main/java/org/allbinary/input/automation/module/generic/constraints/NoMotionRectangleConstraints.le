@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.module.generic.constraints
+// jclass NoMotionRectangleConstraints extends MotionRectangleConstraints
+let NoMotionRectangleConstraints__sinit: i64 = 0;
+fn NoMotionRectangleConstraints__clinit() -> i64 {
+    if NoMotionRectangleConstraints__sinit != 0 {
+        return 0;
+    }
+    NoMotionRectangleConstraints__sinit = 1;
+    MotionRectangleConstraints__clinit();
+    return 0;
+}
+fn NoMotionRectangleConstraints__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoMotionRectangleConstraints__init_0(i64 v_this) -> i64 {
+    MotionRectangleConstraints__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoMotionRectangleConstraints__initFields(v_this);
+    jm_setMinDimension_1__hO(v_this, Dimension__new_2(0, 0));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setMinArea_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setMaxDimension_1__hO(v_this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setMaxMotionRectangles_1__hI(v_this, Integer__sget_MAX_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NoMotionRectangleConstraints__new_0() -> i64 {
+    NoMotionRectangleConstraints__clinit();
+    v_this: i64 = jnew(jcid_NoMotionRectangleConstraints, jsize_NoMotionRectangleConstraints);
+    NoMotionRectangleConstraints__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoMotionRectangleConstraints__m_isValid_3__pOOO(i64 v_this, i64 p_frame, i64 p_bufferedImage, i64 p_rectangle) -> i64 {
+    l_frame: i64 = p_frame;
+    l_bufferedImage: i64 = p_bufferedImage;
+    l_rectangle: i64 = p_rectangle;
+    return 1;
+}
+

@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.configuration.persistance
+// jclass GamePersistanceSingleton extends KeyValuePersistance
+let GamePersistanceSingleton__sinit: i64 = 0;
+let GamePersistanceSingleton__sv_GAME_PERSISTANCE: i64 = 0;
+fn GamePersistanceSingleton__sget_GAME_PERSISTANCE() -> i64 {
+    GamePersistanceSingleton__clinit();
+    return GamePersistanceSingleton__sv_GAME_PERSISTANCE;
+}
+fn GamePersistanceSingleton__sset_GAME_PERSISTANCE(i64 v_v) -> i64 {
+    GamePersistanceSingleton__clinit();
+    GamePersistanceSingleton__sv_GAME_PERSISTANCE = v_v;
+    return v_v;
+}
+fn GamePersistanceSingleton__clinit() -> i64 {
+    if GamePersistanceSingleton__sinit != 0 {
+        return 0;
+    }
+    GamePersistanceSingleton__sinit = 1;
+    KeyValuePersistance__clinit();
+    GamePersistanceSingleton__sv_GAME_PERSISTANCE = GamePersistanceSingleton__new_0();
+    return 0;
+}
+fn GamePersistanceSingleton__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GamePersistanceSingleton__s_getInstance_0() -> i64 {
+    GamePersistanceSingleton__clinit();
+    return GamePersistanceSingleton__sget_GAME_PERSISTANCE();
+}
+fn GamePersistanceSingleton__init_0(i64 v_this) -> i64 {
+    KeyValuePersistance__init_1(v_this, jgetf_SAVED_GAME_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    GamePersistanceSingleton__initFields(v_this);
+    return 0;
+}
+fn GamePersistanceSingleton__new_0() -> i64 {
+    GamePersistanceSingleton__clinit();
+    v_this: i64 = jnew(jcid_GamePersistanceSingleton, jsize_GamePersistanceSingleton);
+    GamePersistanceSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

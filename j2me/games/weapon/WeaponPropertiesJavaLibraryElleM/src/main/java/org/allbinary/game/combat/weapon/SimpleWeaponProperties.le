@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game.combat.weapon
+// jclass SimpleWeaponProperties extends Object
+// jfield SimpleWeaponProperties damage dissipation range
+let SimpleWeaponProperties__sinit: i64 = 0;
+fn SimpleWeaponProperties__clinit() -> i64 {
+    if SimpleWeaponProperties__sinit != 0 {
+        return 0;
+    }
+    SimpleWeaponProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SimpleWeaponProperties__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SimpleWeaponProperties__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SimpleWeaponProperties__initFields(v_this);
+}
+fn SimpleWeaponProperties__new_0() -> i64 {
+    SimpleWeaponProperties__clinit();
+    v_this: i64 = jnew(jcid_SimpleWeaponProperties, jsize_SimpleWeaponProperties);
+    SimpleWeaponProperties__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SimpleWeaponProperties__m_set_1__pO(i64 v_this, i64 p_simpleWeaponProperties) -> i64 {
+    l_simpleWeaponProperties: i64 = p_simpleWeaponProperties;
+    jm_setDamage_1__hI(v_this, jm_getDamage_0(l_simpleWeaponProperties));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setDissipation_1__hI(v_this, jm_getDissipation_0(l_simpleWeaponProperties));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setRange_1__hI(v_this, jm_getRange_0(l_simpleWeaponProperties));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimpleWeaponProperties__m_setDamage_1__pI(i64 v_this, i64 p_damage) -> i64 {
+    l_damage: i64 = p_damage;
+    SimpleWeaponProperties__uset_damage(v_this, l_damage);
+    return 0;
+}
+fn SimpleWeaponProperties__m_getDamage_0(i64 v_this) -> i64 {
+    return SimpleWeaponProperties__uget_damage(v_this);
+}
+fn SimpleWeaponProperties__m_setDissipation_1__pI(i64 v_this, i64 p_dissipation) -> i64 {
+    l_dissipation: i64 = p_dissipation;
+    SimpleWeaponProperties__uset_dissipation(v_this, l_dissipation);
+    return 0;
+}
+fn SimpleWeaponProperties__m_getDissipation_0(i64 v_this) -> i64 {
+    return SimpleWeaponProperties__uget_dissipation(v_this);
+}
+fn SimpleWeaponProperties__m_getRange_0(i64 v_this) -> i64 {
+    return SimpleWeaponProperties__uget_range(v_this);
+}
+fn SimpleWeaponProperties__m_setRange_1__pI(i64 v_this, i64 p_range) -> i64 {
+    l_range: i64 = p_range;
+    SimpleWeaponProperties__uset_range(v_this, l_range);
+    return 0;
+}
+

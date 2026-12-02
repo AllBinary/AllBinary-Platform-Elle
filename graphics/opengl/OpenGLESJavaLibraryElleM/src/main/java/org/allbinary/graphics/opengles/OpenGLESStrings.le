@@ -1,0 +1,151 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLESStrings extends Object
+let OpenGLESStrings__sinit: i64 = 0;
+fn OpenGLESStrings__clinit() -> i64 {
+    if OpenGLESStrings__sinit != 0 {
+        return 0;
+    }
+    OpenGLESStrings__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn OpenGLESStrings__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLESStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLESStrings__initFields(v_this);
+}
+fn OpenGLESStrings__new_0() -> i64 {
+    OpenGLESStrings__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESStrings, jsize_OpenGLESStrings);
+    OpenGLESStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESStrings__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
+    l_gl: i64 = p_gl;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_initFont_3__pOII(i64 v_this, i64 p_gl, i64 p_width, i64 p_height) -> i64 {
+    l_gl: i64 = p_gl;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_update_3__pOII(i64 v_this, i64 p_gl, i64 p_width, i64 p_height) -> i64 {
+    l_gl: i64 = p_gl;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_drawChar_6__pOOCIII(i64 v_this, i64 p_gl, i64 p_graphics, i64 p_character, i64 p_x, i64 p_y, i64 p_anchor) -> i64 {
+    l_gl: i64 = p_gl;
+    l_graphics: i64 = p_graphics;
+    l_character: i64 = p_character;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_anchor: i64 = p_anchor;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_drawChars_8__pOOAIIIII(i64 v_this, i64 p_gl, i64 p_graphics, i64 p_data, i64 p_offset, i64 p_length, i64 p_x, i64 p_y, i64 p_anchor) -> i64 {
+    l_gl: i64 = p_gl;
+    l_graphics: i64 = p_graphics;
+    l_data: i64 = p_data;
+    l_offset: i64 = p_offset;
+    l_length: i64 = p_length;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_anchor: i64 = p_anchor;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_drawString_6__pOOSIII(i64 v_this, i64 p_gl, i64 p_graphics, i64 p_string, i64 p_x, i64 p_y, i64 p_anchor) -> i64 {
+    l_gl: i64 = p_gl;
+    l_graphics: i64 = p_graphics;
+    l_string: i64 = p_string;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_anchor: i64 = p_anchor;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(i64 v_this, i64 p_gl, i64 p_graphics, i64 p_string, i64 p_offset, i64 p_len, i64 p_x, i64 p_y, i64 p_anchor) -> i64 {
+    l_gl: i64 = p_gl;
+    l_graphics: i64 = p_graphics;
+    l_string: i64 = p_string;
+    l_offset: i64 = p_offset;
+    l_len: i64 = p_len;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_anchor: i64 = p_anchor;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_charWidth_1__pC(i64 v_this, i64 p_ch) -> i64 {
+    l_ch: i64 = p_ch;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_charsWidth_3__pAII(i64 v_this, i64 p_ch, i64 p_offset, i64 p_length) -> i64 {
+    l_ch: i64 = p_ch;
+    l_offset: i64 = p_offset;
+    l_length: i64 = p_length;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_stringWidth_1__pS(i64 v_this, i64 p_string) -> i64 {
+    l_string: i64 = p_string;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESStrings__m_stringWidth_3__pSII(i64 v_this, i64 p_string, i64 p_offset, i64 p_len) -> i64 {
+    l_string: i64 = p_string;
+    l_offset: i64 = p_offset;
+    l_len: i64 = p_len;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

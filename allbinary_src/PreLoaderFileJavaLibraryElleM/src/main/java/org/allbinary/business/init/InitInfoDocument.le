@@ -1,0 +1,33 @@
+// jpackage org.allbinary.business.init
+// jclass InitInfoDocument extends Object
+// jfield InitInfoDocument initInfoDocument
+let InitInfoDocument__sinit: i64 = 0;
+fn InitInfoDocument__clinit() -> i64 {
+    if InitInfoDocument__sinit != 0 {
+        return 0;
+    }
+    InitInfoDocument__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InitInfoDocument__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InitInfoDocument__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InitInfoDocument__initFields(v_this);
+    return 0;
+}
+fn InitInfoDocument__new_0() -> i64 {
+    InitInfoDocument__clinit();
+    v_this: i64 = jnew(jcid_InitInfoDocument, jsize_InitInfoDocument);
+    InitInfoDocument__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

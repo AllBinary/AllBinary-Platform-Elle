@@ -1,0 +1,144 @@
+// jpackage org.allbinary.game.layer
+// jclass CollidableVehicleBehavior extends CollidableDestroyableDamageableBehavior
+// jfield CollidableVehicleBehavior totalImpactVelocity halfImpactVelocityX halfImpactVelocityY
+let CollidableVehicleBehavior__sinit: i64 = 0;
+fn CollidableVehicleBehavior__clinit() -> i64 {
+    if CollidableVehicleBehavior__sinit != 0 {
+        return 0;
+    }
+    CollidableVehicleBehavior__sinit = 1;
+    CollidableDestroyableDamageableBehavior__clinit();
+    return 0;
+}
+fn CollidableVehicleBehavior__initFields(i64 v_this) -> i64 {
+    CollidableVehicleBehavior__uset_totalImpactVelocity(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableVehicleBehavior__init_1(i64 v_this, i64 p_collidable) -> i64 {
+    l_collidable: i64 = p_collidable;
+    CollidableDestroyableDamageableBehavior__init_1(v_this, l_collidable);
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableVehicleBehavior__initFields(v_this);
+    return 0;
+}
+fn CollidableVehicleBehavior__new_1(i64 p_collidable) -> i64 {
+    CollidableVehicleBehavior__clinit();
+    v_this: i64 = jnew(jcid_CollidableVehicleBehavior, jsize_CollidableVehicleBehavior);
+    CollidableVehicleBehavior__init_1(v_this, p_collidable);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollidableVehicleBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)) {
+        l_collidableDestroyableDamageableLayer: i64 = l_ownerLayer;
+        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)) {
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(v_this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        jm_collideVehicle_2__hOO(v_this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn CollidableVehicleBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
+    ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit("Don~0027t Use Interface Version It Is Slower")), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CollidableVehicleBehavior__m_collideVehicle_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_vehiclePropertiesCompositeInterface) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    l_vehiclePropertiesCompositeInterface: i64 = p_vehiclePropertiesCompositeInterface;
+    l_ownerVehicleLayerInterface: i64 = l_ownerLayer;
+    l_ownerVehicleProperties: i64 = jm_getVehicleProperties_0(l_ownerVehicleLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_vehicleProperties: i64 = jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_impactVelocityX: i64 = jlsub(jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties))), jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties))));
+    if jexc != 0 {
+        return 0;
+    }
+    l_impactVelocityY: i64 = jlsub(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties))), jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties))));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_impactVelocityX != 0) {
+        CollidableVehicleBehavior__uset_halfImpactVelocityX(v_this, jlshr(l_impactVelocityX, 1));
+        jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+    }
+    if jt(l_impactVelocityY != 0) {
+        CollidableVehicleBehavior__uset_halfImpactVelocityY(v_this, jlshr(l_impactVelocityY, 1));
+        jm_addlong_1__hL(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+    }
+    jm_collideFriction_1__hO(v_this, l_ownerVehicleLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_collideFriction_1__hO(v_this, l_vehiclePropertiesCompositeInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableVehicleBehavior__uset_totalImpactVelocity(v_this, jladd(l_impactVelocityX, l_impactVelocityY));
+    return 0;
+}
+fn CollidableVehicleBehavior__m_collideFriction_1__pO(i64 v_this, i64 p_vehiclePropertiesCompositeInterface) -> i64 {
+    l_vehiclePropertiesCompositeInterface: i64 = p_vehiclePropertiesCompositeInterface;
+    l_vehicleFrictionProperties: i64 = jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_friction_2__hUI(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getCrashFrictionNominator_0(l_vehicleFrictionProperties));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,58 @@
+// jpackage org.allbinary.image.opengles
+// jclass ModifierOpenGLESImageProcessor extends OpenGLESImageProcessor
+let ModifierOpenGLESImageProcessor__sinit: i64 = 0;
+let ModifierOpenGLESImageProcessor__sv_instanceC: i64 = 0;
+fn ModifierOpenGLESImageProcessor__sget_instanceC() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sv_instanceC;
+}
+fn ModifierOpenGLESImageProcessor__sset_instanceC(i64 v_v) -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = v_v;
+    return v_v;
+}
+fn ModifierOpenGLESImageProcessor__clinit() -> i64 {
+    if ModifierOpenGLESImageProcessor__sinit != 0 {
+        return 0;
+    }
+    ModifierOpenGLESImageProcessor__sinit = 1;
+    OpenGLESImageProcessor__clinit();
+    ModifierOpenGLESImageProcessor__sv_instanceC = ModifierOpenGLESImageProcessor__new_0();
+    return 0;
+}
+fn ModifierOpenGLESImageProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ModifierOpenGLESImageProcessor__init_0(i64 v_this) -> i64 {
+    OpenGLESImageProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ModifierOpenGLESImageProcessor__initFields(v_this);
+}
+fn ModifierOpenGLESImageProcessor__new_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    v_this: i64 = jnew(jcid_ModifierOpenGLESImageProcessor, jsize_ModifierOpenGLESImageProcessor);
+    ModifierOpenGLESImageProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ModifierOpenGLESImageProcessor__s_getInstance_0() -> i64 {
+    ModifierOpenGLESImageProcessor__clinit();
+    return ModifierOpenGLESImageProcessor__sget_instanceC();
+}
+fn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(i64 v_this, i64 p_gl, i64 p_red, i64 p_green, i64 p_blue, i64 p_alpha) -> i64 {
+    l_gl: i64 = p_gl;
+    l_red: i64 = p_red;
+    l_green: i64 = p_green;
+    l_blue: i64 = p_blue;
+    l_alpha: i64 = p_alpha;
+    jm_glColor4f_4__hDDDD(l_gl, l_red, l_green, l_blue, l_alpha);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

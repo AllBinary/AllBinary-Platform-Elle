@@ -1,0 +1,64 @@
+// jpackage org.allbinary.logic.visual.transform.info.objectConfig
+// jclass TransformInfoObjectConfigData extends Object
+// jfield TransformInfoObjectConfigData NAME VARKEY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+let TransformInfoObjectConfigData__sinit: i64 = 0;
+let TransformInfoObjectConfigData__sv_instance: i64 = 0;
+fn TransformInfoObjectConfigData__sget_instance() -> i64 {
+    TransformInfoObjectConfigData__clinit();
+    return TransformInfoObjectConfigData__sv_instance;
+}
+fn TransformInfoObjectConfigData__sset_instance(i64 v_v) -> i64 {
+    TransformInfoObjectConfigData__clinit();
+    TransformInfoObjectConfigData__sv_instance = v_v;
+    return v_v;
+}
+fn TransformInfoObjectConfigData__clinit() -> i64 {
+    if TransformInfoObjectConfigData__sinit != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigData__sinit = 1;
+    Object__clinit();
+    TransformInfoObjectConfigData__sv_instance = TransformInfoObjectConfigData__new_0();
+    return 0;
+}
+fn TransformInfoObjectConfigData__initFields(i64 v_this) -> i64 {
+    TransformInfoObjectConfigData__uset_NAME(v_this, jr_str(jr_lit("OBJECTCONFIG_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigData__uset_VARKEY(v_this, jr_str(jr_lit("$")));
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigData__uset_UNCRYPTED_EXTENSION(v_this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigData__uset_ENCRYPTED_EXTENSION(v_this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransformInfoObjectConfigData__s_getInstance_0() -> i64 {
+    TransformInfoObjectConfigData__clinit();
+    return TransformInfoObjectConfigData__sget_instance();
+}
+fn TransformInfoObjectConfigData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigData__initFields(v_this);
+    return 0;
+}
+fn TransformInfoObjectConfigData__new_0() -> i64 {
+    TransformInfoObjectConfigData__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoObjectConfigData, jsize_TransformInfoObjectConfigData);
+    TransformInfoObjectConfigData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

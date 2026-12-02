@@ -1,0 +1,53 @@
+// jpackage org.allbinary.graphics.form
+// jclass ItemIndexDx extends Object
+let ItemIndexDx__sinit: i64 = 0;
+let ItemIndexDx__sv_instance: i64 = 0;
+fn ItemIndexDx__sget_instance() -> i64 {
+    ItemIndexDx__clinit();
+    return ItemIndexDx__sv_instance;
+}
+fn ItemIndexDx__sset_instance(i64 v_v) -> i64 {
+    ItemIndexDx__clinit();
+    ItemIndexDx__sv_instance = v_v;
+    return v_v;
+}
+fn ItemIndexDx__clinit() -> i64 {
+    if ItemIndexDx__sinit != 0 {
+        return 0;
+    }
+    ItemIndexDx__sinit = 1;
+    Object__clinit();
+    ItemIndexDx__sv_instance = ItemIndexDx__new_0();
+    return 0;
+}
+fn ItemIndexDx__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ItemIndexDx__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ItemIndexDx__initFields(v_this);
+}
+fn ItemIndexDx__new_0() -> i64 {
+    ItemIndexDx__clinit();
+    v_this: i64 = jnew(jcid_ItemIndexDx, jsize_ItemIndexDx);
+    ItemIndexDx__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ItemIndexDx__s_getInstance_0() -> i64 {
+    ItemIndexDx__clinit();
+    return ItemIndexDx__sget_instance();
+}
+fn ItemIndexDx__m_getDx_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+    l_index: i64 = p_index;
+    l_item: i64 = p_item;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    return 0;
+}
+

@@ -1,0 +1,42 @@
+// jpackage org.allbinary.business.user.modules.admin.configuration
+// jclass AdminConfigurationData extends Object
+let AdminConfigurationData__sinit: i64 = 0;
+let AdminConfigurationData__sv_CONTEXTNAME: i64 = 0;
+fn AdminConfigurationData__sget_CONTEXTNAME() -> i64 {
+    AdminConfigurationData__clinit();
+    return AdminConfigurationData__sv_CONTEXTNAME;
+}
+fn AdminConfigurationData__sset_CONTEXTNAME(i64 v_v) -> i64 {
+    AdminConfigurationData__clinit();
+    AdminConfigurationData__sv_CONTEXTNAME = v_v;
+    return v_v;
+}
+fn AdminConfigurationData__clinit() -> i64 {
+    if AdminConfigurationData__sinit != 0 {
+        return 0;
+    }
+    AdminConfigurationData__sinit = 1;
+    Object__clinit();
+    AdminConfigurationData__sv_CONTEXTNAME = jr_str(jr_lit("Admin"));
+    return 0;
+}
+fn AdminConfigurationData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdminConfigurationData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AdminConfigurationData__initFields(v_this);
+}
+fn AdminConfigurationData__new_0() -> i64 {
+    AdminConfigurationData__clinit();
+    v_this: i64 = jnew(jcid_AdminConfigurationData, jsize_AdminConfigurationData);
+    AdminConfigurationData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

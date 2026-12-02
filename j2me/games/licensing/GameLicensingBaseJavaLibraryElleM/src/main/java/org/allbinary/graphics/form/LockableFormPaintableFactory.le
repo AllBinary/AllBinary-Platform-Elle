@@ -1,0 +1,39 @@
+// jpackage org.allbinary.graphics.form
+// jclass LockableFormPaintableFactory extends ItemPaintableFactory
+// jfield LockableFormPaintableFactory lockedIndex
+let LockableFormPaintableFactory__sinit: i64 = 0;
+fn LockableFormPaintableFactory__clinit() -> i64 {
+    if LockableFormPaintableFactory__sinit != 0 {
+        return 0;
+    }
+    LockableFormPaintableFactory__sinit = 1;
+    ItemPaintableFactory__clinit();
+    return 0;
+}
+fn LockableFormPaintableFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LockableFormPaintableFactory__init_1(i64 v_this, i64 p_lockedIndex) -> i64 {
+    l_lockedIndex: i64 = p_lockedIndex;
+    ItemPaintableFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LockableFormPaintableFactory__initFields(v_this);
+    LockableFormPaintableFactory__uset_lockedIndex(v_this, l_lockedIndex);
+    return 0;
+}
+fn LockableFormPaintableFactory__new_1(i64 p_lockedIndex) -> i64 {
+    LockableFormPaintableFactory__clinit();
+    v_this: i64 = jnew(jcid_LockableFormPaintableFactory, jsize_LockableFormPaintableFactory);
+    LockableFormPaintableFactory__init_1(v_this, p_lockedIndex);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(i64 v_this, i64 p_paintableForm) -> i64 {
+    l_paintableForm: i64 = p_paintableForm;
+    return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(v_this));
+}
+

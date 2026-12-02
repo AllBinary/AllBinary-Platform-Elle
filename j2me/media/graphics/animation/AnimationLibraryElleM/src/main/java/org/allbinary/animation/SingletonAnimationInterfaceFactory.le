@@ -1,0 +1,47 @@
+// jpackage org.allbinary.animation
+// jclass SingletonAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+// jfield SingletonAnimationInterfaceFactory animationInterface
+let SingletonAnimationInterfaceFactory__sinit: i64 = 0;
+fn SingletonAnimationInterfaceFactory__clinit() -> i64 {
+    if SingletonAnimationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    SingletonAnimationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SingletonAnimationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SingletonAnimationInterfaceFactory__init_1(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SingletonAnimationInterfaceFactory__initFields(v_this);
+    SingletonAnimationInterfaceFactory__uset_animationInterface(v_this, l_animationInterface);
+    return 0;
+}
+fn SingletonAnimationInterfaceFactory__new_1(i64 p_animationInterface) -> i64 {
+    SingletonAnimationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_SingletonAnimationInterfaceFactory, jsize_SingletonAnimationInterfaceFactory);
+    SingletonAnimationInterfaceFactory__init_1(v_this, p_animationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SingletonAnimationInterfaceFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    return SingletonAnimationInterfaceFactory__uget_animationInterface(v_this);
+}
+fn SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    return SingletonAnimationInterfaceFactory__uget_animationInterface(v_this);
+}
+fn SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+    l_scaleProperties: i64 = p_scaleProperties;
+    return 0;
+}
+

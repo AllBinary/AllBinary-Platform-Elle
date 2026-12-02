@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMElle</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMElle</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryElleM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryElleM</module>
+
+        <module>../../../physics/MovementJavaLibraryElleM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryElleM</module>
+        <module>../../games/PickupGameJavaLibraryElleM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryElleM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryElleM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryElleM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryElleM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryElleM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryElleM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryElleM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryElleM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryElleM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryElleM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryElleM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryElleM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryElleM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryElleM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryElleM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryElleM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryElleM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryElleM</module>
+        <module>../../games/CollisionLibraryElleM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryElleM</module>
+
+        <module>../../games/PickupLayerJavaLibraryElleM</module>
+
+        <module>../../games/DamageGameJavaLibraryElleM</module>
+        <module>../../games/DropJavaLibraryElleM</module>
+        <module>../../games/WeaponLayerJavaLibraryElleM</module>
+
+        <module>../../games/CombatGameJavaLibraryElleM</module>
+        <module>../../games/LifeJavaLibraryElleM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryElleM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryElleM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryElleM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryElleM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryElleM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryElleM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryElleM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryElleM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackElleP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workelle/j2me/games/strategy/rts/RTSGameJavaLibraryElleP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryElleP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryElleM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryElleM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryElleM</module>
+
+        <module>../../input/TrackingEventJavaLibraryElleM</module>
+        <module>../../../game/behavior/BehaviorLibraryElleP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryElleP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryElleM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryElleM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryElleM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryElleM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

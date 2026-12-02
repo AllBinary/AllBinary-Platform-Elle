@@ -1,0 +1,274 @@
+// jpackage org.allbinary.business.user
+// jclass UserData extends Object
+let UserData__sinit: i64 = 0;
+let UserData__sv_MAXLEN: i64 = 0;
+fn UserData__sget_MAXLEN() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MAXLEN;
+}
+fn UserData__sset_MAXLEN(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_MAXLEN = v_v;
+    return v_v;
+}
+let UserData__sv_NAME: i64 = 0;
+fn UserData__sget_NAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_NAME;
+}
+fn UserData__sset_NAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_NAME = v_v;
+    return v_v;
+}
+let UserData__sv_USERNAME: i64 = 0;
+fn UserData__sget_USERNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_USERNAME;
+}
+fn UserData__sset_USERNAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_USERNAME = v_v;
+    return v_v;
+}
+let UserData__sv_PASSWORD: i64 = 0;
+fn UserData__sget_PASSWORD() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PASSWORD;
+}
+fn UserData__sset_PASSWORD(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_PASSWORD = v_v;
+    return v_v;
+}
+let UserData__sv_PREFIXNAME: i64 = 0;
+fn UserData__sget_PREFIXNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PREFIXNAME;
+}
+fn UserData__sset_PREFIXNAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_PREFIXNAME = v_v;
+    return v_v;
+}
+let UserData__sv_FIRSTNAME: i64 = 0;
+fn UserData__sget_FIRSTNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_FIRSTNAME;
+}
+fn UserData__sset_FIRSTNAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_FIRSTNAME = v_v;
+    return v_v;
+}
+let UserData__sv_LASTNAME: i64 = 0;
+fn UserData__sget_LASTNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_LASTNAME;
+}
+fn UserData__sset_LASTNAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_LASTNAME = v_v;
+    return v_v;
+}
+let UserData__sv_MIDDLENAME: i64 = 0;
+fn UserData__sget_MIDDLENAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MIDDLENAME;
+}
+fn UserData__sset_MIDDLENAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_MIDDLENAME = v_v;
+    return v_v;
+}
+let UserData__sv_SUFFIXNAME: i64 = 0;
+fn UserData__sget_SUFFIXNAME() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SUFFIXNAME;
+}
+fn UserData__sset_SUFFIXNAME(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_SUFFIXNAME = v_v;
+    return v_v;
+}
+let UserData__sv_COMPANY: i64 = 0;
+fn UserData__sget_COMPANY() -> i64 {
+    UserData__clinit();
+    return UserData__sv_COMPANY;
+}
+fn UserData__sset_COMPANY(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_COMPANY = v_v;
+    return v_v;
+}
+let UserData__sv_POSITIONATCOMPANY: i64 = 0;
+fn UserData__sget_POSITIONATCOMPANY() -> i64 {
+    UserData__clinit();
+    return UserData__sv_POSITIONATCOMPANY;
+}
+fn UserData__sset_POSITIONATCOMPANY(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_POSITIONATCOMPANY = v_v;
+    return v_v;
+}
+let UserData__sv_MAINEMAIL: i64 = 0;
+fn UserData__sget_MAINEMAIL() -> i64 {
+    UserData__clinit();
+    return UserData__sv_MAINEMAIL;
+}
+fn UserData__sset_MAINEMAIL(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_MAINEMAIL = v_v;
+    return v_v;
+}
+let UserData__sv_SECONDARYEMAIL: i64 = 0;
+fn UserData__sget_SECONDARYEMAIL() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SECONDARYEMAIL;
+}
+fn UserData__sset_SECONDARYEMAIL(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_SECONDARYEMAIL = v_v;
+    return v_v;
+}
+let UserData__sv_HOMEPHONE: i64 = 0;
+fn UserData__sget_HOMEPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_HOMEPHONE;
+}
+fn UserData__sset_HOMEPHONE(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_HOMEPHONE = v_v;
+    return v_v;
+}
+let UserData__sv_CELLPHONE: i64 = 0;
+fn UserData__sget_CELLPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_CELLPHONE;
+}
+fn UserData__sset_CELLPHONE(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_CELLPHONE = v_v;
+    return v_v;
+}
+let UserData__sv_WORKPHONE: i64 = 0;
+fn UserData__sget_WORKPHONE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_WORKPHONE;
+}
+fn UserData__sset_WORKPHONE(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_WORKPHONE = v_v;
+    return v_v;
+}
+let UserData__sv_OTHERCONTACT: i64 = 0;
+fn UserData__sget_OTHERCONTACT() -> i64 {
+    UserData__clinit();
+    return UserData__sv_OTHERCONTACT;
+}
+fn UserData__sset_OTHERCONTACT(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_OTHERCONTACT = v_v;
+    return v_v;
+}
+let UserData__sv_ELECTRONICDEVICE: i64 = 0;
+fn UserData__sget_ELECTRONICDEVICE() -> i64 {
+    UserData__clinit();
+    return UserData__sv_ELECTRONICDEVICE;
+}
+fn UserData__sset_ELECTRONICDEVICE(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_ELECTRONICDEVICE = v_v;
+    return v_v;
+}
+let UserData__sv_FAX: i64 = 0;
+fn UserData__sget_FAX() -> i64 {
+    UserData__clinit();
+    return UserData__sv_FAX;
+}
+fn UserData__sset_FAX(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_FAX = v_v;
+    return v_v;
+}
+let UserData__sv_SECRET: i64 = 0;
+fn UserData__sget_SECRET() -> i64 {
+    UserData__clinit();
+    return UserData__sv_SECRET;
+}
+fn UserData__sset_SECRET(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_SECRET = v_v;
+    return v_v;
+}
+let UserData__sv_PERMISSIONS: i64 = 0;
+fn UserData__sget_PERMISSIONS() -> i64 {
+    UserData__clinit();
+    return UserData__sv_PERMISSIONS;
+}
+fn UserData__sset_PERMISSIONS(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_PERMISSIONS = v_v;
+    return v_v;
+}
+let UserData__sv_CONFIGURATION: i64 = 0;
+fn UserData__sget_CONFIGURATION() -> i64 {
+    UserData__clinit();
+    return UserData__sv_CONFIGURATION;
+}
+fn UserData__sset_CONFIGURATION(i64 v_v) -> i64 {
+    UserData__clinit();
+    UserData__sv_CONFIGURATION = v_v;
+    return v_v;
+}
+fn UserData__clinit() -> i64 {
+    if UserData__sinit != 0 {
+        return 0;
+    }
+    UserData__sinit = 1;
+    Object__clinit();
+    UserData__sv_MAXLEN = 250;
+    UserData__sv_NAME = jr_str(jr_lit("USER_NAME"));
+    UserData__sv_USERNAME = jr_str(jr_lit("CUSTOMER_USER_NAME"));
+    UserData__sv_PASSWORD = jr_str(jr_lit("CUSTOMER_PASSWORD"));
+    UserData__sv_PREFIXNAME = jr_str(jr_lit("CUSTOMER_PREFIX_NAME"));
+    UserData__sv_FIRSTNAME = jr_str(jr_lit("CUSTOMER_FIRST_NAME"));
+    UserData__sv_LASTNAME = jr_str(jr_lit("CUSTOMER_LAST_NAME"));
+    UserData__sv_MIDDLENAME = jr_str(jr_lit("CUSTOMER_MIDDLE_NAME"));
+    UserData__sv_SUFFIXNAME = jr_str(jr_lit("CUSTOMER_SUFFIX_NAME"));
+    UserData__sv_COMPANY = jr_str(jr_lit("CUSTOMER_COMPANY"));
+    UserData__sv_POSITIONATCOMPANY = jr_str(jr_lit("CUSTOMER_POSITION_AT_COMPANY"));
+    UserData__sv_MAINEMAIL = jr_str(jr_lit("CUSTOMER_MAIN_EMAIL"));
+    UserData__sv_SECONDARYEMAIL = jr_str(jr_lit("CUSTOMER_SECONDARY_EMAIL"));
+    UserData__sv_HOMEPHONE = jr_str(jr_lit("CUSTOMER_HOME_PHONE"));
+    UserData__sv_CELLPHONE = jr_str(jr_lit("CUSTOMER_CELL_PHONE"));
+    UserData__sv_WORKPHONE = jr_str(jr_lit("CUSTOMER_WORK_PHONE"));
+    UserData__sv_OTHERCONTACT = jr_str(jr_lit("CUSTOMER_OTHER_CONTACT"));
+    UserData__sv_ELECTRONICDEVICE = jr_str(jr_lit("CUSTOMER_ELECTRONIC_DEVICE"));
+    UserData__sv_FAX = jr_str(jr_lit("CUSTOMER_FAX"));
+    UserData__sv_SECRET = jr_str(jr_lit("CUSTOMER_SECRET"));
+    UserData__sv_PERMISSIONS = jr_str(jr_lit("CUSTOMER_PERMISSIONS"));
+    UserData__sv_CONFIGURATION = jr_str(jr_lit("CUSTOMER_CONFIGURATION"));
+    return 0;
+}
+fn UserData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UserData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserData__initFields(v_this);
+    return 0;
+}
+fn UserData__new_0() -> i64 {
+    UserData__clinit();
+    v_this: i64 = jnew(jcid_UserData, jsize_UserData);
+    UserData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

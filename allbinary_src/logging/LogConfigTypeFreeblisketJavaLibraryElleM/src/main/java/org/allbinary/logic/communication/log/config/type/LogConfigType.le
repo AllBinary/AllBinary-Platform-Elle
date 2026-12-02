@@ -1,0 +1,72 @@
+// jpackage org.allbinary.logic.communication.log.config.type
+// jclass LogConfigType extends Object
+// jfield LogConfigType logUtil name description
+let LogConfigType__sinit: i64 = 0;
+let LogConfigType__sv_availableLogConfigTypes: i64 = 0;
+fn LogConfigType__sget_availableLogConfigTypes() -> i64 {
+    LogConfigType__clinit();
+    return LogConfigType__sv_availableLogConfigTypes;
+}
+fn LogConfigType__sset_availableLogConfigTypes(i64 v_v) -> i64 {
+    LogConfigType__clinit();
+    LogConfigType__sv_availableLogConfigTypes = v_v;
+    return v_v;
+}
+fn LogConfigType__clinit() -> i64 {
+    if LogConfigType__sinit != 0 {
+        return 0;
+    }
+    LogConfigType__sinit = 1;
+    Object__clinit();
+    LogConfigType__sv_availableLogConfigTypes = BasicArrayListD__new_0();
+    return 0;
+}
+fn LogConfigType__initFields(i64 v_this) -> i64 {
+    LogConfigType__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogConfigType__init_2(i64 v_this, i64 p_name, i64 p_description) -> i64 {
+    l_name: i64 = p_name;
+    l_description: i64 = p_description;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogConfigType__initFields(v_this);
+    LogConfigType__uset_name(v_this, l_name);
+    LogConfigType__uset_description(v_this, l_description);
+    jm_add_1__hO(LogConfigType__sget_availableLogConfigTypes(), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogConfigType__new_2(i64 p_name, i64 p_description) -> i64 {
+    LogConfigType__clinit();
+    v_this: i64 = jnew(jcid_LogConfigType, jsize_LogConfigType);
+    LogConfigType__init_2(v_this, p_name, p_description);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LogConfigType__m_getName_0(i64 v_this) -> i64 {
+    return LogConfigType__uget_name(v_this);
+}
+fn LogConfigType__m_getDescription_0(i64 v_this) -> i64 {
+    return LogConfigType__uget_description(v_this);
+}
+fn LogConfigType__m_setName_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    LogConfigType__uset_name(v_this, l_value);
+    return 0;
+}
+fn LogConfigType__m_setDescription_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    LogConfigType__uset_description(v_this, l_value);
+    return 0;
+}
+

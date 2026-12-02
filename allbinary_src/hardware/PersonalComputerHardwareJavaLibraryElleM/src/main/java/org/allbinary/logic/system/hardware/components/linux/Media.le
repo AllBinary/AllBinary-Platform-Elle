@@ -1,0 +1,42 @@
+// jpackage org.allbinary.logic.system.hardware.components.linux
+// jclass Media extends Object implements HardwareComponentInterface MediaInterface
+// jfield Media data
+let Media__sinit: i64 = 0;
+fn Media__clinit() -> i64 {
+    if Media__sinit != 0 {
+        return 0;
+    }
+    Media__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Media__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Media__init_1(i64 v_this, i64 p_data) -> i64 {
+    l_data: i64 = p_data;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Media__initFields(v_this);
+    Media__uset_data(v_this, l_data);
+    return 0;
+}
+fn Media__new_1(i64 p_data) -> i64 {
+    Media__clinit();
+    v_this: i64 = jnew(jcid_Media, jsize_Media);
+    Media__init_1(v_this, p_data);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Media__m_compareTo_1__pO(i64 v_this, i64 p_componentInterface) -> i64 {
+    l_componentInterface: i64 = p_componentInterface;
+    return 1;
+}
+fn Media__m_toString_0(i64 v_this) -> i64 {
+    return Media__uget_data(v_this);
+}
+

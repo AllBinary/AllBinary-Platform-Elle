@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.touch.action
+// jclass DiagonalDownLeftTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+let DiagonalDownLeftTouchInputToGameKeyEventAction__sinit: i64 = 0;
+let DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance: i64 = 0;
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() -> i64 {
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    return DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance;
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(i64 v_v) -> i64 {
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance = v_v;
+    return v_v;
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__clinit() -> i64 {
+    if DiagonalDownLeftTouchInputToGameKeyEventAction__sinit != 0 {
+        return 0;
+    }
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0() -> i64 {
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    if jt(DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance();
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(i64 v_this) -> i64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(v_this, jr_str(jr_lit("Diagonal Down Left Action")), jgetf_DIAGONAL_DOWN_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(v_this);
+    return 0;
+}
+fn DiagonalDownLeftTouchInputToGameKeyEventAction__new_0() -> i64 {
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit();
+    v_this: i64 = jnew(jcid_DiagonalDownLeftTouchInputToGameKeyEventAction, jsize_DiagonalDownLeftTouchInputToGameKeyEventAction);
+    DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

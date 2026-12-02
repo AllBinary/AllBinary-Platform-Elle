@@ -1,0 +1,45 @@
+// jpackage org.allbinary.game.init
+// jclass BasicBuildGameInitializerFactory extends Object implements GameInitializationInterfaceFactoryInterface
+let BasicBuildGameInitializerFactory__sinit: i64 = 0;
+let BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY: i64 = 0;
+fn BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY() -> i64 {
+    BasicBuildGameInitializerFactory__clinit();
+    return BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY;
+}
+fn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY(i64 v_v) -> i64 {
+    BasicBuildGameInitializerFactory__clinit();
+    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v_v;
+    return v_v;
+}
+fn BasicBuildGameInitializerFactory__clinit() -> i64 {
+    if BasicBuildGameInitializerFactory__sinit != 0 {
+        return 0;
+    }
+    BasicBuildGameInitializerFactory__sinit = 1;
+    Object__clinit();
+    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = BasicBuildGameInitializerFactory__new_0();
+    return 0;
+}
+fn BasicBuildGameInitializerFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicBuildGameInitializerFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicBuildGameInitializerFactory__initFields(v_this);
+}
+fn BasicBuildGameInitializerFactory__new_0() -> i64 {
+    BasicBuildGameInitializerFactory__clinit();
+    v_this: i64 = jnew(jcid_BasicBuildGameInitializerFactory, jsize_BasicBuildGameInitializerFactory);
+    BasicBuildGameInitializerFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicBuildGameInitializerFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION();
+}
+

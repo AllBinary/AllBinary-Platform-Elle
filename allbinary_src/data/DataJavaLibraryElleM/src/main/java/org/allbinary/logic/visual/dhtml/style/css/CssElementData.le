@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css
+// jclass CssElementData extends Object
+// jfield CssElementData NAME
+let CssElementData__sinit: i64 = 0;
+let CssElementData__sv_instance: i64 = 0;
+fn CssElementData__sget_instance() -> i64 {
+    CssElementData__clinit();
+    return CssElementData__sv_instance;
+}
+fn CssElementData__sset_instance(i64 v_v) -> i64 {
+    CssElementData__clinit();
+    CssElementData__sv_instance = v_v;
+    return v_v;
+}
+fn CssElementData__clinit() -> i64 {
+    if CssElementData__sinit != 0 {
+        return 0;
+    }
+    CssElementData__sinit = 1;
+    Object__clinit();
+    CssElementData__sv_instance = CssElementData__new_0();
+    return 0;
+}
+fn CssElementData__initFields(i64 v_this) -> i64 {
+    CssElementData__uset_NAME(v_this, jr_str(jr_lit("CSS_ELEMENT_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CssElementData__s_getInstance_0() -> i64 {
+    CssElementData__clinit();
+    return CssElementData__sget_instance();
+}
+fn CssElementData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CssElementData__initFields(v_this);
+    return 0;
+}
+fn CssElementData__new_0() -> i64 {
+    CssElementData__clinit();
+    v_this: i64 = jnew(jcid_CssElementData, jsize_CssElementData);
+    CssElementData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

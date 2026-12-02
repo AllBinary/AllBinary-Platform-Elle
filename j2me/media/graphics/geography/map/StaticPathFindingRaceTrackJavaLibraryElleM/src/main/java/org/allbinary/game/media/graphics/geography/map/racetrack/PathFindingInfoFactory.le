@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+// jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
+let PathFindingInfoFactory__sinit: i64 = 0;
+let PathFindingInfoFactory__sv_instance: i64 = 0;
+fn PathFindingInfoFactory__sget_instance() -> i64 {
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sv_instance;
+}
+fn PathFindingInfoFactory__sset_instance(i64 v_v) -> i64 {
+    PathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = v_v;
+    return v_v;
+}
+fn PathFindingInfoFactory__clinit() -> i64 {
+    if PathFindingInfoFactory__sinit != 0 {
+        return 0;
+    }
+    PathFindingInfoFactory__sinit = 1;
+    BasePathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = PathFindingInfoFactory__new_0();
+    return 0;
+}
+fn PathFindingInfoFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PathFindingInfoFactory__s_getInstance_0() -> i64 {
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sget_instance();
+}
+fn PathFindingInfoFactory__init_0(i64 v_this) -> i64 {
+    BasePathFindingInfoFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PathFindingInfoFactory__initFields(v_this);
+    return 0;
+}
+fn PathFindingInfoFactory__new_0() -> i64 {
+    PathFindingInfoFactory__clinit();
+    v_this: i64 = jnew(jcid_PathFindingInfoFactory, jsize_PathFindingInfoFactory);
+    PathFindingInfoFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(i64 v_this, i64 p_geographicMapInterface, i64 p_graphArray) -> i64 {
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    l_graphArray: i64 = p_graphArray;
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), v_this, jgetf_GET_INSTANCE(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    l_pathFindingInfo: i64 = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_3__hOOA(v_this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_pathFindingInfo;
+}
+

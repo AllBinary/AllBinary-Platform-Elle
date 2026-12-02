@@ -1,0 +1,57 @@
+// jpackage org.allbinary.graphics.displayable.event
+// jclass DisplayChangeEventHandler extends BasicEventHandler
+let DisplayChangeEventHandler__sinit: i64 = 0;
+let DisplayChangeEventHandler__sv_SINGLETON: i64 = 0;
+fn DisplayChangeEventHandler__sget_SINGLETON() -> i64 {
+    DisplayChangeEventHandler__clinit();
+    return DisplayChangeEventHandler__sv_SINGLETON;
+}
+fn DisplayChangeEventHandler__sset_SINGLETON(i64 v_v) -> i64 {
+    DisplayChangeEventHandler__clinit();
+    DisplayChangeEventHandler__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn DisplayChangeEventHandler__clinit() -> i64 {
+    if DisplayChangeEventHandler__sinit != 0 {
+        return 0;
+    }
+    DisplayChangeEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    DisplayChangeEventHandler__sv_SINGLETON = DisplayChangeEventHandler__new_0();
+    return 0;
+}
+fn DisplayChangeEventHandler__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DisplayChangeEventHandler__s_getInstance_0() -> i64 {
+    DisplayChangeEventHandler__clinit();
+    return DisplayChangeEventHandler__sget_SINGLETON();
+}
+fn DisplayChangeEventHandler__init_0(i64 v_this) -> i64 {
+    BasicEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DisplayChangeEventHandler__initFields(v_this);
+    return 0;
+}
+fn DisplayChangeEventHandler__new_0() -> i64 {
+    DisplayChangeEventHandler__clinit();
+    v_this: i64 = jnew(jcid_DisplayChangeEventHandler, jsize_DisplayChangeEventHandler);
+    DisplayChangeEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DisplayChangeEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    l_displayChangeEventListener: i64 = l_eventListenerInterface;
+    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

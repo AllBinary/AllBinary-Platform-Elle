@@ -1,0 +1,149 @@
+// jpackage org.allbinary.business.init
+// jclass WeblisketFinder extends Object
+// jfield WeblisketFinder logUtil commonStrings subDirectory
+let WeblisketFinder__sinit: i64 = 0;
+let WeblisketFinder__sv_instance: i64 = 0;
+fn WeblisketFinder__sget_instance() -> i64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sv_instance;
+}
+fn WeblisketFinder__sset_instance(i64 v_v) -> i64 {
+    WeblisketFinder__clinit();
+    WeblisketFinder__sv_instance = v_v;
+    return v_v;
+}
+let WeblisketFinder__sv_KEY: i64 = 0;
+fn WeblisketFinder__sget_KEY() -> i64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sv_KEY;
+}
+fn WeblisketFinder__sset_KEY(i64 v_v) -> i64 {
+    WeblisketFinder__clinit();
+    WeblisketFinder__sv_KEY = v_v;
+    return v_v;
+}
+fn WeblisketFinder__clinit() -> i64 {
+    if WeblisketFinder__sinit != 0 {
+        return 0;
+    }
+    WeblisketFinder__sinit = 1;
+    Object__clinit();
+    WeblisketFinder__sv_instance = WeblisketFinder__new_0();
+    WeblisketFinder__sv_KEY = jr_str(jr_lit("installerdata.dat"));
+    return 0;
+}
+fn WeblisketFinder__initFields(i64 v_this) -> i64 {
+    WeblisketFinder__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WeblisketFinder__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WeblisketFinder__uset_subDirectory(v_this, SubDirectory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WeblisketFinder__s_getInstance_0() -> i64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sget_instance();
+}
+fn WeblisketFinder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WeblisketFinder__initFields(v_this);
+    return 0;
+}
+fn WeblisketFinder__new_0() -> i64 {
+    WeblisketFinder__clinit();
+    v_this: i64 = jnew(jcid_WeblisketFinder, jsize_WeblisketFinder);
+    WeblisketFinder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WeblisketFinder__m_findAll_1__pS(i64 v_this, i64 p_path) -> i64 {
+    l_path: i64 = p_path;
+    while true {
+        jm_putF_3__hSOS(WeblisketFinder__uget_logUtil(v_this), jgetf_START(WeblisketFinder__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("findAll")));
+        if jexc != 0 {
+            break;
+        }
+        return jm_search_2__hSU(WeblisketFinder__uget_subDirectory(v_this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(v_this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("findAll")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(v_this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("findAll")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WeblisketFinder__m_getInstallationPath_1__pO(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    while true {
+        l_filePath: i64 = jm_getPath_0(l_file);
+        if jexc != 0 {
+            break;
+        }
+        l_end: i64 = jm_indexOf_1__hS(l_filePath, WeblisketFinder__uget_KEY(v_this));
+        if jexc != 0 {
+            break;
+        }
+        if jt(l_end < 0) {
+            return 0;
+        }
+        return jm_substring_2__hII(l_filePath, 0, l_end);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(v_this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getInstallationPath")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WeblisketFinder__s_main_1__pA(i64 p_args) -> i64 {
+    WeblisketFinder__clinit();
+    l_args: i64 = p_args;
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_vector: i64 = jm_findAll_1__hS(WeblisketFinder__s_getInstance_0(), jgetf_EMPTY_STRING(l_stringUtil));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_println(jr_strOfLong(jm_size_0(l_vector)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

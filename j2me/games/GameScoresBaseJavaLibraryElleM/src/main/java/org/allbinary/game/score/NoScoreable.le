@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.score
+// jclass NoScoreable extends Scoreable
+let NoScoreable__sinit: i64 = 0;
+let NoScoreable__sv_SINGLETON: i64 = 0;
+fn NoScoreable__sget_SINGLETON() -> i64 {
+    NoScoreable__clinit();
+    return NoScoreable__sv_SINGLETON;
+}
+fn NoScoreable__sset_SINGLETON(i64 v_v) -> i64 {
+    NoScoreable__clinit();
+    NoScoreable__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NoScoreable__clinit() -> i64 {
+    if NoScoreable__sinit != 0 {
+        return 0;
+    }
+    NoScoreable__sinit = 1;
+    Scoreable__clinit();
+    NoScoreable__sv_SINGLETON = NoScoreable__new_0();
+    return 0;
+}
+fn NoScoreable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoScoreable__s_getInstance_0() -> i64 {
+    NoScoreable__clinit();
+    return NoScoreable__sget_SINGLETON();
+}
+fn NoScoreable__init_0(i64 v_this) -> i64 {
+    Scoreable__init_1(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    NoScoreable__initFields(v_this);
+    return 0;
+}
+fn NoScoreable__new_0() -> i64 {
+    NoScoreable__clinit();
+    v_this: i64 = jnew(jcid_NoScoreable, jsize_NoScoreable);
+    NoScoreable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoScoreable__m_addPoints_1__pI(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    return 0;
+}
+fn NoScoreable__m_removePoints_1__pI(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    return 0;
+}
+

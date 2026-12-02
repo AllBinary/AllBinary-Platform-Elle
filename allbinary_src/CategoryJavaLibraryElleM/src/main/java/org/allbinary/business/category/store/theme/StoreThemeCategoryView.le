@@ -1,0 +1,78 @@
+// jpackage org.allbinary.business.category.store.theme
+// jclass StoreThemeCategoryView extends CategoryView implements DomNodeInterface
+let StoreThemeCategoryView__sinit: i64 = 0;
+fn StoreThemeCategoryView__clinit() -> i64 {
+    if StoreThemeCategoryView__sinit != 0 {
+        return 0;
+    }
+    StoreThemeCategoryView__sinit = 1;
+    CategoryView__clinit();
+    return 0;
+}
+fn StoreThemeCategoryView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn StoreThemeCategoryView__init_1(i64 v_this, i64 p_categoryInterface) -> i64 {
+    l_categoryInterface: i64 = p_categoryInterface;
+    CategoryView__init_1(v_this, l_categoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreThemeCategoryView__initFields(v_this);
+    return 0;
+}
+fn StoreThemeCategoryView__new_1(i64 p_categoryInterface) -> i64 {
+    StoreThemeCategoryView__clinit();
+    v_this: i64 = jnew(jcid_StoreThemeCategoryView, jsize_StoreThemeCategoryView);
+    StoreThemeCategoryView__init_1(v_this, p_categoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StoreThemeCategoryView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_node: i64 = CategoryView__m_toXmlNode_1__hO(v_this, l_document);
+    if jexc != 0 {
+        return 0;
+    }
+    l_storeThemeCategoryInterface: i64 = jm_getCategoryInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_themeValidationArray: i64 = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_themeValidationArray);
+    {
+        l_index: i64 = 0;
+        v_jfirst_N68743: i64 = 1;
+        while true {
+            if v_jfirst_N68743 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N68743 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_themeValidation: i64 = jr_aget(l_themeValidationArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_node;
+}
+

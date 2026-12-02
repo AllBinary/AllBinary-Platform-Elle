@@ -1,0 +1,69 @@
+// jpackage org.allbinary.media.image.comparison.motion
+// jclass MotionRectangle extends Object implements Cloneable
+// jfield MotionRectangle rectangle pixelDeltaVector
+let MotionRectangle__sinit: i64 = 0;
+fn MotionRectangle__clinit() -> i64 {
+    if MotionRectangle__sinit != 0 {
+        return 0;
+    }
+    MotionRectangle__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn MotionRectangle__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MotionRectangle__init_1(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MotionRectangle__initFields(v_this);
+    jm_setRectangle_1__hO(v_this, l_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setPixelDeltaVector_1__hO(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MotionRectangle__new_1(i64 p_rectangle) -> i64 {
+    MotionRectangle__clinit();
+    v_this: i64 = jnew(jcid_MotionRectangle, jsize_MotionRectangle);
+    MotionRectangle__init_1(v_this, p_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MotionRectangle__m_getRectangle_0(i64 v_this) -> i64 {
+    return MotionRectangle__uget_rectangle(v_this);
+}
+fn MotionRectangle__m_setRectangle_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    MotionRectangle__uset_rectangle(v_this, l_rectangle);
+    return 0;
+}
+fn MotionRectangle__m_getPixelDeltaVector_0(i64 v_this) -> i64 {
+    return MotionRectangle__uget_pixelDeltaVector(v_this);
+}
+fn MotionRectangle__m_setPixelDeltaVector_1__pO(i64 v_this, i64 p_pixelDeltaVector) -> i64 {
+    l_pixelDeltaVector: i64 = p_pixelDeltaVector;
+    MotionRectangle__uset_pixelDeltaVector(v_this, l_pixelDeltaVector);
+    return 0;
+}
+fn MotionRectangle__m_clone_0(i64 v_this) -> i64 {
+    l_motionRectangle: i64 = MotionRectangle__new_1(jm_clone_0(jm_getRectangle_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_motionRectangle;
+}
+

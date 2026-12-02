@@ -1,0 +1,13 @@
+// jpackage org.allbinary.game.identification
+// jinterface GroupInterface
+// jabstract GroupInterface getGroupName_0
+// jabstract GroupInterface getGroupId_0
+let GroupInterface__sinit: i64 = 0;
+fn GroupInterface__clinit() -> i64 {
+    if GroupInterface__sinit != 0 {
+        return 0;
+    }
+    GroupInterface__sinit = 1;
+    return 0;
+}
+

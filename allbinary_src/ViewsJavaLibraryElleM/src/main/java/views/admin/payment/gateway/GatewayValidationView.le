@@ -1,0 +1,63 @@
+// jpackage views.admin.payment.gateway
+// jclass GatewayValidationView extends HttpStoreComponentView implements ValidationComponentInterface
+let GatewayValidationView__sinit: i64 = 0;
+fn GatewayValidationView__clinit() -> i64 {
+    if GatewayValidationView__sinit != 0 {
+        return 0;
+    }
+    GatewayValidationView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+}
+fn GatewayValidationView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GatewayValidationView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    GatewayValidationView__initFields(v_this);
+    return 0;
+}
+fn GatewayValidationView__new_1(i64 p_transformInfoInterface) -> i64 {
+    GatewayValidationView__clinit();
+    v_this: i64 = jnew(jcid_GatewayValidationView, jsize_GatewayValidationView);
+    GatewayValidationView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GatewayValidationView__m_isValid_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn GatewayValidationView__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn GatewayValidationView__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn GatewayValidationView__m_validationInfo_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jr_str(jr_lit("validationInfo"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GatewayValidationView__m_toXmlDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn GatewayValidationView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn GatewayValidationView__m_view_0(i64 v_this) -> i64 {
+    return jm_view_0(GatewayView__new_1(jm_getTransformInfoInterface_0(v_this)));
+}
+fn GatewayValidationView__m_getTransformInfoInterface_0(i64 v_this) -> i64 {
+    return HttpStoreComponentView__m_getTransformInfoInterface_0(v_this);
+}
+

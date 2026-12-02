@@ -1,0 +1,64 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImageProperties extends Object
+// jfield OpenGLESImageProperties textureID scaleX scaleY scaleX2 scaleY2 angle redf greenf bluef alphaf
+let OpenGLESImageProperties__sinit: i64 = 0;
+fn OpenGLESImageProperties__clinit() -> i64 {
+    if OpenGLESImageProperties__sinit != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn OpenGLESImageProperties__initFields(i64 v_this) -> i64 {
+    OpenGLESImageProperties__uset_textureID(v_this, (-1));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_scaleX(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_scaleY(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_scaleX2(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_scaleY2(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_redf(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_greenf(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImageProperties__uset_bluef(v_this, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESImageProperties__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLESImageProperties__initFields(v_this);
+}
+fn OpenGLESImageProperties__new_0() -> i64 {
+    OpenGLESImageProperties__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESImageProperties, jsize_OpenGLESImageProperties);
+    OpenGLESImageProperties__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

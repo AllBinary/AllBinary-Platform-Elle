@@ -1,0 +1,44 @@
+// jpackage org.allbinary.animation
+// jclass ColorLessVectorAnimation extends VectorAnimation
+let ColorLessVectorAnimation__sinit: i64 = 0;
+fn ColorLessVectorAnimation__clinit() -> i64 {
+    if ColorLessVectorAnimation__sinit != 0 {
+        return 0;
+    }
+    ColorLessVectorAnimation__sinit = 1;
+    VectorAnimation__clinit();
+    return 0;
+}
+fn ColorLessVectorAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ColorLessVectorAnimation__init_2(i64 v_this, i64 p_currentPoints, i64 p_animationBehavior) -> i64 {
+    l_currentPoints: i64 = p_currentPoints;
+    l_animationBehavior: i64 = p_animationBehavior;
+    VectorAnimation__init_3(v_this, l_currentPoints, jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorLessVectorAnimation__initFields(v_this);
+    return 0;
+}
+fn ColorLessVectorAnimation__new_2(i64 p_currentPoints, i64 p_animationBehavior) -> i64 {
+    ColorLessVectorAnimation__clinit();
+    v_this: i64 = jnew(jcid_ColorLessVectorAnimation, jsize_ColorLessVectorAnimation);
+    ColorLessVectorAnimation__init_2(v_this, p_currentPoints, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ColorLessVectorAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_paintVectors_3__hOII(v_this, l_graphics, l_x, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

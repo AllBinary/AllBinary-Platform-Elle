@@ -1,0 +1,43 @@
+// jpackage admin.tags
+// jclass AbTagData extends Object
+let AbTagData__sinit: i64 = 0;
+let AbTagData__sv_PARENT: i64 = 0;
+fn AbTagData__sget_PARENT() -> i64 {
+    AbTagData__clinit();
+    return AbTagData__sv_PARENT;
+}
+fn AbTagData__sset_PARENT(i64 v_v) -> i64 {
+    AbTagData__clinit();
+    AbTagData__sv_PARENT = v_v;
+    return v_v;
+}
+fn AbTagData__clinit() -> i64 {
+    if AbTagData__sinit != 0 {
+        return 0;
+    }
+    AbTagData__sinit = 1;
+    Object__clinit();
+    AbTagData__sv_PARENT = jr_str(jr_lit("TAG_PARENT"));
+    return 0;
+}
+fn AbTagData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbTagData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbTagData__initFields(v_this);
+    return 0;
+}
+fn AbTagData__new_0() -> i64 {
+    AbTagData__clinit();
+    v_this: i64 = jnew(jcid_AbTagData, jsize_AbTagData);
+    AbTagData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

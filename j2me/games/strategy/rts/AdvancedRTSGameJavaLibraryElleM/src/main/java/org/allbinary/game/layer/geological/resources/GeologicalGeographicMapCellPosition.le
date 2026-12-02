@@ -1,0 +1,44 @@
+// jpackage org.allbinary.game.layer.geological.resources
+// jclass GeologicalGeographicMapCellPosition extends GeographicMapCellPosition
+// jfield GeologicalGeographicMapCellPosition geologicalResource
+let GeologicalGeographicMapCellPosition__sinit: i64 = 0;
+fn GeologicalGeographicMapCellPosition__clinit() -> i64 {
+    if GeologicalGeographicMapCellPosition__sinit != 0 {
+        return 0;
+    }
+    GeologicalGeographicMapCellPosition__sinit = 1;
+    GeographicMapCellPosition__clinit();
+    return 0;
+}
+fn GeologicalGeographicMapCellPosition__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GeologicalGeographicMapCellPosition__init_7(i64 v_this, i64 p_column, i64 p_row, i64 p_columns, i64 p_rows, i64 p_width, i64 p_height, i64 p_geologicalResource) -> i64 {
+    l_column: i64 = p_column;
+    l_row: i64 = p_row;
+    l_columns: i64 = p_columns;
+    l_rows: i64 = p_rows;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_geologicalResource: i64 = p_geologicalResource;
+    GeographicMapCellPosition__init_6(v_this, l_column, l_row, l_columns, l_rows, l_width, l_height);
+    if jexc != 0 {
+        return 0;
+    }
+    GeologicalGeographicMapCellPosition__initFields(v_this);
+    GeologicalGeographicMapCellPosition__uset_geologicalResource(v_this, l_geologicalResource);
+    return 0;
+}
+fn GeologicalGeographicMapCellPosition__new_7(i64 p_column, i64 p_row, i64 p_columns, i64 p_rows, i64 p_width, i64 p_height, i64 p_geologicalResource) -> i64 {
+    GeologicalGeographicMapCellPosition__clinit();
+    v_this: i64 = jnew(jcid_GeologicalGeographicMapCellPosition, jsize_GeologicalGeographicMapCellPosition);
+    GeologicalGeographicMapCellPosition__init_7(v_this, p_column, p_row, p_columns, p_rows, p_width, p_height, p_geologicalResource);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GeologicalGeographicMapCellPosition__m_getGeologicalResource_0(i64 v_this) -> i64 {
+    return GeologicalGeographicMapCellPosition__uget_geologicalResource(v_this);
+}
+

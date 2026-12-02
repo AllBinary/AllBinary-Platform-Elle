@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.displayable.screen
+// jclass AboutCommandProcessor extends Object
+let AboutCommandProcessor__sinit: i64 = 0;
+let AboutCommandProcessor__sv_instance: i64 = 0;
+fn AboutCommandProcessor__sget_instance() -> i64 {
+    AboutCommandProcessor__clinit();
+    return AboutCommandProcessor__sv_instance;
+}
+fn AboutCommandProcessor__sset_instance(i64 v_v) -> i64 {
+    AboutCommandProcessor__clinit();
+    AboutCommandProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn AboutCommandProcessor__clinit() -> i64 {
+    if AboutCommandProcessor__sinit != 0 {
+        return 0;
+    }
+    AboutCommandProcessor__sinit = 1;
+    Object__clinit();
+    AboutCommandProcessor__sv_instance = AboutCommandProcessor__new_0();
+    return 0;
+}
+fn AboutCommandProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AboutCommandProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AboutCommandProcessor__initFields(v_this);
+}
+fn AboutCommandProcessor__new_0() -> i64 {
+    AboutCommandProcessor__clinit();
+    v_this: i64 = jnew(jcid_AboutCommandProcessor, jsize_AboutCommandProcessor);
+    AboutCommandProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AboutCommandProcessor__s_getInstance_0() -> i64 {
+    AboutCommandProcessor__clinit();
+    return AboutCommandProcessor__sget_instance();
+}
+fn AboutCommandProcessor__m_process_3__pOOO(i64 v_this, i64 p_midletCommandListener, i64 p_command, i64 p_canvas) -> i64 {
+    l_midletCommandListener: i64 = p_midletCommandListener;
+    l_command: i64 = p_command;
+    l_canvas: i64 = p_canvas;
+    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

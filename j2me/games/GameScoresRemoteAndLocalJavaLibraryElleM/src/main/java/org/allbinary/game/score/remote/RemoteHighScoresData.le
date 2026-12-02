@@ -1,0 +1,71 @@
+// jpackage org.allbinary.game.score.remote
+// jclass RemoteHighScoresData extends Object
+// jfield RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
+let RemoteHighScoresData__sinit: i64 = 0;
+let RemoteHighScoresData__sv_SINGLETON: i64 = 0;
+fn RemoteHighScoresData__sget_SINGLETON() -> i64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sv_SINGLETON;
+}
+fn RemoteHighScoresData__sset_SINGLETON(i64 v_v) -> i64 {
+    RemoteHighScoresData__clinit();
+    RemoteHighScoresData__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn RemoteHighScoresData__clinit() -> i64 {
+    if RemoteHighScoresData__sinit != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__sinit = 1;
+    Object__clinit();
+    RemoteHighScoresData__sv_SINGLETON = RemoteHighScoresData__new_0();
+    return 0;
+}
+fn RemoteHighScoresData__initFields(i64 v_this) -> i64 {
+    RemoteHighScoresData__uset_HIGH_SCORES(v_this, jr_str(jr_lit("HIGH_SCORES")));
+    if jexc != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__uset_CUSTOMER_USER_NAME(v_this, jr_str(jr_lit("CUSTOMER_USER_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__uset_DISPLAY_NAME(v_this, jr_str(jr_lit("DISPLAY_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__uset_SCORE(v_this, jr_str(jr_lit("SCORE")));
+    if jexc != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__uset_GAME_INFO(v_this, jr_str(jr_lit("GAME_INFO")));
+    if jexc != 0 {
+        return 0;
+    }
+    RemoteHighScoresData__uset_GAME_CONFIGURATION(v_this, jr_str(jr_lit("GAME_CONFIGURATION")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RemoteHighScoresData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RemoteHighScoresData__initFields(v_this);
+}
+fn RemoteHighScoresData__new_0() -> i64 {
+    RemoteHighScoresData__clinit();
+    v_this: i64 = jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData);
+    RemoteHighScoresData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RemoteHighScoresData__s_getInstance_0() -> i64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sget_SINGLETON();
+}
+

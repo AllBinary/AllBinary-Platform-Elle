@@ -1,0 +1,63 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass FinalPositionRaceTrackFactory extends Object
+let FinalPositionRaceTrackFactory__sinit: i64 = 0;
+let FinalPositionRaceTrackFactory__sv_FIRST_POSITION: i64 = 0;
+fn FinalPositionRaceTrackFactory__sget_FIRST_POSITION() -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    return FinalPositionRaceTrackFactory__sv_FIRST_POSITION;
+}
+fn FinalPositionRaceTrackFactory__sset_FIRST_POSITION(i64 v_v) -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    FinalPositionRaceTrackFactory__sv_FIRST_POSITION = v_v;
+    return v_v;
+}
+let FinalPositionRaceTrackFactory__sv_index: i64 = 0;
+fn FinalPositionRaceTrackFactory__sget_index() -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    return FinalPositionRaceTrackFactory__sv_index;
+}
+fn FinalPositionRaceTrackFactory__sset_index(i64 v_v) -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    FinalPositionRaceTrackFactory__sv_index = v_v;
+    return v_v;
+}
+fn FinalPositionRaceTrackFactory__clinit() -> i64 {
+    if FinalPositionRaceTrackFactory__sinit != 0 {
+        return 0;
+    }
+    FinalPositionRaceTrackFactory__sinit = 1;
+    Object__clinit();
+    FinalPositionRaceTrackFactory__sv_FIRST_POSITION = 1;
+    FinalPositionRaceTrackFactory__sv_index = FinalPositionRaceTrackFactory__sget_FIRST_POSITION();
+    return 0;
+}
+fn FinalPositionRaceTrackFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FinalPositionRaceTrackFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FinalPositionRaceTrackFactory__initFields(v_this);
+    return 0;
+}
+fn FinalPositionRaceTrackFactory__new_0() -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    v_this: i64 = jnew(jcid_FinalPositionRaceTrackFactory, jsize_FinalPositionRaceTrackFactory);
+    FinalPositionRaceTrackFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FinalPositionRaceTrackFactory__s_getInstance_0() -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    return ji(FinalPositionRaceTrackFactory__sset_index(ji(FinalPositionRaceTrackFactory__sget_index() + 1)) - 1);
+}
+fn FinalPositionRaceTrackFactory__s_reset_0() -> i64 {
+    FinalPositionRaceTrackFactory__clinit();
+    FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION());
+    return 0;
+}
+

@@ -1,0 +1,32 @@
+// jpackage org.allbinary.util
+// jclass BasicArrayListD extends BasicArrayListS
+let BasicArrayListD__sinit: i64 = 0;
+fn BasicArrayListD__clinit() -> i64 {
+    if BasicArrayListD__sinit != 0 {
+        return 0;
+    }
+    BasicArrayListD__sinit = 1;
+    BasicArrayListS__clinit();
+    return 0;
+}
+fn BasicArrayListD__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicArrayListD__init_0(i64 v_this) -> i64 {
+    BasicArrayListS__init_1(v_this, 7);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicArrayListD__initFields(v_this);
+    return 0;
+}
+fn BasicArrayListD__new_0() -> i64 {
+    BasicArrayListD__clinit();
+    v_this: i64 = jnew(jcid_BasicArrayListD, jsize_BasicArrayListD);
+    BasicArrayListD__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

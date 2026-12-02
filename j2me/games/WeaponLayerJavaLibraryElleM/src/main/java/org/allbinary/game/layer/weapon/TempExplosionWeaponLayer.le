@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game.layer.weapon
+// jclass TempExplosionWeaponLayer extends SimpleWeaponLayer
+// jfield TempExplosionWeaponLayer weaponProperties timeDelayHelper
+let TempExplosionWeaponLayer__sinit: i64 = 0;
+fn TempExplosionWeaponLayer__clinit() -> i64 {
+    if TempExplosionWeaponLayer__sinit != 0 {
+        return 0;
+    }
+    TempExplosionWeaponLayer__sinit = 1;
+    SimpleWeaponLayer__clinit();
+    return 0;
+}
+fn TempExplosionWeaponLayer__initFields(i64 v_this) -> i64 {
+    TempExplosionWeaponLayer__uset_weaponProperties(v_this, WeaponProperties__new_5((-1), (-1), 0, 1000, jr_i16(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    TempExplosionWeaponLayer__uset_timeDelayHelper(v_this, TimeDelayHelper__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TempExplosionWeaponLayer__init_6(i64 v_this, i64 p_name, i64 p_movement, i64 p_animationInterface, i64 p_rectangle, i64 p_viewPosition, i64 p_timeDelay) -> i64 {
+    l_name: i64 = p_name;
+    l_movement: i64 = p_movement;
+    l_animationInterface: i64 = p_animationInterface;
+    l_rectangle: i64 = p_rectangle;
+    l_viewPosition: i64 = p_viewPosition;
+    l_timeDelay: i64 = p_timeDelay;
+    SimpleWeaponLayer__init_8(v_this, l_name, RemoteInfo__sget_REMOTE_INFO(), (-1), l_movement, l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), l_rectangle, l_viewPosition);
+    if jexc != 0 {
+        return 0;
+    }
+    TempExplosionWeaponLayer__initFields(v_this);
+    jsetf_delay(TempExplosionWeaponLayer__uget_timeDelayHelper(v_this), l_timeDelay);
+    return 0;
+}
+fn TempExplosionWeaponLayer__new_6(i64 p_name, i64 p_movement, i64 p_animationInterface, i64 p_rectangle, i64 p_viewPosition, i64 p_timeDelay) -> i64 {
+    TempExplosionWeaponLayer__clinit();
+    v_this: i64 = jnew(jcid_TempExplosionWeaponLayer, jsize_TempExplosionWeaponLayer);
+    TempExplosionWeaponLayer__init_6(v_this, p_name, p_movement, p_animationInterface, p_rectangle, p_viewPosition, p_timeDelay);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TempExplosionWeaponLayer__m_processTick_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    if jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(v_this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+        jm_collide_2__hOO(jm_getCollidableInferface_0(v_this), v_this, v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        TempExplosionWeaponLayer__uset_totalDamage(v_this, ji(jm_getInitDamage_0(v_this) + 1));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    SimpleWeaponLayer__m_processTick_1__hO(v_this, l_allBinaryLayerManager);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

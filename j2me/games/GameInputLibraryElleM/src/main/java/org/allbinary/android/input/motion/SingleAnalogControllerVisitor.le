@@ -1,0 +1,48 @@
+// jpackage org.allbinary.android.input.motion
+// jclass SingleAnalogControllerVisitor extends AnalogControllerVisitor
+// jfield SingleAnalogControllerVisitor playerInputId
+let SingleAnalogControllerVisitor__sinit: i64 = 0;
+fn SingleAnalogControllerVisitor__clinit() -> i64 {
+    if SingleAnalogControllerVisitor__sinit != 0 {
+        return 0;
+    }
+    SingleAnalogControllerVisitor__sinit = 1;
+    AnalogControllerVisitor__clinit();
+    return 0;
+}
+fn SingleAnalogControllerVisitor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SingleAnalogControllerVisitor__init_1(i64 v_this, i64 p_playerInputId) -> i64 {
+    l_playerInputId: i64 = p_playerInputId;
+    AnalogControllerVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SingleAnalogControllerVisitor__initFields(v_this);
+    SingleAnalogControllerVisitor__uset_playerInputId(v_this, l_playerInputId);
+    return 0;
+}
+fn SingleAnalogControllerVisitor__new_1(i64 p_playerInputId) -> i64 {
+    SingleAnalogControllerVisitor__clinit();
+    v_this: i64 = jnew(jcid_SingleAnalogControllerVisitor, jsize_SingleAnalogControllerVisitor);
+    SingleAnalogControllerVisitor__init_1(v_this, p_playerInputId);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SingleAnalogControllerVisitor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
+    l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
+    l_analogLocationInput: i64 = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

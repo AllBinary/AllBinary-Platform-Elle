@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass SpecialItemsRequestHelperFactory extends TagHelperFactory
+// jfield SpecialItemsRequestHelperFactory logUtil
+let SpecialItemsRequestHelperFactory__sinit: i64 = 0;
+fn SpecialItemsRequestHelperFactory__clinit() -> i64 {
+    if SpecialItemsRequestHelperFactory__sinit != 0 {
+        return 0;
+    }
+    SpecialItemsRequestHelperFactory__sinit = 1;
+    TagHelperFactory__clinit();
+    return 0;
+}
+fn SpecialItemsRequestHelperFactory__initFields(i64 v_this) -> i64 {
+    SpecialItemsRequestHelperFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SpecialItemsRequestHelperFactory__init_0(i64 v_this) -> i64 {
+    TagHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SpecialItemsRequestHelperFactory__initFields(v_this);
+    return 0;
+}
+fn SpecialItemsRequestHelperFactory__new_0() -> i64 {
+    SpecialItemsRequestHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_SpecialItemsRequestHelperFactory, jsize_SpecialItemsRequestHelperFactory);
+    SpecialItemsRequestHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SpecialItemsRequestHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    while true {
+        return SpecialItemsRequestHelper__new_2(l_hashMap, l_pageContext);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(SpecialItemsRequestHelperFactory__uget_logUtil(v_this), jgetf_EXCEPTION(SpecialItemsRequestHelperFactory__uget_commonStrings(v_this)), v_this, jgetf_GET_INSTANCE(SpecialItemsRequestHelperFactory__uget_commonStrings(v_this)), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

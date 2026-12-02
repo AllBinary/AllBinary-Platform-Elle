@@ -1,0 +1,131 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass ColorAtActionScriptConditionData extends Object
+let ColorAtActionScriptConditionData__sinit: i64 = 0;
+let ColorAtActionScriptConditionData__sv_NAME: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_NAME() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_NAME;
+}
+fn ColorAtActionScriptConditionData__sset_NAME(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_LOCATION_X: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_LOCATION_X() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_X;
+}
+fn ColorAtActionScriptConditionData__sset_LOCATION_X(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_X = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_LOCATION_Y: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_LOCATION_Y() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_LOCATION_Y;
+}
+fn ColorAtActionScriptConditionData__sset_LOCATION_Y(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MIN_RED: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MIN_RED() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_RED;
+}
+fn ColorAtActionScriptConditionData__sset_MIN_RED(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_RED = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MAX_RED: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MAX_RED() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_RED;
+}
+fn ColorAtActionScriptConditionData__sset_MAX_RED(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_RED = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MIN_GREEN: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MIN_GREEN() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_GREEN;
+}
+fn ColorAtActionScriptConditionData__sset_MIN_GREEN(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MAX_GREEN: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MAX_GREEN() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_GREEN;
+}
+fn ColorAtActionScriptConditionData__sset_MAX_GREEN(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MIN_BLUE: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MIN_BLUE() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MIN_BLUE;
+}
+fn ColorAtActionScriptConditionData__sset_MIN_BLUE(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = v_v;
+    return v_v;
+}
+let ColorAtActionScriptConditionData__sv_MAX_BLUE: i64 = 0;
+fn ColorAtActionScriptConditionData__sget_MAX_BLUE() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    return ColorAtActionScriptConditionData__sv_MAX_BLUE;
+}
+fn ColorAtActionScriptConditionData__sset_MAX_BLUE(i64 v_v) -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = v_v;
+    return v_v;
+}
+fn ColorAtActionScriptConditionData__clinit() -> i64 {
+    if ColorAtActionScriptConditionData__sinit != 0 {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    ColorAtActionScriptConditionData__sv_NAME = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_NAME"));
+    ColorAtActionScriptConditionData__sv_LOCATION_X = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_LOCATION_X"));
+    ColorAtActionScriptConditionData__sv_LOCATION_Y = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_LOCATION_Y"));
+    ColorAtActionScriptConditionData__sv_MIN_RED = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MIN_RED"));
+    ColorAtActionScriptConditionData__sv_MAX_RED = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MAX_RED"));
+    ColorAtActionScriptConditionData__sv_MIN_GREEN = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MIN_GREEN"));
+    ColorAtActionScriptConditionData__sv_MAX_GREEN = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MAX_GREEN"));
+    ColorAtActionScriptConditionData__sv_MIN_BLUE = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MIN_BLUE"));
+    ColorAtActionScriptConditionData__sv_MAX_BLUE = jr_str(jr_lit("COLOR_AT_ACTION_CONDITION_MAX_BLUE"));
+    return 0;
+}
+fn ColorAtActionScriptConditionData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ColorAtActionScriptConditionData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorAtActionScriptConditionData__initFields(v_this);
+    return 0;
+}
+fn ColorAtActionScriptConditionData__new_0() -> i64 {
+    ColorAtActionScriptConditionData__clinit();
+    v_this: i64 = jnew(jcid_ColorAtActionScriptConditionData, jsize_ColorAtActionScriptConditionData);
+    ColorAtActionScriptConditionData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

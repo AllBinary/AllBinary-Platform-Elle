@@ -1,0 +1,90 @@
+// jpackage org.allbinary.game.layer.hud.basic
+// jclass LapWidget extends BasicHud
+// jfield LapWidget LAP_STR OF_STR string
+let LapWidget__sinit: i64 = 0;
+fn LapWidget__clinit() -> i64 {
+    if LapWidget__sinit != 0 {
+        return 0;
+    }
+    LapWidget__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+}
+fn LapWidget__initFields(i64 v_this) -> i64 {
+    LapWidget__uset_LAP_STR(v_this, jr_str(jr_lit("Lap ")));
+    if jexc != 0 {
+        return 0;
+    }
+    LapWidget__uset_OF_STR(v_this, jr_str(jr_lit(" of ")));
+    if jexc != 0 {
+        return 0;
+    }
+    LapWidget__uset_string(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LapWidget__init_3(i64 v_this, i64 p_location, i64 p_direction, i64 p_basicColor) -> i64 {
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    l_basicColor: i64 = p_basicColor;
+    BasicHud__init_4(v_this, l_location, l_direction, 2, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    LapWidget__initFields(v_this);
+    LapWidget__uset_updateMaxHeight(v_this, 15);
+    LapWidget__uset_updateMaxWidth(v_this, 40);
+    return 0;
+}
+fn LapWidget__new_3(i64 p_location, i64 p_direction, i64 p_basicColor) -> i64 {
+    LapWidget__clinit();
+    v_this: i64 = jnew(jcid_LapWidget, jsize_LapWidget);
+    LapWidget__init_3(v_this, p_location, p_direction, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LapWidget__m_update_1__pO(i64 v_this, i64 p_lapInfo) -> i64 {
+    l_lapInfo: i64 = p_lapInfo;
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo));
+    if jexc != 0 {
+        return 0;
+    }
+    LapWidget__uset_string(v_this, jm_toString_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LapWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    BasicHud__m_paintString_2__hOS(v_this, l_graphics, LapWidget__uget_string(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

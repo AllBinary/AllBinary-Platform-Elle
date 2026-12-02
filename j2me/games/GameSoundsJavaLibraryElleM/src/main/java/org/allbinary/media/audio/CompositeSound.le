@@ -1,0 +1,40 @@
+// jpackage org.allbinary.media.audio
+// jclass CompositeSound extends Sound
+let CompositeSound__sinit: i64 = 0;
+fn CompositeSound__clinit() -> i64 {
+    if CompositeSound__sinit != 0 {
+        return 0;
+    }
+    CompositeSound__sinit = 1;
+    Sound__clinit();
+    return 0;
+}
+fn CompositeSound__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CompositeSound__init_1(i64 v_this, i64 p_resource) -> i64 {
+    l_resource: i64 = p_resource;
+    Sound__init_1(v_this, l_resource);
+    if jexc != 0 {
+        return 0;
+    }
+    CompositeSound__initFields(v_this);
+    return 0;
+}
+fn CompositeSound__new_1(i64 p_resource) -> i64 {
+    CompositeSound__clinit();
+    v_this: i64 = jnew(jcid_CompositeSound, jsize_CompositeSound);
+    CompositeSound__init_1(v_this, p_resource);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CompositeSound__m_init_0(i64 v_this) -> i64 {
+    jm_setPlayerP_1__hO(v_this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(v_this)), 570));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

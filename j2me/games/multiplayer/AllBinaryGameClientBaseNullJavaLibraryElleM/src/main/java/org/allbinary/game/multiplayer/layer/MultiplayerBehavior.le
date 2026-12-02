@@ -1,0 +1,53 @@
+// jpackage org.allbinary.game.multiplayer.layer
+// jclass MultiplayerBehavior extends Object
+let MultiplayerBehavior__sinit: i64 = 0;
+let MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR: i64 = 0;
+fn MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR() -> i64 {
+    MultiplayerBehavior__clinit();
+    return MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR;
+}
+fn MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR(i64 v_v) -> i64 {
+    MultiplayerBehavior__clinit();
+    MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = v_v;
+    return v_v;
+}
+fn MultiplayerBehavior__clinit() -> i64 {
+    if MultiplayerBehavior__sinit != 0 {
+        return 0;
+    }
+    MultiplayerBehavior__sinit = 1;
+    Object__clinit();
+    MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = MultiplayerBehavior__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+}
+fn MultiplayerBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MultiplayerBehavior__init_1(i64 v_this, i64 p_username) -> i64 {
+    l_username: i64 = p_username;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MultiplayerBehavior__initFields(v_this);
+    return 0;
+}
+fn MultiplayerBehavior__new_1(i64 p_username) -> i64 {
+    MultiplayerBehavior__clinit();
+    v_this: i64 = jnew(jcid_MultiplayerBehavior, jsize_MultiplayerBehavior);
+    MultiplayerBehavior__init_1(v_this, p_username);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MultiplayerBehavior__m_startTick_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn MultiplayerBehavior__m_endTick_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn MultiplayerBehavior__m_getApproximateElapsed_0(i64 v_this) -> i64 {
+    return 0;
+}
+

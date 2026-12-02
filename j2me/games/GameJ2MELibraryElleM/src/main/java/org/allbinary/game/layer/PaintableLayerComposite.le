@@ -1,0 +1,82 @@
+// jpackage org.allbinary.game.layer
+// jclass PaintableLayerComposite extends Paintable
+// jfield PaintableLayerComposite paintableArray
+let PaintableLayerComposite__sinit: i64 = 0;
+fn PaintableLayerComposite__clinit() -> i64 {
+    if PaintableLayerComposite__sinit != 0 {
+        return 0;
+    }
+    PaintableLayerComposite__sinit = 1;
+    Paintable__clinit();
+    return 0;
+}
+fn PaintableLayerComposite__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaintableLayerComposite__init_1(i64 v_this, i64 p_paintableArray) -> i64 {
+    l_paintableArray: i64 = p_paintableArray;
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaintableLayerComposite__initFields(v_this);
+    PaintableLayerComposite__uset_paintableArray(v_this, l_paintableArray);
+    return 0;
+}
+fn PaintableLayerComposite__new_1(i64 p_paintableArray) -> i64 {
+    PaintableLayerComposite__clinit();
+    v_this: i64 = jnew(jcid_PaintableLayerComposite, jsize_PaintableLayerComposite);
+    PaintableLayerComposite__init_1(v_this, p_paintableArray);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaintableLayerComposite__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    {
+        l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(v_this));
+        v_jfirst_N67620: i64 = 1;
+        while true {
+            v_jfirst_N67620 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(v_this), l_index), l_graphics);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaintableLayerComposite__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_paintableInterface: i64 = 0;
+    {
+        l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(v_this));
+        v_jfirst_N67830: i64 = 1;
+        while true {
+            v_jfirst_N67830 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_paintThreed_1__hO(l_paintableInterface, l_graphics);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,33 @@
+// jpackage org.allbinary.view.event
+// jclass ViewPositionEvent extends AllBinaryEventObject
+let ViewPositionEvent__sinit: i64 = 0;
+fn ViewPositionEvent__clinit() -> i64 {
+    if ViewPositionEvent__sinit != 0 {
+        return 0;
+    }
+    ViewPositionEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn ViewPositionEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ViewPositionEvent__init_1(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    AllBinaryEventObject__init_1(v_this, l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    ViewPositionEvent__initFields(v_this);
+    return 0;
+}
+fn ViewPositionEvent__new_1(i64 p_anyType) -> i64 {
+    ViewPositionEvent__clinit();
+    v_this: i64 = jnew(jcid_ViewPositionEvent, jsize_ViewPositionEvent);
+    ViewPositionEvent__init_1(v_this, p_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

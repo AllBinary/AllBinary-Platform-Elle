@@ -1,0 +1,107 @@
+// jpackage org.allbinary.image
+// jclass ImageTypeUtil extends Object
+// jfield ImageTypeUtil PNG JPG GIF list
+let ImageTypeUtil__sinit: i64 = 0;
+let ImageTypeUtil__sv_SINGLETON: i64 = 0;
+fn ImageTypeUtil__sget_SINGLETON() -> i64 {
+    ImageTypeUtil__clinit();
+    return ImageTypeUtil__sv_SINGLETON;
+}
+fn ImageTypeUtil__sset_SINGLETON(i64 v_v) -> i64 {
+    ImageTypeUtil__clinit();
+    ImageTypeUtil__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn ImageTypeUtil__clinit() -> i64 {
+    if ImageTypeUtil__sinit != 0 {
+        return 0;
+    }
+    ImageTypeUtil__sinit = 1;
+    Object__clinit();
+    ImageTypeUtil__sv_SINGLETON = ImageTypeUtil__new_0();
+    return 0;
+}
+fn ImageTypeUtil__initFields(i64 v_this) -> i64 {
+    ImageTypeUtil__uset_PNG(v_this, jr_str(jr_lit("png")));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageTypeUtil__uset_JPG(v_this, jr_str(jr_lit("jpg")));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageTypeUtil__uset_GIF(v_this, jr_str(jr_lit("gif")));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageTypeUtil__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageTypeUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageTypeUtil__initFields(v_this);
+    jm_add_1__hS(ImageTypeUtil__uget_list(v_this), ImageTypeUtil__uget_JPG(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(ImageTypeUtil__uget_list(v_this), ImageTypeUtil__uget_GIF(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(ImageTypeUtil__uget_list(v_this), ImageTypeUtil__uget_PNG(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageTypeUtil__new_0() -> i64 {
+    ImageTypeUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageTypeUtil, jsize_ImageTypeUtil);
+    ImageTypeUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageTypeUtil__m_isSupported_1__pS(i64 v_this, i64 p_mediaFileType) -> i64 {
+    l_mediaFileType: i64 = p_mediaFileType;
+    l_mediaFileType = jm_toLowerCase_0(l_mediaFileType);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = ji(jm_size_0(ImageTypeUtil__uget_list(v_this)) - 1);
+        v_jfirst_N66647: i64 = 1;
+        while true {
+            if v_jfirst_N66647 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N66647 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            l_name: i64 = jr_aget(jgetf_objectArray(ImageTypeUtil__uget_list(v_this)), l_index);
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_compareTo_1__hS(l_mediaFileType, l_name) == 0) {
+                return 1;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageTypeUtil__s_getInstance_0() -> i64 {
+    ImageTypeUtil__clinit();
+    return ImageTypeUtil__sget_SINGLETON();
+}
+

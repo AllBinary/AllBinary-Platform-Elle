@@ -1,0 +1,93 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.notification
+// jclass GameNotification extends Object
+// jfield GameNotification stringList timeList colorList
+let GameNotification__sinit: i64 = 0;
+let GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT: i64 = 0;
+fn GameNotification__sget_NULL_GAME_NOTIFICATION_EVENT() -> i64 {
+    GameNotification__clinit();
+    return GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT;
+}
+fn GameNotification__sset_NULL_GAME_NOTIFICATION_EVENT(i64 v_v) -> i64 {
+    GameNotification__clinit();
+    GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = v_v;
+    return v_v;
+}
+fn GameNotification__clinit() -> i64 {
+    if GameNotification__sinit != 0 {
+        return 0;
+    }
+    GameNotification__sinit = 1;
+    Object__clinit();
+    GameNotification__sv_NULL_GAME_NOTIFICATION_EVENT = GameNotificationEvent__new_5(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Integer__new_1(0), jgetf_RED(BasicColorFactory__s_getInstance_0()), jgetf_FALSE(BooleanFactory__s_getInstance_0()));
+    return 0;
+}
+fn GameNotification__initFields(i64 v_this) -> i64 {
+    GameNotification__uset_stringList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameNotification__uset_timeList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameNotification__uset_colorList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameNotification__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameNotification__initFields(v_this);
+}
+fn GameNotification__new_0() -> i64 {
+    GameNotification__clinit();
+    v_this: i64 = jnew(jcid_GameNotification, jsize_GameNotification);
+    GameNotification__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameNotification__m_add_3__pSOO(i64 v_this, i64 p_string, i64 p_seconds, i64 p_basicColor) -> i64 {
+    l_string: i64 = p_string;
+    l_seconds: i64 = p_seconds;
+    l_basicColor: i64 = p_basicColor;
+    if jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(v_this), l_string))) {
+        jm_add_1__hS(GameNotification__uget_stringList(v_this), l_string);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hO(GameNotification__uget_timeList(v_this), l_seconds);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_add_1__hO(GameNotification__uget_colorList(v_this), l_basicColor);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn GameNotification__m_clear_0(i64 v_this) -> i64 {
+    jm_clear_0(GameNotification__uget_stringList(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_clear_0(GameNotification__uget_timeList(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_clear_0(GameNotification__uget_colorList(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameNotification__m_getSize_0(i64 v_this) -> i64 {
+    return jm_size_0(GameNotification__uget_stringList(v_this));
+}
+

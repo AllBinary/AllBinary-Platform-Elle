@@ -1,0 +1,44 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway
+// jclass PaymentGatewayEncryptedMapping extends Object implements TableMappingInterface
+// jfield PaymentGatewayEncryptedMapping paymentGatewayInterface
+let PaymentGatewayEncryptedMapping__sinit: i64 = 0;
+fn PaymentGatewayEncryptedMapping__clinit() -> i64 {
+    if PaymentGatewayEncryptedMapping__sinit != 0 {
+        return 0;
+    }
+    PaymentGatewayEncryptedMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PaymentGatewayEncryptedMapping__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentGatewayEncryptedMapping__init_1(i64 v_this, i64 p_paymentGatewayInterface) -> i64 {
+    l_paymentGatewayInterface: i64 = p_paymentGatewayInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentGatewayEncryptedMapping__initFields(v_this);
+    PaymentGatewayEncryptedMapping__uset_paymentGatewayInterface(v_this, l_paymentGatewayInterface);
+    return 0;
+}
+fn PaymentGatewayEncryptedMapping__new_1(i64 p_paymentGatewayInterface) -> i64 {
+    PaymentGatewayEncryptedMapping__clinit();
+    v_this: i64 = jnew(jcid_PaymentGatewayEncryptedMapping, jsize_PaymentGatewayEncryptedMapping);
+    PaymentGatewayEncryptedMapping__init_1(v_this, p_paymentGatewayInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentGatewayEncryptedMapping__m_toHashMap_0(i64 v_this) -> i64 {
+    return jm_toHashMap_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(v_this), 1);
+}
+fn PaymentGatewayEncryptedMapping__m_toVector_0(i64 v_this) -> i64 {
+    return jm_toVector_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(v_this), 1);
+}
+fn PaymentGatewayEncryptedMapping__m_getKey_0(i64 v_this) -> i64 {
+    return jm_getKey_0(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(v_this));
+}
+

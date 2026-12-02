@@ -1,0 +1,66 @@
+// jpackage org.allbinary.animation.text
+// jclass AdjustCustomTextAnimation extends CustomTextAnimation
+// jfield AdjustCustomTextAnimation dx dy
+let AdjustCustomTextAnimation__sinit: i64 = 0;
+fn AdjustCustomTextAnimation__clinit() -> i64 {
+    if AdjustCustomTextAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustCustomTextAnimation__sinit = 1;
+    CustomTextAnimation__clinit();
+    return 0;
+}
+fn AdjustCustomTextAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustCustomTextAnimation__init_5(i64 v_this, i64 p_text, i64 p_fontSize, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    l_text: i64 = p_text;
+    l_fontSize: i64 = p_fontSize;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehavior: i64 = p_animationBehavior;
+    CustomTextAnimation__init_3(v_this, l_text, l_fontSize, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustCustomTextAnimation__initFields(v_this);
+    AdjustCustomTextAnimation__uset_dx(v_this, l_dx);
+    AdjustCustomTextAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustCustomTextAnimation__new_5(i64 p_text, i64 p_fontSize, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    AdjustCustomTextAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustCustomTextAnimation, jsize_AdjustCustomTextAnimation);
+    AdjustCustomTextAnimation__init_5(v_this, p_text, p_fontSize, p_dx, p_dy, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustCustomTextAnimation__m_getDx_0(i64 v_this) -> i64 {
+    return AdjustCustomTextAnimation__uget_dx(v_this);
+}
+fn AdjustCustomTextAnimation__m_setDx_1__pI(i64 v_this, i64 p_dx) -> i64 {
+    l_dx: i64 = p_dx;
+    AdjustCustomTextAnimation__uset_dx(v_this, l_dx);
+    return 0;
+}
+fn AdjustCustomTextAnimation__m_getDy_0(i64 v_this) -> i64 {
+    return AdjustCustomTextAnimation__uget_dy(v_this);
+}
+fn AdjustCustomTextAnimation__m_setDy_1__pI(i64 v_this, i64 p_dy) -> i64 {
+    l_dy: i64 = p_dy;
+    AdjustCustomTextAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustCustomTextAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    CustomTextAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustCustomTextAnimation__uget_dx(v_this)), ji(l_y + AdjustCustomTextAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

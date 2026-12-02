@@ -1,0 +1,49 @@
+// jpackage org.allbinary.logic.math.vector
+// jclass XAxisMathVector extends MathVector
+let XAxisMathVector__sinit: i64 = 0;
+fn XAxisMathVector__clinit() -> i64 {
+    if XAxisMathVector__sinit != 0 {
+        return 0;
+    }
+    XAxisMathVector__sinit = 1;
+    MathVector__clinit();
+    return 0;
+}
+fn XAxisMathVector__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn XAxisMathVector__init_2(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_direction) -> i64 {
+    l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
+    l_direction: i64 = p_direction;
+    MathVector__init_2(v_this, l_magnitudeBasicDecimal, l_direction);
+    if jexc != 0 {
+        return 0;
+    }
+    XAxisMathVector__initFields(v_this);
+    jm_calculate_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn XAxisMathVector__new_2(i64 p_magnitudeBasicDecimal, i64 p_direction) -> i64 {
+    XAxisMathVector__clinit();
+    v_this: i64 = jnew(jcid_XAxisMathVector, jsize_XAxisMathVector);
+    XAxisMathVector__init_2(v_this, p_magnitudeBasicDecimal, p_direction);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn XAxisMathVector__m_calculate_0(i64 v_this) -> i64 {
+    l_result: i64 = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(v_this)), jm_getDirection_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    XAxisMathVector__uset_resultBasicDecimal(v_this, BasicDecimal__new_1(l_result));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

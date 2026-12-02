@@ -1,0 +1,64 @@
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass PathFindingNodeCostInfoFactoryBase extends Object implements PathFindingNodeCostInfoFactoryBaseInterface
+let PathFindingNodeCostInfoFactoryBase__sinit: i64 = 0;
+let PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE: i64 = 0;
+fn PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE() -> i64 {
+    PathFindingNodeCostInfoFactoryBase__clinit();
+    return PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE;
+}
+fn PathFindingNodeCostInfoFactoryBase__sset_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(i64 v_v) -> i64 {
+    PathFindingNodeCostInfoFactoryBase__clinit();
+    PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = v_v;
+    return v_v;
+}
+fn PathFindingNodeCostInfoFactoryBase__clinit() -> i64 {
+    if PathFindingNodeCostInfoFactoryBase__sinit != 0 {
+        return 0;
+    }
+    PathFindingNodeCostInfoFactoryBase__sinit = 1;
+    Object__clinit();
+    PathFindingNodeCostInfoFactoryBase__sv_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE = PathFindingNodeCostInfoFactoryBase__new_0();
+    return 0;
+}
+fn PathFindingNodeCostInfoFactoryBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PathFindingNodeCostInfoFactoryBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PathFindingNodeCostInfoFactoryBase__initFields(v_this);
+}
+fn PathFindingNodeCostInfoFactoryBase__new_0() -> i64 {
+    PathFindingNodeCostInfoFactoryBase__clinit();
+    v_this: i64 = jnew(jcid_PathFindingNodeCostInfoFactoryBase, jsize_PathFindingNodeCostInfoFactoryBase);
+    PathFindingNodeCostInfoFactoryBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(i64 v_this, i64 p_geographicMapInterface, i64 p_comingFromGeographicMapCellPosition, i64 p_geographicMapCellPosition, i64 p_costFromStart, i64 p_costToEnd) -> i64 {
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    l_comingFromGeographicMapCellPosition: i64 = p_comingFromGeographicMapCellPosition;
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    l_costFromStart: i64 = p_costFromStart;
+    l_costToEnd: i64 = p_costToEnd;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO(i64 v_this, i64 p_geographicMapInterface, i64 p_comingFromGeographicMapCellPosition, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    l_comingFromGeographicMapCellPosition: i64 = p_comingFromGeographicMapCellPosition;
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,49 @@
+// jpackage org.allbinary.game.ag.ai.scroller
+// jclass RandomPatrolFlockingFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+let RandomPatrolFlockingFiringAIFactory__sinit: i64 = 0;
+fn RandomPatrolFlockingFiringAIFactory__clinit() -> i64 {
+    if RandomPatrolFlockingFiringAIFactory__sinit != 0 {
+        return 0;
+    }
+    RandomPatrolFlockingFiringAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RandomPatrolFlockingFiringAIFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RandomPatrolFlockingFiringAIFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RandomPatrolFlockingFiringAIFactory__initFields(v_this);
+}
+fn RandomPatrolFlockingFiringAIFactory__new_0() -> i64 {
+    RandomPatrolFlockingFiringAIFactory__clinit();
+    v_this: i64 = jnew(jcid_RandomPatrolFlockingFiringAIFactory, jsize_RandomPatrolFlockingFiringAIFactory);
+    RandomPatrolFlockingFiringAIFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_hashtable, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+    l_hashtable: i64 = p_hashtable;
+    l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    l_gameInput: i64 = p_gameInput;
+    l_artificialIntelligenceInterface: i64 = jr_newArray(2);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 0, RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 1, TimedFireAI__new_3(1800, l_ownerLayerInterface, l_gameInput));
+    if jexc != 0 {
+        return 0;
+    }
+    return ArrayAI__new_3(l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
+}
+

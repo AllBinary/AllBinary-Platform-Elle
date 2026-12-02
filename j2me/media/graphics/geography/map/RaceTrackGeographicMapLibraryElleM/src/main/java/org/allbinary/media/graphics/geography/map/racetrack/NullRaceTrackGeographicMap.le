@@ -1,0 +1,181 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass NullRaceTrackGeographicMap extends Object implements RaceTrackGeographicMapInterface
+let NullRaceTrackGeographicMap__sinit: i64 = 0;
+let NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP: i64 = 0;
+fn NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP() -> i64 {
+    NullRaceTrackGeographicMap__clinit();
+    return NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP;
+}
+fn NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(i64 v_v) -> i64 {
+    NullRaceTrackGeographicMap__clinit();
+    NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v_v;
+    return v_v;
+}
+fn NullRaceTrackGeographicMap__clinit() -> i64 {
+    if NullRaceTrackGeographicMap__sinit != 0 {
+        return 0;
+    }
+    NullRaceTrackGeographicMap__sinit = 1;
+    Object__clinit();
+    NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = NullRaceTrackGeographicMap__new_0();
+    return 0;
+}
+fn NullRaceTrackGeographicMap__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullRaceTrackGeographicMap__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullRaceTrackGeographicMap__initFields(v_this);
+}
+fn NullRaceTrackGeographicMap__new_0() -> i64 {
+    NullRaceTrackGeographicMap__clinit();
+    v_this: i64 = jnew(jcid_NullRaceTrackGeographicMap, jsize_NullRaceTrackGeographicMap);
+    NullRaceTrackGeographicMap__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullRaceTrackGeographicMap__m_getId_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getName_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_reset_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(i64 v_this, i64 p_layer, i64 p_currentCellPositionArray, i64 p_cellPositionArray) -> i64 {
+    l_layer: i64 = p_layer;
+    l_currentCellPositionArray: i64 = p_currentCellPositionArray;
+    l_cellPositionArray: i64 = p_cellPositionArray;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellPositionAtXY_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(i64 v_this, i64 p_cellTypeId) -> i64 {
+    l_cellTypeId: i64 = p_cellTypeId;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactory_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactoryInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getForegroundBasicColor_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getBackgroundBasicColor_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(i64 v_this, i64 p_aRaceTrackInfo) -> i64 {
+    l_aRaceTrackInfo: i64 = p_aRaceTrackInfo;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_getRaceTrackData_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(i64 v_this, i64 p_raceTrackData) -> i64 {
+    l_raceTrackData: i64 = p_raceTrackData;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

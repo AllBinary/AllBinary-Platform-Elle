@@ -1,0 +1,50 @@
+// jpackage org.allbinary.game.input.mapping.event
+// jclass NullInputMappingEventListener extends Object implements InputMappingEventListenerInterface
+let NullInputMappingEventListener__sinit: i64 = 0;
+let NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER: i64 = 0;
+fn NullInputMappingEventListener__sget_NULL_INPUT_MAPPING_EVENT_LISTENER() -> i64 {
+    NullInputMappingEventListener__clinit();
+    return NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER;
+}
+fn NullInputMappingEventListener__sset_NULL_INPUT_MAPPING_EVENT_LISTENER(i64 v_v) -> i64 {
+    NullInputMappingEventListener__clinit();
+    NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = v_v;
+    return v_v;
+}
+fn NullInputMappingEventListener__clinit() -> i64 {
+    if NullInputMappingEventListener__sinit != 0 {
+        return 0;
+    }
+    NullInputMappingEventListener__sinit = 1;
+    Object__clinit();
+    NullInputMappingEventListener__sv_NULL_INPUT_MAPPING_EVENT_LISTENER = NullInputMappingEventListener__new_0();
+    return 0;
+}
+fn NullInputMappingEventListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullInputMappingEventListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullInputMappingEventListener__initFields(v_this);
+}
+fn NullInputMappingEventListener__new_0() -> i64 {
+    NullInputMappingEventListener__clinit();
+    v_this: i64 = jnew(jcid_NullInputMappingEventListener, jsize_NullInputMappingEventListener);
+    NullInputMappingEventListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO(i64 v_this, i64 p_inputMappingEvent) -> i64 {
+    l_inputMappingEvent: i64 = p_inputMappingEvent;
+    return 0;
+}
+fn NullInputMappingEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    return 0;
+}
+

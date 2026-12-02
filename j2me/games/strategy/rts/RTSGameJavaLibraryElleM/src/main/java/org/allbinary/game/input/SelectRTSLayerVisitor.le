@@ -1,0 +1,32 @@
+// jpackage org.allbinary.game.input
+// jclass SelectRTSLayerVisitor extends Visitor
+let SelectRTSLayerVisitor__sinit: i64 = 0;
+fn SelectRTSLayerVisitor__clinit() -> i64 {
+    if SelectRTSLayerVisitor__sinit != 0 {
+        return 0;
+    }
+    SelectRTSLayerVisitor__sinit = 1;
+    Visitor__clinit();
+    return 0;
+}
+fn SelectRTSLayerVisitor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SelectRTSLayerVisitor__init_0(i64 v_this) -> i64 {
+    Visitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SelectRTSLayerVisitor__initFields(v_this);
+    return 0;
+}
+fn SelectRTSLayerVisitor__new_0() -> i64 {
+    SelectRTSLayerVisitor__clinit();
+    v_this: i64 = jnew(jcid_SelectRTSLayerVisitor, jsize_SelectRTSLayerVisitor);
+    SelectRTSLayerVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

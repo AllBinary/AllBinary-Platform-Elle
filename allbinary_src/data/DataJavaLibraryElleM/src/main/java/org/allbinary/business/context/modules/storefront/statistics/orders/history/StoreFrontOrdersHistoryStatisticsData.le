@@ -1,0 +1,72 @@
+// jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+// jclass StoreFrontOrdersHistoryStatisticsData extends Object
+// jfield StoreFrontOrdersHistoryStatisticsData NAME NUMBEROFORDERS SUBTOTAL SHIPPINGCOST TAXES TOTAL
+let StoreFrontOrdersHistoryStatisticsData__sinit: i64 = 0;
+let StoreFrontOrdersHistoryStatisticsData__sv_instance: i64 = 0;
+fn StoreFrontOrdersHistoryStatisticsData__sget_instance() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    return StoreFrontOrdersHistoryStatisticsData__sv_instance;
+}
+fn StoreFrontOrdersHistoryStatisticsData__sset_instance(i64 v_v) -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = v_v;
+    return v_v;
+}
+fn StoreFrontOrdersHistoryStatisticsData__clinit() -> i64 {
+    if StoreFrontOrdersHistoryStatisticsData__sinit != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontOrdersHistoryStatisticsData__sv_instance = StoreFrontOrdersHistoryStatisticsData__new_0();
+    return 0;
+}
+fn StoreFrontOrdersHistoryStatisticsData__initFields(i64 v_this) -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__uset_NAME(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_NUMBER_OF_ORDERS")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_SUBTOTAL")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_SHIPPINGCOST")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TAXES(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_TAXES")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(v_this, jr_str(jr_lit("STOREFRONT_ORDERS_HISTORY_STATISTICS_TOTAL")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreFrontOrdersHistoryStatisticsData__s_getInstance_0() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    return StoreFrontOrdersHistoryStatisticsData__sget_instance();
+}
+fn StoreFrontOrdersHistoryStatisticsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsData__initFields(v_this);
+    return 0;
+}
+fn StoreFrontOrdersHistoryStatisticsData__new_0() -> i64 {
+    StoreFrontOrdersHistoryStatisticsData__clinit();
+    v_this: i64 = jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData);
+    StoreFrontOrdersHistoryStatisticsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

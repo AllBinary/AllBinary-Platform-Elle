@@ -1,0 +1,47 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonTurnLeftResource extends TouchButtonResource
+let TouchButtonTurnLeftResource__sinit: i64 = 0;
+let TouchButtonTurnLeftResource__sv_instance: i64 = 0;
+fn TouchButtonTurnLeftResource__sget_instance() -> i64 {
+    TouchButtonTurnLeftResource__clinit();
+    return TouchButtonTurnLeftResource__sv_instance;
+}
+fn TouchButtonTurnLeftResource__sset_instance(i64 v_v) -> i64 {
+    TouchButtonTurnLeftResource__clinit();
+    TouchButtonTurnLeftResource__sv_instance = v_v;
+    return v_v;
+}
+fn TouchButtonTurnLeftResource__clinit() -> i64 {
+    if TouchButtonTurnLeftResource__sinit != 0 {
+        return 0;
+    }
+    TouchButtonTurnLeftResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonTurnLeftResource__sv_instance = TouchButtonTurnLeftResource__new_0();
+    return 0;
+}
+fn TouchButtonTurnLeftResource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonTurnLeftResource__s_getInstance_0() -> i64 {
+    TouchButtonTurnLeftResource__clinit();
+    return TouchButtonTurnLeftResource__sget_instance();
+}
+fn TouchButtonTurnLeftResource__init_0(i64 v_this) -> i64 {
+    TouchButtonResource__init_2(v_this, jr_str(jr_lit("/touch_button_turn_left_arrow_64_by_64.png")), jr_str(jr_lit("/touch_button_turn_left_arrow_hint_64_by_64.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonTurnLeftResource__initFields(v_this);
+    return 0;
+}
+fn TouchButtonTurnLeftResource__new_0() -> i64 {
+    TouchButtonTurnLeftResource__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonTurnLeftResource, jsize_TouchButtonTurnLeftResource);
+    TouchButtonTurnLeftResource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,53 @@
+// jpackage org.allbinary.logic.system.loader
+// jclass WebappClassLoaderInfo extends Object
+let WebappClassLoaderInfo__sinit: i64 = 0;
+let WebappClassLoaderInfo__sv_classLoader: i64 = 0;
+fn WebappClassLoaderInfo__sget_classLoader() -> i64 {
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sv_classLoader;
+}
+fn WebappClassLoaderInfo__sset_classLoader(i64 v_v) -> i64 {
+    WebappClassLoaderInfo__clinit();
+    WebappClassLoaderInfo__sv_classLoader = v_v;
+    return v_v;
+}
+fn WebappClassLoaderInfo__clinit() -> i64 {
+    if WebappClassLoaderInfo__sinit != 0 {
+        return 0;
+    }
+    WebappClassLoaderInfo__sinit = 1;
+    Object__clinit();
+    WebappClassLoaderInfo__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn WebappClassLoaderInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WebappClassLoaderInfo__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WebappClassLoaderInfo__initFields(v_this);
+    return 0;
+}
+fn WebappClassLoaderInfo__new_0() -> i64 {
+    WebappClassLoaderInfo__clinit();
+    v_this: i64 = jnew(jcid_WebappClassLoaderInfo, jsize_WebappClassLoaderInfo);
+    WebappClassLoaderInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WebappClassLoaderInfo__s_setLoader_1__pO(i64 p_classLoader) -> i64 {
+    WebappClassLoaderInfo__clinit();
+    l_classLoader: i64 = p_classLoader;
+    WebappClassLoaderInfo__sset_classLoader(l_classLoader);
+    return 0;
+}
+fn WebappClassLoaderInfo__s_getLoader_0() -> i64 {
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sget_classLoader();
+}
+

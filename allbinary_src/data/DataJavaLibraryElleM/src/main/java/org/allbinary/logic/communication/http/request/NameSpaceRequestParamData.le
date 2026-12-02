@@ -1,0 +1,98 @@
+// jpackage org.allbinary.logic.communication.http.request
+// jclass NameSpaceRequestParamData extends Object
+let NameSpaceRequestParamData__sinit: i64 = 0;
+let NameSpaceRequestParamData__sv_NAME: i64 = 0;
+fn NameSpaceRequestParamData__sget_NAME() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_NAME;
+}
+fn NameSpaceRequestParamData__sset_NAME(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_NAME = v_v;
+    return v_v;
+}
+let NameSpaceRequestParamData__sv_VALUE: i64 = 0;
+fn NameSpaceRequestParamData__sget_VALUE() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_VALUE;
+}
+fn NameSpaceRequestParamData__sset_VALUE(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_VALUE = v_v;
+    return v_v;
+}
+let NameSpaceRequestParamData__sv_PROPERTIES: i64 = 0;
+fn NameSpaceRequestParamData__sget_PROPERTIES() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_PROPERTIES;
+}
+fn NameSpaceRequestParamData__sset_PROPERTIES(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_PROPERTIES = v_v;
+    return v_v;
+}
+let NameSpaceRequestParamData__sv_SEP: i64 = 0;
+fn NameSpaceRequestParamData__sget_SEP() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_SEP;
+}
+fn NameSpaceRequestParamData__sset_SEP(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_SEP = v_v;
+    return v_v;
+}
+let NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR: i64 = 0;
+fn NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR;
+}
+fn NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = v_v;
+    return v_v;
+}
+let NameSpaceRequestParamData__sv_DOCUMENT: i64 = 0;
+fn NameSpaceRequestParamData__sget_DOCUMENT() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    return NameSpaceRequestParamData__sv_DOCUMENT;
+}
+fn NameSpaceRequestParamData__sset_DOCUMENT(i64 v_v) -> i64 {
+    NameSpaceRequestParamData__clinit();
+    NameSpaceRequestParamData__sv_DOCUMENT = v_v;
+    return v_v;
+}
+fn NameSpaceRequestParamData__clinit() -> i64 {
+    if NameSpaceRequestParamData__sinit != 0 {
+        return 0;
+    }
+    NameSpaceRequestParamData__sinit = 1;
+    Object__clinit();
+    NameSpaceRequestParamData__sv_NAME = jr_str(jr_lit("NAMESPACE_REQUESTDATA_NAME"));
+    NameSpaceRequestParamData__sv_VALUE = jr_str(jr_lit("INPUT_VALUE"));
+    NameSpaceRequestParamData__sv_PROPERTIES = jr_str(jr_lit("_PROPERTIES_"));
+    NameSpaceRequestParamData__sv_SEP = jr_str(jr_lit("_DOT_"));
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR = jr_str(jr_lit("_PROPDOT_"));
+    NameSpaceRequestParamData__sv_DOCUMENT = jr_str(jr_lit("NAMESPACE_REQUESTDATA_DOCUMENT"));
+    return 0;
+}
+fn NameSpaceRequestParamData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NameSpaceRequestParamData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NameSpaceRequestParamData__initFields(v_this);
+    return 0;
+}
+fn NameSpaceRequestParamData__new_0() -> i64 {
+    NameSpaceRequestParamData__clinit();
+    v_this: i64 = jnew(jcid_NameSpaceRequestParamData, jsize_NameSpaceRequestParamData);
+    NameSpaceRequestParamData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

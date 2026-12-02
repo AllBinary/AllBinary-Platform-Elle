@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.admin.store.order.review
+// jclass ReviewOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
+let ReviewOrderStoreAdminUserFactory__sinit: i64 = 0;
+fn ReviewOrderStoreAdminUserFactory__clinit() -> i64 {
+    if ReviewOrderStoreAdminUserFactory__sinit != 0 {
+        return 0;
+    }
+    ReviewOrderStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ReviewOrderStoreAdminUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ReviewOrderStoreAdminUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ReviewOrderStoreAdminUserFactory__initFields(v_this);
+    return 0;
+}
+fn ReviewOrderStoreAdminUserFactory__new_0() -> i64 {
+    ReviewOrderStoreAdminUserFactory__clinit();
+    v_this: i64 = jnew(jcid_ReviewOrderStoreAdminUserFactory, jsize_ReviewOrderStoreAdminUserFactory);
+    ReviewOrderStoreAdminUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ReviewOrderStoreAdminUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return ReviewOrderStoreAdminUser__new_0();
+}
+fn ReviewOrderStoreAdminUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return ReviewOrderStoreAdminUser__new_1(l_hashMap);
+}
+

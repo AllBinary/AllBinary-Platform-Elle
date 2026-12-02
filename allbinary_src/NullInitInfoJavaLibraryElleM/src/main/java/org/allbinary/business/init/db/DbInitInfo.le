@@ -1,0 +1,55 @@
+// jpackage org.allbinary.business.init.db
+// jclass DbInitInfo extends DbConnectionInfo
+let DbInitInfo__sinit: i64 = 0;
+fn DbInitInfo__clinit() -> i64 {
+    if DbInitInfo__sinit != 0 {
+        return 0;
+    }
+    DbInitInfo__sinit = 1;
+    DbConnectionInfo__clinit();
+    return 0;
+}
+fn DbInitInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DbInitInfo__init_2(i64 v_this, i64 p_initFileName, i64 p_read) -> i64 {
+    l_initFileName: i64 = p_initFileName;
+    l_read: i64 = p_read;
+    DbConnectionInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DbInitInfo__initFields(v_this);
+    return 0;
+}
+fn DbInitInfo__new_2(i64 p_initFileName, i64 p_read) -> i64 {
+    DbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
+    DbInitInfo__init_2(v_this, p_initFileName, p_read);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DbInitInfo__m_getUrl_0(i64 v_this) -> i64 {
+    l_url: i64 = DbConnectionInfo__m_getUrl_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("Url: ")), l_url), v_this, jr_str(jr_lit("getUrl")));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_url;
+}
+fn DbInitInfo__m_write_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn DbInitInfo__m_load_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn DbInitInfo__m_setHasRead_1__pZ(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    return 0;
+}
+

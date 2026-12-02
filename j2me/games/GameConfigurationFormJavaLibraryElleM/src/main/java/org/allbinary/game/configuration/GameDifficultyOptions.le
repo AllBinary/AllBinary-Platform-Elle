@@ -1,0 +1,222 @@
+// jpackage org.allbinary.game.configuration
+// jclass GameDifficultyOptions extends CommandForm
+// jfield GameDifficultyOptions meUtil list
+let GameDifficultyOptions__sinit: i64 = 0;
+fn GameDifficultyOptions__clinit() -> i64 {
+    if GameDifficultyOptions__sinit != 0 {
+        return 0;
+    }
+    GameDifficultyOptions__sinit = 1;
+    CommandForm__clinit();
+    return 0;
+}
+fn GameDifficultyOptions__initFields(i64 v_this) -> i64 {
+    GameDifficultyOptions__uset_meUtil(v_this, MIDPUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__init_5(i64 v_this, i64 p_commandListener, i64 p_title, i64 p_list, i64 p_backgrounBasicColor, i64 p_foregroundBasicColor) -> i64 {
+    l_commandListener: i64 = p_commandListener;
+    l_title: i64 = p_title;
+    l_list: i64 = p_list;
+    l_backgrounBasicColor: i64 = p_backgrounBasicColor;
+    l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+    CommandForm__init_4(v_this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    GameDifficultyOptions__initFields(v_this);
+    jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(v_this), jgetf_START(GameDifficultyOptions__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    GameDifficultyOptions__uset_list(v_this, l_list);
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_initCommands_1__hO(v_this, l_commandListener);
+    if jexc != 0 {
+        return 0;
+    }
+    l_gameDifficultyFactory: i64 = GameDifficultyFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setSelectedId_1__hI(v_this, jm_getLevel_0(l_gameDifficultyFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__new_5(i64 p_commandListener, i64 p_title, i64 p_list, i64 p_backgrounBasicColor, i64 p_foregroundBasicColor) -> i64 {
+    GameDifficultyOptions__clinit();
+    v_this: i64 = jnew(jcid_GameDifficultyOptions, jsize_GameDifficultyOptions);
+    GameDifficultyOptions__init_5(v_this, p_commandListener, p_title, p_list, p_backgrounBasicColor, p_foregroundBasicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameDifficultyOptions__m_open_0(i64 v_this) -> i64 {
+    CommandForm__m_open_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_close_0(i64 v_this) -> i64 {
+    CommandForm__m_close_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_save_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_save_0(i64 v_this) -> i64 {
+    l_gameDifficultyFactory: i64 = GameDifficultyFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setLevel_1__hI(l_gameDifficultyFactory, jm_getSelectedId_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+    l_cmdListener: i64 = p_cmdListener;
+    l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeAllCommands_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addCommand_1__hU(v_this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_update_0(i64 v_this) -> i64 {
+    jm_deleteAll_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_3__hOSI(v_this, GameDifficultyOptions__uget_list(v_this), jr_str(jr_lit("Difficulty")), Choice__sget_EXCLUSIVE());
+    if jexc != 0 {
+        return 0;
+    }
+    CommandForm__m_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_add_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
+    l_list: i64 = p_list;
+    l_name: i64 = p_name;
+    l_option: i64 = p_option;
+    l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(v_this, l_list, l_name, l_option);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_size_0(l_list) > 0) {
+        jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(v_this), v_this, l_choiceGroup);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
+    l_list: i64 = p_list;
+    l_name: i64 = p_name;
+    l_option: i64 = p_option;
+    l_METHOD_NAME: i64 = jr_str(jr_lit("addChoiceGroup"));
+    l_NAME: i64 = jr_str(jr_lit("Adding Choice: "));
+    l_choiceGroup: i64 = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    l_anyType: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N80069: i64 = 1;
+        while true {
+            if v_jfirst_N80069 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N80069 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), v_this, l_METHOD_NAME);
+            if jexc != 0 {
+                break;
+            }
+            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE());
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_choiceGroup;
+}
+fn GameDifficultyOptions__m_setSelectedId_1__pI(i64 v_this, i64 p_id) -> i64 {
+    l_id: i64 = p_id;
+    l_choiceGroup: i64 = jm_get_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_id, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyOptions__m_getSelectedId_0(i64 v_this) -> i64 {
+    l_choiceGroup: i64 = jm_get_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getSelectedIndex_0(l_choiceGroup);
+}
+fn GameDifficultyOptions__m_getSelectedText_0(i64 v_this) -> i64 {
+    l_choiceGroup: i64 = jm_get_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    l_value: i64 = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_value;
+}
+

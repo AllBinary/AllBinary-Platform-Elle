@@ -1,0 +1,296 @@
+// jpackage views.admin.inventory.download
+// jclass DownloadableInventoryItemView extends HttpStoreComponentView implements RequestMapInterface
+// jfield DownloadableInventoryItemView logUtil basicItemData request id itemInterface downloadableItem requestHashMap
+let DownloadableInventoryItemView__sinit: i64 = 0;
+let DownloadableInventoryItemView__sv_TYPE_ID: i64 = 0;
+fn DownloadableInventoryItemView__sget_TYPE_ID() -> i64 {
+    DownloadableInventoryItemView__clinit();
+    return DownloadableInventoryItemView__sv_TYPE_ID;
+}
+fn DownloadableInventoryItemView__sset_TYPE_ID(i64 v_v) -> i64 {
+    DownloadableInventoryItemView__clinit();
+    DownloadableInventoryItemView__sv_TYPE_ID = v_v;
+    return v_v;
+}
+fn DownloadableInventoryItemView__clinit() -> i64 {
+    if DownloadableInventoryItemView__sinit != 0 {
+        return 0;
+    }
+    DownloadableInventoryItemView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    DownloadableInventoryItemView__sv_TYPE_ID = 11;
+    return 0;
+}
+fn DownloadableInventoryItemView__initFields(i64 v_this) -> i64 {
+    DownloadableInventoryItemView__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableInventoryItemView__uset_basicItemData(v_this, BasicItemData__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableInventoryItemView__initFields(v_this);
+    DownloadableInventoryItemView__uset_request(v_this, jm_getRequest_0(jm_getPageContext_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_getFormData_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__new_1(i64 p_transformInfoInterface) -> i64 {
+    DownloadableInventoryItemView__clinit();
+    v_this: i64 = jnew(jcid_DownloadableInventoryItemView, jsize_DownloadableInventoryItemView);
+    DownloadableInventoryItemView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DownloadableInventoryItemView__init_2(i64 v_this, i64 p_transformInfoInterface, i64 p_empty) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_empty: i64 = p_empty;
+    HttpStoreComponentView__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableInventoryItemView__initFields(v_this);
+    DownloadableInventoryItemView__uset_request(v_this, jm_getRequest_0(jm_getPageContext_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__new_2(i64 p_transformInfoInterface, i64 p_empty) -> i64 {
+    DownloadableInventoryItemView__clinit();
+    v_this: i64 = jnew(jcid_DownloadableInventoryItemView, jsize_DownloadableInventoryItemView);
+    DownloadableInventoryItemView__init_2(v_this, p_transformInfoInterface, p_empty);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DownloadableInventoryItemView__m_getTypeId_0(i64 v_this) -> i64 {
+    return DownloadableInventoryItemView__sget_TYPE_ID();
+}
+fn DownloadableInventoryItemView__m_getFormData_0(i64 v_this) -> i64 {
+    jm_setRequestHashMap_1__hU(v_this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableInventoryItemView__uset_id(v_this, jm_get_1__hS(jm_getRequestHashMap_0(v_this), jgetf_ID(DownloadableInventoryItemView__uget_basicItemData(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__m_addDomNodeInterfaces_0(i64 v_this) -> i64 {
+    l_vector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(DownloadableInventoryItemView__uget_downloadableItem(v_this) != 0) {
+        jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_addDomNodeInterface_1__hO(v_this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(v_this), l_vector));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__m_view_0(i64 v_this) -> i64 {
+    while true {
+        jm_addDomNodeInterfaces_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(v_this);
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(DownloadableInventoryItemView__uget_logUtil(v_this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("view()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__m_processFile_1__pO(i64 v_this, i64 p_fileItem) -> i64 {
+    l_fileItem: i64 = p_fileItem;
+    l_fileName: i64 = jm_getName_0(l_fileItem);
+    if jexc != 0 {
+        return 0;
+    }
+    l_fullPath: i64 = jm_getItemFilePath_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_itemResourceFile: i64 = AbFile__s_createAbFile_1__hS(l_fullPath);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_mkdir_0(l_itemResourceFile);
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fullPath);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("FileName: ")), l_fileName), v_this, jr_str(jr_lit("processFile()")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(v_this), jm_getPath_0(l_file), v_this, jr_str(jr_lit("processFiles()")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_createNewFile_0(l_file);
+    if jexc != 0 {
+        return 0;
+    }
+    l_byteArray: i64 = jm_get_0(l_fileItem);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__m_unzip_1__pO(i64 v_this, i64 p_fileItem) -> i64 {
+    l_fileItem: i64 = p_fileItem;
+    l_fileName: i64 = jm_getName_0(l_fileItem);
+    if jexc != 0 {
+        return 0;
+    }
+    l_fullPath: i64 = jm_getItemFilePath_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fullPath);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("FileName: ")), l_fileName), v_this, jr_str(jr_lit("unzip()")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_file: i64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(v_this), jm_getPath_0(l_file), v_this, jr_str(jr_lit("unzip()")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_unzip_3__hSOS(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableInventoryItemView__m_getItemFilePath_0(i64 v_this) -> i64 {
+    l_storeFrontInterface: i64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_filePathData: i64 = FilePathData__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCategory_0(DownloadableInventoryItemView__uget_itemInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_itemInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_downloadableItem(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+fn DownloadableInventoryItemView__m_setRequestHashMap_1__pO(i64 v_this, i64 p_requestHashMap) -> i64 {
+    l_requestHashMap: i64 = p_requestHashMap;
+    DownloadableInventoryItemView__uset_requestHashMap(v_this, l_requestHashMap);
+    return 0;
+}
+fn DownloadableInventoryItemView__m_getRequestHashMap_0(i64 v_this) -> i64 {
+    return DownloadableInventoryItemView__uget_requestHashMap(v_this);
+}
+fn DownloadableInventoryItemView__m_getDownloadableItem_0(i64 v_this) -> i64 {
+    return DownloadableInventoryItemView__uget_downloadableItem(v_this);
+}
+

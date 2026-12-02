@@ -1,0 +1,120 @@
+// jpackage org.allbinary.logic.communication.smtp
+// jclass EmailData extends Object
+let EmailData__sinit: i64 = 0;
+let EmailData__sv_SERVER: i64 = 0;
+fn EmailData__sget_SERVER() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_SERVER;
+}
+fn EmailData__sset_SERVER(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_SERVER = v_v;
+    return v_v;
+}
+let EmailData__sv_NAME: i64 = 0;
+fn EmailData__sget_NAME() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_NAME;
+}
+fn EmailData__sset_NAME(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_NAME = v_v;
+    return v_v;
+}
+let EmailData__sv_FROM: i64 = 0;
+fn EmailData__sget_FROM() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_FROM;
+}
+fn EmailData__sset_FROM(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_FROM = v_v;
+    return v_v;
+}
+let EmailData__sv_TO: i64 = 0;
+fn EmailData__sget_TO() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_TO;
+}
+fn EmailData__sset_TO(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_TO = v_v;
+    return v_v;
+}
+let EmailData__sv_CC: i64 = 0;
+fn EmailData__sget_CC() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_CC;
+}
+fn EmailData__sset_CC(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_CC = v_v;
+    return v_v;
+}
+let EmailData__sv_BCC: i64 = 0;
+fn EmailData__sget_BCC() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_BCC;
+}
+fn EmailData__sset_BCC(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_BCC = v_v;
+    return v_v;
+}
+let EmailData__sv_SUBJECT: i64 = 0;
+fn EmailData__sget_SUBJECT() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_SUBJECT;
+}
+fn EmailData__sset_SUBJECT(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_SUBJECT = v_v;
+    return v_v;
+}
+let EmailData__sv_CONTENT: i64 = 0;
+fn EmailData__sget_CONTENT() -> i64 {
+    EmailData__clinit();
+    return EmailData__sv_CONTENT;
+}
+fn EmailData__sset_CONTENT(i64 v_v) -> i64 {
+    EmailData__clinit();
+    EmailData__sv_CONTENT = v_v;
+    return v_v;
+}
+fn EmailData__clinit() -> i64 {
+    if EmailData__sinit != 0 {
+        return 0;
+    }
+    EmailData__sinit = 1;
+    Object__clinit();
+    EmailData__sv_SERVER = jr_str(jr_lit("EMAIL_SERVER"));
+    EmailData__sv_NAME = jr_str(jr_lit("EMAIL_NAME"));
+    EmailData__sv_FROM = jr_str(jr_lit("EMAIL_FROM"));
+    EmailData__sv_TO = jr_str(jr_lit("EMAIL_TO"));
+    EmailData__sv_CC = jr_str(jr_lit("EMAIL_CC"));
+    EmailData__sv_BCC = jr_str(jr_lit("EMAIL_BCC"));
+    EmailData__sv_SUBJECT = jr_str(jr_lit("EMAIL_SUBJECT"));
+    EmailData__sv_CONTENT = jr_str(jr_lit("EMAIL_CONTENT"));
+    return 0;
+}
+fn EmailData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn EmailData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    EmailData__initFields(v_this);
+    return 0;
+}
+fn EmailData__new_0() -> i64 {
+    EmailData__clinit();
+    v_this: i64 = jnew(jcid_EmailData, jsize_EmailData);
+    EmailData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

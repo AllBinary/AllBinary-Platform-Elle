@@ -1,0 +1,35 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass BasicArrayListCacheableInterfaceFactory extends Object implements CacheableInterfaceFactoryInterface
+let BasicArrayListCacheableInterfaceFactory__sinit: i64 = 0;
+fn BasicArrayListCacheableInterfaceFactory__clinit() -> i64 {
+    if BasicArrayListCacheableInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    BasicArrayListCacheableInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BasicArrayListCacheableInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicArrayListCacheableInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicArrayListCacheableInterfaceFactory__initFields(v_this);
+}
+fn BasicArrayListCacheableInterfaceFactory__new_0() -> i64 {
+    BasicArrayListCacheableInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_BasicArrayListCacheableInterfaceFactory, jsize_BasicArrayListCacheableInterfaceFactory);
+    BasicArrayListCacheableInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    return BasicArrayListCacheable__new_0();
+}
+

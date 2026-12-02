@@ -1,0 +1,69 @@
+// jpackage org.allbinary.image
+// jclass ImageFactory extends Object
+let ImageFactory__sinit: i64 = 0;
+let ImageFactory__sv_instance: i64 = 0;
+fn ImageFactory__sget_instance() -> i64 {
+    ImageFactory__clinit();
+    return ImageFactory__sv_instance;
+}
+fn ImageFactory__sset_instance(i64 v_v) -> i64 {
+    ImageFactory__clinit();
+    ImageFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ImageFactory__clinit() -> i64 {
+    if ImageFactory__sinit != 0 {
+        return 0;
+    }
+    ImageFactory__sinit = 1;
+    Object__clinit();
+    ImageFactory__sv_instance = ImageFactory__new_0();
+    return 0;
+}
+fn ImageFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageFactory__initFields(v_this);
+}
+fn ImageFactory__new_0() -> i64 {
+    ImageFactory__clinit();
+    v_this: i64 = jnew(jcid_ImageFactory, jsize_ImageFactory);
+    ImageFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageFactory__s_getInstance_0() -> i64 {
+    ImageFactory__clinit();
+    return ImageFactory__sget_instance();
+}
+fn ImageFactory__m_createImageUrl_1__pS(i64 v_this, i64 p_url) -> i64 {
+    l_url: i64 = p_url;
+    return Image__s_createImage_1(l_url);
+}
+fn ImageFactory__m_createImage_3__pSII(i64 v_this, i64 p_caller, i64 p_width, i64 p_height) -> i64 {
+    l_caller: i64 = p_caller;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    return Image__s_createImageWH_2__hII(l_width, l_height);
+}
+fn ImageFactory__m_createImageFromInputStream_2__pOO(i64 v_this, i64 p_key, i64 p_inputStream) -> i64 {
+    l_key: i64 = p_key;
+    l_inputStream: i64 = p_inputStream;
+    l_image: i64 = Image__s_createImageFromInputStream_1__hO(l_inputStream);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_image;
+}
+fn ImageFactory__m_createImageFromInputStream_1__pO(i64 v_this, i64 p_inputStream) -> i64 {
+    l_inputStream: i64 = p_inputStream;
+    return Image__s_createImageFromInputStream_1__hO(l_inputStream);
+}
+

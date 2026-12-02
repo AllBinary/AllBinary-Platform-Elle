@@ -1,0 +1,37 @@
+// jpackage org.eclipse.swt.graphics
+// jclass Resource extends Object
+let Resource__sinit: i64 = 0;
+fn Resource__clinit() -> i64 {
+    if Resource__sinit != 0 {
+        return 0;
+    }
+    Resource__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Resource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Resource__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return Resource__initFields(v_this);
+}
+fn Resource__new_0() -> i64 {
+    Resource__clinit();
+    v_this: i64 = jnew(jcid_Resource, jsize_Resource);
+    Resource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Resource__m_dispose_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn Resource__m_isDisposed_0(i64 v_this) -> i64 {
+    return 0;
+}
+

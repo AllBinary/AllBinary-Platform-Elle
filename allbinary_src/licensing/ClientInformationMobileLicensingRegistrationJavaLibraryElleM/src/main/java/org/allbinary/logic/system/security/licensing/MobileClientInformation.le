@@ -1,0 +1,102 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass MobileClientInformation extends AbeClientInformation
+let MobileClientInformation__sinit: i64 = 0;
+let MobileClientInformation__sv_DESC: i64 = 0;
+fn MobileClientInformation__sget_DESC() -> i64 {
+    MobileClientInformation__clinit();
+    return MobileClientInformation__sv_DESC;
+}
+fn MobileClientInformation__sset_DESC(i64 v_v) -> i64 {
+    MobileClientInformation__clinit();
+    MobileClientInformation__sv_DESC = v_v;
+    return v_v;
+}
+let MobileClientInformation__sv_ANDROID_DESC: i64 = 0;
+fn MobileClientInformation__sget_ANDROID_DESC() -> i64 {
+    MobileClientInformation__clinit();
+    return MobileClientInformation__sv_ANDROID_DESC;
+}
+fn MobileClientInformation__sset_ANDROID_DESC(i64 v_v) -> i64 {
+    MobileClientInformation__clinit();
+    MobileClientInformation__sv_ANDROID_DESC = v_v;
+    return v_v;
+}
+fn MobileClientInformation__clinit() -> i64 {
+    if MobileClientInformation__sinit != 0 {
+        return 0;
+    }
+    MobileClientInformation__sinit = 1;
+    AbeClientInformation__clinit();
+    MobileClientInformation__sv_DESC = jr_str(jr_lit("Mobile"));
+    MobileClientInformation__sv_ANDROID_DESC = jr_concat(jr_str(jr_lit("Android")), MobileClientInformation__sget_DESC());
+    return 0;
+}
+fn MobileClientInformation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MobileClientInformation__init_4(i64 v_this, i64 p_name, i64 p_version, i64 p_specialName, i64 p_shortName) -> i64 {
+    l_name: i64 = p_name;
+    l_version: i64 = p_version;
+    l_specialName: i64 = p_specialName;
+    l_shortName: i64 = p_shortName;
+    AbeClientInformation__init_4(v_this, l_name, l_version, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName);
+    if jexc != 0 {
+        return 0;
+    }
+    MobileClientInformation__initFields(v_this);
+    l_string: i64 = jm_getSpecialName_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_number: i64 = jm_substring_1__hI(l_string, ji(jm_length_0(l_string) - 1));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(Integer__s_getInteger_1__hS(l_number) == 0) {
+        jm_setHardSale_1__hZ(v_this, 0);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_isHardSale_0(v_this)) {
+        jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(v_this), jr_str(jr_lit("Use Hard Coded Selling")), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(v_this), jr_str(jr_lit("Don~0027t Use Hard Coded Selling")), v_this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn MobileClientInformation__new_4(i64 p_name, i64 p_version, i64 p_specialName, i64 p_shortName) -> i64 {
+    MobileClientInformation__clinit();
+    v_this: i64 = jnew(jcid_MobileClientInformation, jsize_MobileClientInformation);
+    MobileClientInformation__init_4(v_this, p_name, p_version, p_specialName, p_shortName);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MobileClientInformation__m_toHashtable_0(i64 v_this) -> i64 {
+    l_hashtable: i64 = AbeClientInformation__m_toHashtable_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_registrationConfiguration: i64 = RegistrationConfiguration__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashtable, jgetf_NAME(l_registrationConfiguration), jm_getRegistrationCode_0(l_registrationConfiguration));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_hashtable;
+}
+

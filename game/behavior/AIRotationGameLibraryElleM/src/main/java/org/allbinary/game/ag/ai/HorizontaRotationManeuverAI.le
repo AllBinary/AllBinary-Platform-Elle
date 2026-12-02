@@ -1,0 +1,242 @@
+// jpackage org.allbinary.game.ag.ai
+// jclass HorizontaRotationManeuverAI extends BasicAI implements ArtificialIntelligenceTransitionInterface
+// jfield HorizontaRotationManeuverAI circularIndexUtil currentSpeedDivisor rotationAnimationInterface baseVelocityInterface velocityInterface
+let HorizontaRotationManeuverAI__sinit: i64 = 0;
+fn HorizontaRotationManeuverAI__clinit() -> i64 {
+    if HorizontaRotationManeuverAI__sinit != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__sinit = 1;
+    BasicAI__clinit();
+    return 0;
+}
+fn HorizontaRotationManeuverAI__initFields(i64 v_this) -> i64 {
+    HorizontaRotationManeuverAI__uset_circularIndexUtil(v_this, CircularIndexUtil__s_createInstanceAt_2__hII(10, Integer__sget_MAX_VALUE()));
+    if jexc != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__uset_currentSpeedDivisor(v_this, 5);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__init_2(i64 v_this, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+    l_ownerLayerInterface: i64 = p_ownerLayerInterface;
+    l_gameInput: i64 = p_gameInput;
+    BasicAI__init_2(v_this, l_ownerLayerInterface, l_gameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__initFields(v_this);
+    l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__uset_rotationAnimationInterface(v_this, jm_getRotationAnimationInterface_0(l_rotationAnimationInterfaceCompositeInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    l_velocityInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__uset_baseVelocityInterface(v_this, jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    HorizontaRotationManeuverAI__uset_velocityInterface(v_this, HorizontaRotationManeuverAI__uget_baseVelocityInterface(v_this));
+    l_rotationAnimationInterface: i64 = HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this);
+    l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__new_2(i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+    HorizontaRotationManeuverAI__clinit();
+    v_this: i64 = jnew(jcid_HorizontaRotationManeuverAI, jsize_HorizontaRotationManeuverAI);
+    HorizontaRotationManeuverAI__init_2(v_this, p_ownerLayerInterface, p_gameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HorizontaRotationManeuverAI__m_transition_0(i64 v_this) -> i64 {
+    l_rotationAnimationInterface: i64 = HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this);
+    l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_allbinaryLayer: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setPosition_3__hIII(l_allbinaryLayer, jm_getXP_0(l_allbinaryLayer), 1, jm_getZP_0(l_allbinaryLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    l_rotationAnimationInterface: i64 = HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this);
+    l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    l_frame: i64 = jm_getFrame_0(HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(ji(jm_getXP_0(l_ownerLayerInterface) - jm_getWidth_0(l_ownerLayerInterface)) <= 0) && jt(l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))) {
+        jm_reverse_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_drop_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(ji(jm_getX2_0(l_ownerLayerInterface) + jm_getWidth_0(l_ownerLayerInterface)) > jm_getLastWidth_0(l_displayInfo)) && jt(l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)))) {
+        jm_reverse_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_accelerate_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_drop_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_index: i64 = jm_getIndex_0(HorizontaRotationManeuverAI__uget_circularIndexUtil(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jirem(l_index, HorizontaRotationManeuverAI__uget_currentSpeedDivisor(v_this)) == 0) && jt(jirem(l_index, 2) == 0)) {
+        BasicAI__m_processKeyAI_1__hU(v_this, Canvas__sget_UP());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_limitMaxXYVelocity_1__hI(HorizontaRotationManeuverAI__uget_velocityInterface(v_this), jidiv(jm_getMaxForwardVelocity_0(HorizontaRotationManeuverAI__uget_velocityInterface(v_this)), HorizontaRotationManeuverAI__uget_currentSpeedDivisor(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_next_0(HorizontaRotationManeuverAI__uget_circularIndexUtil(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))) {
+        BasicAI__m_processKeyAI_1__hI(v_this, Canvas__sget_KEY_NUM0());
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))) {
+        BasicAI__m_processKeyAI_1__hI(v_this, Canvas__sget_KEY_POUND());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__m_reverse_0(i64 v_this) -> i64 {
+    l_rotationAnimationInterface: i64 = HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this);
+    l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    l_frame: i64 = jm_getFrame_0(HorizontaRotationManeuverAI__uget_rotationAnimationInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))) {
+        l_rotationAnimationInterfaceCompositeInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_zero_0(HorizontaRotationManeuverAI__uget_baseVelocityInterface(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jt(l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))) {
+        l_rotationAnimationInterfaceCompositeInterface_d1: i64 = jm_getOwnerLayerInterface_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface_d1, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_zero_0(HorizontaRotationManeuverAI__uget_baseVelocityInterface(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__m_accelerate_0(i64 v_this) -> i64 {
+    if jt(HorizontaRotationManeuverAI__uget_currentSpeedDivisor(v_this) > 1) {
+        HorizontaRotationManeuverAI__uset_currentSpeedDivisor(v_this, ji(HorizontaRotationManeuverAI__uget_currentSpeedDivisor(v_this) - 1));
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__m_drop_0(i64 v_this) -> i64 {
+    l_displayInfo: i64 = DisplayInfoSingleton__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_y: i64 = jm_getYP_0(l_ownerLayerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(ji(jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface)) > jm_getLastHeight_0(l_displayInfo)) {
+        l_y = 0;
+    } else {
+        l_y = ji(l_y + ji(jm_getHeight_0(l_ownerLayerInterface) + 1));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HorizontaRotationManeuverAI__m_getId_0(i64 v_this) -> i64 {
+    return ArtificialIntelligence__sget_AI_ID();
+}
+

@@ -1,0 +1,36 @@
+// jpackage org.allbinary.android.input.motion
+// jclass AnalogLocationInputProcessor extends Object
+let AnalogLocationInputProcessor__sinit: i64 = 0;
+fn AnalogLocationInputProcessor__clinit() -> i64 {
+    if AnalogLocationInputProcessor__sinit != 0 {
+        return 0;
+    }
+    AnalogLocationInputProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AnalogLocationInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnalogLocationInputProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnalogLocationInputProcessor__initFields(v_this);
+}
+fn AnalogLocationInputProcessor__new_0() -> i64 {
+    AnalogLocationInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_AnalogLocationInputProcessor, jsize_AnalogLocationInputProcessor);
+    AnalogLocationInputProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnalogLocationInputProcessor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInput) -> i64 {
+    l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    l_analogLocationInput: i64 = p_analogLocationInput;
+    return 0;
+}
+

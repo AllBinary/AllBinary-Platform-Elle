@@ -1,0 +1,63 @@
+// jpackage org.allbinary.game.layer.unit
+// jclass DecalAnimationInterfaceFactory extends Object
+let DecalAnimationInterfaceFactory__sinit: i64 = 0;
+let DecalAnimationInterfaceFactory__sv_instance: i64 = 0;
+fn DecalAnimationInterfaceFactory__sget_instance() -> i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    return DecalAnimationInterfaceFactory__sv_instance;
+}
+fn DecalAnimationInterfaceFactory__sset_instance(i64 v_v) -> i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    DecalAnimationInterfaceFactory__sv_instance = v_v;
+    return v_v;
+}
+fn DecalAnimationInterfaceFactory__clinit() -> i64 {
+    if DecalAnimationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    DecalAnimationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    DecalAnimationInterfaceFactory__sv_instance = DecalAnimationInterfaceFactory__new_0();
+    return 0;
+}
+fn DecalAnimationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DecalAnimationInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DecalAnimationInterfaceFactory__initFields(v_this);
+}
+fn DecalAnimationInterfaceFactory__new_0() -> i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_DecalAnimationInterfaceFactory, jsize_DecalAnimationInterfaceFactory);
+    DecalAnimationInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DecalAnimationInterfaceFactory__s_getInstance_0() -> i64 {
+    DecalAnimationInterfaceFactory__clinit();
+    return DecalAnimationInterfaceFactory__sget_instance();
+}
+fn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(i64 v_this, i64 p_basicGameResources, i64 p_basicColor) -> i64 {
+    l_basicGameResources: i64 = p_basicGameResources;
+    l_basicColor: i64 = p_basicColor;
+    l_animationInterfaceFactoryInterface: i64 = 0;
+    if jt(l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())) {
+        l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_animationInterfaceFactoryInterface;
+}
+

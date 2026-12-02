@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass GameRunnable extends Object implements Runnable
+// jfield GameRunnable WAIT FAST waitInMillis
+let GameRunnable__sinit: i64 = 0;
+fn GameRunnable__clinit() -> i64 {
+    if GameRunnable__sinit != 0 {
+        return 0;
+    }
+    GameRunnable__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameRunnable__initFields(i64 v_this) -> i64 {
+    GameRunnable__uset_WAIT(v_this, 240);
+    if jexc != 0 {
+        return 0;
+    }
+    GameRunnable__uset_FAST(v_this, 60);
+    if jexc != 0 {
+        return 0;
+    }
+    GameRunnable__uset_waitInMillis(v_this, GameRunnable__uget_WAIT(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameRunnable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameRunnable__initFields(v_this);
+    return 0;
+}
+fn GameRunnable__new_0() -> i64 {
+    GameRunnable__clinit();
+    v_this: i64 = jnew(jcid_GameRunnable, jsize_GameRunnable);
+    GameRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameRunnable__m_run_0(i64 v_this) -> i64 {
+    jm_process_0(DisplayInfoSingleton__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameRunnable__m_processLoopSleep_0(i64 v_this) -> i64 {
+    Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

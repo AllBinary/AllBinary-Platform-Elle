@@ -1,0 +1,82 @@
+// jpackage org.allbinary.business.user.modules.customer.subscriber
+// jclass SubscriberUser extends User
+// jfield SubscriberUser subscription
+let SubscriberUser__sinit: i64 = 0;
+fn SubscriberUser__clinit() -> i64 {
+    if SubscriberUser__sinit != 0 {
+        return 0;
+    }
+    SubscriberUser__sinit = 1;
+    User__clinit();
+    return 0;
+}
+fn SubscriberUser__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SubscriberUser__init_0(i64 v_this) -> i64 {
+    User__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SubscriberUser__initFields(v_this);
+    SubscriberUser__uset_subscription(v_this, Subscription__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SubscriberUser__new_0() -> i64 {
+    SubscriberUser__clinit();
+    v_this: i64 = jnew(jcid_SubscriberUser, jsize_SubscriberUser);
+    SubscriberUser__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SubscriberUser__init_1(i64 v_this, i64 p_userHashMap) -> i64 {
+    l_userHashMap: i64 = p_userHashMap;
+    User__init_1(v_this, l_userHashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    SubscriberUser__initFields(v_this);
+    SubscriberUser__uset_subscription(v_this, Subscription__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SubscriberUser__new_1(i64 p_userHashMap) -> i64 {
+    SubscriberUser__clinit();
+    v_this: i64 = jnew(jcid_SubscriberUser, jsize_SubscriberUser);
+    SubscriberUser__init_1(v_this, p_userHashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SubscriberUser__m_validateSession_1__pO(i64 v_this, i64 p_weblisketSession) -> i64 {
+    l_weblisketSession: i64 = p_weblisketSession;
+    User__m_validateSession_1__hO(v_this, l_weblisketSession);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_updateSession_1__hO(v_this, l_weblisketSession);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SubscriberUser__m_updateSession_1__pO(i64 v_this, i64 p_weblisketSession) -> i64 {
+    l_weblisketSession: i64 = p_weblisketSession;
+    jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SubscriberUser__m_isSessionValid_0(i64 v_this) -> i64 {
+    return jm_isSubscribed_0(SubscriberUser__uget_subscription(v_this));
+}
+

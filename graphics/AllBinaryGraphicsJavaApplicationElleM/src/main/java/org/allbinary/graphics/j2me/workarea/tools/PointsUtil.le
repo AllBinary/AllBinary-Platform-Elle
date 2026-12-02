@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.j2me.workarea.tools
+// jclass PointsUtil extends Object
+let PointsUtil__sinit: i64 = 0;
+let PointsUtil__sv_instance: i64 = 0;
+fn PointsUtil__sget_instance() -> i64 {
+    PointsUtil__clinit();
+    return PointsUtil__sv_instance;
+}
+fn PointsUtil__sset_instance(i64 v_v) -> i64 {
+    PointsUtil__clinit();
+    PointsUtil__sv_instance = v_v;
+    return v_v;
+}
+fn PointsUtil__clinit() -> i64 {
+    if PointsUtil__sinit != 0 {
+        return 0;
+    }
+    PointsUtil__sinit = 1;
+    Object__clinit();
+    PointsUtil__sv_instance = PointsUtil__new_0();
+    return 0;
+}
+fn PointsUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PointsUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PointsUtil__initFields(v_this);
+}
+fn PointsUtil__new_0() -> i64 {
+    PointsUtil__clinit();
+    v_this: i64 = jnew(jcid_PointsUtil, jsize_PointsUtil);
+    PointsUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PointsUtil__s_getInstance_0() -> i64 {
+    PointsUtil__clinit();
+    return PointsUtil__sget_instance();
+}
+fn PointsUtil__m_doTransforms_3__pOOO(i64 v_this, i64 p_pointVector, i64 p_angle, i64 p_fulcrumPoint) -> i64 {
+    l_pointVector: i64 = p_pointVector;
+    l_angle: i64 = p_angle;
+    l_fulcrumPoint: i64 = p_fulcrumPoint;
+    return jm_getListAtAngle_4__hIIOU(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
+}
+

@@ -1,0 +1,59 @@
+// jpackage org.allbinary.business.init
+// jclass InitInfo2 extends Object
+// jfield InitInfo2 directory
+let InitInfo2__sinit: i64 = 0;
+let InitInfo2__sv_instance: i64 = 0;
+fn InitInfo2__sget_instance() -> i64 {
+    InitInfo2__clinit();
+    return InitInfo2__sv_instance;
+}
+fn InitInfo2__sset_instance(i64 v_v) -> i64 {
+    InitInfo2__clinit();
+    InitInfo2__sv_instance = v_v;
+    return v_v;
+}
+fn InitInfo2__clinit() -> i64 {
+    if InitInfo2__sinit != 0 {
+        return 0;
+    }
+    InitInfo2__sinit = 1;
+    Object__clinit();
+    InitInfo2__sv_instance = InitInfo2__new_0();
+    return 0;
+}
+fn InitInfo2__initFields(i64 v_this) -> i64 {
+    InitInfo2__uset_directory(v_this, Directory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InitInfo2__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return InitInfo2__initFields(v_this);
+}
+fn InitInfo2__new_0() -> i64 {
+    InitInfo2__clinit();
+    v_this: i64 = jnew(jcid_InitInfo2, jsize_InitInfo2);
+    InitInfo2__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InitInfo2__s_getInstance_0() -> i64 {
+    InitInfo2__clinit();
+    return InitInfo2__sget_instance();
+}
+fn InitInfo2__m_isTestHtmlPathValid_1__pO(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    return jm_create_1__hO(InitInfo2__uget_directory(v_this), l_value);
+}
+fn InitInfo2__m_isMainPathValid_1__pO(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    return jm_create_1__hO(InitInfo2__uget_directory(v_this), l_value);
+}
+

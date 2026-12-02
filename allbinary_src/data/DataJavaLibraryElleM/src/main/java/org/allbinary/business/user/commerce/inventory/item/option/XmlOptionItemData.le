@@ -1,0 +1,53 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.option
+// jclass XmlOptionItemData extends Object
+let XmlOptionItemData__sinit: i64 = 0;
+let XmlOptionItemData__sv_XML_FILE_STATUS: i64 = 0;
+fn XmlOptionItemData__sget_XML_FILE_STATUS() -> i64 {
+    XmlOptionItemData__clinit();
+    return XmlOptionItemData__sv_XML_FILE_STATUS;
+}
+fn XmlOptionItemData__sset_XML_FILE_STATUS(i64 v_v) -> i64 {
+    XmlOptionItemData__clinit();
+    XmlOptionItemData__sv_XML_FILE_STATUS = v_v;
+    return v_v;
+}
+let XmlOptionItemData__sv_OPTION_XML_FILE: i64 = 0;
+fn XmlOptionItemData__sget_OPTION_XML_FILE() -> i64 {
+    XmlOptionItemData__clinit();
+    return XmlOptionItemData__sv_OPTION_XML_FILE;
+}
+fn XmlOptionItemData__sset_OPTION_XML_FILE(i64 v_v) -> i64 {
+    XmlOptionItemData__clinit();
+    XmlOptionItemData__sv_OPTION_XML_FILE = v_v;
+    return v_v;
+}
+fn XmlOptionItemData__clinit() -> i64 {
+    if XmlOptionItemData__sinit != 0 {
+        return 0;
+    }
+    XmlOptionItemData__sinit = 1;
+    Object__clinit();
+    XmlOptionItemData__sv_XML_FILE_STATUS = jr_str(jr_lit("XMLOPTIONITEM_XML_FILE_STATUS"));
+    XmlOptionItemData__sv_OPTION_XML_FILE = jr_str(jr_lit("XMLOPTIONITEM_OPTION_XML_FILE"));
+    return 0;
+}
+fn XmlOptionItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn XmlOptionItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return XmlOptionItemData__initFields(v_this);
+}
+fn XmlOptionItemData__new_0() -> i64 {
+    XmlOptionItemData__clinit();
+    v_this: i64 = jnew(jcid_XmlOptionItemData, jsize_XmlOptionItemData);
+    XmlOptionItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

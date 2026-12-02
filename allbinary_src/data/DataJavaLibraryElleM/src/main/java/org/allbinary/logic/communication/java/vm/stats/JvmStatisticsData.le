@@ -1,0 +1,164 @@
+// jpackage org.allbinary.logic.communication.java.vm.stats
+// jclass JvmStatisticsData extends Object
+let JvmStatisticsData__sinit: i64 = 0;
+let JvmStatisticsData__sv_JVM_STATISTICS: i64 = 0;
+fn JvmStatisticsData__sget_JVM_STATISTICS() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_JVM_STATISTICS;
+}
+fn JvmStatisticsData__sset_JVM_STATISTICS(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_NAME: i64 = 0;
+fn JvmStatisticsData__sget_NAME() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NAME;
+}
+fn JvmStatisticsData__sset_NAME(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NAME = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_TOTAL_MEMORY_BYTES: i64 = 0;
+fn JvmStatisticsData__sget_TOTAL_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_BYTES;
+}
+fn JvmStatisticsData__sset_TOTAL_MEMORY_BYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES: i64 = 0;
+fn JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES;
+}
+fn JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES: i64 = 0;
+fn JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES;
+}
+fn JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_FREE_MEMORY_BYTES: i64 = 0;
+fn JvmStatisticsData__sget_FREE_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_BYTES;
+}
+fn JvmStatisticsData__sset_FREE_MEMORY_BYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES: i64 = 0;
+fn JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES;
+}
+fn JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES: i64 = 0;
+fn JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES;
+}
+fn JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_MAX_MEMORY_BYTES: i64 = 0;
+fn JvmStatisticsData__sget_MAX_MEMORY_BYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_BYTES;
+}
+fn JvmStatisticsData__sset_MAX_MEMORY_BYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES: i64 = 0;
+fn JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES;
+}
+fn JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES: i64 = 0;
+fn JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES;
+}
+fn JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = v_v;
+    return v_v;
+}
+let JvmStatisticsData__sv_NUMBER_OF_THREADS: i64 = 0;
+fn JvmStatisticsData__sget_NUMBER_OF_THREADS() -> i64 {
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NUMBER_OF_THREADS;
+}
+fn JvmStatisticsData__sset_NUMBER_OF_THREADS(i64 v_v) -> i64 {
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = v_v;
+    return v_v;
+}
+fn JvmStatisticsData__clinit() -> i64 {
+    if JvmStatisticsData__sinit != 0 {
+        return 0;
+    }
+    JvmStatisticsData__sinit = 1;
+    Object__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = jr_str(jr_lit("JVM_STATISTICS_"));
+    JvmStatisticsData__sv_NAME = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("NAME")));
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("TOTAL_MEMORY_BYTES")));
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("TOTAL_MEMORY_KILOBYTES")));
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("TOTAL_MEMORY_MEGABYTES")));
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("FREE_MEMORY_BYTES")));
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("FREE_MEMORY_KILOBYTES")));
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("FREE_MEMORY_MEGABYTES")));
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("MAX_MEMORY_BYTES")));
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("MAX_MEMORY_KILOBYTES")));
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("MAX_MEMORY_MEGABYTES")));
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit("NUMBER_OF_THREADS")));
+    return 0;
+}
+fn JvmStatisticsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn JvmStatisticsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    JvmStatisticsData__initFields(v_this);
+    return 0;
+}
+fn JvmStatisticsData__new_0() -> i64 {
+    JvmStatisticsData__clinit();
+    v_this: i64 = jnew(jcid_JvmStatisticsData, jsize_JvmStatisticsData);
+    JvmStatisticsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

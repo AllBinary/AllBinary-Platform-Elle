@@ -1,0 +1,72 @@
+// jpackage org.allbinary.data.tables.advertisement.campaign.internal
+// jclass AdvertisementCampaignInternalEntityFactory extends Object
+let AdvertisementCampaignInternalEntityFactory__sinit: i64 = 0;
+let AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME: i64 = 0;
+fn AdvertisementCampaignInternalEntityFactory__sget_CLASSNAME() -> i64 {
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    return AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME;
+}
+fn AdvertisementCampaignInternalEntityFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+fn AdvertisementCampaignInternalEntityFactory__clinit() -> i64 {
+    if AdvertisementCampaignInternalEntityFactory__sinit != 0 {
+        return 0;
+    }
+    AdvertisementCampaignInternalEntityFactory__sinit = 1;
+    Object__clinit();
+    AdvertisementCampaignInternalEntityFactory__sv_CLASSNAME = jr_str(jr_lit("org.allbinary.data.tables.AdvertisementCampaignEntity"));
+    return 0;
+}
+fn AdvertisementCampaignInternalEntityFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdvertisementCampaignInternalEntityFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementCampaignInternalEntityFactory__initFields(v_this);
+    return 0;
+}
+fn AdvertisementCampaignInternalEntityFactory__new_0() -> i64 {
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementCampaignInternalEntityFactory, jsize_AdvertisementCampaignInternalEntityFactory);
+    AdvertisementCampaignInternalEntityFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdvertisementCampaignInternalEntityFactory__s_getInstance_0() -> i64 {
+    AdvertisementCampaignInternalEntityFactory__clinit();
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    while true {
+        return AdvertisementCampaignInternalEntity__new_0();
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("AdvertisementCampaignEntityFactory")), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

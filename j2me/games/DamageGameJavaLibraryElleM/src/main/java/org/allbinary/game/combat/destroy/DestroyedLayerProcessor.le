@@ -1,0 +1,121 @@
+// jpackage org.allbinary.game.combat.destroy
+// jclass DestroyedLayerProcessor extends BasicLayerProcessor
+let DestroyedLayerProcessor__sinit: i64 = 0;
+let DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR: i64 = 0;
+fn DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR() -> i64 {
+    DestroyedLayerProcessor__clinit();
+    return DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR;
+}
+fn DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(i64 v_v) -> i64 {
+    DestroyedLayerProcessor__clinit();
+    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = v_v;
+    return v_v;
+}
+fn DestroyedLayerProcessor__clinit() -> i64 {
+    if DestroyedLayerProcessor__sinit != 0 {
+        return 0;
+    }
+    DestroyedLayerProcessor__sinit = 1;
+    BasicLayerProcessor__clinit();
+    DestroyedLayerProcessor__sv_DESTROYED_LAYER_PROCESSOR = BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR();
+    return 0;
+}
+fn DestroyedLayerProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DestroyedLayerProcessor__init_0(i64 v_this) -> i64 {
+    BasicLayerProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DestroyedLayerProcessor__initFields(v_this);
+    return 0;
+}
+fn DestroyedLayerProcessor__new_0() -> i64 {
+    DestroyedLayerProcessor__clinit();
+    v_this: i64 = jnew(jcid_DestroyedLayerProcessor, jsize_DestroyedLayerProcessor);
+    DestroyedLayerProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DestroyedLayerProcessor__s_init_0() -> i64 {
+    DestroyedLayerProcessor__clinit();
+    DestroyedLayerProcessor__sset_DESTROYED_LAYER_PROCESSOR(DestroyedLayerProcessor__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DestroyedLayerProcessor__s_getInstance_0() -> i64 {
+    DestroyedLayerProcessor__clinit();
+    return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
+}
+fn DestroyedLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    l_list: i64 = jm_getList_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    l_destroyedEventHandler: i64 = DestroyedEventHandler__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_destroyEventCircularStaticPool: i64 = DestroyEventCircularStaticPool__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_destroyedEvent: i64 = 0;
+    l_layerInterface: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N74046: i64 = 1;
+        while true {
+            if v_jfirst_N74046 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N74046 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_layerInterfaceCanBeNull: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_layerInterfaceCanBeNull != 0) {
+                l_layerInterface = l_layerInterfaceCanBeNull;
+                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+                if jexc != 0 {
+                    break;
+                }
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+                if jexc != 0 {
+                    break;
+                }
+                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+                if jexc != 0 {
+                    break;
+                }
+            } else {
+                l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_clear_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

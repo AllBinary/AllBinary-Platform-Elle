@@ -1,0 +1,54 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LockableFeatureFactory extends Object
+// jfield LockableFeatureFactory list
+let LockableFeatureFactory__sinit: i64 = 0;
+let LockableFeatureFactory__sv_instance: i64 = 0;
+fn LockableFeatureFactory__sget_instance() -> i64 {
+    LockableFeatureFactory__clinit();
+    return LockableFeatureFactory__sv_instance;
+}
+fn LockableFeatureFactory__sset_instance(i64 v_v) -> i64 {
+    LockableFeatureFactory__clinit();
+    LockableFeatureFactory__sv_instance = v_v;
+    return v_v;
+}
+fn LockableFeatureFactory__clinit() -> i64 {
+    if LockableFeatureFactory__sinit != 0 {
+        return 0;
+    }
+    LockableFeatureFactory__sinit = 1;
+    Object__clinit();
+    LockableFeatureFactory__sv_instance = LockableFeatureFactory__new_0();
+    return 0;
+}
+fn LockableFeatureFactory__initFields(i64 v_this) -> i64 {
+    LockableFeatureFactory__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LockableFeatureFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LockableFeatureFactory__initFields(v_this);
+}
+fn LockableFeatureFactory__new_0() -> i64 {
+    LockableFeatureFactory__clinit();
+    v_this: i64 = jnew(jcid_LockableFeatureFactory, jsize_LockableFeatureFactory);
+    LockableFeatureFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LockableFeatureFactory__s_getInstance_0() -> i64 {
+    LockableFeatureFactory__clinit();
+    return LockableFeatureFactory__sget_instance();
+}
+fn LockableFeatureFactory__m_getList_0(i64 v_this) -> i64 {
+    return LockableFeatureFactory__uget_list(v_this);
+}
+

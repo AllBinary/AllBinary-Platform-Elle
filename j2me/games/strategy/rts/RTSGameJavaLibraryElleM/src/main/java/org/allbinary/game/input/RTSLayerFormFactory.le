@@ -1,0 +1,39 @@
+// jpackage org.allbinary.game.input
+// jclass RTSLayerFormFactory extends Object implements RTSLayerFormFactoryInterface
+let RTSLayerFormFactory__sinit: i64 = 0;
+fn RTSLayerFormFactory__clinit() -> i64 {
+    if RTSLayerFormFactory__sinit != 0 {
+        return 0;
+    }
+    RTSLayerFormFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RTSLayerFormFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RTSLayerFormFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RTSLayerFormFactory__initFields(v_this);
+}
+fn RTSLayerFormFactory__new_0() -> i64 {
+    RTSLayerFormFactory__clinit();
+    v_this: i64 = jnew(jcid_RTSLayerFormFactory, jsize_RTSLayerFormFactory);
+    RTSLayerFormFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RTSLayerFormFactory__m_getInstance_1__pO(i64 v_this, i64 p_rtsLayer) -> i64 {
+    l_rtsLayer: i64 = p_rtsLayer;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

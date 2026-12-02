@@ -1,0 +1,52 @@
+// jpackage org.allbinary.game.ag.layer.pickup.life
+// jclass LifeResources extends Object
+// jfield LifeResources RESOURCE
+let LifeResources__sinit: i64 = 0;
+let LifeResources__sv_SINGLETON: i64 = 0;
+fn LifeResources__sget_SINGLETON() -> i64 {
+    LifeResources__clinit();
+    return LifeResources__sv_SINGLETON;
+}
+fn LifeResources__sset_SINGLETON(i64 v_v) -> i64 {
+    LifeResources__clinit();
+    LifeResources__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn LifeResources__clinit() -> i64 {
+    if LifeResources__sinit != 0 {
+        return 0;
+    }
+    LifeResources__sinit = 1;
+    Object__clinit();
+    LifeResources__sv_SINGLETON = LifeResources__new_0();
+    return 0;
+}
+fn LifeResources__initFields(i64 v_this) -> i64 {
+    LifeResources__uset_RESOURCE(v_this, jr_str(jr_lit("life_drop_20_by_20.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LifeResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LifeResources__initFields(v_this);
+    return 0;
+}
+fn LifeResources__new_0() -> i64 {
+    LifeResources__clinit();
+    v_this: i64 = jnew(jcid_LifeResources, jsize_LifeResources);
+    LifeResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LifeResources__s_getInstance_0() -> i64 {
+    LifeResources__clinit();
+    return LifeResources__sget_SINGLETON();
+}
+

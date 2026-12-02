@@ -1,0 +1,145 @@
+// jpackage org.allbinary.graphics.threed
+// jclass SWTJOGLProcessor extends Object implements Runnable
+let SWTJOGLProcessor__sinit: i64 = 0;
+let SWTJOGLProcessor__sv_instance: i64 = 0;
+fn SWTJOGLProcessor__sget_instance() -> i64 {
+    SWTJOGLProcessor__clinit();
+    return SWTJOGLProcessor__sv_instance;
+}
+fn SWTJOGLProcessor__sset_instance(i64 v_v) -> i64 {
+    SWTJOGLProcessor__clinit();
+    SWTJOGLProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn SWTJOGLProcessor__clinit() -> i64 {
+    if SWTJOGLProcessor__sinit != 0 {
+        return 0;
+    }
+    SWTJOGLProcessor__sinit = 1;
+    Object__clinit();
+    SWTJOGLProcessor__sv_instance = SWTJOGLProcessor__new_0();
+    return 0;
+}
+fn SWTJOGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SWTJOGLProcessor__initFields(v_this);
+}
+fn SWTJOGLProcessor__new_0() -> i64 {
+    SWTJOGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_SWTJOGLProcessor, jsize_SWTJOGLProcessor);
+    SWTJOGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SWTJOGLProcessor__s_getInstance_0() -> i64 {
+    SWTJOGLProcessor__clinit();
+    return SWTJOGLProcessor__sget_instance();
+}
+fn SWTJOGLProcessor__m_init_2__pOO(i64 v_this, i64 p_display, i64 p_comp) -> i64 {
+    l_display: i64 = p_display;
+    l_comp: i64 = p_comp;
+    return 0;
+}
+fn SWTJOGLProcessor__m_isHolderCreated_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn SWTJOGLProcessor__m_setRenderer_1__pO(i64 v_this, i64 p_renderer) -> i64 {
+    l_renderer: i64 = p_renderer;
+    return 0;
+}
+fn SWTJOGLProcessor__m_isJOGL_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_createSurface_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_onSurfaceCreated_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(i64 v_this, i64 p_event) -> i64 {
+    l_event: i64 = p_event;
+    return 0;
+}
+fn SWTJOGLProcessor__m_onSurfaceChanged_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII(i64 v_this, i64 p_width, i64 p_height) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    return 0;
+}
+fn SWTJOGLProcessor__m_addListener_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_addListeners_1__pO(i64 v_this, i64 p_midlet) -> i64 {
+    l_midlet: i64 = p_midlet;
+    return 0;
+}
+fn SWTJOGLProcessor__m_run_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_clear_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SWTJOGLProcessor__m_setCustom_3__pIID(i64 v_this, i64 p_width, i64 p_height, i64 p_ratio) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_ratio: i64 = p_ratio;
+    return 0;
+}
+fn SWTJOGLProcessor__m_setRatioProcessor_1__pO(i64 v_this, i64 p_ratioProcessor) -> i64 {
+    l_ratioProcessor: i64 = p_ratioProcessor;
+    return 0;
+}
+fn SWTJOGLProcessor__m_isPortraitRatioProcessor_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn SWTJOGLProcessor__m_charWidth_2__pOC(i64 v_this, i64 p_font, i64 p_ch) -> i64 {
+    l_font: i64 = p_font;
+    l_ch: i64 = p_ch;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SWTJOGLProcessor__m_charsWidth_4__pOAII(i64 v_this, i64 p_font, i64 p_ch, i64 p_offset, i64 p_length) -> i64 {
+    l_font: i64 = p_font;
+    l_ch: i64 = p_ch;
+    l_offset: i64 = p_offset;
+    l_length: i64 = p_length;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SWTJOGLProcessor__m_stringWidth_2__pOS(i64 v_this, i64 p_font, i64 p_str) -> i64 {
+    l_font: i64 = p_font;
+    l_str: i64 = p_str;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SWTJOGLProcessor__m_substringWidth_4__pOSII(i64 v_this, i64 p_font, i64 p_str, i64 p_offset, i64 p_len) -> i64 {
+    l_font: i64 = p_font;
+    l_str: i64 = p_str;
+    l_offset: i64 = p_offset;
+    l_len: i64 = p_len;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

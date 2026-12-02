@@ -1,0 +1,46 @@
+// jpackage org.allbinary.device
+// jclass OpenGLESNullGraphicsFactory extends Object
+let OpenGLESNullGraphicsFactory__sinit: i64 = 0;
+let OpenGLESNullGraphicsFactory__sv_instance: i64 = 0;
+fn OpenGLESNullGraphicsFactory__sget_instance() -> i64 {
+    OpenGLESNullGraphicsFactory__clinit();
+    return OpenGLESNullGraphicsFactory__sv_instance;
+}
+fn OpenGLESNullGraphicsFactory__sset_instance(i64 v_v) -> i64 {
+    OpenGLESNullGraphicsFactory__clinit();
+    OpenGLESNullGraphicsFactory__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLESNullGraphicsFactory__clinit() -> i64 {
+    if OpenGLESNullGraphicsFactory__sinit != 0 {
+        return 0;
+    }
+    OpenGLESNullGraphicsFactory__sinit = 1;
+    Object__clinit();
+    OpenGLESNullGraphicsFactory__sv_instance = OpenGLESGraphics__new_0();
+    return 0;
+}
+fn OpenGLESNullGraphicsFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLESNullGraphicsFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLESNullGraphicsFactory__initFields(v_this);
+}
+fn OpenGLESNullGraphicsFactory__new_0() -> i64 {
+    OpenGLESNullGraphicsFactory__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESNullGraphicsFactory, jsize_OpenGLESNullGraphicsFactory);
+    OpenGLESNullGraphicsFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESNullGraphicsFactory__s_getInstance_0() -> i64 {
+    OpenGLESNullGraphicsFactory__clinit();
+    return OpenGLESNullGraphicsFactory__sget_instance();
+}
+

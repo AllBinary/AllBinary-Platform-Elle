@@ -1,0 +1,131 @@
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass TransformInfoDomNodeView extends TransformInfoDomNode implements DomNodeInterface
+let TransformInfoDomNodeView__sinit: i64 = 0;
+fn TransformInfoDomNodeView__clinit() -> i64 {
+    if TransformInfoDomNodeView__sinit != 0 {
+        return 0;
+    }
+    TransformInfoDomNodeView__sinit = 1;
+    TransformInfoDomNode__clinit();
+    return 0;
+}
+fn TransformInfoDomNodeView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformInfoDomNodeView__init_2(i64 v_this, i64 p_transformInfoInterface, i64 p_mapping) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_mapping: i64 = p_mapping;
+    TransformInfoDomNode__init_2(v_this, l_transformInfoInterface, l_mapping);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDomNodeView__initFields(v_this);
+    return 0;
+}
+fn TransformInfoDomNodeView__new_2(i64 p_transformInfoInterface, i64 p_mapping) -> i64 {
+    TransformInfoDomNodeView__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_2(v_this, p_transformInfoInterface, p_mapping);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoDomNodeView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    TransformInfoDomNode__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDomNodeView__initFields(v_this);
+    return 0;
+}
+fn TransformInfoDomNodeView__new_1(i64 p_transformInfoInterface) -> i64 {
+    TransformInfoDomNodeView__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoDomNodeView__init_b_2(i64 v_this, i64 p_name, i64 p_mappedName) -> i64 {
+    l_name: i64 = p_name;
+    l_mappedName: i64 = p_mappedName;
+    TransformInfoDomNode__init_2(v_this, l_name, l_mappedName);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDomNodeView__initFields(v_this);
+    return 0;
+}
+fn TransformInfoDomNodeView__new_b_2(i64 p_name, i64 p_mappedName) -> i64 {
+    TransformInfoDomNodeView__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_b_2(v_this, p_name, p_mappedName);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoDomNodeView__init_b_1(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    TransformInfoDomNode__init_2(v_this, l_name, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoDomNodeView__initFields(v_this);
+    return 0;
+}
+fn TransformInfoDomNodeView__new_b_1(i64 p_name) -> i64 {
+    TransformInfoDomNodeView__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_b_1(v_this, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoDomNodeView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_subViewNode: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(l_transformInfoData));
+    if jexc != 0 {
+        return 0;
+    }
+    l_viewNameAttr: i64 = jm_createAttribute_1__hS(l_document, jgetf_NAME(l_transformInfoData));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setValue_1__hS(l_viewNameAttr, jm_getName_0(jm_getTransformInfoInterface_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_componentNodeAttributes: i64 = jm_getAttributes_0(l_subViewNode);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jm_getMappedName_0(v_this) != 0) {
+        l_mappedNameAttr: i64 = jm_createAttribute_1__hS(l_document, jgetf_MAPPED(l_transformInfoData));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setValue_1__hU(l_mappedNameAttr, jm_getMappedName_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_subViewNode;
+}
+

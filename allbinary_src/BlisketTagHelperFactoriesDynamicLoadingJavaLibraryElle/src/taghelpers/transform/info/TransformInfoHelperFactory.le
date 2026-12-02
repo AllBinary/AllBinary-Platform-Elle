@@ -1,0 +1,59 @@
+// jpackage taghelpers.transform.info
+// jclass TransformInfoHelperFactory extends Object implements TagHelperFactoryInterface
+let TransformInfoHelperFactory__sinit: i64 = 0;
+let TransformInfoHelperFactory__sv_CLASSNAME: i64 = 0;
+fn TransformInfoHelperFactory__sget_CLASSNAME() -> i64 {
+    TransformInfoHelperFactory__clinit();
+    return TransformInfoHelperFactory__sv_CLASSNAME;
+}
+fn TransformInfoHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    TransformInfoHelperFactory__clinit();
+    TransformInfoHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let TransformInfoHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn TransformInfoHelperFactory__sget_FACTORYNAME() -> i64 {
+    TransformInfoHelperFactory__clinit();
+    return TransformInfoHelperFactory__sv_FACTORYNAME;
+}
+fn TransformInfoHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    TransformInfoHelperFactory__clinit();
+    TransformInfoHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn TransformInfoHelperFactory__clinit() -> i64 {
+    if TransformInfoHelperFactory__sinit != 0 {
+        return 0;
+    }
+    TransformInfoHelperFactory__sinit = 1;
+    Object__clinit();
+    TransformInfoHelperFactory__sv_CLASSNAME = jr_str(jr_lit("taghelpers.transform.info.TransformInfoHelper"));
+    TransformInfoHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("TransformInfoHelperFactory"));
+    return 0;
+}
+fn TransformInfoHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformInfoHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformInfoHelperFactory__initFields(v_this);
+    return 0;
+}
+fn TransformInfoHelperFactory__new_0() -> i64 {
+    TransformInfoHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoHelperFactory, jsize_TransformInfoHelperFactory);
+    TransformInfoHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(TransformInfoHelperFactory__uget_FACTORYNAME(v_this), TransformInfoHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

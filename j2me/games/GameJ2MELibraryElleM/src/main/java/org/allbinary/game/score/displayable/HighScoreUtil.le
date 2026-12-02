@@ -1,0 +1,163 @@
+// jpackage org.allbinary.game.score.displayable
+// jclass HighScoreUtil extends Object implements HighScoresResultsListener
+// jfield HighScoreUtil logUtil commonStrings highScoresFactoryInterface highScoresArray highScore abeClientInformation gameInfo highScoresHelper firstTime
+let HighScoreUtil__sinit: i64 = 0;
+let HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND: i64 = 0;
+fn HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND() -> i64 {
+    HighScoreUtil__clinit();
+    return HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND;
+}
+fn HighScoreUtil__sset_SUBMIT_TEXTBOX_COMMAND(i64 v_v) -> i64 {
+    HighScoreUtil__clinit();
+    HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = v_v;
+    return v_v;
+}
+fn HighScoreUtil__clinit() -> i64 {
+    if HighScoreUtil__sinit != 0 {
+        return 0;
+    }
+    HighScoreUtil__sinit = 1;
+    Object__clinit();
+    HighScoreUtil__sv_SUBMIT_TEXTBOX_COMMAND = Command__new_4(jr_str(jr_lit("Submit")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1);
+    return 0;
+}
+fn HighScoreUtil__initFields(i64 v_this) -> i64 {
+    HighScoreUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    HighScoreUtil__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    HighScoreUtil__uset_firstTime(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreUtil__init_7(i64 v_this, i64 p_highScoresFactoryInterface, i64 p_highScoresHelper, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_cmdListener, i64 p_name, i64 p_highScore) -> i64 {
+    l_highScoresFactoryInterface: i64 = p_highScoresFactoryInterface;
+    l_highScoresHelper: i64 = p_highScoresHelper;
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_gameInfo: i64 = p_gameInfo;
+    l_cmdListener: i64 = p_cmdListener;
+    l_name: i64 = p_name;
+    l_highScore: i64 = p_highScore;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HighScoreUtil__initFields(v_this);
+    HighScoreUtil__uset_highScoresFactoryInterface(v_this, l_highScoresFactoryInterface);
+    HighScoreUtil__uset_highScoresHelper(v_this, l_highScoresHelper);
+    HighScoreUtil__uset_highScoresArray(v_this, jm_getHighScoresArray_0(HighScoreUtil__uget_highScoresHelper(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    HighScoreUtil__uset_highScore(v_this, l_highScore);
+    HighScoreUtil__uset_abeClientInformation(v_this, l_abeClientInformation);
+    HighScoreUtil__uset_gameInfo(v_this, l_gameInfo);
+    return 0;
+}
+fn HighScoreUtil__new_7(i64 p_highScoresFactoryInterface, i64 p_highScoresHelper, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_cmdListener, i64 p_name, i64 p_highScore) -> i64 {
+    HighScoreUtil__clinit();
+    v_this: i64 = jnew(jcid_HighScoreUtil, jsize_HighScoreUtil);
+    HighScoreUtil__init_7(v_this, p_highScoresFactoryInterface, p_highScoresHelper, p_abeClientInformation, p_gameInfo, p_cmdListener, p_name, p_highScore);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HighScoreUtil__m_setHighScoresArray_1__pA(i64 v_this, i64 p_highScoresArray) -> i64 {
+    l_highScoresArray: i64 = p_highScoresArray;
+    HighScoreUtil__uset_highScoresArray(v_this, l_highScoresArray);
+    HighScoreUtil__uset_firstTime(v_this, 0);
+    jm_saveHighScore_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreUtil__m_update_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    jm_save_3__hOOS(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(v_this), HighScoreUtil__uget_gameInfo(v_this), l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setName_1__hS(HighScoreUtil__uget_highScore(v_this), l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreUtil__m_saveHighScore_0(i64 v_this) -> i64 {
+    jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(v_this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(v_this)))), v_this, jr_str(jr_lit("saveHighScore")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(HighScoreUtil__uget_highScoresArray(v_this));
+    if jt(jt(HighScoreUtil__uget_firstTime(v_this)) && jt(l_size == 0)) {
+        jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(v_this), jr_str(jr_lit("Games canvas did not give us any HighScores")), v_this, jr_str(jr_lit("saveHighScore")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_fetchHighScores_2__hOO(HighScoreUtil__uget_highScoresFactoryInterface(v_this), HighScoreUtil__uget_gameInfo(v_this), v_this);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    l_highScores: i64 = 0;
+    l_highScoresAsString: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N80081: i64 = 1;
+        while true {
+            if v_jfirst_N80081 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N80081 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_addHighScore_1__hO(l_highScores, HighScoreUtil__uget_highScore(v_this));
+            if jexc != 0 {
+                break;
+            }
+            l_highScoresAsString = jm_toString_0(l_highScores);
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Added/Adding Score: "))), l_highScoresAsString)), v_this, jr_str(jr_lit("saveHighScore")));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHighScoresArray_1__hA(HighScoreUtil__uget_highScoresHelper(v_this), HighScoreUtil__uget_highScoresArray(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreUtil__m_submit_1__pO(i64 v_this, i64 p_myCanvas) -> i64 {
+    l_myCanvas: i64 = p_myCanvas;
+    l_commandListener: i64 = jm_getCustomCommandListener_0(l_myCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_commandAction_2__hOO(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

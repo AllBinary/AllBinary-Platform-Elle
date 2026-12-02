@@ -1,0 +1,84 @@
+// jpackage org.allbinary.logic.visual.dhtml.style.css
+// jclass CssElementsValidationFactory extends Object
+let CssElementsValidationFactory__sinit: i64 = 0;
+fn CssElementsValidationFactory__clinit() -> i64 {
+    if CssElementsValidationFactory__sinit != 0 {
+        return 0;
+    }
+    CssElementsValidationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CssElementsValidationFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CssElementsValidationFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CssElementsValidationFactory__initFields(v_this);
+    return 0;
+}
+fn CssElementsValidationFactory__new_0() -> i64 {
+    CssElementsValidationFactory__clinit();
+    v_this: i64 = jnew(jcid_CssElementsValidationFactory, jsize_CssElementsValidationFactory);
+    CssElementsValidationFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CssElementsValidationFactory__s_getInstance_1__pO(i64 p_cssElementStyleNodeList) -> i64 {
+    CssElementsValidationFactory__clinit();
+    l_cssElementStyleNodeList: i64 = p_cssElementStyleNodeList;
+    l_styles: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_cssElementStyleNodeList);
+    if jexc != 0 {
+        return 0;
+    }
+    l_cssElementStyleNode: i64 = 0;
+    l_cssValidationInterface: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N68173: i64 = 1;
+        while true {
+            if v_jfirst_N68173 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N68173 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_cssElementStyleNode = jm_get_1__hI(l_cssElementStyleNodeList, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode);
+            if jexc != 0 {
+                break;
+            }
+            jm_add_1__hO(l_styles, l_cssValidationInterface);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_styles;
+}
+fn CssElementsValidationFactory__s_getInstance_1__pO(i64 p_hashMap) -> i64 {
+    CssElementsValidationFactory__clinit();
+    l_hashMap: i64 = p_hashMap;
+    l_styles: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return l_styles;
+}
+

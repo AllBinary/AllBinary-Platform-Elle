@@ -1,0 +1,141 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.group
+// jclass BasicGroupItemData extends Object
+let BasicGroupItemData__sinit: i64 = 0;
+let BasicGroupItemData__sv_ITEM_ONE: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_ONE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_ONE;
+}
+fn BasicGroupItemData__sset_ITEM_ONE(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_ONE = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_TWO: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_TWO() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_TWO;
+}
+fn BasicGroupItemData__sset_ITEM_TWO(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_TWO = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_THREE: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_THREE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_THREE;
+}
+fn BasicGroupItemData__sset_ITEM_THREE(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_THREE = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_FOUR: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_FOUR() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_FOUR;
+}
+fn BasicGroupItemData__sset_ITEM_FOUR(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_FOUR = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_FIVE: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_FIVE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_FIVE;
+}
+fn BasicGroupItemData__sset_ITEM_FIVE(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_FIVE = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_SIX: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_SIX() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_SIX;
+}
+fn BasicGroupItemData__sset_ITEM_SIX(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_SIX = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_SEVEN: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_SEVEN() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_SEVEN;
+}
+fn BasicGroupItemData__sset_ITEM_SEVEN(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_SEVEN = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_EIGHT: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_EIGHT() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_EIGHT;
+}
+fn BasicGroupItemData__sset_ITEM_EIGHT(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_EIGHT = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_NINE: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_NINE() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_NINE;
+}
+fn BasicGroupItemData__sset_ITEM_NINE(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_NINE = v_v;
+    return v_v;
+}
+let BasicGroupItemData__sv_ITEM_TEN: i64 = 0;
+fn BasicGroupItemData__sget_ITEM_TEN() -> i64 {
+    BasicGroupItemData__clinit();
+    return BasicGroupItemData__sv_ITEM_TEN;
+}
+fn BasicGroupItemData__sset_ITEM_TEN(i64 v_v) -> i64 {
+    BasicGroupItemData__clinit();
+    BasicGroupItemData__sv_ITEM_TEN = v_v;
+    return v_v;
+}
+fn BasicGroupItemData__clinit() -> i64 {
+    if BasicGroupItemData__sinit != 0 {
+        return 0;
+    }
+    BasicGroupItemData__sinit = 1;
+    Object__clinit();
+    BasicGroupItemData__sv_ITEM_ONE = jr_str(jr_lit("BASICGROUPITEM_ONE"));
+    BasicGroupItemData__sv_ITEM_TWO = jr_str(jr_lit("BASICGROUPITEM_TWO"));
+    BasicGroupItemData__sv_ITEM_THREE = jr_str(jr_lit("BASICGROUPITEM_THREE"));
+    BasicGroupItemData__sv_ITEM_FOUR = jr_str(jr_lit("BASICGROUPITEM_FOUR"));
+    BasicGroupItemData__sv_ITEM_FIVE = jr_str(jr_lit("BASICGROUPITEM_FIVE"));
+    BasicGroupItemData__sv_ITEM_SIX = jr_str(jr_lit("BASICGROUPITEM_SIX"));
+    BasicGroupItemData__sv_ITEM_SEVEN = jr_str(jr_lit("BASICGROUPITEM_SEVEN"));
+    BasicGroupItemData__sv_ITEM_EIGHT = jr_str(jr_lit("BASICGROUPITEM_EIGHT"));
+    BasicGroupItemData__sv_ITEM_NINE = jr_str(jr_lit("BASICGROUPITEM_NINE"));
+    BasicGroupItemData__sv_ITEM_TEN = jr_str(jr_lit("BASICGROUPITEM_TEN"));
+    return 0;
+}
+fn BasicGroupItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicGroupItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicGroupItemData__initFields(v_this);
+}
+fn BasicGroupItemData__new_0() -> i64 {
+    BasicGroupItemData__clinit();
+    v_this: i64 = jnew(jcid_BasicGroupItemData, jsize_BasicGroupItemData);
+    BasicGroupItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

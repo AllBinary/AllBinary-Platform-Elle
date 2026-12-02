@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.image.comparison
+// jclass ImageComparisonResultsEvent extends AllBinaryEventObject
+// jfield ImageComparisonResultsEvent imageComparisonResult
+let ImageComparisonResultsEvent__sinit: i64 = 0;
+fn ImageComparisonResultsEvent__clinit() -> i64 {
+    if ImageComparisonResultsEvent__sinit != 0 {
+        return 0;
+    }
+    ImageComparisonResultsEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn ImageComparisonResultsEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageComparisonResultsEvent__init_2(i64 v_this, i64 p_anyType, i64 p_imageComparisonInfo) -> i64 {
+    l_anyType: i64 = p_anyType;
+    l_imageComparisonInfo: i64 = p_imageComparisonInfo;
+    AllBinaryEventObject__init_1(v_this, l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageComparisonResultsEvent__initFields(v_this);
+    jm_setImageComparisonResult_1__hO(v_this, l_imageComparisonInfo);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageComparisonResultsEvent__new_2(i64 p_anyType, i64 p_imageComparisonInfo) -> i64 {
+    ImageComparisonResultsEvent__clinit();
+    v_this: i64 = jnew(jcid_ImageComparisonResultsEvent, jsize_ImageComparisonResultsEvent);
+    ImageComparisonResultsEvent__init_2(v_this, p_anyType, p_imageComparisonInfo);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageComparisonResultsEvent__m_getImageComparisonResult_0(i64 v_this) -> i64 {
+    return ImageComparisonResultsEvent__uget_imageComparisonResult(v_this);
+}
+fn ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(i64 v_this, i64 p_imageComparisonResult) -> i64 {
+    l_imageComparisonResult: i64 = p_imageComparisonResult;
+    ImageComparisonResultsEvent__uset_imageComparisonResult(v_this, l_imageComparisonResult);
+    return 0;
+}
+

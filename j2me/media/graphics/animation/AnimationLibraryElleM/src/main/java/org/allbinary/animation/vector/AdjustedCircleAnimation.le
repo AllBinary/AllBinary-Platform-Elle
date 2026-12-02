@@ -1,0 +1,102 @@
+// jpackage org.allbinary.animation.vector
+// jclass AdjustedCircleAnimation extends CircleAnimation
+// jfield AdjustedCircleAnimation xAdjustment yAdjustment
+let AdjustedCircleAnimation__sinit: i64 = 0;
+fn AdjustedCircleAnimation__clinit() -> i64 {
+    if AdjustedCircleAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustedCircleAnimation__sinit = 1;
+    CircleAnimation__clinit();
+    return 0;
+}
+fn AdjustedCircleAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustedCircleAnimation__s_createAnimation_5__pIIIIO(i64 p_width, i64 p_height, i64 p_xAdjustment, i64 p_yAdjustment, i64 p_basicColor) -> i64 {
+    AdjustedCircleAnimation__clinit();
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_xAdjustment: i64 = p_xAdjustment;
+    l_yAdjustment: i64 = p_yAdjustment;
+    l_basicColor: i64 = p_basicColor;
+    l_adjustedCircleAnimation: i64 = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_initXY_2__hII(l_adjustedCircleAnimation, l_xAdjustment, l_yAdjustment);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_adjustedCircleAnimation;
+}
+fn AdjustedCircleAnimation__s_createW_4__pIIIO(i64 p_width, i64 p_height, i64 p_innerWidth, i64 p_basicColor) -> i64 {
+    AdjustedCircleAnimation__clinit();
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_innerWidth: i64 = p_innerWidth;
+    l_basicColor: i64 = p_basicColor;
+    l_adjustedCircleAnimation: i64 = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_1__hI(l_adjustedCircleAnimation, l_innerWidth);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_adjustedCircleAnimation;
+}
+fn AdjustedCircleAnimation__init_3(i64 v_this, i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_basicColor: i64 = p_basicColor;
+    CircleAnimation__init_3(v_this, l_width, l_height, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustedCircleAnimation__initFields(v_this);
+    return 0;
+}
+fn AdjustedCircleAnimation__new_3(i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    AdjustedCircleAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustedCircleAnimation, jsize_AdjustedCircleAnimation);
+    AdjustedCircleAnimation__init_3(v_this, p_width, p_height, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustedCircleAnimation__m_initXY_2__pII(i64 v_this, i64 p_xAdjustment, i64 p_yAdjustment) -> i64 {
+    l_xAdjustment: i64 = p_xAdjustment;
+    l_yAdjustment: i64 = p_yAdjustment;
+    AdjustedCircleAnimation__uset_xAdjustment(v_this, l_xAdjustment);
+    AdjustedCircleAnimation__uset_yAdjustment(v_this, l_yAdjustment);
+    return 0;
+}
+fn AdjustedCircleAnimation__m_init_1__pI(i64 v_this, i64 p_innerWidth) -> i64 {
+    l_innerWidth: i64 = p_innerWidth;
+    if jt(AndroidUtil__s_isAndroid_0()) {
+        l_widthPortion: i64 = jidiv(ji(jidiv(l_innerWidth, 3) * 10), 7);
+        AdjustedCircleAnimation__uset_xAdjustment(v_this, ji(0 - ji(jishr(AdjustedCircleAnimation__uget_width(v_this), 1) - l_widthPortion)));
+        AdjustedCircleAnimation__uset_yAdjustment(v_this, AdjustedCircleAnimation__uget_xAdjustment(v_this));
+    } else {
+        AdjustedCircleAnimation__uset_xAdjustment(v_this, ji(0 - ji(jishr(AdjustedCircleAnimation__uget_width(v_this), 1) - l_innerWidth)));
+        AdjustedCircleAnimation__uset_yAdjustment(v_this, AdjustedCircleAnimation__uget_xAdjustment(v_this));
+    }
+    return 0;
+}
+fn AdjustedCircleAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOUI(AdjustedCircleAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_drawArc_6__hIIUUIU(l_graphics, ji(l_x + AdjustedCircleAnimation__uget_xAdjustment(v_this)), ji(l_y + AdjustedCircleAnimation__uget_yAdjustment(v_this)), AdjustedCircleAnimation__uget_width(v_this), AdjustedCircleAnimation__uget_height(v_this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

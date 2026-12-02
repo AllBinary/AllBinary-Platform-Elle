@@ -1,0 +1,87 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass DomData extends Object
+let DomData__sinit: i64 = 0;
+let DomData__sv_ID: i64 = 0;
+fn DomData__sget_ID() -> i64 {
+    DomData__clinit();
+    return DomData__sv_ID;
+}
+fn DomData__sset_ID(i64 v_v) -> i64 {
+    DomData__clinit();
+    DomData__sv_ID = v_v;
+    return v_v;
+}
+let DomData__sv_CHILD: i64 = 0;
+fn DomData__sget_CHILD() -> i64 {
+    DomData__clinit();
+    return DomData__sv_CHILD;
+}
+fn DomData__sset_CHILD(i64 v_v) -> i64 {
+    DomData__clinit();
+    DomData__sv_CHILD = v_v;
+    return v_v;
+}
+let DomData__sv_NAME: i64 = 0;
+fn DomData__sget_NAME() -> i64 {
+    DomData__clinit();
+    return DomData__sv_NAME;
+}
+fn DomData__sset_NAME(i64 v_v) -> i64 {
+    DomData__clinit();
+    DomData__sv_NAME = v_v;
+    return v_v;
+}
+let DomData__sv_VALUE: i64 = 0;
+fn DomData__sget_VALUE() -> i64 {
+    DomData__clinit();
+    return DomData__sv_VALUE;
+}
+fn DomData__sset_VALUE(i64 v_v) -> i64 {
+    DomData__clinit();
+    DomData__sv_VALUE = v_v;
+    return v_v;
+}
+let DomData__sv_INDEX: i64 = 0;
+fn DomData__sget_INDEX() -> i64 {
+    DomData__clinit();
+    return DomData__sv_INDEX;
+}
+fn DomData__sset_INDEX(i64 v_v) -> i64 {
+    DomData__clinit();
+    DomData__sv_INDEX = v_v;
+    return v_v;
+}
+fn DomData__clinit() -> i64 {
+    if DomData__sinit != 0 {
+        return 0;
+    }
+    DomData__sinit = 1;
+    Object__clinit();
+    DomData__sv_ID = jr_str(jr_lit("id"));
+    DomData__sv_CHILD = jr_str(jr_lit("child"));
+    DomData__sv_NAME = jr_str(jr_lit("name"));
+    DomData__sv_VALUE = jr_str(jr_lit("value"));
+    DomData__sv_INDEX = jr_str(jr_lit("index"));
+    return 0;
+}
+fn DomData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DomData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DomData__initFields(v_this);
+    return 0;
+}
+fn DomData__new_0() -> i64 {
+    DomData__clinit();
+    v_this: i64 = jnew(jcid_DomData, jsize_DomData);
+    DomData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,64 @@
+// jpackage org.allbinary.game.physics.acceleration
+// jclass GravityUtil extends Object
+// jfield GravityUtil GAME_GRAVITY_VELOCITY MAX_GAME_VELOCITY
+let GravityUtil__sinit: i64 = 0;
+let GravityUtil__sv_instance: i64 = 0;
+fn GravityUtil__sget_instance() -> i64 {
+    GravityUtil__clinit();
+    return GravityUtil__sv_instance;
+}
+fn GravityUtil__sset_instance(i64 v_v) -> i64 {
+    GravityUtil__clinit();
+    GravityUtil__sv_instance = v_v;
+    return v_v;
+}
+fn GravityUtil__clinit() -> i64 {
+    if GravityUtil__sinit != 0 {
+        return 0;
+    }
+    GravityUtil__sinit = 1;
+    Object__clinit();
+    GravityUtil__sv_instance = GravityUtil__new_0();
+    return 0;
+}
+fn GravityUtil__initFields(i64 v_this) -> i64 {
+    GravityUtil__uset_GAME_GRAVITY_VELOCITY(v_this, 1800);
+    if jexc != 0 {
+        return 0;
+    }
+    GravityUtil__uset_MAX_GAME_VELOCITY(v_this, 18000);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GravityUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GravityUtil__initFields(v_this);
+}
+fn GravityUtil__new_0() -> i64 {
+    GravityUtil__clinit();
+    v_this: i64 = jnew(jcid_GravityUtil, jsize_GravityUtil);
+    GravityUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GravityUtil__s_getInstance_0() -> i64 {
+    GravityUtil__clinit();
+    return GravityUtil__sget_instance();
+}
+fn GravityUtil__m_process_2__pOI(i64 v_this, i64 p_velocityProperties, i64 p_customGravity) -> i64 {
+    l_velocityProperties: i64 = p_velocityProperties;
+    l_customGravity: i64 = p_customGravity;
+    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

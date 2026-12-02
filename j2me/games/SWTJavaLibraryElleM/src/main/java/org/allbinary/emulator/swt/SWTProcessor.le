@@ -1,0 +1,60 @@
+// jpackage org.allbinary.emulator.swt
+// jclass SWTProcessor extends Object
+// jfield SWTProcessor runnable
+let SWTProcessor__sinit: i64 = 0;
+let SWTProcessor__sv_instance: i64 = 0;
+fn SWTProcessor__sget_instance() -> i64 {
+    SWTProcessor__clinit();
+    return SWTProcessor__sv_instance;
+}
+fn SWTProcessor__sset_instance(i64 v_v) -> i64 {
+    SWTProcessor__clinit();
+    SWTProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn SWTProcessor__clinit() -> i64 {
+    if SWTProcessor__sinit != 0 {
+        return 0;
+    }
+    SWTProcessor__sinit = 1;
+    Object__clinit();
+    SWTProcessor__sv_instance = SWTProcessor__new_0();
+    return 0;
+}
+fn SWTProcessor__initFields(i64 v_this) -> i64 {
+    SWTProcessor__uset_runnable(v_this, NullRunnable__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SWTProcessor__s_getInstance_0() -> i64 {
+    SWTProcessor__clinit();
+    return SWTProcessor__sget_instance();
+}
+fn SWTProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SWTProcessor__initFields(v_this);
+    return 0;
+}
+fn SWTProcessor__new_0() -> i64 {
+    SWTProcessor__clinit();
+    v_this: i64 = jnew(jcid_SWTProcessor, jsize_SWTProcessor);
+    SWTProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SWTProcessor__m_process_1__pO(i64 v_this, i64 p_display) -> i64 {
+    l_display: i64 = p_display;
+    jm_sleep_0(l_display);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

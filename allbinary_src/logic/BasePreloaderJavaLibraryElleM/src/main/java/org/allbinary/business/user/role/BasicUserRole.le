@@ -1,0 +1,86 @@
+// jpackage org.allbinary.business.user.role
+// jclass BasicUserRole extends Object implements Serializable
+// jfield BasicUserRole m_int_RoleId role displayValue sessionTimeout sessionInactivityTimeout
+let BasicUserRole__sinit: i64 = 0;
+fn BasicUserRole__clinit() -> i64 {
+    if BasicUserRole__sinit != 0 {
+        return 0;
+    }
+    BasicUserRole__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BasicUserRole__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicUserRole__init_4(i64 v_this, i64 p_aRole, i64 p_a_int_RoleId, i64 p_aSessionTimeout, i64 p_aSessionInactivityTimeout) -> i64 {
+    l_aRole: i64 = p_aRole;
+    l_a_int_RoleId: i64 = p_a_int_RoleId;
+    l_aSessionTimeout: i64 = p_aSessionTimeout;
+    l_aSessionInactivityTimeout: i64 = p_aSessionInactivityTimeout;
+    BasicUserRole__init_5(v_this, l_aRole, l_aRole, l_a_int_RoleId, l_aSessionTimeout, l_aSessionInactivityTimeout);
+    return 0;
+}
+fn BasicUserRole__new_4(i64 p_aRole, i64 p_a_int_RoleId, i64 p_aSessionTimeout, i64 p_aSessionInactivityTimeout) -> i64 {
+    BasicUserRole__clinit();
+    v_this: i64 = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
+    BasicUserRole__init_4(v_this, p_aRole, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicUserRole__init_5(i64 v_this, i64 p_aRole, i64 p_aDisplayValue, i64 p_a_int_RoleId, i64 p_aSessionTimeout, i64 p_aSessionInactivityTimeout) -> i64 {
+    l_aRole: i64 = p_aRole;
+    l_aDisplayValue: i64 = p_aDisplayValue;
+    l_a_int_RoleId: i64 = p_a_int_RoleId;
+    l_aSessionTimeout: i64 = p_aSessionTimeout;
+    l_aSessionInactivityTimeout: i64 = p_aSessionInactivityTimeout;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicUserRole__initFields(v_this);
+    BasicUserRole__uset_m_int_RoleId(v_this, l_a_int_RoleId);
+    BasicUserRole__uset_role(v_this, l_aRole);
+    BasicUserRole__uset_displayValue(v_this, l_aDisplayValue);
+    BasicUserRole__uset_sessionTimeout(v_this, l_aSessionTimeout);
+    BasicUserRole__uset_sessionInactivityTimeout(v_this, l_aSessionInactivityTimeout);
+    jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicUserRole__new_5(i64 p_aRole, i64 p_aDisplayValue, i64 p_a_int_RoleId, i64 p_aSessionTimeout, i64 p_aSessionInactivityTimeout) -> i64 {
+    BasicUserRole__clinit();
+    v_this: i64 = jnew(jcid_BasicUserRole, jsize_BasicUserRole);
+    BasicUserRole__init_5(v_this, p_aRole, p_aDisplayValue, p_a_int_RoleId, p_aSessionTimeout, p_aSessionInactivityTimeout);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicUserRole__m_getRoleId_0(i64 v_this) -> i64 {
+    return BasicUserRole__uget_m_int_RoleId(v_this);
+}
+fn BasicUserRole__m_getRole_0(i64 v_this) -> i64 {
+    return BasicUserRole__uget_role(v_this);
+}
+fn BasicUserRole__m_getSessionTimeout_0(i64 v_this) -> i64 {
+    return BasicUserRole__uget_sessionTimeout(v_this);
+}
+fn BasicUserRole__m_getSessionInactivityTimeout_0(i64 v_this) -> i64 {
+    return BasicUserRole__uget_sessionInactivityTimeout(v_this);
+}
+fn BasicUserRole__m_equals_1__pO(i64 v_this, i64 p_basicUserRole) -> i64 {
+    l_basicUserRole: i64 = p_basicUserRole;
+    if jt(jm_getRoleId_0(v_this) == jm_getRoleId_0(l_basicUserRole)) {
+        return 1;
+    }
+    return 0;
+}
+fn BasicUserRole__m_toString_0(i64 v_this) -> i64 {
+    return jm_getRole_0(v_this);
+}
+

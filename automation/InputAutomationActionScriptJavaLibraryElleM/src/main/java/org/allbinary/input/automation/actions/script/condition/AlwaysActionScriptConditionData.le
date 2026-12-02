@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass AlwaysActionScriptConditionData extends Object
+let AlwaysActionScriptConditionData__sinit: i64 = 0;
+let AlwaysActionScriptConditionData__sv_NAME: i64 = 0;
+fn AlwaysActionScriptConditionData__sget_NAME() -> i64 {
+    AlwaysActionScriptConditionData__clinit();
+    return AlwaysActionScriptConditionData__sv_NAME;
+}
+fn AlwaysActionScriptConditionData__sset_NAME(i64 v_v) -> i64 {
+    AlwaysActionScriptConditionData__clinit();
+    AlwaysActionScriptConditionData__sv_NAME = v_v;
+    return v_v;
+}
+let AlwaysActionScriptConditionData__sv_IS_ON: i64 = 0;
+fn AlwaysActionScriptConditionData__sget_IS_ON() -> i64 {
+    AlwaysActionScriptConditionData__clinit();
+    return AlwaysActionScriptConditionData__sv_IS_ON;
+}
+fn AlwaysActionScriptConditionData__sset_IS_ON(i64 v_v) -> i64 {
+    AlwaysActionScriptConditionData__clinit();
+    AlwaysActionScriptConditionData__sv_IS_ON = v_v;
+    return v_v;
+}
+fn AlwaysActionScriptConditionData__clinit() -> i64 {
+    if AlwaysActionScriptConditionData__sinit != 0 {
+        return 0;
+    }
+    AlwaysActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    AlwaysActionScriptConditionData__sv_NAME = jr_str(jr_lit("ALWAYS_ACTION_CONDITION_NAME"));
+    AlwaysActionScriptConditionData__sv_IS_ON = jr_str(jr_lit("ALWAYS_ACTION_CONDITION_IS_ON"));
+    return 0;
+}
+fn AlwaysActionScriptConditionData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AlwaysActionScriptConditionData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AlwaysActionScriptConditionData__initFields(v_this);
+    return 0;
+}
+fn AlwaysActionScriptConditionData__new_0() -> i64 {
+    AlwaysActionScriptConditionData__clinit();
+    v_this: i64 = jnew(jcid_AlwaysActionScriptConditionData, jsize_AlwaysActionScriptConditionData);
+    AlwaysActionScriptConditionData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,116 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImage extends Object implements OpenGLSurfaceChangedInterface
+// jfield OpenGLESImage commonStrings textureFactory openGLBitmap openGLESImageProperties
+let OpenGLESImage__sinit: i64 = 0;
+let OpenGLESImage__sv_NULL_OPENGL_IMAGE: i64 = 0;
+fn OpenGLESImage__sget_NULL_OPENGL_IMAGE() -> i64 {
+    OpenGLESImage__clinit();
+    return OpenGLESImage__sv_NULL_OPENGL_IMAGE;
+}
+fn OpenGLESImage__sset_NULL_OPENGL_IMAGE(i64 v_v) -> i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_NULL_OPENGL_IMAGE = v_v;
+    return v_v;
+}
+let OpenGLESImage__sv_texture2dList: i64 = 0;
+fn OpenGLESImage__sget_texture2dList() -> i64 {
+    OpenGLESImage__clinit();
+    return OpenGLESImage__sv_texture2dList;
+}
+fn OpenGLESImage__sset_texture2dList(i64 v_v) -> i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_texture2dList = v_v;
+    return v_v;
+}
+let OpenGLESImage__sv_TYPE: i64 = 0;
+fn OpenGLESImage__sget_TYPE() -> i64 {
+    OpenGLESImage__clinit();
+    return OpenGLESImage__sv_TYPE;
+}
+fn OpenGLESImage__sset_TYPE(i64 v_v) -> i64 {
+    OpenGLESImage__clinit();
+    OpenGLESImage__sv_TYPE = v_v;
+    return v_v;
+}
+fn OpenGLESImage__clinit() -> i64 {
+    if OpenGLESImage__sinit != 0 {
+        return 0;
+    }
+    OpenGLESImage__sinit = 1;
+    Object__clinit();
+    OpenGLESImage__sv_NULL_OPENGL_IMAGE = OpenGLESImage__new_3(NullImage__sget_NULL_IMAGE(), PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY(), PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY());
+    OpenGLESImage__sv_texture2dList = BasicArrayListD__new_0();
+    OpenGLESImage__sv_TYPE = 4;
+    return 0;
+}
+fn OpenGLESImage__initFields(i64 v_this) -> i64 {
+    OpenGLESImage__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImage__uset_openGLESImageProperties(v_this, OpenGLESImageProperties__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESImage__init_3(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_bitmapFactory: i64 = p_bitmapFactory;
+    l_textureFactory: i64 = p_textureFactory;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImage__initFields(v_this);
+    OpenGLESImage__uset_openGLBitmap(v_this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESImage__uset_textureFactory(v_this, l_textureFactory);
+    return 0;
+}
+fn OpenGLESImage__new_3(i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+    OpenGLESImage__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESImage, jsize_OpenGLESImage);
+    OpenGLESImage__init_3(v_this, p_image, p_bitmapFactory, p_textureFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESImage__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
+    l_gl: i64 = p_gl;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESImage__m_initTexture_1__pO(i64 v_this, i64 p_gl) -> i64 {
+    l_gl: i64 = p_gl;
+    return 0;
+}
+fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII(i64 v_this, i64 p_gl, i64 p_viewHeight, i64 p_x_src, i64 p_y_src, i64 p_width, i64 p_height, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_viewHeight: i64 = p_viewHeight;
+    l_x_src: i64 = p_x_src;
+    l_y_src: i64 = p_y_src;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    return 0;
+}
+fn OpenGLESImage__m_draw_4__pOIII(i64 v_this, i64 p_gl, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    return 0;
+}
+fn OpenGLESImage__m_getType_0(i64 v_this) -> i64 {
+    return OpenGLESImage__sget_TYPE();
+}
+

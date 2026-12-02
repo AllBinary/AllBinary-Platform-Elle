@@ -1,0 +1,71 @@
+// jpackage org.allbinary.input.automation.module.generic.configuration.profile
+// jclass SavedCaptureGenericProfileDataWorkerType extends GenericProfileDataWorkerType
+// jfield SavedCaptureGenericProfileDataWorkerType path lastFrame
+let SavedCaptureGenericProfileDataWorkerType__sinit: i64 = 0;
+let SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE: i64 = 0;
+fn SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE() -> i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    return SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE;
+}
+fn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE(i64 v_v) -> i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v_v;
+    return v_v;
+}
+fn SavedCaptureGenericProfileDataWorkerType__clinit() -> i64 {
+    if SavedCaptureGenericProfileDataWorkerType__sinit != 0 {
+        return 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__sinit = 1;
+    GenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str(jr_lit("Saved ")), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str(jr_lit("c:~005Cshare~005Ccaptures~005C2~005C")), 100);
+    return 0;
+}
+fn SavedCaptureGenericProfileDataWorkerType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SavedCaptureGenericProfileDataWorkerType__init_3(i64 v_this, i64 p_name, i64 p_path, i64 p_lastFrame) -> i64 {
+    l_name: i64 = p_name;
+    l_path: i64 = p_path;
+    l_lastFrame: i64 = p_lastFrame;
+    GenericProfileDataWorkerType__init_1(v_this, l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__initFields(v_this);
+    jm_setPath_1__hS(v_this, l_path);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setLastFrame_1__hI(v_this, l_lastFrame);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SavedCaptureGenericProfileDataWorkerType__new_3(i64 p_name, i64 p_path, i64 p_lastFrame) -> i64 {
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    v_this: i64 = jnew(jcid_SavedCaptureGenericProfileDataWorkerType, jsize_SavedCaptureGenericProfileDataWorkerType);
+    SavedCaptureGenericProfileDataWorkerType__init_3(v_this, p_name, p_path, p_lastFrame);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SavedCaptureGenericProfileDataWorkerType__m_getPath_0(i64 v_this) -> i64 {
+    return SavedCaptureGenericProfileDataWorkerType__uget_path(v_this);
+}
+fn SavedCaptureGenericProfileDataWorkerType__m_setPath_1__pS(i64 v_this, i64 p_path) -> i64 {
+    l_path: i64 = p_path;
+    SavedCaptureGenericProfileDataWorkerType__uset_path(v_this, l_path);
+    return 0;
+}
+fn SavedCaptureGenericProfileDataWorkerType__m_getLastFrame_0(i64 v_this) -> i64 {
+    return SavedCaptureGenericProfileDataWorkerType__uget_lastFrame(v_this);
+}
+fn SavedCaptureGenericProfileDataWorkerType__m_setLastFrame_1__pI(i64 v_this, i64 p_lastFrame) -> i64 {
+    l_lastFrame: i64 = p_lastFrame;
+    SavedCaptureGenericProfileDataWorkerType__uset_lastFrame(v_this, l_lastFrame);
+    return 0;
+}
+

@@ -1,0 +1,615 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet
+// jclass AuthorizeNetData extends Object
+let AuthorizeNetData__sinit: i64 = 0;
+let AuthorizeNetData__sv_X_LOGIN: i64 = 0;
+fn AuthorizeNetData__sget_X_LOGIN() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_LOGIN;
+}
+fn AuthorizeNetData__sset_X_LOGIN(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_LOGIN = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TRAN_KEY: i64 = 0;
+fn AuthorizeNetData__sget_X_TRAN_KEY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TRAN_KEY;
+}
+fn AuthorizeNetData__sset_X_TRAN_KEY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TRAN_KEY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_VERSION: i64 = 0;
+fn AuthorizeNetData__sget_X_VERSION() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_VERSION;
+}
+fn AuthorizeNetData__sset_X_VERSION(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_VERSION = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TEST_REQUEST: i64 = 0;
+fn AuthorizeNetData__sget_X_TEST_REQUEST() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TEST_REQUEST;
+}
+fn AuthorizeNetData__sset_X_TEST_REQUEST(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TEST_REQUEST = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_RELAY_RESPONSE: i64 = 0;
+fn AuthorizeNetData__sget_X_RELAY_RESPONSE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_RELAY_RESPONSE;
+}
+fn AuthorizeNetData__sset_X_RELAY_RESPONSE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_RELAY_RESPONSE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_DUPLICATE_WINDOW: i64 = 0;
+fn AuthorizeNetData__sget_X_DUPLICATE_WINDOW() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_DUPLICATE_WINDOW;
+}
+fn AuthorizeNetData__sset_X_DUPLICATE_WINDOW(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_DUPLICATE_WINDOW = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_FIRST_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_FIRST_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_FIRST_NAME;
+}
+fn AuthorizeNetData__sset_X_FIRST_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_FIRST_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_LAST_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_LAST_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_LAST_NAME;
+}
+fn AuthorizeNetData__sset_X_LAST_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_LAST_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_COMPANY: i64 = 0;
+fn AuthorizeNetData__sget_X_COMPANY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_COMPANY;
+}
+fn AuthorizeNetData__sset_X_COMPANY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_COMPANY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_ADDRESS: i64 = 0;
+fn AuthorizeNetData__sget_X_ADDRESS() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_ADDRESS;
+}
+fn AuthorizeNetData__sset_X_ADDRESS(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_ADDRESS = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CITY: i64 = 0;
+fn AuthorizeNetData__sget_X_CITY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CITY;
+}
+fn AuthorizeNetData__sset_X_CITY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CITY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_STATE: i64 = 0;
+fn AuthorizeNetData__sget_X_STATE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_STATE;
+}
+fn AuthorizeNetData__sset_X_STATE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_STATE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_ZIP: i64 = 0;
+fn AuthorizeNetData__sget_X_ZIP() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_ZIP;
+}
+fn AuthorizeNetData__sset_X_ZIP(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_ZIP = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_COUNTRY: i64 = 0;
+fn AuthorizeNetData__sget_X_COUNTRY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_COUNTRY;
+}
+fn AuthorizeNetData__sset_X_COUNTRY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_COUNTRY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_PHONE: i64 = 0;
+fn AuthorizeNetData__sget_X_PHONE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_PHONE;
+}
+fn AuthorizeNetData__sset_X_PHONE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_PHONE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_FAX: i64 = 0;
+fn AuthorizeNetData__sget_X_FAX() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_FAX;
+}
+fn AuthorizeNetData__sset_X_FAX(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_FAX = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CUST_ID: i64 = 0;
+fn AuthorizeNetData__sget_X_CUST_ID() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CUST_ID;
+}
+fn AuthorizeNetData__sset_X_CUST_ID(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CUST_ID = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CUSTOMER_IP: i64 = 0;
+fn AuthorizeNetData__sget_X_CUSTOMER_IP() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CUSTOMER_IP;
+}
+fn AuthorizeNetData__sset_X_CUSTOMER_IP(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CUSTOMER_IP = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CUSTOMER_TAX_ID: i64 = 0;
+fn AuthorizeNetData__sget_X_CUSTOMER_TAX_ID() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CUSTOMER_TAX_ID;
+}
+fn AuthorizeNetData__sset_X_CUSTOMER_TAX_ID(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CUSTOMER_TAX_ID = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_EMAIL_CUSTOMER: i64 = 0;
+fn AuthorizeNetData__sget_X_EMAIL_CUSTOMER() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_EMAIL_CUSTOMER;
+}
+fn AuthorizeNetData__sset_X_EMAIL_CUSTOMER(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_EMAIL_CUSTOMER = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_EMAIL: i64 = 0;
+fn AuthorizeNetData__sget_X_EMAIL() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_EMAIL;
+}
+fn AuthorizeNetData__sset_X_EMAIL(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_EMAIL = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_EMAIL_MERCHANT: i64 = 0;
+fn AuthorizeNetData__sget_X_EMAIL_MERCHANT() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_EMAIL_MERCHANT;
+}
+fn AuthorizeNetData__sset_X_EMAIL_MERCHANT(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_EMAIL_MERCHANT = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_INVOICE_NUM: i64 = 0;
+fn AuthorizeNetData__sget_X_INVOICE_NUM() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_INVOICE_NUM;
+}
+fn AuthorizeNetData__sset_X_INVOICE_NUM(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_INVOICE_NUM = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_DESCRIPTION: i64 = 0;
+fn AuthorizeNetData__sget_X_DESCRIPTION() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_DESCRIPTION;
+}
+fn AuthorizeNetData__sset_X_DESCRIPTION(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_DESCRIPTION = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_FIRST_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_FIRST_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_LAST_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_LAST_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_COMPANY: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_COMPANY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_COMPANY;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_COMPANY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_COMPANY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_ADDRESS: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_ADDRESS() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_ADDRESS;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_ADDRESS(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_ADDRESS = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_CITY: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_CITY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_CITY;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_CITY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_CITY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_STATE: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_STATE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_STATE;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_STATE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_STATE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_ZIP: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_ZIP() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_ZIP;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_ZIP(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_ZIP = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_SHIP_TO_COUNTRY: i64 = 0;
+fn AuthorizeNetData__sget_X_SHIP_TO_COUNTRY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_SHIP_TO_COUNTRY;
+}
+fn AuthorizeNetData__sset_X_SHIP_TO_COUNTRY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_SHIP_TO_COUNTRY = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_AMOUNT: i64 = 0;
+fn AuthorizeNetData__sget_X_AMOUNT() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_AMOUNT;
+}
+fn AuthorizeNetData__sset_X_AMOUNT(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_AMOUNT = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CURRENCY_CODE: i64 = 0;
+fn AuthorizeNetData__sget_X_CURRENCY_CODE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CURRENCY_CODE;
+}
+fn AuthorizeNetData__sset_X_CURRENCY_CODE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CURRENCY_CODE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_METHOD: i64 = 0;
+fn AuthorizeNetData__sget_X_METHOD() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_METHOD;
+}
+fn AuthorizeNetData__sset_X_METHOD(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_METHOD = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TYPE: i64 = 0;
+fn AuthorizeNetData__sget_X_TYPE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TYPE;
+}
+fn AuthorizeNetData__sset_X_TYPE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TYPE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_RECURRING_BILLING: i64 = 0;
+fn AuthorizeNetData__sget_X_RECURRING_BILLING() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_RECURRING_BILLING;
+}
+fn AuthorizeNetData__sset_X_RECURRING_BILLING(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_RECURRING_BILLING = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_BANK_ABA_CODE: i64 = 0;
+fn AuthorizeNetData__sget_X_BANK_ABA_CODE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_BANK_ABA_CODE;
+}
+fn AuthorizeNetData__sset_X_BANK_ABA_CODE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_BANK_ABA_CODE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_BANK_ACCT_NUM: i64 = 0;
+fn AuthorizeNetData__sget_X_BANK_ACCT_NUM() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_BANK_ACCT_NUM;
+}
+fn AuthorizeNetData__sset_X_BANK_ACCT_NUM(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_BANK_ACCT_NUM = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_BANK_ACCT_TYPE: i64 = 0;
+fn AuthorizeNetData__sget_X_BANK_ACCT_TYPE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_BANK_ACCT_TYPE;
+}
+fn AuthorizeNetData__sset_X_BANK_ACCT_TYPE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_BANK_ACCT_TYPE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_BANK_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_BANK_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_BANK_NAME;
+}
+fn AuthorizeNetData__sset_X_BANK_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_BANK_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_BANK_ACCT_NAME: i64 = 0;
+fn AuthorizeNetData__sget_X_BANK_ACCT_NAME() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_BANK_ACCT_NAME;
+}
+fn AuthorizeNetData__sset_X_BANK_ACCT_NAME(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_BANK_ACCT_NAME = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_ECHECK_TYPE: i64 = 0;
+fn AuthorizeNetData__sget_X_ECHECK_TYPE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_ECHECK_TYPE;
+}
+fn AuthorizeNetData__sset_X_ECHECK_TYPE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_ECHECK_TYPE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CARD_NUM: i64 = 0;
+fn AuthorizeNetData__sget_X_CARD_NUM() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CARD_NUM;
+}
+fn AuthorizeNetData__sset_X_CARD_NUM(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CARD_NUM = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_EXP_DATE: i64 = 0;
+fn AuthorizeNetData__sget_X_EXP_DATE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_EXP_DATE;
+}
+fn AuthorizeNetData__sset_X_EXP_DATE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_EXP_DATE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_CARD_CODE: i64 = 0;
+fn AuthorizeNetData__sget_X_CARD_CODE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_CARD_CODE;
+}
+fn AuthorizeNetData__sset_X_CARD_CODE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_CARD_CODE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TRANS_ID: i64 = 0;
+fn AuthorizeNetData__sget_X_TRANS_ID() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TRANS_ID;
+}
+fn AuthorizeNetData__sset_X_TRANS_ID(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TRANS_ID = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_AUTH_CODE: i64 = 0;
+fn AuthorizeNetData__sget_X_AUTH_CODE() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_AUTH_CODE;
+}
+fn AuthorizeNetData__sset_X_AUTH_CODE(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_AUTH_CODE = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_PO_NUM: i64 = 0;
+fn AuthorizeNetData__sget_X_PO_NUM() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_PO_NUM;
+}
+fn AuthorizeNetData__sset_X_PO_NUM(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_PO_NUM = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TAX: i64 = 0;
+fn AuthorizeNetData__sget_X_TAX() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TAX;
+}
+fn AuthorizeNetData__sset_X_TAX(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TAX = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_TAX_EXEMPT: i64 = 0;
+fn AuthorizeNetData__sget_X_TAX_EXEMPT() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_TAX_EXEMPT;
+}
+fn AuthorizeNetData__sset_X_TAX_EXEMPT(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_TAX_EXEMPT = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_FREIGHT: i64 = 0;
+fn AuthorizeNetData__sget_X_FREIGHT() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_FREIGHT;
+}
+fn AuthorizeNetData__sset_X_FREIGHT(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_FREIGHT = v_v;
+    return v_v;
+}
+let AuthorizeNetData__sv_X_DUTY: i64 = 0;
+fn AuthorizeNetData__sget_X_DUTY() -> i64 {
+    AuthorizeNetData__clinit();
+    return AuthorizeNetData__sv_X_DUTY;
+}
+fn AuthorizeNetData__sset_X_DUTY(i64 v_v) -> i64 {
+    AuthorizeNetData__clinit();
+    AuthorizeNetData__sv_X_DUTY = v_v;
+    return v_v;
+}
+fn AuthorizeNetData__clinit() -> i64 {
+    if AuthorizeNetData__sinit != 0 {
+        return 0;
+    }
+    AuthorizeNetData__sinit = 1;
+    Object__clinit();
+    AuthorizeNetData__sv_X_LOGIN = jr_str(jr_lit("x_login"));
+    AuthorizeNetData__sv_X_TRAN_KEY = jr_str(jr_lit("x_tran_key"));
+    AuthorizeNetData__sv_X_VERSION = jr_str(jr_lit("x_version"));
+    AuthorizeNetData__sv_X_TEST_REQUEST = jr_str(jr_lit("x_test_request"));
+    AuthorizeNetData__sv_X_RELAY_RESPONSE = jr_str(jr_lit("x_relay_response"));
+    AuthorizeNetData__sv_X_DUPLICATE_WINDOW = jr_str(jr_lit("x_duplicate_window"));
+    AuthorizeNetData__sv_X_FIRST_NAME = jr_str(jr_lit("x_first_name"));
+    AuthorizeNetData__sv_X_LAST_NAME = jr_str(jr_lit("x_last_name"));
+    AuthorizeNetData__sv_X_COMPANY = jr_str(jr_lit("x_company"));
+    AuthorizeNetData__sv_X_ADDRESS = jr_str(jr_lit("x_address"));
+    AuthorizeNetData__sv_X_CITY = jr_str(jr_lit("x_city"));
+    AuthorizeNetData__sv_X_STATE = jr_str(jr_lit("x_state"));
+    AuthorizeNetData__sv_X_ZIP = jr_str(jr_lit("x_zip"));
+    AuthorizeNetData__sv_X_COUNTRY = jr_str(jr_lit("x_country"));
+    AuthorizeNetData__sv_X_PHONE = jr_str(jr_lit("x_phone"));
+    AuthorizeNetData__sv_X_FAX = jr_str(jr_lit("x_fax"));
+    AuthorizeNetData__sv_X_CUST_ID = jr_str(jr_lit("x_cust_id"));
+    AuthorizeNetData__sv_X_CUSTOMER_IP = jr_str(jr_lit("x_customer_ip"));
+    AuthorizeNetData__sv_X_CUSTOMER_TAX_ID = jr_str(jr_lit("x_customer_tax_id"));
+    AuthorizeNetData__sv_X_EMAIL_CUSTOMER = jr_str(jr_lit("x_email_customer"));
+    AuthorizeNetData__sv_X_EMAIL = jr_str(jr_lit("x_email"));
+    AuthorizeNetData__sv_X_EMAIL_MERCHANT = jr_str(jr_lit("x_email_merchant"));
+    AuthorizeNetData__sv_X_INVOICE_NUM = jr_str(jr_lit("x_invoice_num"));
+    AuthorizeNetData__sv_X_DESCRIPTION = jr_str(jr_lit("x_description"));
+    AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME = jr_str(jr_lit("x_ship_to_first_name"));
+    AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME = jr_str(jr_lit("x_ship_to_last_name"));
+    AuthorizeNetData__sv_X_SHIP_TO_COMPANY = jr_str(jr_lit("x_ship_to_company"));
+    AuthorizeNetData__sv_X_SHIP_TO_ADDRESS = jr_str(jr_lit("x_ship_to_address"));
+    AuthorizeNetData__sv_X_SHIP_TO_CITY = jr_str(jr_lit("x_ship_to_city"));
+    AuthorizeNetData__sv_X_SHIP_TO_STATE = jr_str(jr_lit("x_ship_to_state"));
+    AuthorizeNetData__sv_X_SHIP_TO_ZIP = jr_str(jr_lit("x_ship_to_zip"));
+    AuthorizeNetData__sv_X_SHIP_TO_COUNTRY = jr_str(jr_lit("x_ship_to_country"));
+    AuthorizeNetData__sv_X_AMOUNT = jr_str(jr_lit("x_amount"));
+    AuthorizeNetData__sv_X_CURRENCY_CODE = jr_str(jr_lit("x_currency_code"));
+    AuthorizeNetData__sv_X_METHOD = jr_str(jr_lit("x_method"));
+    AuthorizeNetData__sv_X_TYPE = jr_str(jr_lit("x_type"));
+    AuthorizeNetData__sv_X_RECURRING_BILLING = jr_str(jr_lit("x_recurring_billing"));
+    AuthorizeNetData__sv_X_BANK_ABA_CODE = jr_str(jr_lit("x_bank_aba_code"));
+    AuthorizeNetData__sv_X_BANK_ACCT_NUM = jr_str(jr_lit("x_bank_acct_num"));
+    AuthorizeNetData__sv_X_BANK_ACCT_TYPE = jr_str(jr_lit("x_bank_acct_type"));
+    AuthorizeNetData__sv_X_BANK_NAME = jr_str(jr_lit("x_bank_name"));
+    AuthorizeNetData__sv_X_BANK_ACCT_NAME = jr_str(jr_lit("x_bank_acct_name"));
+    AuthorizeNetData__sv_X_ECHECK_TYPE = jr_str(jr_lit("x_echeck_type"));
+    AuthorizeNetData__sv_X_CARD_NUM = jr_str(jr_lit("x_card_num"));
+    AuthorizeNetData__sv_X_EXP_DATE = jr_str(jr_lit("x_exp_date"));
+    AuthorizeNetData__sv_X_CARD_CODE = jr_str(jr_lit("x_card_code"));
+    AuthorizeNetData__sv_X_TRANS_ID = jr_str(jr_lit("x_trans_id"));
+    AuthorizeNetData__sv_X_AUTH_CODE = jr_str(jr_lit("x_auth_code"));
+    AuthorizeNetData__sv_X_PO_NUM = jr_str(jr_lit("x_po_num"));
+    AuthorizeNetData__sv_X_TAX = jr_str(jr_lit("x_tax"));
+    AuthorizeNetData__sv_X_TAX_EXEMPT = jr_str(jr_lit("x_tax_exempt"));
+    AuthorizeNetData__sv_X_FREIGHT = jr_str(jr_lit("x_freight"));
+    AuthorizeNetData__sv_X_DUTY = jr_str(jr_lit("x_duty"));
+    return 0;
+}
+fn AuthorizeNetData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AuthorizeNetData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AuthorizeNetData__initFields(v_this);
+    return 0;
+}
+fn AuthorizeNetData__new_0() -> i64 {
+    AuthorizeNetData__clinit();
+    v_this: i64 = jnew(jcid_AuthorizeNetData, jsize_AuthorizeNetData);
+    AuthorizeNetData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,72 @@
+// jpackage org.allbinary.data.tables.advertisement.sales
+// jclass AffiliateSalesEntityFactory extends Object
+let AffiliateSalesEntityFactory__sinit: i64 = 0;
+let AffiliateSalesEntityFactory__sv_CLASSNAME: i64 = 0;
+fn AffiliateSalesEntityFactory__sget_CLASSNAME() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    return AffiliateSalesEntityFactory__sv_CLASSNAME;
+}
+fn AffiliateSalesEntityFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    AffiliateSalesEntityFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+fn AffiliateSalesEntityFactory__clinit() -> i64 {
+    if AffiliateSalesEntityFactory__sinit != 0 {
+        return 0;
+    }
+    AffiliateSalesEntityFactory__sinit = 1;
+    Object__clinit();
+    AffiliateSalesEntityFactory__sv_CLASSNAME = jr_str(jr_lit("org.allbinary.data.tables.AffiliatesSalesEntity"));
+    return 0;
+}
+fn AffiliateSalesEntityFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AffiliateSalesEntityFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AffiliateSalesEntityFactory__initFields(v_this);
+    return 0;
+}
+fn AffiliateSalesEntityFactory__new_0() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    v_this: i64 = jnew(jcid_AffiliateSalesEntityFactory, jsize_AffiliateSalesEntityFactory);
+    AffiliateSalesEntityFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AffiliateSalesEntityFactory__s_getInstance_0() -> i64 {
+    AffiliateSalesEntityFactory__clinit();
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    while true {
+        return AffiliateSalesEntity__new_0();
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+            if jexc != 0 {
+                return 0;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("AffiliateEntityFactory")), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

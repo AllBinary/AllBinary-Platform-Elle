@@ -1,0 +1,76 @@
+// jpackage org.allbinary.logic.communication.http.request
+// jclass RequestData extends Object
+let RequestData__sinit: i64 = 0;
+let RequestData__sv_REQUEST: i64 = 0;
+fn RequestData__sget_REQUEST() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_REQUEST;
+}
+fn RequestData__sset_REQUEST(i64 v_v) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_REQUEST = v_v;
+    return v_v;
+}
+let RequestData__sv_PARAMETER: i64 = 0;
+fn RequestData__sget_PARAMETER() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_PARAMETER;
+}
+fn RequestData__sset_PARAMETER(i64 v_v) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_PARAMETER = v_v;
+    return v_v;
+}
+let RequestData__sv_VIEWS: i64 = 0;
+fn RequestData__sget_VIEWS() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_VIEWS;
+}
+fn RequestData__sset_VIEWS(i64 v_v) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_VIEWS = v_v;
+    return v_v;
+}
+let RequestData__sv_VISITORS: i64 = 0;
+fn RequestData__sget_VISITORS() -> i64 {
+    RequestData__clinit();
+    return RequestData__sv_VISITORS;
+}
+fn RequestData__sset_VISITORS(i64 v_v) -> i64 {
+    RequestData__clinit();
+    RequestData__sv_VISITORS = v_v;
+    return v_v;
+}
+fn RequestData__clinit() -> i64 {
+    if RequestData__sinit != 0 {
+        return 0;
+    }
+    RequestData__sinit = 1;
+    Object__clinit();
+    RequestData__sv_REQUEST = jr_str(jr_lit("REQUESTDATA_REQUEST"));
+    RequestData__sv_PARAMETER = jr_str(jr_lit("REQUESTDATA_PARAMETER"));
+    RequestData__sv_VIEWS = jr_str(jr_lit("REQUESTDATA_VIEWS"));
+    RequestData__sv_VISITORS = jr_str(jr_lit("REQUESTDATA_VISITORS"));
+    return 0;
+}
+fn RequestData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RequestData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RequestData__initFields(v_this);
+    return 0;
+}
+fn RequestData__new_0() -> i64 {
+    RequestData__clinit();
+    v_this: i64 = jnew(jcid_RequestData, jsize_RequestData);
+    RequestData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

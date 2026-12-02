@@ -1,0 +1,138 @@
+// jpackage org.allbinary.android.input.motion.event
+// jclass AnalogControllerConfigurationEventHandler extends BasicEventHandler
+// jfield AnalogControllerConfigurationEventHandler list
+let AnalogControllerConfigurationEventHandler__sinit: i64 = 0;
+let AnalogControllerConfigurationEventHandler__sv_instance: i64 = 0;
+fn AnalogControllerConfigurationEventHandler__sget_instance() -> i64 {
+    AnalogControllerConfigurationEventHandler__clinit();
+    return AnalogControllerConfigurationEventHandler__sv_instance;
+}
+fn AnalogControllerConfigurationEventHandler__sset_instance(i64 v_v) -> i64 {
+    AnalogControllerConfigurationEventHandler__clinit();
+    AnalogControllerConfigurationEventHandler__sv_instance = v_v;
+    return v_v;
+}
+fn AnalogControllerConfigurationEventHandler__clinit() -> i64 {
+    if AnalogControllerConfigurationEventHandler__sinit != 0 {
+        return 0;
+    }
+    AnalogControllerConfigurationEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    AnalogControllerConfigurationEventHandler__sv_instance = AnalogControllerConfigurationEventHandler__new_0();
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__initFields(i64 v_this) -> i64 {
+    AnalogControllerConfigurationEventHandler__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__s_getInstance_0() -> i64 {
+    AnalogControllerConfigurationEventHandler__clinit();
+    return AnalogControllerConfigurationEventHandler__sget_instance();
+}
+fn AnalogControllerConfigurationEventHandler__init_0(i64 v_this) -> i64 {
+    BasicEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AnalogControllerConfigurationEventHandler__initFields(v_this);
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__new_0() -> i64 {
+    AnalogControllerConfigurationEventHandler__clinit();
+    v_this: i64 = jnew(jcid_AnalogControllerConfigurationEventHandler, jsize_AnalogControllerConfigurationEventHandler);
+    AnalogControllerConfigurationEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO(i64 v_this, i64 p_analogControllerConfigurationEventListenerInterface) -> i64 {
+    l_analogControllerConfigurationEventListenerInterface: i64 = p_analogControllerConfigurationEventListenerInterface;
+    if jt(jnot(jm_contains_1__hO(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_analogControllerConfigurationEventListenerInterface))) {
+        jm_add_1__hO(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_analogControllerConfigurationEventListenerInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
+    jm_clear_0(AnalogControllerConfigurationEventHandler__uget_list(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicEventHandler__m_removeAllListeners_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    jm_remove_1__hO(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicEventHandler__m_removeListener_1__hO(v_this, l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    {
+        l_index: i64 = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(v_this));
+        v_jfirst_N67668: i64 = 1;
+        while true {
+            v_jfirst_N67668 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            while true {
+                l_playerGameInput: i64 = jr_aget(jgetf_objectArray(AnalogControllerConfigurationEventHandler__uget_list(v_this)), l_index);
+                if jexc != 0 {
+                    break;
+                }
+                jm_onAnalogControllerConfigurationEvent_1__hO(l_playerGameInput, l_eventObject);
+                if jexc != 0 {
+                    break;
+                }
+                break;
+            }
+            if jexc != 0 && jr_catch(jcid_Exception) {
+                l_e: i64 = jexc;
+                jexc = 0;
+                jm_put_4__hSOSU(AnalogControllerConfigurationEventHandler__uget_logUtil(v_this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(v_this)), v_this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                if jexc != 0 {
+                    break;
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    BasicEventHandler__m_fireEvent_1__hO(v_this, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnalogControllerConfigurationEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    l_analogControllerConfigurationEventListenerInterface: i64 = l_eventListenerInterface;
+    jm_onAnalogControllerConfigurationEvent_1__hO(l_analogControllerConfigurationEventListenerInterface, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

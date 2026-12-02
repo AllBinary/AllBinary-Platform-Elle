@@ -1,0 +1,47 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.types
+// jclass TenderType extends Object
+// jfield TenderType name
+let TenderType__sinit: i64 = 0;
+fn TenderType__clinit() -> i64 {
+    if TenderType__sinit != 0 {
+        return 0;
+    }
+    TenderType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TenderType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TenderType__init_1(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TenderType__initFields(v_this);
+    TenderType__uset_name(v_this, l_name);
+    return 0;
+}
+fn TenderType__new_1(i64 p_name) -> i64 {
+    TenderType__clinit();
+    v_this: i64 = jnew(jcid_TenderType, jsize_TenderType);
+    TenderType__init_1(v_this, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TenderType__m_isEqual_1__pO(i64 v_this, i64 p_tenderType) -> i64 {
+    l_tenderType: i64 = p_tenderType;
+    if jt(jm_compareTo_1__hS(jm_toString_0(v_this), jm_toString_0(l_tenderType)) == 0) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn TenderType__m_toString_0(i64 v_this) -> i64 {
+    return TenderType__uget_name(v_this);
+}
+

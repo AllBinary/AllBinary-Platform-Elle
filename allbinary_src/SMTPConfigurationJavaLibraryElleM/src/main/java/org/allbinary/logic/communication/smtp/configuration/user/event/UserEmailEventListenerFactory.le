@@ -1,0 +1,55 @@
+// jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+// jclass UserEmailEventListenerFactory extends Object
+let UserEmailEventListenerFactory__sinit: i64 = 0;
+fn UserEmailEventListenerFactory__clinit() -> i64 {
+    if UserEmailEventListenerFactory__sinit != 0 {
+        return 0;
+    }
+    UserEmailEventListenerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn UserEmailEventListenerFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UserEmailEventListenerFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserEmailEventListenerFactory__initFields(v_this);
+    return 0;
+}
+fn UserEmailEventListenerFactory__new_0() -> i64 {
+    UserEmailEventListenerFactory__clinit();
+    v_this: i64 = jnew(jcid_UserEmailEventListenerFactory, jsize_UserEmailEventListenerFactory);
+    UserEmailEventListenerFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UserEmailEventListenerFactory__s_getInstance_3__pOOO(i64 p_abeClientInformation, i64 p_userEmailEventConfigurationInterface, i64 p_userInterface) -> i64 {
+    UserEmailEventListenerFactory__clinit();
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_userEmailEventConfigurationInterface: i64 = p_userEmailEventConfigurationInterface;
+    l_userInterface: i64 = p_userInterface;
+    l_params: i64 = jr_newArray(1);
+    if jexc != 0 {
+        return 0;
+    }
+    l_classes: i64 = jr_newArray(1);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_classes, 0, jr_str(jr_lit("UserInterface")));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_params, 0, l_userInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params);
+}
+

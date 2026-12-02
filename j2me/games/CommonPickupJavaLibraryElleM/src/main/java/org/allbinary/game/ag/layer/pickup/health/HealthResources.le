@@ -1,0 +1,52 @@
+// jpackage org.allbinary.game.ag.layer.pickup.health
+// jclass HealthResources extends Object
+// jfield HealthResources RESOURCE
+let HealthResources__sinit: i64 = 0;
+let HealthResources__sv_SINGLETON: i64 = 0;
+fn HealthResources__sget_SINGLETON() -> i64 {
+    HealthResources__clinit();
+    return HealthResources__sv_SINGLETON;
+}
+fn HealthResources__sset_SINGLETON(i64 v_v) -> i64 {
+    HealthResources__clinit();
+    HealthResources__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn HealthResources__clinit() -> i64 {
+    if HealthResources__sinit != 0 {
+        return 0;
+    }
+    HealthResources__sinit = 1;
+    Object__clinit();
+    HealthResources__sv_SINGLETON = HealthResources__new_0();
+    return 0;
+}
+fn HealthResources__initFields(i64 v_this) -> i64 {
+    HealthResources__uset_RESOURCE(v_this, jr_str(jr_lit("health_drop_20_by_20.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HealthResources__initFields(v_this);
+    return 0;
+}
+fn HealthResources__new_0() -> i64 {
+    HealthResources__clinit();
+    v_this: i64 = jnew(jcid_HealthResources, jsize_HealthResources);
+    HealthResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HealthResources__s_getInstance_0() -> i64 {
+    HealthResources__clinit();
+    return HealthResources__sget_SINGLETON();
+}
+

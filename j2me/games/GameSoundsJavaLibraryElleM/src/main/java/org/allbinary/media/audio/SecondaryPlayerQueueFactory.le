@@ -1,0 +1,46 @@
+// jpackage org.allbinary.media.audio
+// jclass SecondaryPlayerQueueFactory extends Object
+let SecondaryPlayerQueueFactory__sinit: i64 = 0;
+let SecondaryPlayerQueueFactory__sv_SINGLETON: i64 = 0;
+fn SecondaryPlayerQueueFactory__sget_SINGLETON() -> i64 {
+    SecondaryPlayerQueueFactory__clinit();
+    return SecondaryPlayerQueueFactory__sv_SINGLETON;
+}
+fn SecondaryPlayerQueueFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    SecondaryPlayerQueueFactory__clinit();
+    SecondaryPlayerQueueFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn SecondaryPlayerQueueFactory__clinit() -> i64 {
+    if SecondaryPlayerQueueFactory__sinit != 0 {
+        return 0;
+    }
+    SecondaryPlayerQueueFactory__sinit = 1;
+    Object__clinit();
+    SecondaryPlayerQueueFactory__sv_SINGLETON = PlayerQueue__new_1(4);
+    return 0;
+}
+fn SecondaryPlayerQueueFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SecondaryPlayerQueueFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SecondaryPlayerQueueFactory__initFields(v_this);
+}
+fn SecondaryPlayerQueueFactory__new_0() -> i64 {
+    SecondaryPlayerQueueFactory__clinit();
+    v_this: i64 = jnew(jcid_SecondaryPlayerQueueFactory, jsize_SecondaryPlayerQueueFactory);
+    SecondaryPlayerQueueFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SecondaryPlayerQueueFactory__s_getInstance_0() -> i64 {
+    SecondaryPlayerQueueFactory__clinit();
+    return SecondaryPlayerQueueFactory__sget_SINGLETON();
+}
+

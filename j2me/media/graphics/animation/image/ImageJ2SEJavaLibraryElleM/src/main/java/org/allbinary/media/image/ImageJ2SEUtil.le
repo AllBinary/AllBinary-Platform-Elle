@@ -1,0 +1,51 @@
+// jpackage org.allbinary.media.image
+// jclass ImageJ2SEUtil extends Object
+// jfield ImageJ2SEUtil TRANSPARENT_COLOR
+let ImageJ2SEUtil__sinit: i64 = 0;
+let ImageJ2SEUtil__sv_instance: i64 = 0;
+fn ImageJ2SEUtil__sget_instance() -> i64 {
+    ImageJ2SEUtil__clinit();
+    return ImageJ2SEUtil__sv_instance;
+}
+fn ImageJ2SEUtil__sset_instance(i64 v_v) -> i64 {
+    ImageJ2SEUtil__clinit();
+    ImageJ2SEUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageJ2SEUtil__clinit() -> i64 {
+    if ImageJ2SEUtil__sinit != 0 {
+        return 0;
+    }
+    ImageJ2SEUtil__sinit = 1;
+    Object__clinit();
+    ImageJ2SEUtil__sv_instance = ImageJ2SEUtil__new_0();
+    return 0;
+}
+fn ImageJ2SEUtil__initFields(i64 v_this) -> i64 {
+    ImageJ2SEUtil__uset_TRANSPARENT_COLOR(v_this, Color__new_4(0, 0, 0, 0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageJ2SEUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageJ2SEUtil__initFields(v_this);
+}
+fn ImageJ2SEUtil__new_0() -> i64 {
+    ImageJ2SEUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageJ2SEUtil, jsize_ImageJ2SEUtil);
+    ImageJ2SEUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageJ2SEUtil__s_getInstance_0() -> i64 {
+    ImageJ2SEUtil__clinit();
+    return ImageJ2SEUtil__sget_instance();
+}
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass CustomMapGeneratorFactory extends CustomMapGeneratorBaseFactory
+let CustomMapGeneratorFactory__sinit: i64 = 0;
+fn CustomMapGeneratorFactory__clinit() -> i64 {
+    if CustomMapGeneratorFactory__sinit != 0 {
+        return 0;
+    }
+    CustomMapGeneratorFactory__sinit = 1;
+    CustomMapGeneratorBaseFactory__clinit();
+    return 0;
+}
+fn CustomMapGeneratorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomMapGeneratorFactory__init_0(i64 v_this) -> i64 {
+    CustomMapGeneratorBaseFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CustomMapGeneratorFactory__initFields(v_this);
+}
+fn CustomMapGeneratorFactory__new_0() -> i64 {
+    CustomMapGeneratorFactory__clinit();
+    v_this: i64 = jnew(jcid_CustomMapGeneratorFactory, jsize_CustomMapGeneratorFactory);
+    CustomMapGeneratorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CustomMapGeneratorFactory__m_create_1__pO(i64 v_this, i64 p_raceTrackGeographicMap) -> i64 {
+    l_raceTrackGeographicMap: i64 = p_raceTrackGeographicMap;
+    return CustomMapGenerator__new_1(l_raceTrackGeographicMap);
+}
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMElle</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMElle</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryElleM</module>
+        <module>../TempBaseJavaLibraryElleM</module>
+        
+        <module>../../allbinary_src/LogElleM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcElleM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryElleM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryElleM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryElleM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryElleM</module>
+
+        <module>../ExceptionHTMLJavaLibraryElleM</module>
+        <module>../J2MEExceptionLibraryElleM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryElleM</module>
+        <module>../J2MEUtilJavaLibraryElleM</module>
+        <module>../J2MEColorJavaLibraryElleM</module>
+        <module>../EventJ2MELibraryElleM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryElleM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryElleM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryElleM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryElleM</module>-->
+        <module>../logging/LoggingNoneElleM</module>
+        <module>../logging/LoggingJ2MEAllElleM</module>
+        <module>../logging/LoggingJ2MEExceptionElleM</module>
+        <!--<module>../logging/LoggingAndroidAllElleM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionElleM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryElleM</module>
+        
+        <module>../lib/BaseMathLibraryElleM</module>
+        <module>../lib/BasicMathLibraryElleM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryElleM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryElleM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryElleM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryElleM</module>
+        <module>../time/TimeJavaLibraryElleM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryElleM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryElleM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryElleM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryElleM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryElleM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOElleM</module>
+
+        <module>../lib/TrigBaseLibraryElleM</module>
+
+    </modules>
+
+</project>
+

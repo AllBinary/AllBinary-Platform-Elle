@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+// jclass GenericProfileActionScriptOutputData extends Object
+let GenericProfileActionScriptOutputData__sinit: i64 = 0;
+let GenericProfileActionScriptOutputData__sv_NAME: i64 = 0;
+fn GenericProfileActionScriptOutputData__sget_NAME() -> i64 {
+    GenericProfileActionScriptOutputData__clinit();
+    return GenericProfileActionScriptOutputData__sv_NAME;
+}
+fn GenericProfileActionScriptOutputData__sset_NAME(i64 v_v) -> i64 {
+    GenericProfileActionScriptOutputData__clinit();
+    GenericProfileActionScriptOutputData__sv_NAME = v_v;
+    return v_v;
+}
+let GenericProfileActionScriptOutputData__sv_TYPE: i64 = 0;
+fn GenericProfileActionScriptOutputData__sget_TYPE() -> i64 {
+    GenericProfileActionScriptOutputData__clinit();
+    return GenericProfileActionScriptOutputData__sv_TYPE;
+}
+fn GenericProfileActionScriptOutputData__sset_TYPE(i64 v_v) -> i64 {
+    GenericProfileActionScriptOutputData__clinit();
+    GenericProfileActionScriptOutputData__sv_TYPE = v_v;
+    return v_v;
+}
+fn GenericProfileActionScriptOutputData__clinit() -> i64 {
+    if GenericProfileActionScriptOutputData__sinit != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptOutputData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionScriptOutputData__sv_NAME = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_NAME"));
+    GenericProfileActionScriptOutputData__sv_TYPE = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTION_OUTPUT_TYPE"));
+    return 0;
+}
+fn GenericProfileActionScriptOutputData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericProfileActionScriptOutputData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericProfileActionScriptOutputData__initFields(v_this);
+    return 0;
+}
+fn GenericProfileActionScriptOutputData__new_0() -> i64 {
+    GenericProfileActionScriptOutputData__clinit();
+    v_this: i64 = jnew(jcid_GenericProfileActionScriptOutputData, jsize_GenericProfileActionScriptOutputData);
+    GenericProfileActionScriptOutputData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

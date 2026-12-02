@@ -1,0 +1,136 @@
+// jpackage org.allbinary.business.user.modules.admin.configuration
+// jclass AdminConfiguration extends Object implements AdminConfigurationInterface
+// jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
+let AdminConfiguration__sinit: i64 = 0;
+fn AdminConfiguration__clinit() -> i64 {
+    if AdminConfiguration__sinit != 0 {
+        return 0;
+    }
+    AdminConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AdminConfiguration__initFields(i64 v_this) -> i64 {
+    AdminConfiguration__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AdminConfiguration__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdminConfiguration__initFields(v_this);
+    jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(v_this), jgetf_START(AdminConfiguration__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    AdminConfiguration__uset_contextConfigurationInterface(v_this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__new_0() -> i64 {
+    AdminConfiguration__clinit();
+    v_this: i64 = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    AdminConfiguration__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdminConfiguration__init_1(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdminConfiguration__initFields(v_this);
+    jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(v_this), jgetf_START(AdminConfiguration__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_getFormData_1__hU(v_this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__new_1(i64 p_request) -> i64 {
+    AdminConfiguration__clinit();
+    v_this: i64 = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    AdminConfiguration__init_1(v_this, p_request);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdminConfiguration__init_b_1(i64 v_this, i64 p_storeHashMap) -> i64 {
+    l_storeHashMap: i64 = p_storeHashMap;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdminConfiguration__initFields(v_this);
+    jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(v_this), jgetf_START(AdminConfiguration__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_getFormData_1__hO(v_this, l_storeHashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__new_b_1(i64 p_storeHashMap) -> i64 {
+    AdminConfiguration__clinit();
+    v_this: i64 = jnew(jcid_AdminConfiguration, jsize_AdminConfiguration);
+    AdminConfiguration__init_b_1(v_this, p_storeHashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdminConfiguration__m_getFormData_1__pO(i64 v_this, i64 p_storeHashMap) -> i64 {
+    l_storeHashMap: i64 = p_storeHashMap;
+    jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(v_this), jgetf_START(AdminConfiguration__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getFormData")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setContextConfigurationInterface_1__hO(v_this, ContextConfiguration__new_1(l_storeHashMap));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__m_write_0(i64 v_this) -> i64 {
+    l_contextConfigurationDomDocumentMapping: i64 = ContextConfigurationDomDocumentMapping__new_1(jm_getContextConfigurationInterface_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_cryptFileWriter: i64 = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_write_2__hUU(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdminConfiguration__m_getContextConfigurationInterface_0(i64 v_this) -> i64 {
+    return AdminConfiguration__uget_contextConfigurationInterface(v_this);
+}
+fn AdminConfiguration__m_setContextConfigurationInterface_1__pO(i64 v_this, i64 p_contextConfigurationInterface) -> i64 {
+    l_contextConfigurationInterface: i64 = p_contextConfigurationInterface;
+    AdminConfiguration__uset_contextConfigurationInterface(v_this, l_contextConfigurationInterface);
+    return 0;
+}
+

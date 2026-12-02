@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.opengles.vbo
+// jclass TextureAttributePointerVBOOpenGLProcessor extends ObjectThreedOpenGLProcessor
+let TextureAttributePointerVBOOpenGLProcessor__sinit: i64 = 0;
+let TextureAttributePointerVBOOpenGLProcessor__sv_instance: i64 = 0;
+fn TextureAttributePointerVBOOpenGLProcessor__sget_instance() -> i64 {
+    TextureAttributePointerVBOOpenGLProcessor__clinit();
+    return TextureAttributePointerVBOOpenGLProcessor__sv_instance;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__sset_instance(i64 v_v) -> i64 {
+    TextureAttributePointerVBOOpenGLProcessor__clinit();
+    TextureAttributePointerVBOOpenGLProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__clinit() -> i64 {
+    if TextureAttributePointerVBOOpenGLProcessor__sinit != 0 {
+        return 0;
+    }
+    TextureAttributePointerVBOOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    TextureAttributePointerVBOOpenGLProcessor__sv_instance = TextureAttributePointerVBOOpenGLProcessor__new_0();
+    return 0;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__s_getInstance_0() -> i64 {
+    TextureAttributePointerVBOOpenGLProcessor__clinit();
+    return TextureAttributePointerVBOOpenGLProcessor__sget_instance();
+}
+fn TextureAttributePointerVBOOpenGLProcessor__init_0(i64 v_this) -> i64 {
+    ObjectThreedOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TextureAttributePointerVBOOpenGLProcessor__initFields(v_this);
+    return 0;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__new_0() -> i64 {
+    TextureAttributePointerVBOOpenGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_TextureAttributePointerVBOOpenGLProcessor, jsize_TextureAttributePointerVBOOpenGLProcessor);
+    TextureAttributePointerVBOOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TextureAttributePointerVBOOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_anyType) -> i64 {
+    l_gl: i64 = p_gl;
+    l_anyType: i64 = p_anyType;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

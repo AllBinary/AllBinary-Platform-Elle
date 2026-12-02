@@ -1,0 +1,34 @@
+// jpackage org.allbinary.android.input.motion.button
+// jclass TouchButtonAndroidResources extends Init
+let TouchButtonAndroidResources__sinit: i64 = 0;
+fn TouchButtonAndroidResources__clinit() -> i64 {
+    if TouchButtonAndroidResources__sinit != 0 {
+        return 0;
+    }
+    TouchButtonAndroidResources__sinit = 1;
+    Init__clinit();
+    return 0;
+}
+fn TouchButtonAndroidResources__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonAndroidResources__init_0(i64 v_this) -> i64 {
+    Init__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TouchButtonAndroidResources__initFields(v_this);
+}
+fn TouchButtonAndroidResources__new_0() -> i64 {
+    TouchButtonAndroidResources__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonAndroidResources, jsize_TouchButtonAndroidResources);
+    TouchButtonAndroidResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchButtonAndroidResources__m_init_0(i64 v_this) -> i64 {
+    return 0;
+}
+

@@ -1,0 +1,45 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonsBuilderFactory extends Object
+let TouchButtonsBuilderFactory__sinit: i64 = 0;
+let TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY: i64 = 0;
+fn TouchButtonsBuilderFactory__sget_NO_TOUCH_BUTTON_BUILDER_FACTORY() -> i64 {
+    TouchButtonsBuilderFactory__clinit();
+    return TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY;
+}
+fn TouchButtonsBuilderFactory__sset_NO_TOUCH_BUTTON_BUILDER_FACTORY(i64 v_v) -> i64 {
+    TouchButtonsBuilderFactory__clinit();
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = v_v;
+    return v_v;
+}
+fn TouchButtonsBuilderFactory__clinit() -> i64 {
+    if TouchButtonsBuilderFactory__sinit != 0 {
+        return 0;
+    }
+    TouchButtonsBuilderFactory__sinit = 1;
+    Object__clinit();
+    TouchButtonsBuilderFactory__sv_NO_TOUCH_BUTTON_BUILDER_FACTORY = TouchButtonsBuilderFactory__new_0();
+    return 0;
+}
+fn TouchButtonsBuilderFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonsBuilderFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TouchButtonsBuilderFactory__initFields(v_this);
+}
+fn TouchButtonsBuilderFactory__new_0() -> i64 {
+    TouchButtonsBuilderFactory__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonsBuilderFactory, jsize_TouchButtonsBuilderFactory);
+    TouchButtonsBuilderFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchButtonsBuilderFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return NoButtonsTouchInputFactory__s_getInstance_0();
+}
+

@@ -1,0 +1,38 @@
+// jpackage org.allbinary.animation
+// jclass NullIndexedAnimationInner extends NullIndexedAnimation
+let NullIndexedAnimationInner__sinit: i64 = 0;
+fn NullIndexedAnimationInner__clinit() -> i64 {
+    if NullIndexedAnimationInner__sinit != 0 {
+        return 0;
+    }
+    NullIndexedAnimationInner__sinit = 1;
+    NullIndexedAnimation__clinit();
+    return 0;
+}
+fn NullIndexedAnimationInner__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullIndexedAnimationInner__init_0(i64 v_this) -> i64 {
+    NullIndexedAnimation__init_1(v_this, IndexedAnimationBehavior__new_2(1, 250));
+    if jexc != 0 {
+        return 0;
+    }
+    NullIndexedAnimationInner__initFields(v_this);
+    return 0;
+}
+fn NullIndexedAnimationInner__new_0() -> i64 {
+    NullIndexedAnimationInner__clinit();
+    v_this: i64 = jnew(jcid_NullIndexedAnimationInner, jsize_NullIndexedAnimationInner);
+    NullIndexedAnimationInner__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullIndexedAnimationInner__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    return 0;
+}
+

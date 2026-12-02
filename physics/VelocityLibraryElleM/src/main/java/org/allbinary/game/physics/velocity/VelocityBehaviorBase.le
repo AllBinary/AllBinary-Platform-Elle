@@ -1,0 +1,49 @@
+// jpackage org.allbinary.game.physics.velocity
+// jclass VelocityBehaviorBase extends Object
+let VelocityBehaviorBase__sinit: i64 = 0;
+fn VelocityBehaviorBase__clinit() -> i64 {
+    if VelocityBehaviorBase__sinit != 0 {
+        return 0;
+    }
+    VelocityBehaviorBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn VelocityBehaviorBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn VelocityBehaviorBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return VelocityBehaviorBase__initFields(v_this);
+}
+fn VelocityBehaviorBase__new_0() -> i64 {
+    VelocityBehaviorBase__clinit();
+    v_this: i64 = jnew(jcid_VelocityBehaviorBase, jsize_VelocityBehaviorBase);
+    VelocityBehaviorBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn VelocityBehaviorBase__m_reduce_3__pOII(i64 v_this, i64 p_velocityProperties, i64 p_nominator, i64 p_denominator) -> i64 {
+    l_velocityProperties: i64 = p_velocityProperties;
+    l_nominator: i64 = p_nominator;
+    l_denominator: i64 = p_denominator;
+    return 0;
+}
+fn VelocityBehaviorBase__m_reduceX_3__pOII(i64 v_this, i64 p_velocityProperties, i64 p_nominator, i64 p_denominator) -> i64 {
+    l_velocityProperties: i64 = p_velocityProperties;
+    l_nominator: i64 = p_nominator;
+    l_denominator: i64 = p_denominator;
+    return 0;
+}
+fn VelocityBehaviorBase__m_reduceY_3__pOII(i64 v_this, i64 p_velocityProperties, i64 p_nominator, i64 p_denominator) -> i64 {
+    l_velocityProperties: i64 = p_velocityProperties;
+    l_nominator: i64 = p_nominator;
+    l_denominator: i64 = p_denominator;
+    return 0;
+}
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.logic.java.character
+// jclass CharacterSet extends Object
+let CharacterSet__sinit: i64 = 0;
+fn CharacterSet__clinit() -> i64 {
+    if CharacterSet__sinit != 0 {
+        return 0;
+    }
+    CharacterSet__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CharacterSet__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CharacterSet__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CharacterSet__initFields(v_this);
+    return 0;
+}
+fn CharacterSet__new_0() -> i64 {
+    CharacterSet__clinit();
+    v_this: i64 = jnew(jcid_CharacterSet, jsize_CharacterSet);
+    CharacterSet__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CharacterSet__m_toString_0(i64 v_this) -> i64 {
+    return jr_str(jr_lit("Default Character Set: Empty Implementation"));
+}
+

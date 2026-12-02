@@ -1,0 +1,224 @@
+// jpackage org.allbinary.opengles
+// jclass GLUtil extends Object
+// jfield GLUtil BYTES_PER_FLOAT NULL_FLOAT_BUFFER
+let GLUtil__sinit: i64 = 0;
+let GLUtil__sv_instance: i64 = 0;
+fn GLUtil__sget_instance() -> i64 {
+    GLUtil__clinit();
+    return GLUtil__sv_instance;
+}
+fn GLUtil__sset_instance(i64 v_v) -> i64 {
+    GLUtil__clinit();
+    GLUtil__sv_instance = v_v;
+    return v_v;
+}
+fn GLUtil__clinit() -> i64 {
+    if GLUtil__sinit != 0 {
+        return 0;
+    }
+    GLUtil__sinit = 1;
+    Object__clinit();
+    GLUtil__sv_instance = GLUtil__new_0();
+    return 0;
+}
+fn GLUtil__initFields(i64 v_this) -> i64 {
+    GLUtil__uset_BYTES_PER_FLOAT(v_this, 4);
+    if jexc != 0 {
+        return 0;
+    }
+    GLUtil__uset_NULL_FLOAT_BUFFER(v_this, jm_asFloatBuffer_0(ByteBuffer__s_allocateDirect_1__hI(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GLUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GLUtil__initFields(v_this);
+}
+fn GLUtil__new_0() -> i64 {
+    GLUtil__clinit();
+    v_this: i64 = jnew(jcid_GLUtil, jsize_GLUtil);
+    GLUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GLUtil__s_getInstance_0() -> i64 {
+    GLUtil__clinit();
+    return GLUtil__sget_instance();
+}
+fn GLUtil__m_makeFloatBuffer3_3__pDDD(i64 v_this, i64 p_p_a, i64 p_p_b, i64 p_p_c) -> i64 {
+    l_p_a: i64 = p_p_a;
+    l_p_b: i64 = p_p_b;
+    l_p_c: i64 = p_p_c;
+    l_b: i64 = ByteBuffer__s_allocateDirect_1__hI(ji(3 * GLUtil__uget_BYTES_PER_FLOAT(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_buffer: i64 = jm_asFloatBuffer_0(l_b);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_a);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_b);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_c);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hOI(v_this, l_buffer, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_buffer;
+}
+fn GLUtil__m_makeFloatBuffer4_4__pDDDD(i64 v_this, i64 p_p_a, i64 p_p_b, i64 p_p_c, i64 p_p_d) -> i64 {
+    l_p_a: i64 = p_p_a;
+    l_p_b: i64 = p_p_b;
+    l_p_c: i64 = p_p_c;
+    l_p_d: i64 = p_p_d;
+    l_b: i64 = ByteBuffer__s_allocateDirect_1__hI(ji(4 * GLUtil__uget_BYTES_PER_FLOAT(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_buffer: i64 = jm_asFloatBuffer_0(l_b);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_a);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_b);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_c);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(l_buffer, l_p_d);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hOI(v_this, l_buffer, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_buffer;
+}
+fn GLUtil__m_makeFloatBuffer_1__pO(i64 v_this, i64 p_byteBuffer) -> i64 {
+    l_byteBuffer: i64 = p_byteBuffer;
+    l_b: i64 = ByteBuffer__s_allocateDirect_1__hU(ji(jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_buffer: i64 = jm_asFloatBuffer_0(l_b);
+    if jexc != 0 {
+        return 0;
+    }
+    l_unsigned: i64 = 0;
+    l_v: i64 = 0;
+    while jt(jm_hasRemaining_0(l_byteBuffer)) {
+        l_unsigned = ji(jm_get_0(l_byteBuffer)) & 255;
+        if jexc != 0 {
+            break;
+        }
+        l_v = jd2f(jd(jf(jd2f(jl2d(l_unsigned))) / jf(jd(jk_dbits(4643176031446892544)))));
+        jm_put_1__hD(l_buffer, l_v);
+        if jexc != 0 {
+            break;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hOI(v_this, l_buffer, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_buffer;
+}
+fn GLUtil__m_position_2__pOI(i64 v_this, i64 p_buffer, i64 p_newPosition) -> i64 {
+    l_buffer: i64 = p_buffer;
+    l_newPosition: i64 = p_newPosition;
+    return jm_position_1__hI(l_buffer, l_newPosition);
+}
+fn GLUtil__m_rotateUVs_4__pADDD(i64 v_this, i64 p_uvs, i64 p_angleDegrees, i64 p_pivotU, i64 p_pivotV) -> i64 {
+    l_uvs: i64 = p_uvs;
+    l_angleDegrees: i64 = p_angleDegrees;
+    l_pivotU: i64 = p_pivotU;
+    l_pivotV: i64 = p_pivotV;
+    l_angleRad: i64 = Math__s_toRadians_1(l_angleDegrees);
+    if jexc != 0 {
+        return 0;
+    }
+    l_cosA: i64 = Math__s_cos_1(l_angleRad);
+    if jexc != 0 {
+        return 0;
+    }
+    l_sinA: i64 = Math__s_sin_1(l_angleRad);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_i: i64 = 0;
+        v_jfirst_N67646: i64 = 1;
+        while true {
+            if v_jfirst_N67646 == 0 {
+                l_i = ji(l_i + 2);
+            }
+            v_jfirst_N67646 = 0;
+            if jt(l_i < jr_alen(l_uvs)) == 0 {
+                break;
+            }
+            l_u: i64 = jr_aget(l_uvs, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_v: i64 = jr_aget(l_uvs, ji(l_i + 1));
+            if jexc != 0 {
+                break;
+            }
+            l_du: i64 = jd2f(jd(jf(l_u) - jf(l_pivotU)));
+            l_dv: i64 = jd2f(jd(jf(l_v) - jf(l_pivotV)));
+            l_ru: i64 = jd2f(jd(jf(jd2f(jd(jf(jd(jf(l_du) * jf(l_cosA))) - jf(jd(jf(l_dv) * jf(l_sinA)))))) + jf(l_pivotU)));
+            l_rv: i64 = jd2f(jd(jf(jd2f(jd(jf(jd(jf(l_du) * jf(l_sinA))) + jf(jd(jf(l_dv) * jf(l_cosA)))))) + jf(l_pivotV)));
+            jr_aset(l_uvs, l_i, l_ru);
+            if jexc != 0 {
+                break;
+            }
+            jr_aset(l_uvs, ji(l_i + 1), l_rv);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

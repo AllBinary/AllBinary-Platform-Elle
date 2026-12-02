@@ -1,0 +1,87 @@
+// jpackage org.allbinary.game.layer.pickup
+// jclass PickedUpLayerTypeFactory extends Object
+// jfield PickedUpLayerTypeFactory NONE BEAM MINE PROJECTILE ENHANCEMENT MORPH PART HEAL LIFE POINTS
+let PickedUpLayerTypeFactory__sinit: i64 = 0;
+let PickedUpLayerTypeFactory__sv_instance: i64 = 0;
+fn PickedUpLayerTypeFactory__sget_instance() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    return PickedUpLayerTypeFactory__sv_instance;
+}
+fn PickedUpLayerTypeFactory__sset_instance(i64 v_v) -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    PickedUpLayerTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn PickedUpLayerTypeFactory__clinit() -> i64 {
+    if PickedUpLayerTypeFactory__sinit != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__sinit = 1;
+    Object__clinit();
+    PickedUpLayerTypeFactory__sv_instance = PickedUpLayerTypeFactory__new_0();
+    return 0;
+}
+fn PickedUpLayerTypeFactory__initFields(i64 v_this) -> i64 {
+    PickedUpLayerTypeFactory__uset_NONE(v_this, PickedUpLayerType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_BEAM(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("BEAM"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_MINE(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("MINE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_PROJECTILE(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("PROJECTILE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_ENHANCEMENT(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Enhancement"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_MORPH(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Morph"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_PART(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Part"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_HEAL(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Heal"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_LIFE(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Life"))));
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerTypeFactory__uset_POINTS(v_this, PickedUpLayerType__new_1(jr_str(jr_lit("Points"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PickedUpLayerTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PickedUpLayerTypeFactory__initFields(v_this);
+}
+fn PickedUpLayerTypeFactory__new_0() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_PickedUpLayerTypeFactory, jsize_PickedUpLayerTypeFactory);
+    PickedUpLayerTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PickedUpLayerTypeFactory__s_getInstance_0() -> i64 {
+    PickedUpLayerTypeFactory__clinit();
+    return PickedUpLayerTypeFactory__sget_instance();
+}
+

@@ -1,0 +1,110 @@
+// jpackage org.allbinary.content
+// jclass NotificationUtil extends Object
+// jfield NotificationUtil logUtil notificationManager notificationBuilder
+let NotificationUtil__sinit: i64 = 0;
+let NotificationUtil__sv_SINGLETON: i64 = 0;
+fn NotificationUtil__sget_SINGLETON() -> i64 {
+    NotificationUtil__clinit();
+    return NotificationUtil__sv_SINGLETON;
+}
+fn NotificationUtil__sset_SINGLETON(i64 v_v) -> i64 {
+    NotificationUtil__clinit();
+    NotificationUtil__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NotificationUtil__clinit() -> i64 {
+    if NotificationUtil__sinit != 0 {
+        return 0;
+    }
+    NotificationUtil__sinit = 1;
+    Object__clinit();
+    NotificationUtil__sv_SINGLETON = NotificationUtil__new_0();
+    return 0;
+}
+fn NotificationUtil__initFields(i64 v_this) -> i64 {
+    NotificationUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    NotificationUtil__uset_notificationManager(v_this, jm_getSystemService_1__hU(jm_getContext_0(ResourceUtil__s_getInstance_0()), Context__sget_NOTIFICATION_SERVICE()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NotificationUtil__s_getInstance_0() -> i64 {
+    NotificationUtil__clinit();
+    return NotificationUtil__sget_SINGLETON();
+}
+fn NotificationUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NotificationUtil__initFields(v_this);
+    l_SDK_VERSION: i64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_SDK_VERSION > 22) {
+        NotificationUtil__uset_notificationBuilder(v_this, NotificationBuilderAPI23__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        NotificationUtil__uset_notificationBuilder(v_this, NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER());
+    }
+    return 0;
+}
+fn NotificationUtil__new_0() -> i64 {
+    NotificationUtil__clinit();
+    v_this: i64 = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
+    NotificationUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NotificationUtil__m_notify_3__pOSS(i64 v_this, i64 p_command, i64 p_resource, i64 p_message) -> i64 {
+    l_command: i64 = p_command;
+    l_resource: i64 = p_resource;
+    l_message: i64 = p_message;
+    l_context: i64 = jm_getContext_0(ResourceUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_intent: i64 = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command);
+    if jexc != 0 {
+        return 0;
+    }
+    l_integer: i64 = jm_getResourceId_1__hS(ResourceUtil__s_getInstance_0(), l_resource);
+    if jexc != 0 {
+        return 0;
+    }
+    l_FLAG_IMMUTABLE: i64 = jishl(1, 26);
+    l_SDK_VERSION: i64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_pendingIntent: i64 = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, (jt(l_SDK_VERSION > 22) ? l_FLAG_IMMUTABLE : 0));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(NotificationUtil__uget_notificationBuilder(v_this) == 0) {
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_putF_3__hSOS(NotificationUtil__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_NOT_IMPLEMENTED(l_commonStrings));
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    jm_build_5__hOOSOO(NotificationUtil__uget_notificationBuilder(v_this), l_context, l_command, l_message, l_integer, l_pendingIntent);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,33 @@
+// jpackage org.allbinary.input.automation.module.osgi
+// jclass InputAutomationModuleServiceConsumer extends InputAutomationServiceConsumer
+let InputAutomationModuleServiceConsumer__sinit: i64 = 0;
+fn InputAutomationModuleServiceConsumer__clinit() -> i64 {
+    if InputAutomationModuleServiceConsumer__sinit != 0 {
+        return 0;
+    }
+    InputAutomationModuleServiceConsumer__sinit = 1;
+    InputAutomationServiceConsumer__clinit();
+    return 0;
+}
+fn InputAutomationModuleServiceConsumer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationModuleServiceConsumer__init_1(i64 v_this, i64 p_bundleContext) -> i64 {
+    l_bundleContext: i64 = p_bundleContext;
+    InputAutomationServiceConsumer__init_3(v_this, jm_getName_0(jr_str(jr_lit("InputAutomationModuleServiceInterface"))), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationModuleServiceConsumer__initFields(v_this);
+    return 0;
+}
+fn InputAutomationModuleServiceConsumer__new_1(i64 p_bundleContext) -> i64 {
+    InputAutomationModuleServiceConsumer__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationModuleServiceConsumer, jsize_InputAutomationModuleServiceConsumer);
+    InputAutomationModuleServiceConsumer__init_1(v_this, p_bundleContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

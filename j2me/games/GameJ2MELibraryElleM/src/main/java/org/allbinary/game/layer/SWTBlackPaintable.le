@@ -1,0 +1,48 @@
+// jpackage org.allbinary.game.layer
+// jclass SWTBlackPaintable extends Paintable
+// jfield SWTBlackPaintable basicSetColorUtil BLACK
+let SWTBlackPaintable__sinit: i64 = 0;
+fn SWTBlackPaintable__clinit() -> i64 {
+    if SWTBlackPaintable__sinit != 0 {
+        return 0;
+    }
+    SWTBlackPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+}
+fn SWTBlackPaintable__initFields(i64 v_this) -> i64 {
+    SWTBlackPaintable__uset_basicSetColorUtil(v_this, BasicColorSetUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    SWTBlackPaintable__uset_BLACK(v_this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SWTBlackPaintable__init_0(i64 v_this) -> i64 {
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SWTBlackPaintable__initFields(v_this);
+}
+fn SWTBlackPaintable__new_0() -> i64 {
+    SWTBlackPaintable__clinit();
+    v_this: i64 = jnew(jcid_SWTBlackPaintable, jsize_SWTBlackPaintable);
+    SWTBlackPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SWTBlackPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(v_this), l_graphics, SWTBlackPaintable__uget_BLACK(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

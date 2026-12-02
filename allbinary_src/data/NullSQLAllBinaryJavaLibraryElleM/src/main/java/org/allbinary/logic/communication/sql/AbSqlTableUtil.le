@@ -1,0 +1,100 @@
+// jpackage org.allbinary.logic.communication.sql
+// jclass AbSqlTableUtil extends Object
+// jfield AbSqlTableUtil TABLE_LABEL stringUtil commonStrings commonSeps sqlStrings
+let AbSqlTableUtil__sinit: i64 = 0;
+let AbSqlTableUtil__sv_instance: i64 = 0;
+fn AbSqlTableUtil__sget_instance() -> i64 {
+    AbSqlTableUtil__clinit();
+    return AbSqlTableUtil__sv_instance;
+}
+fn AbSqlTableUtil__sset_instance(i64 v_v) -> i64 {
+    AbSqlTableUtil__clinit();
+    AbSqlTableUtil__sv_instance = v_v;
+    return v_v;
+}
+fn AbSqlTableUtil__clinit() -> i64 {
+    if AbSqlTableUtil__sinit != 0 {
+        return 0;
+    }
+    AbSqlTableUtil__sinit = 1;
+    Object__clinit();
+    AbSqlTableUtil__sv_instance = AbSqlTableUtil__new_0();
+    return 0;
+}
+fn AbSqlTableUtil__initFields(i64 v_this) -> i64 {
+    AbSqlTableUtil__uset_TABLE_LABEL(v_this, jr_str(jr_lit("Table: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbSqlTableUtil__uset_stringUtil(v_this, StringUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbSqlTableUtil__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbSqlTableUtil__uset_commonSeps(v_this, CommonSeps__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    AbSqlTableUtil__uset_sqlStrings(v_this, SqlStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbSqlTableUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AbSqlTableUtil__initFields(v_this);
+}
+fn AbSqlTableUtil__new_0() -> i64 {
+    AbSqlTableUtil__clinit();
+    v_this: i64 = jnew(jcid_AbSqlTableUtil, jsize_AbSqlTableUtil);
+    AbSqlTableUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbSqlTableUtil__s_getInstance_0() -> i64 {
+    AbSqlTableUtil__clinit();
+    return AbSqlTableUtil__sget_instance();
+}
+fn AbSqlTableUtil__m_backupTable_1__pO(i64 v_this, i64 p_abSqlTable) -> i64 {
+    l_abSqlTable: i64 = p_abSqlTable;
+    l_tableName: i64 = jm_getTableName_0(l_abSqlTable);
+    if jexc != 0 {
+        return 0;
+    }
+    return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(v_this), l_tableName), jr_str(jr_lit(" Backup Failed")));
+}
+fn AbSqlTableUtil__m_restoreTable_2__pOO(i64 v_this, i64 p_abSqlTable, i64 p_portion) -> i64 {
+    l_abSqlTable: i64 = p_abSqlTable;
+    l_portion: i64 = p_portion;
+    l_tableName: i64 = jm_getTableName_0(l_abSqlTable);
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, AbSqlTableUtil__uget_TABLE_LABEL(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_tableName);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" Restoration Failed")));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

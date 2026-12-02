@@ -1,0 +1,89 @@
+// jpackage org.allbinary.game.score
+// jclass HighScoreCommandsBaseFactory extends Object
+// jfield HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
+let HighScoreCommandsBaseFactory__sinit: i64 = 0;
+fn HighScoreCommandsBaseFactory__clinit() -> i64 {
+    if HighScoreCommandsBaseFactory__sinit != 0 {
+        return 0;
+    }
+    HighScoreCommandsBaseFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HighScoreCommandsBaseFactory__initFields(i64 v_this) -> i64 {
+    HighScoreCommandsBaseFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreCommandsBaseFactory__init_1(i64 v_this, i64 p_HIGH_SCORE_COMMANDS) -> i64 {
+    l_HIGH_SCORE_COMMANDS: i64 = p_HIGH_SCORE_COMMANDS;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HighScoreCommandsBaseFactory__initFields(v_this);
+    HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS(v_this, l_HIGH_SCORE_COMMANDS);
+    return 0;
+}
+fn HighScoreCommandsBaseFactory__new_1(i64 p_HIGH_SCORE_COMMANDS) -> i64 {
+    HighScoreCommandsBaseFactory__clinit();
+    v_this: i64 = jnew(jcid_HighScoreCommandsBaseFactory, jsize_HighScoreCommandsBaseFactory);
+    HighScoreCommandsBaseFactory__init_1(v_this, p_HIGH_SCORE_COMMANDS);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
+    l_command: i64 = p_command;
+    {
+        l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(v_this)) - 1);
+        v_jfirst_N69092: i64 = 1;
+        while true {
+            if v_jfirst_N69092 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N69092 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            if jt(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(v_this), l_index)) {
+                return 1;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HighScoreCommandsBaseFactory__m_getIndex_1__pO(i64 v_this, i64 p_command) -> i64 {
+    l_command: i64 = p_command;
+    {
+        l_index: i64 = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(v_this)) - 1);
+        v_jfirst_N69295: i64 = 1;
+        while true {
+            if v_jfirst_N69295 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N69295 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            if jt(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(v_this), l_index)) {
+                return l_index;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_str(jr_lit("No Such Command"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

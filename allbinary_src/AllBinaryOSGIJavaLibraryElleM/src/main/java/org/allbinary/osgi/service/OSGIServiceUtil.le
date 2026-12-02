@@ -1,0 +1,104 @@
+// jpackage org.allbinary.osgi.service
+// jclass OSGIServiceUtil extends Object
+// jfield OSGIServiceUtil logUtil
+let OSGIServiceUtil__sinit: i64 = 0;
+let OSGIServiceUtil__sv_instance: i64 = 0;
+fn OSGIServiceUtil__sget_instance() -> i64 {
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sv_instance;
+}
+fn OSGIServiceUtil__sset_instance(i64 v_v) -> i64 {
+    OSGIServiceUtil__clinit();
+    OSGIServiceUtil__sv_instance = v_v;
+    return v_v;
+}
+fn OSGIServiceUtil__clinit() -> i64 {
+    if OSGIServiceUtil__sinit != 0 {
+        return 0;
+    }
+    OSGIServiceUtil__sinit = 1;
+    Object__clinit();
+    OSGIServiceUtil__sv_instance = OSGIServiceUtil__new_0();
+    return 0;
+}
+fn OSGIServiceUtil__initFields(i64 v_this) -> i64 {
+    OSGIServiceUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OSGIServiceUtil__s_getInstance_0() -> i64 {
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sget_instance();
+}
+fn OSGIServiceUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OSGIServiceUtil__initFields(v_this);
+    return 0;
+}
+fn OSGIServiceUtil__new_0() -> i64 {
+    OSGIServiceUtil__clinit();
+    v_this: i64 = jnew(jcid_OSGIServiceUtil, jsize_OSGIServiceUtil);
+    OSGIServiceUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OSGIServiceUtil__m_getServicesObjectVector_2__pOA(i64 v_this, i64 p_bundleContext, i64 p_serviceReferences) -> i64 {
+    l_bundleContext: i64 = p_bundleContext;
+    l_serviceReferences: i64 = p_serviceReferences;
+    l_vector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_serviceReferences != 0) {
+        l_size: i64 = jr_alen(l_serviceReferences);
+        jm_putF_3__hSOS(OSGIServiceUtil__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Service References: ")), jr_strOfLong(l_size)), v_this, jr_str(jr_lit("getServicesObjectVector")));
+        if jexc != 0 {
+            return 0;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N68816: i64 = 1;
+            while true {
+                if v_jfirst_N68816 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N68816 = 0;
+                if jt(l_index < l_size) == 0 {
+                    break;
+                }
+                l_serviceReference: i64 = jr_aget(l_serviceReferences, l_index);
+                if jexc != 0 {
+                    break;
+                }
+                if jt(l_serviceReference != 0) {
+                    l_osgiServiceInterface: i64 = jm_getService_1__hO(l_bundleContext, l_serviceReference);
+                    if jexc != 0 {
+                        break;
+                    }
+                    if jt(l_osgiServiceInterface == 0) {
+                        jthrow(Exception__new_1(jr_str(jr_lit("No Service For Reference"))));
+                        if jexc != 0 {
+                            break;
+                        }
+                    }
+                    jm_add_1__hO(l_vector, l_osgiServiceInterface);
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_vector;
+}
+

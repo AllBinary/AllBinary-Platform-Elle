@@ -1,0 +1,316 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+// jclass TransactionResult extends Object implements TransactionResultInterface
+// jfield TransactionResult logUtil commonStrings keyValuePairs result
+let TransactionResult__sinit: i64 = 0;
+fn TransactionResult__clinit() -> i64 {
+    if TransactionResult__sinit != 0 {
+        return 0;
+    }
+    TransactionResult__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TransactionResult__initFields(i64 v_this) -> i64 {
+    TransactionResult__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TransactionResult__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransactionResult__init_1(i64 v_this, i64 p_result) -> i64 {
+    l_result: i64 = p_result;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransactionResult__initFields(v_this);
+    while true {
+        TransactionResult__uset_result(v_this, l_result);
+        l_tokenizer: i64 = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        l_tokens: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0());
+        if jexc != 0 {
+            break;
+        }
+        l_tokenizer2: i64 = Tokenizer__new_1(jgetf_EQUALS(CommonSeps__s_getInstance_0()));
+        if jexc != 0 {
+            break;
+        }
+        l_hashtable: i64 = jm_getTokens_1__hO(l_tokenizer2, l_tokens);
+        if jexc != 0 {
+            break;
+        }
+        jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(v_this), l_hashtable);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_exceptionMessage: i64 = jr_str(jr_lit("TransactionResult Constructor Failed"));
+        jm_putF_3__hSOS(TransactionResult__uget_logUtil(v_this), l_exceptionMessage, v_this, jgetf_CONSTRUCTOR(TransactionResult__uget_commonStrings(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransactionResult__new_1(i64 p_result) -> i64 {
+    TransactionResult__clinit();
+    v_this: i64 = jnew(jcid_TransactionResult, jsize_TransactionResult);
+    TransactionResult__init_1(v_this, p_result);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransactionResult__init_b_1(i64 v_this, i64 p_keyValuePairs) -> i64 {
+    l_keyValuePairs: i64 = p_keyValuePairs;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransactionResult__initFields(v_this);
+    l_keyValuePairs = l_keyValuePairs;
+    TransactionResult__uset_result(v_this, jr_str(jr_lit("Needs to have the hashmap converted to string for other constructor")));
+    return 0;
+}
+fn TransactionResult__new_b_1(i64 p_keyValuePairs) -> i64 {
+    TransactionResult__clinit();
+    v_this: i64 = jnew(jcid_TransactionResult, jsize_TransactionResult);
+    TransactionResult__init_b_1(v_this, p_keyValuePairs);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransactionResult__m_toString_0(i64 v_this) -> i64 {
+    return TransactionResult__uget_result(v_this);
+}
+fn TransactionResult__m_toHashMap_0(i64 v_this) -> i64 {
+    return TransactionResult__uget_keyValuePairs(v_this);
+}
+fn TransactionResult__m_getAllPossibleKeys_0(i64 v_this) -> i64 {
+    l_paymentTransactionKeysFactory: i64 = PaymentTransactionKeysFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_verisignResponseKeys: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_RESULT(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_PNREF(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_RESPMSG(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AUTHCODE(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AVSADDR(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_AVSZIP(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_ORIGRESULT(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_STATUS(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_FRAUDCODE(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_FRAUDMSG(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_ERRCODE(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_SCORE(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON1(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON2(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_REASON3(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION1(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION2(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION3(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION4(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION5(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION6(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_verisignResponseKeys, jm_toString_0(jgetf_EXCEPTION7(l_paymentTransactionKeysFactory)));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_verisignResponseKeys;
+}
+fn TransactionResult__m_getValues_0(i64 v_this) -> i64 {
+    l_keyVector: i64 = jm_getAllPossibleKeys_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_valueVector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_keyVector);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_i: i64 = 0;
+        v_jfirst_N71551: i64 = 1;
+        while true {
+            if v_jfirst_N71551 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N71551 = 0;
+            if jt(l_i < l_size) == 0 {
+                break;
+            }
+            l_key: i64 = jm_get_1__hI(l_keyVector, l_i);
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(v_this), l_key)) {
+                jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), l_key));
+                if jexc != 0 {
+                    break;
+                }
+            } else {
+                l_stringUtil: i64 = StringUtil__s_getInstance_0();
+                if jexc != 0 {
+                    break;
+                }
+                jm_add_1__hS(l_valueVector, jgetf_EMPTY_STRING(l_stringUtil));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_valueVector;
+}
+fn TransactionResult__m_getPnRef_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_PNREF(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getRespMsg_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_RESPMSG(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getResult_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_RESULT(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getScore_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_SCORE(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getStatus_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_STATUS(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getFraudCode_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_FRAUDCODE(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getFraudMsg_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_FRAUDMSG(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getOrigResult_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_ORIGRESULT(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getAvsAddr_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_AVSADDR(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getAvsZip_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_AVSZIP(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getErrCode_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_ERRCODE(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException1_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION1(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException2_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION2(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException3_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION3(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException4_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION4(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException5_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION5(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException6_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION6(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getException7_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_EXCEPTION7(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getReason1_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_REASON1(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getReason2_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_REASON2(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+fn TransactionResult__m_getReason3_0(i64 v_this) -> i64 {
+    return jm_get_1__hS(TransactionResult__uget_keyValuePairs(v_this), jm_toString_0(jgetf_REASON3(PaymentTransactionKeysFactory__s_getInstance_0())));
+}
+

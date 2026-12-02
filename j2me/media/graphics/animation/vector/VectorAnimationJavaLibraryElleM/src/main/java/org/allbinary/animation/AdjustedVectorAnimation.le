@@ -1,0 +1,50 @@
+// jpackage org.allbinary.animation
+// jclass AdjustedVectorAnimation extends VectorAnimation
+// jfield AdjustedVectorAnimation dx dy
+let AdjustedVectorAnimation__sinit: i64 = 0;
+fn AdjustedVectorAnimation__clinit() -> i64 {
+    if AdjustedVectorAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustedVectorAnimation__sinit = 1;
+    VectorAnimation__clinit();
+    return 0;
+}
+fn AdjustedVectorAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustedVectorAnimation__init_5(i64 v_this, i64 p_currentPoints, i64 p_basicColor, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    l_currentPoints: i64 = p_currentPoints;
+    l_basicColor: i64 = p_basicColor;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehavior: i64 = p_animationBehavior;
+    VectorAnimation__init_3(v_this, l_currentPoints, l_basicColor, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustedVectorAnimation__initFields(v_this);
+    AdjustedVectorAnimation__uset_dx(v_this, l_dx);
+    AdjustedVectorAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustedVectorAnimation__new_5(i64 p_currentPoints, i64 p_basicColor, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    AdjustedVectorAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustedVectorAnimation, jsize_AdjustedVectorAnimation);
+    AdjustedVectorAnimation__init_5(v_this, p_currentPoints, p_basicColor, p_dx, p_dy, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustedVectorAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    VectorAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustedVectorAnimation__uget_dx(v_this)), ji(l_y + AdjustedVectorAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

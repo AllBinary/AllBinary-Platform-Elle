@@ -1,0 +1,63 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLVersionValidator extends Object
+// jfield OpenGLVersionValidator EGL_CONTEXT_CLIENT_VERSION_VALUE
+let OpenGLVersionValidator__sinit: i64 = 0;
+let OpenGLVersionValidator__sv_instance: i64 = 0;
+fn OpenGLVersionValidator__sget_instance() -> i64 {
+    OpenGLVersionValidator__clinit();
+    return OpenGLVersionValidator__sv_instance;
+}
+fn OpenGLVersionValidator__sset_instance(i64 v_v) -> i64 {
+    OpenGLVersionValidator__clinit();
+    OpenGLVersionValidator__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLVersionValidator__clinit() -> i64 {
+    if OpenGLVersionValidator__sinit != 0 {
+        return 0;
+    }
+    OpenGLVersionValidator__sinit = 1;
+    Object__clinit();
+    OpenGLVersionValidator__sv_instance = OpenGLVersionValidator__new_0();
+    return 0;
+}
+fn OpenGLVersionValidator__initFields(i64 v_this) -> i64 {
+    OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE(v_this, (-1));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLVersionValidator__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLVersionValidator__initFields(v_this);
+}
+fn OpenGLVersionValidator__new_0() -> i64 {
+    OpenGLVersionValidator__clinit();
+    v_this: i64 = jnew(jcid_OpenGLVersionValidator, jsize_OpenGLVersionValidator);
+    OpenGLVersionValidator__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLVersionValidator__s_getInstance_0() -> i64 {
+    OpenGLVersionValidator__clinit();
+    return OpenGLVersionValidator__sget_instance();
+}
+fn OpenGLVersionValidator__m_isGL31OrHigher_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLVersionValidator__m_isAvailable_1__pS(i64 v_this, i64 p_glVersionRequired) -> i64 {
+    l_glVersionRequired: i64 = p_glVersionRequired;
+    return 0;
+}
+fn OpenGLVersionValidator__m_setShaderComposite_2__pOO(i64 v_this, i64 p_shaderComposite, i64 p_anyType) -> i64 {
+    l_shaderComposite: i64 = p_shaderComposite;
+    l_anyType: i64 = p_anyType;
+    return 0;
+}
+

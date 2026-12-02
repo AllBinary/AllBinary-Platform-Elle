@@ -1,0 +1,61 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.score
+// jclass ScoreHudWidget extends NumberStringHud
+let ScoreHudWidget__sinit: i64 = 0;
+fn ScoreHudWidget__clinit() -> i64 {
+    if ScoreHudWidget__sinit != 0 {
+        return 0;
+    }
+    ScoreHudWidget__sinit = 1;
+    NumberStringHud__clinit();
+    return 0;
+}
+fn ScoreHudWidget__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScoreHudWidget__s_getInstance_3__pIII(i64 p_maxscore, i64 p_location, i64 p_direction) -> i64 {
+    ScoreHudWidget__clinit();
+    l_maxscore: i64 = p_maxscore;
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    return ScoreHudWidget__new_5(l_maxscore, l_location, l_direction, 2, jgetf_GREY(BasicColorFactory__s_getInstance_0()));
+}
+fn ScoreHudWidget__init_5(i64 v_this, i64 p_maxscore, i64 p_location, i64 p_direction, i64 p_bufferZone, i64 p_basicColor) -> i64 {
+    l_maxscore: i64 = p_maxscore;
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    l_bufferZone: i64 = p_bufferZone;
+    l_basicColor: i64 = p_basicColor;
+    NumberStringHud__init_6(v_this, jr_str(jr_lit("Pts ")), l_maxscore, l_location, l_direction, l_bufferZone, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    ScoreHudWidget__initFields(v_this);
+    ScoreHudWidget__uset_updateMaxHeight(v_this, 14);
+    return 0;
+}
+fn ScoreHudWidget__new_5(i64 p_maxscore, i64 p_location, i64 p_direction, i64 p_bufferZone, i64 p_basicColor) -> i64 {
+    ScoreHudWidget__clinit();
+    v_this: i64 = jnew(jcid_ScoreHudWidget, jsize_ScoreHudWidget);
+    ScoreHudWidget__init_5(v_this, p_maxscore, p_location, p_direction, p_bufferZone, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScoreHudWidget__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_font: i64 = jm_getFont_0(l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    ScoreHudWidget__uset_updateMaxWidth(v_this, ji(jm_getSize_0(l_font) * 5));
+    if jexc != 0 {
+        return 0;
+    }
+    NumberStringHud__m_updateMeasurement_1__hO(v_this, l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

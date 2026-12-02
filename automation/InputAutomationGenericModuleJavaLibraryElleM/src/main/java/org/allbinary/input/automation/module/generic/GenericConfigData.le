@@ -1,0 +1,98 @@
+// jpackage org.allbinary.input.automation.module.generic
+// jclass GenericConfigData extends Object
+let GenericConfigData__sinit: i64 = 0;
+let GenericConfigData__sv_RELATIVE_PATH: i64 = 0;
+fn GenericConfigData__sget_RELATIVE_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_RELATIVE_PATH;
+}
+fn GenericConfigData__sset_RELATIVE_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = v_v;
+    return v_v;
+}
+let GenericConfigData__sv_CONFIG_PATH: i64 = 0;
+fn GenericConfigData__sget_CONFIG_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_CONFIG_PATH;
+}
+fn GenericConfigData__sset_CONFIG_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_CONFIG_PATH = v_v;
+    return v_v;
+}
+let GenericConfigData__sv_MODULE_RELATIVE_PATH: i64 = 0;
+fn GenericConfigData__sget_MODULE_RELATIVE_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_MODULE_RELATIVE_PATH;
+}
+fn GenericConfigData__sset_MODULE_RELATIVE_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = v_v;
+    return v_v;
+}
+let GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fn GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH;
+}
+fn GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = v_v;
+    return v_v;
+}
+let GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fn GenericConfigData__sget_MMO_GAME_MODULE_RELATIVE_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH;
+}
+fn GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = v_v;
+    return v_v;
+}
+let GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH: i64 = 0;
+fn GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH() -> i64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH;
+}
+fn GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH(i64 v_v) -> i64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = v_v;
+    return v_v;
+}
+fn GenericConfigData__clinit() -> i64 {
+    if GenericConfigData__sinit != 0 {
+        return 0;
+    }
+    GenericConfigData__sinit = 1;
+    Object__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = jr_str(jr_lit("./"));
+    GenericConfigData__sv_CONFIG_PATH = jr_str(jr_lit("modules/configs/"));
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_concat(jr_concat(GenericConfigData__sget_RELATIVE_PATH(), GenericConfigData__sget_CONFIG_PATH()), jr_str(jr_lit("allbinary/input/automation/module/")));
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_MODULE_RELATIVE_PATH(), jr_str(jr_lit("game/")));
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH(), jr_str(jr_lit("mmog/")));
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_str(jr_lit("free/"));
+    return 0;
+}
+fn GenericConfigData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericConfigData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericConfigData__initFields(v_this);
+    return 0;
+}
+fn GenericConfigData__new_0() -> i64 {
+    GenericConfigData__clinit();
+    v_this: i64 = jnew(jcid_GenericConfigData, jsize_GenericConfigData);
+    GenericConfigData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass OrderHelperFactory extends Object implements TagHelperFactoryInterface
+let OrderHelperFactory__sinit: i64 = 0;
+let OrderHelperFactory__sv_CLASSNAME: i64 = 0;
+fn OrderHelperFactory__sget_CLASSNAME() -> i64 {
+    OrderHelperFactory__clinit();
+    return OrderHelperFactory__sv_CLASSNAME;
+}
+fn OrderHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    OrderHelperFactory__clinit();
+    OrderHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let OrderHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn OrderHelperFactory__sget_FACTORYNAME() -> i64 {
+    OrderHelperFactory__clinit();
+    return OrderHelperFactory__sv_FACTORYNAME;
+}
+fn OrderHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    OrderHelperFactory__clinit();
+    OrderHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn OrderHelperFactory__clinit() -> i64 {
+    if OrderHelperFactory__sinit != 0 {
+        return 0;
+    }
+    OrderHelperFactory__sinit = 1;
+    Object__clinit();
+    OrderHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.OrderHelper"));
+    OrderHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("OrderHelperFactory"));
+    return 0;
+}
+fn OrderHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OrderHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OrderHelperFactory__initFields(v_this);
+    return 0;
+}
+fn OrderHelperFactory__new_0() -> i64 {
+    OrderHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_OrderHelperFactory, jsize_OrderHelperFactory);
+    OrderHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OrderHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(OrderHelperFactory__uget_FACTORYNAME(v_this), OrderHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

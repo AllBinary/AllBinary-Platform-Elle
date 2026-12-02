@@ -1,0 +1,151 @@
+// jpackage org.allbinary.logic.communication.smtp.event.handler
+// jclass EmailEventHandlerUtil extends Object
+// jfield EmailEventHandlerUtil logUtil
+let EmailEventHandlerUtil__sinit: i64 = 0;
+let EmailEventHandlerUtil__sv_instance: i64 = 0;
+fn EmailEventHandlerUtil__sget_instance() -> i64 {
+    EmailEventHandlerUtil__clinit();
+    return EmailEventHandlerUtil__sv_instance;
+}
+fn EmailEventHandlerUtil__sset_instance(i64 v_v) -> i64 {
+    EmailEventHandlerUtil__clinit();
+    EmailEventHandlerUtil__sv_instance = v_v;
+    return v_v;
+}
+fn EmailEventHandlerUtil__clinit() -> i64 {
+    if EmailEventHandlerUtil__sinit != 0 {
+        return 0;
+    }
+    EmailEventHandlerUtil__sinit = 1;
+    Object__clinit();
+    EmailEventHandlerUtil__sv_instance = EmailEventHandlerUtil__new_0();
+    return 0;
+}
+fn EmailEventHandlerUtil__initFields(i64 v_this) -> i64 {
+    EmailEventHandlerUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn EmailEventHandlerUtil__s_getInstance_0() -> i64 {
+    EmailEventHandlerUtil__clinit();
+    return EmailEventHandlerUtil__sget_instance();
+}
+fn EmailEventHandlerUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    EmailEventHandlerUtil__initFields(v_this);
+    return 0;
+}
+fn EmailEventHandlerUtil__new_0() -> i64 {
+    EmailEventHandlerUtil__clinit();
+    v_this: i64 = jnew(jcid_EmailEventHandlerUtil, jsize_EmailEventHandlerUtil);
+    EmailEventHandlerUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn EmailEventHandlerUtil__m_getEventHandler_3__pOOO(i64 v_this, i64 p_abeClientInformation, i64 p_userEmailEventNameData, i64 p_userVector) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_userEmailEventNameData: i64 = p_userEmailEventNameData;
+    l_userVector: i64 = p_userVector;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_stringBuffer: i64 = StringMaker__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("Returning UserEmailEventHandler for ")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_userVector));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" users.")));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_putF_3__hSOS(EmailEventHandlerUtil__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), v_this, jr_str(jr_lit("getEventHandler")));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_userEmailEventHandler: i64 = UserEmailEventHandler__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListener_1__hO(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_userVector);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N71244: i64 = 1;
+        while true {
+            if v_jfirst_N71244 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N71244 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_userInterface: i64 = jm_get_1__hI(l_userVector, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_vector: i64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+            if jexc != 0 {
+                break;
+            }
+            jm_addListener_1__hO(l_userEmailEventHandler, l_vector);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_userEmailEventHandler;
+}
+fn EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO(i64 p_abeClientInformation, i64 p_userEmailEventNameData, i64 p_userInterface) -> i64 {
+    EmailEventHandlerUtil__clinit();
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_userEmailEventNameData: i64 = p_userEmailEventNameData;
+    l_userInterface: i64 = p_userInterface;
+    l_userConfigurationInterface: i64 = jm_getUserConfigurationInterface_0(l_userInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailConfigurationInterface: i64 = jm_getUserEmailConfigurationInterface_0(l_userConfigurationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailEventsConfigurationInterface: i64 = jm_getUserEmailEventsConfigurationInterface_0(l_userEmailConfigurationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailEventListenerInterface: i64 = jm_getEventListener_3__hOOO(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_vector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hO(l_vector, l_userEmailEventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_vector;
+}
+

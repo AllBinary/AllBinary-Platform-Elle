@@ -1,0 +1,38 @@
+// jpackage org.allbinary.input.accelerometer
+// jclass NoAccelerometerSensor extends AllBinaryOrientationSensor
+let NoAccelerometerSensor__sinit: i64 = 0;
+fn NoAccelerometerSensor__clinit() -> i64 {
+    if NoAccelerometerSensor__sinit != 0 {
+        return 0;
+    }
+    NoAccelerometerSensor__sinit = 1;
+    AllBinaryOrientationSensor__clinit();
+    return 0;
+}
+fn NoAccelerometerSensor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoAccelerometerSensor__init_0(i64 v_this) -> i64 {
+    AllBinaryOrientationSensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoAccelerometerSensor__initFields(v_this);
+    return 0;
+}
+fn NoAccelerometerSensor__new_0() -> i64 {
+    NoAccelerometerSensor__clinit();
+    v_this: i64 = jnew(jcid_NoAccelerometerSensor, jsize_NoAccelerometerSensor);
+    NoAccelerometerSensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoAccelerometerSensor__m_getOrientation_0(i64 v_this) -> i64 {
+    return Orientation__sget_NONE();
+}
+fn NoAccelerometerSensor__m_onSensorChange_0(i64 v_this) -> i64 {
+    return 0;
+}
+

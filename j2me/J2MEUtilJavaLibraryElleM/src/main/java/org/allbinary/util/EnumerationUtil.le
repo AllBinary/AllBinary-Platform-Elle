@@ -1,0 +1,71 @@
+// jpackage org.allbinary.util
+// jclass EnumerationUtil extends Object
+let EnumerationUtil__sinit: i64 = 0;
+let EnumerationUtil__sv_instance: i64 = 0;
+fn EnumerationUtil__sget_instance() -> i64 {
+    EnumerationUtil__clinit();
+    return EnumerationUtil__sv_instance;
+}
+fn EnumerationUtil__sset_instance(i64 v_v) -> i64 {
+    EnumerationUtil__clinit();
+    EnumerationUtil__sv_instance = v_v;
+    return v_v;
+}
+fn EnumerationUtil__clinit() -> i64 {
+    if EnumerationUtil__sinit != 0 {
+        return 0;
+    }
+    EnumerationUtil__sinit = 1;
+    Object__clinit();
+    EnumerationUtil__sv_instance = EnumerationUtil__new_0();
+    return 0;
+}
+fn EnumerationUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn EnumerationUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return EnumerationUtil__initFields(v_this);
+}
+fn EnumerationUtil__new_0() -> i64 {
+    EnumerationUtil__clinit();
+    v_this: i64 = jnew(jcid_EnumerationUtil, jsize_EnumerationUtil);
+    EnumerationUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn EnumerationUtil__s_getInstance_0() -> i64 {
+    EnumerationUtil__clinit();
+    return EnumerationUtil__sget_instance();
+}
+fn EnumerationUtil__m_hasMoreElements_1__pO(i64 v_this, i64 p_enumeration) -> i64 {
+    l_enumeration: i64 = p_enumeration;
+    return jm_hasMoreElements_0(l_enumeration);
+}
+fn EnumerationUtil__m_nextElement_1__pO(i64 v_this, i64 p_enumeration) -> i64 {
+    l_enumeration: i64 = p_enumeration;
+    return jm_nextElement_0(l_enumeration);
+}
+fn EnumerationUtil__m_getAsArray_1__pO(i64 v_this, i64 p_enumeration) -> i64 {
+    l_enumeration: i64 = p_enumeration;
+    l_basicArrayList: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    while jt(jm_hasMoreElements_1__hO(v_this, l_enumeration)) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(v_this, l_enumeration));
+        if jexc != 0 {
+            break;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toArray_0(l_basicArrayList);
+}
+

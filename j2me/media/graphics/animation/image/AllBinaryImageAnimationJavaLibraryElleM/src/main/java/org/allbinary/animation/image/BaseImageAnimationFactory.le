@@ -1,0 +1,129 @@
+// jpackage org.allbinary.animation.image
+// jclass BaseImageAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+// jfield BaseImageAnimationFactory animationFactoryImageScaleUtil image animationBehaviorFactory sequenceArray animationFactoryInitializationVisitor scaleProperties
+let BaseImageAnimationFactory__sinit: i64 = 0;
+fn BaseImageAnimationFactory__clinit() -> i64 {
+    if BaseImageAnimationFactory__sinit != 0 {
+        return 0;
+    }
+    BaseImageAnimationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BaseImageAnimationFactory__initFields(i64 v_this) -> i64 {
+    BaseImageAnimationFactory__uset_animationFactoryImageScaleUtil(v_this, AnimationFactoryImageScaleUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BaseImageAnimationFactory__uset_scaleProperties(v_this, ScaleProperties__sget_instance());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BaseImageAnimationFactory__s_createFactoryBase_5__pOAIIO(i64 p_image, i64 p_sequenceArray, i64 p_width, i64 p_height, i64 p_animationBehaviorFactory) -> i64 {
+    BaseImageAnimationFactory__clinit();
+    l_image: i64 = p_image;
+    l_sequenceArray: i64 = p_sequenceArray;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    return BaseImageAnimationFactory__new_7(l_image, l_sequenceArray, l_width, l_height, 0, 0, l_animationBehaviorFactory);
+}
+fn BaseImageAnimationFactory__init_7(i64 v_this, i64 p_image, i64 p_sequenceArray, i64 p_width, i64 p_height, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_sequenceArray: i64 = p_sequenceArray;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BaseImageAnimationFactory__initFields(v_this);
+    BaseImageAnimationFactory__uset_animationFactoryInitializationVisitor(v_this, AnimationFactoryInitializationVisitor__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BaseImageAnimationFactory__uset_image(v_this, l_image);
+    jsetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_width);
+    jsetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_height);
+    BaseImageAnimationFactory__uset_animationBehaviorFactory(v_this, l_animationBehaviorFactory);
+    BaseImageAnimationFactory__uset_sequenceArray(v_this, l_sequenceArray);
+    jsetf_dx(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_dx);
+    jsetf_dy(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this), l_dy);
+    return 0;
+}
+fn BaseImageAnimationFactory__new_7(i64 p_image, i64 p_sequenceArray, i64 p_width, i64 p_height, i64 p_dx, i64 p_dy, i64 p_animationBehaviorFactory) -> i64 {
+    BaseImageAnimationFactory__clinit();
+    v_this: i64 = jnew(jcid_BaseImageAnimationFactory, jsize_BaseImageAnimationFactory);
+    BaseImageAnimationFactory__init_7(v_this, p_image, p_sequenceArray, p_width, p_height, p_dx, p_dy, p_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseImageAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId);
+}
+fn BaseImageAnimationFactory__m_getImage_0(i64 v_this) -> i64 {
+    return BaseImageAnimationFactory__uget_image(v_this);
+}
+fn BaseImageAnimationFactory__m_getSequenceArray_0(i64 v_this) -> i64 {
+    return BaseImageAnimationFactory__uget_sequenceArray(v_this);
+}
+fn BaseImageAnimationFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+    l_scaleProperties: i64 = p_scaleProperties;
+    BaseImageAnimationFactory__uset_scaleProperties(v_this, l_scaleProperties);
+    if jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(v_this))) {
+        jsetf_scaleWidth(BaseImageAnimationFactory__uget_scaleProperties(v_this), jr_d2i(jd2f(jd(jf(jd2f(jl2d(jgetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this))))) * jf(jgetf_scaleX(BaseImageAnimationFactory__uget_scaleProperties(v_this)))))));
+        jsetf_scaleHeight(BaseImageAnimationFactory__uget_scaleProperties(v_this), jr_d2i(jd2f(jd(jf(jd2f(jl2d(jgetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this))))) * jf(jgetf_scaleY(BaseImageAnimationFactory__uget_scaleProperties(v_this)))))));
+    } else {
+    }
+    return 0;
+}
+fn BaseImageAnimationFactory__m_getAnimationFactoryInitializationVisitorP_0(i64 v_this) -> i64 {
+    return BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this);
+}
+fn BaseImageAnimationFactory__m_getScalePropertiesP_0(i64 v_this) -> i64 {
+    return BaseImageAnimationFactory__uget_scaleProperties(v_this);
+}
+fn BaseImageAnimationFactory__m_toString_0(i64 v_this) -> i64 {
+    l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, Object__m_toString_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(BaseImageAnimationFactory__uget_image(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

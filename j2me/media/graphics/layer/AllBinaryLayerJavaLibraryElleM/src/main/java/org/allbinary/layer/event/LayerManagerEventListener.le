@@ -1,0 +1,43 @@
+// jpackage org.allbinary.layer.event
+// jclass LayerManagerEventListener extends Object implements LayerManagerEventListenerInterface
+let LayerManagerEventListener__sinit: i64 = 0;
+fn LayerManagerEventListener__clinit() -> i64 {
+    if LayerManagerEventListener__sinit != 0 {
+        return 0;
+    }
+    LayerManagerEventListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LayerManagerEventListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LayerManagerEventListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LayerManagerEventListener__initFields(v_this);
+}
+fn LayerManagerEventListener__new_0() -> i64 {
+    LayerManagerEventListener__clinit();
+    v_this: i64 = jnew(jcid_LayerManagerEventListener, jsize_LayerManagerEventListener);
+    LayerManagerEventListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LayerManagerEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    return 0;
+}
+fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(i64 v_this, i64 p_layerManagerEvent) -> i64 {
+    l_layerManagerEvent: i64 = p_layerManagerEvent;
+    return 0;
+}
+fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(i64 v_this, i64 p_layerManagerEvent) -> i64 {
+    l_layerManagerEvent: i64 = p_layerManagerEvent;
+    return 0;
+}
+

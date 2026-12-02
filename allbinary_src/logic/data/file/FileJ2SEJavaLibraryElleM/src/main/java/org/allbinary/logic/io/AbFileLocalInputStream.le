@@ -1,0 +1,33 @@
+// jpackage org.allbinary.logic.io
+// jclass AbFileLocalInputStream extends AbFileInputStream
+let AbFileLocalInputStream__sinit: i64 = 0;
+fn AbFileLocalInputStream__clinit() -> i64 {
+    if AbFileLocalInputStream__sinit != 0 {
+        return 0;
+    }
+    AbFileLocalInputStream__sinit = 1;
+    AbFileInputStream__clinit();
+    return 0;
+}
+fn AbFileLocalInputStream__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbFileLocalInputStream__init_1(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    AbFileInputStream__init_1(v_this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    if jexc != 0 {
+        return 0;
+    }
+    AbFileLocalInputStream__initFields(v_this);
+    return 0;
+}
+fn AbFileLocalInputStream__new_1(i64 p_file) -> i64 {
+    AbFileLocalInputStream__clinit();
+    v_this: i64 = jnew(jcid_AbFileLocalInputStream, jsize_AbFileLocalInputStream);
+    AbFileLocalInputStream__init_1(v_this, p_file);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

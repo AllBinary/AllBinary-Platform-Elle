@@ -1,0 +1,43 @@
+// jpackage org.allbinary.globals
+// jclass UrlGlobalsInterface extends Object
+let UrlGlobalsInterface__sinit: i64 = 0;
+fn UrlGlobalsInterface__clinit() -> i64 {
+    if UrlGlobalsInterface__sinit != 0 {
+        return 0;
+    }
+    UrlGlobalsInterface__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn UrlGlobalsInterface__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UrlGlobalsInterface__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return UrlGlobalsInterface__initFields(v_this);
+}
+fn UrlGlobalsInterface__new_0() -> i64 {
+    UrlGlobalsInterface__clinit();
+    v_this: i64 = jnew(jcid_UrlGlobalsInterface, jsize_UrlGlobalsInterface);
+    UrlGlobalsInterface__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UrlGlobalsInterface__m_getMainPath_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn UrlGlobalsInterface__m_getTestHtmlPath_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn UrlGlobalsInterface__m_getWebappPath_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn UrlGlobalsInterface__m_isTestingMode_0(i64 v_this) -> i64 {
+    return 0;
+}
+

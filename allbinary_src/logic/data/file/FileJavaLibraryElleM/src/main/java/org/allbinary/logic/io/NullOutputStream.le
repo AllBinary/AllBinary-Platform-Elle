@@ -1,0 +1,55 @@
+// jpackage org.allbinary.logic.io
+// jclass NullOutputStream extends OutputStream
+let NullOutputStream__sinit: i64 = 0;
+let NullOutputStream__sv_NULL_OUTPUT_STREAM: i64 = 0;
+fn NullOutputStream__sget_NULL_OUTPUT_STREAM() -> i64 {
+    NullOutputStream__clinit();
+    return NullOutputStream__sv_NULL_OUTPUT_STREAM;
+}
+fn NullOutputStream__sset_NULL_OUTPUT_STREAM(i64 v_v) -> i64 {
+    NullOutputStream__clinit();
+    NullOutputStream__sv_NULL_OUTPUT_STREAM = v_v;
+    return v_v;
+}
+fn NullOutputStream__clinit() -> i64 {
+    if NullOutputStream__sinit != 0 {
+        return 0;
+    }
+    NullOutputStream__sinit = 1;
+    OutputStream__clinit();
+    NullOutputStream__sv_NULL_OUTPUT_STREAM = NullOutputStream__new_0();
+    return 0;
+}
+fn NullOutputStream__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullOutputStream__init_0(i64 v_this) -> i64 {
+    OutputStream__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullOutputStream__initFields(v_this);
+}
+fn NullOutputStream__new_0() -> i64 {
+    NullOutputStream__clinit();
+    v_this: i64 = jnew(jcid_NullOutputStream, jsize_NullOutputStream);
+    NullOutputStream__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullOutputStream__m_write_1__pI(i64 v_this, i64 p_b) -> i64 {
+    l_b: i64 = p_b;
+    return 0;
+}
+fn NullOutputStream__m_write_3__pAII(i64 v_this, i64 p_b, i64 p_off, i64 p_len) -> i64 {
+    l_b: i64 = p_b;
+    l_off: i64 = p_off;
+    l_len: i64 = p_len;
+    return 0;
+}
+fn NullOutputStream__m_close_0(i64 v_this) -> i64 {
+    return 0;
+}
+

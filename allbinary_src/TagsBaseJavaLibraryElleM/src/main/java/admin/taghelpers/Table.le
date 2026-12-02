@@ -1,0 +1,85 @@
+// jpackage admin.taghelpers
+// jclass Table extends Object implements TableInterface
+// jfield Table commonStrings
+let Table__sinit: i64 = 0;
+fn Table__clinit() -> i64 {
+    if Table__sinit != 0 {
+        return 0;
+    }
+    Table__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Table__initFields(i64 v_this) -> i64 {
+    Table__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return Table__initFields(v_this);
+}
+fn Table__new_0() -> i64 {
+    Table__clinit();
+    v_this: i64 = jnew(jcid_Table, jsize_Table);
+    Table__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Table__m_drop_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_create_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_restore_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_backup_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_insert_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_delete_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Table__m_update_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

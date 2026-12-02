@@ -1,0 +1,39 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass UniformLightColorOpenGLProcessor extends OpenGLObject3dProcessor
+let UniformLightColorOpenGLProcessor__sinit: i64 = 0;
+fn UniformLightColorOpenGLProcessor__clinit() -> i64 {
+    if UniformLightColorOpenGLProcessor__sinit != 0 {
+        return 0;
+    }
+    UniformLightColorOpenGLProcessor__sinit = 1;
+    OpenGLObject3dProcessor__clinit();
+    return 0;
+}
+fn UniformLightColorOpenGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UniformLightColorOpenGLProcessor__init_2(i64 v_this, i64 p_shaderComposite, i64 p_handleIndex) -> i64 {
+    l_shaderComposite: i64 = p_shaderComposite;
+    l_handleIndex: i64 = p_handleIndex;
+    OpenGLObject3dProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UniformLightColorOpenGLProcessor__initFields(v_this);
+    return 0;
+}
+fn UniformLightColorOpenGLProcessor__new_2(i64 p_shaderComposite, i64 p_handleIndex) -> i64 {
+    UniformLightColorOpenGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_UniformLightColorOpenGLProcessor, jsize_UniformLightColorOpenGLProcessor);
+    UniformLightColorOpenGLProcessor__init_2(v_this, p_shaderComposite, p_handleIndex);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UniformLightColorOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_unused) -> i64 {
+    l_gl: i64 = p_gl;
+    l_unused: i64 = p_unused;
+    return 0;
+}
+

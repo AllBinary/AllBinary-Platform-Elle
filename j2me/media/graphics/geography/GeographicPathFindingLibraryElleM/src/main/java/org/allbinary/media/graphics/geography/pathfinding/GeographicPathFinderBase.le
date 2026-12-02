@@ -1,0 +1,68 @@
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass GeographicPathFinderBase extends Object
+// jfield GeographicPathFinderBase commonStrings
+let GeographicPathFinderBase__sinit: i64 = 0;
+let GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE: i64 = 0;
+fn GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE() -> i64 {
+    GeographicPathFinderBase__clinit();
+    return GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE;
+}
+fn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE(i64 v_v) -> i64 {
+    GeographicPathFinderBase__clinit();
+    GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v_v;
+    return v_v;
+}
+fn GeographicPathFinderBase__clinit() -> i64 {
+    if GeographicPathFinderBase__sinit != 0 {
+        return 0;
+    }
+    GeographicPathFinderBase__sinit = 1;
+    Object__clinit();
+    GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = GeographicPathFinderBase__new_0();
+    return 0;
+}
+fn GeographicPathFinderBase__initFields(i64 v_this) -> i64 {
+    GeographicPathFinderBase__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicPathFinderBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GeographicPathFinderBase__initFields(v_this);
+}
+fn GeographicPathFinderBase__new_0() -> i64 {
+    GeographicPathFinderBase__clinit();
+    v_this: i64 = jnew(jcid_GeographicPathFinderBase, jsize_GeographicPathFinderBase);
+    GeographicPathFinderBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GeographicPathFinderBase__m_searchTotalPath_3__pOOI(i64 v_this, i64 p_startPathFindingNodeList, i64 p_endPathFindingNodeList, i64 p_totalPaths) -> i64 {
+    l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    l_totalPaths: i64 = p_totalPaths;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(i64 v_this, i64 p_startPathFindingNodeList, i64 p_endPathFindingNodeList, i64 p_totalPaths, i64 p_multipassState) -> i64 {
+    l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+    l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+    l_totalPaths: i64 = p_totalPaths;
+    l_multipassState: i64 = p_multipassState;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.graphics.j2me.workarea.tools
+// jclass SelectionToolFactory extends Object implements GraphicsItemInterfaceFactoryInterface
+let SelectionToolFactory__sinit: i64 = 0;
+fn SelectionToolFactory__clinit() -> i64 {
+    if SelectionToolFactory__sinit != 0 {
+        return 0;
+    }
+    SelectionToolFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SelectionToolFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SelectionToolFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SelectionToolFactory__initFields(v_this);
+}
+fn SelectionToolFactory__new_0() -> i64 {
+    SelectionToolFactory__clinit();
+    v_this: i64 = jnew(jcid_SelectionToolFactory, jsize_SelectionToolFactory);
+    SelectionToolFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SelectionToolFactory__m_getInstance_1__pO(i64 v_this, i64 p_canvasJPanel) -> i64 {
+    l_canvasJPanel: i64 = p_canvasJPanel;
+    return SelectionTool__new_1(l_canvasJPanel);
+}
+

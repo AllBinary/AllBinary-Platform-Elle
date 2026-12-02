@@ -1,0 +1,12 @@
+// jpackage org.allbinary.logic.control.workflow
+// jinterface StoreWorkFlowInterface extends WorkFlowInterface
+// jabstract StoreWorkFlowInterface getStoreName_0
+let StoreWorkFlowInterface__sinit: i64 = 0;
+fn StoreWorkFlowInterface__clinit() -> i64 {
+    if StoreWorkFlowInterface__sinit != 0 {
+        return 0;
+    }
+    StoreWorkFlowInterface__sinit = 1;
+    return 0;
+}
+

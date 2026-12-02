@@ -1,0 +1,173 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic.health
+// jclass HealthHudWidget extends BasicHud implements PaintableInterface HealthListenerInterface
+// jfield HealthHudWidget healthScale animationInterface healthInterface max xArray gameTickTimeDelayHelper timeDelayHelper slowBeatTimeDelayHelper mediumBeatTimeDelayHelper fastBeatTimeDelayHelper
+let HealthHudWidget__sinit: i64 = 0;
+fn HealthHudWidget__clinit() -> i64 {
+    if HealthHudWidget__sinit != 0 {
+        return 0;
+    }
+    HealthHudWidget__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+}
+fn HealthHudWidget__initFields(i64 v_this) -> i64 {
+    HealthHudWidget__uset_gameTickTimeDelayHelper(v_this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_timeDelayHelper(v_this, NoTimeDelayHelper__sget_SINGLETON());
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_slowBeatTimeDelayHelper(v_this, TimeDelayHelper__new_1(1280));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_mediumBeatTimeDelayHelper(v_this, TimeDelayHelper__new_1(640));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_fastBeatTimeDelayHelper(v_this, TimeDelayHelper__new_1(320));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthHudWidget__init_4(i64 v_this, i64 p_animationInterface, i64 p_healthInterface, i64 p_location, i64 p_direction) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    l_healthInterface: i64 = p_healthInterface;
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    BasicHud__init_4(v_this, l_location, l_direction, 2, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__initFields(v_this);
+    HealthHudWidget__uset_animationInterface(v_this, l_animationInterface);
+    HealthHudWidget__uset_healthInterface(v_this, l_healthInterface);
+    jm_addListener_1__hO(HealthHudWidget__uget_healthInterface(v_this), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_healthScale(v_this, ji(jidiv(jm_getMaxHealth_0(HealthHudWidget__uget_healthInterface(v_this)), 6) + 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_onHealthChange_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_updateMaxWidth(v_this, ji(jm_getMaxHealth_0(l_healthInterface) * 16));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_updateMaxHeight(v_this, 16);
+    HealthHudWidget__uset_xArray(v_this, jr_newArray(30));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthHudWidget__new_4(i64 p_animationInterface, i64 p_healthInterface, i64 p_location, i64 p_direction) -> i64 {
+    HealthHudWidget__clinit();
+    v_this: i64 = jnew(jcid_HealthHudWidget, jsize_HealthHudWidget);
+    HealthHudWidget__init_4(v_this, p_animationInterface, p_healthInterface, p_location, p_direction);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HealthHudWidget__m_update_0(i64 v_this) -> i64 {
+    if jt(HealthHudWidget__uget_xArray(v_this) != 0) {
+        {
+            l_index: i64 = 0;
+            v_jfirst_N70183: i64 = 1;
+            while true {
+                if v_jfirst_N70183 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N70183 = 0;
+                if jt(l_index < jr_alen(HealthHudWidget__uget_xArray(v_this))) == 0 {
+                    break;
+                }
+                jr_aset(HealthHudWidget__uget_xArray(v_this), l_index, ji(jm_getX_0(v_this) + ji(l_index * 16)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn HealthHudWidget__m_setX_1__pI(i64 v_this, i64 p_x) -> i64 {
+    l_x: i64 = p_x;
+    BasicHud__m_setX_1__hI(v_this, l_x);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthHudWidget__m_onHealthChange_0(i64 v_this) -> i64 {
+    HealthHudWidget__uset_max(v_this, jidiv(jm_getHealth_0(HealthHudWidget__uget_healthInterface(v_this)), HealthHudWidget__uget_healthScale(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    HealthHudWidget__uset_timeDelayHelper(v_this, NoTimeDelayHelper__sget_SINGLETON());
+    if jt(jt(HealthHudWidget__uget_max(v_this) <= 1) && jt(jm_isAlive_0(HealthHudWidget__uget_healthInterface(v_this)))) {
+        HealthHudWidget__uset_max(v_this, 1);
+        if jt(ji(HealthHudWidget__uget_healthScale(v_this) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(v_this))) > jidiv(ji(HealthHudWidget__uget_healthScale(v_this) * 2), 3)) {
+            HealthHudWidget__uset_timeDelayHelper(v_this, HealthHudWidget__uget_slowBeatTimeDelayHelper(v_this));
+        } else if jt(ji(HealthHudWidget__uget_healthScale(v_this) - jm_getHealth_0(HealthHudWidget__uget_healthInterface(v_this))) > jidiv(HealthHudWidget__uget_healthScale(v_this), 3)) {
+            HealthHudWidget__uset_timeDelayHelper(v_this, HealthHudWidget__uget_mediumBeatTimeDelayHelper(v_this));
+        } else {
+            HealthHudWidget__uset_timeDelayHelper(v_this, HealthHudWidget__uget_fastBeatTimeDelayHelper(v_this));
+        }
+    }
+    return 0;
+}
+fn HealthHudWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(v_this), l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N71174: i64 = 1;
+        while true {
+            if v_jfirst_N71174 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N71174 = 0;
+            if jt(l_index < HealthHudWidget__uget_max(v_this)) == 0 {
+                break;
+            }
+            if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(v_this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(v_this)))) {
+                jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(v_this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(v_this), l_index), jm_getY_0(v_this));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HealthHudWidget__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

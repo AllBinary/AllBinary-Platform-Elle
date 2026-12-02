@@ -1,0 +1,71 @@
+// jpackage org.allbinary.game.layer
+// jclass GeographicMapCellPositionAreaBase extends Object implements GeographicMapCellPositionAreaInterface
+let GeographicMapCellPositionAreaBase__sinit: i64 = 0;
+let GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE: i64 = 0;
+fn GeographicMapCellPositionAreaBase__sget_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE() -> i64 {
+    GeographicMapCellPositionAreaBase__clinit();
+    return GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE;
+}
+fn GeographicMapCellPositionAreaBase__sset_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE(i64 v_v) -> i64 {
+    GeographicMapCellPositionAreaBase__clinit();
+    GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = v_v;
+    return v_v;
+}
+fn GeographicMapCellPositionAreaBase__clinit() -> i64 {
+    if GeographicMapCellPositionAreaBase__sinit != 0 {
+        return 0;
+    }
+    GeographicMapCellPositionAreaBase__sinit = 1;
+    Object__clinit();
+    GeographicMapCellPositionAreaBase__sv_NULL_GEOGRPAHIC_MAP_POSITION_AREA_BASE = GeographicMapCellPositionAreaBase__new_0();
+    return 0;
+}
+fn GeographicMapCellPositionAreaBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GeographicMapCellPositionAreaBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GeographicMapCellPositionAreaBase__initFields(v_this);
+}
+fn GeographicMapCellPositionAreaBase__new_0() -> i64 {
+    GeographicMapCellPositionAreaBase__clinit();
+    v_this: i64 = jnew(jcid_GeographicMapCellPositionAreaBase, jsize_GeographicMapCellPositionAreaBase);
+    GeographicMapCellPositionAreaBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GeographicMapCellPositionAreaBase__m_getNextSurroundingGeographicMapCellPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellPositionAreaBase__m_getOccupyingGeographicMapCellPositionList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GeographicMapCellPositionAreaBase__m_update_1__pO(i64 v_this, i64 p_geographicMapInterface) -> i64 {
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,136 @@
+// jpackage org.allbinary.business.user.modules.configuration
+// jclass UserConfigurationView extends Object implements DomNodeInterface
+// jfield UserConfigurationView userConfigurationInterface
+let UserConfigurationView__sinit: i64 = 0;
+fn UserConfigurationView__clinit() -> i64 {
+    if UserConfigurationView__sinit != 0 {
+        return 0;
+    }
+    UserConfigurationView__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn UserConfigurationView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UserConfigurationView__init_1(i64 v_this, i64 p_node) -> i64 {
+    l_node: i64 = p_node;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserConfigurationView__initFields(v_this);
+    UserConfigurationView__uset_userConfigurationInterface(v_this, UserConfiguration__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_childNodeList: i64 = jm_getChildNodes_0(l_node);
+    if jexc != 0 {
+        return 0;
+    }
+    l_emailConfigurationNode: i64 = DomSearchHelper__s_getNode_2__hSO(UserEmailConfigurationData__sget_NAME(), l_childNodeList);
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailConfigurationView: i64 = UserEmailConfigurationView__new_1(l_emailConfigurationNode);
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailConfigurationInterface: i64 = jm_getEmailConfigurationInterface_0(l_userEmailConfigurationView);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setUserEmailConfigurationInterface_1__hO(UserConfigurationView__uget_userConfigurationInterface(v_this), l_userEmailConfigurationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeCreatedNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList);
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeCreatedView: i64 = TimeCreatedView__new_1(l_timeCreatedNode);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(v_this), jm_getTimeCreated_0(l_timeCreatedView));
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeLastModifiedNode: i64 = DomSearchHelper__s_getNode_2__hSO(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList);
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeLastModifiedView: i64 = TimeLastModifiedView__new_1(l_timeLastModifiedNode);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(v_this), jm_getTimeLastModified_0(l_timeLastModifiedView));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UserConfigurationView__new_1(i64 p_node) -> i64 {
+    UserConfigurationView__clinit();
+    v_this: i64 = jnew(jcid_UserConfigurationView, jsize_UserConfigurationView);
+    UserConfigurationView__init_1(v_this, p_node);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UserConfigurationView__init_b_1(i64 v_this, i64 p_userConfigurationInterface) -> i64 {
+    l_userConfigurationInterface: i64 = p_userConfigurationInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserConfigurationView__initFields(v_this);
+    UserConfigurationView__uset_userConfigurationInterface(v_this, l_userConfigurationInterface);
+    return 0;
+}
+fn UserConfigurationView__new_b_1(i64 p_userConfigurationInterface) -> i64 {
+    UserConfigurationView__clinit();
+    v_this: i64 = jnew(jcid_UserConfigurationView, jsize_UserConfigurationView);
+    UserConfigurationView__init_b_1(v_this, p_userConfigurationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UserConfigurationView__m_getUserConfigurationInterface_0(i64 v_this) -> i64 {
+    return UserConfigurationView__uget_userConfigurationInterface(v_this);
+}
+fn UserConfigurationView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_node: i64 = jm_createElement_1__hS(l_document, UserConfigurationData__sget_NAME());
+    if jexc != 0 {
+        return 0;
+    }
+    l_userEmailConfigurationView: i64 = UserEmailConfigurationView__new_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailConfigurationView, l_document));
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeCreatedView: i64 = TimeCreatedView__new_1(jm_getTimeCreated_0(UserConfigurationView__uget_userConfigurationInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeCreatedView, l_document));
+    if jexc != 0 {
+        return 0;
+    }
+    l_timeLastModifiedView: i64 = TimeLastModifiedView__new_1(jm_getTimeLastModified_0(UserConfigurationView__uget_userConfigurationInterface(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeLastModifiedView, l_document));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_node;
+}
+

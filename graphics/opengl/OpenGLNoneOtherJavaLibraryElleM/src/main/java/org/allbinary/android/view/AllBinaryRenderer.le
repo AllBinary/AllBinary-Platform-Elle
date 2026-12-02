@@ -1,0 +1,53 @@
+// jpackage org.allbinary.android.view
+// jclass AllBinaryRenderer extends Object
+let AllBinaryRenderer__sinit: i64 = 0;
+let AllBinaryRenderer__sv_instance: i64 = 0;
+fn AllBinaryRenderer__sget_instance() -> i64 {
+    AllBinaryRenderer__clinit();
+    return AllBinaryRenderer__sv_instance;
+}
+fn AllBinaryRenderer__sset_instance(i64 v_v) -> i64 {
+    AllBinaryRenderer__clinit();
+    AllBinaryRenderer__sv_instance = v_v;
+    return v_v;
+}
+fn AllBinaryRenderer__clinit() -> i64 {
+    if AllBinaryRenderer__sinit != 0 {
+        return 0;
+    }
+    AllBinaryRenderer__sinit = 1;
+    Object__clinit();
+    AllBinaryRenderer__sv_instance = AllBinaryRenderer__new_0();
+    return 0;
+}
+fn AllBinaryRenderer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllBinaryRenderer__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AllBinaryRenderer__initFields(v_this);
+}
+fn AllBinaryRenderer__new_0() -> i64 {
+    AllBinaryRenderer__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryRenderer, jsize_AllBinaryRenderer);
+    AllBinaryRenderer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryRenderer__s_getInstance_0() -> i64 {
+    AllBinaryRenderer__clinit();
+    return AllBinaryRenderer__sget_instance();
+}
+fn AllBinaryRenderer__m_setRunnable_1__pO(i64 v_this, i64 p_runnable) -> i64 {
+    l_runnable: i64 = p_runnable;
+    return 0;
+}
+fn AllBinaryRenderer__m_clearRunnable_0(i64 v_this) -> i64 {
+    return 0;
+}
+

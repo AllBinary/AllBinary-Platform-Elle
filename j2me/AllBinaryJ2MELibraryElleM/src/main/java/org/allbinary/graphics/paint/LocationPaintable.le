@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.paint
+// jclass LocationPaintable extends Object implements LocationPaintableInterface
+let LocationPaintable__sinit: i64 = 0;
+let LocationPaintable__sv_instance: i64 = 0;
+fn LocationPaintable__sget_instance() -> i64 {
+    LocationPaintable__clinit();
+    return LocationPaintable__sv_instance;
+}
+fn LocationPaintable__sset_instance(i64 v_v) -> i64 {
+    LocationPaintable__clinit();
+    LocationPaintable__sv_instance = v_v;
+    return v_v;
+}
+fn LocationPaintable__clinit() -> i64 {
+    if LocationPaintable__sinit != 0 {
+        return 0;
+    }
+    LocationPaintable__sinit = 1;
+    Object__clinit();
+    LocationPaintable__sv_instance = LocationPaintable__new_0();
+    return 0;
+}
+fn LocationPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LocationPaintable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LocationPaintable__initFields(v_this);
+}
+fn LocationPaintable__new_0() -> i64 {
+    LocationPaintable__clinit();
+    v_this: i64 = jnew(jcid_LocationPaintable, jsize_LocationPaintable);
+    LocationPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LocationPaintable__s_getInstance_0() -> i64 {
+    LocationPaintable__clinit();
+    return LocationPaintable__sget_instance();
+}
+fn LocationPaintable__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    return 0;
+}
+

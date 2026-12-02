@@ -1,0 +1,56 @@
+// jpackage org.allbinary.logic.visual.transform.template
+// jclass XslData extends Object
+// jfield XslData NAME ROOT_IMPORT_URI
+let XslData__sinit: i64 = 0;
+let XslData__sv_instance: i64 = 0;
+fn XslData__sget_instance() -> i64 {
+    XslData__clinit();
+    return XslData__sv_instance;
+}
+fn XslData__sset_instance(i64 v_v) -> i64 {
+    XslData__clinit();
+    XslData__sv_instance = v_v;
+    return v_v;
+}
+fn XslData__clinit() -> i64 {
+    if XslData__sinit != 0 {
+        return 0;
+    }
+    XslData__sinit = 1;
+    Object__clinit();
+    XslData__sv_instance = XslData__new_0();
+    return 0;
+}
+fn XslData__initFields(i64 v_this) -> i64 {
+    XslData__uset_NAME(v_this, jr_str(jr_lit("XSL_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    XslData__uset_ROOT_IMPORT_URI(v_this, jr_str(jr_lit("ROOT_IMPORT_URI")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn XslData__s_getInstance_0() -> i64 {
+    XslData__clinit();
+    return XslData__sget_instance();
+}
+fn XslData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    XslData__initFields(v_this);
+    return 0;
+}
+fn XslData__new_0() -> i64 {
+    XslData__clinit();
+    v_this: i64 = jnew(jcid_XslData, jsize_XslData);
+    XslData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

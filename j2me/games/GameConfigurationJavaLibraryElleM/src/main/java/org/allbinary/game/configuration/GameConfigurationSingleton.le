@@ -1,0 +1,74 @@
+// jpackage org.allbinary.game.configuration
+// jclass GameConfigurationSingleton extends Object
+// jfield GameConfigurationSingleton list hashtable
+let GameConfigurationSingleton__sinit: i64 = 0;
+let GameConfigurationSingleton__sv_SINGLETON: i64 = 0;
+fn GameConfigurationSingleton__sget_SINGLETON() -> i64 {
+    GameConfigurationSingleton__clinit();
+    return GameConfigurationSingleton__sv_SINGLETON;
+}
+fn GameConfigurationSingleton__sset_SINGLETON(i64 v_v) -> i64 {
+    GameConfigurationSingleton__clinit();
+    GameConfigurationSingleton__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn GameConfigurationSingleton__clinit() -> i64 {
+    if GameConfigurationSingleton__sinit != 0 {
+        return 0;
+    }
+    GameConfigurationSingleton__sinit = 1;
+    Object__clinit();
+    GameConfigurationSingleton__sv_SINGLETON = GameConfigurationSingleton__new_0();
+    return 0;
+}
+fn GameConfigurationSingleton__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameConfigurationSingleton__s_getInstance_0() -> i64 {
+    GameConfigurationSingleton__clinit();
+    return GameConfigurationSingleton__sget_SINGLETON();
+}
+fn GameConfigurationSingleton__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameConfigurationSingleton__initFields(v_this);
+    GameConfigurationSingleton__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameConfigurationSingleton__uset_hashtable(v_this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameConfigurationSingleton__new_0() -> i64 {
+    GameConfigurationSingleton__clinit();
+    v_this: i64 = jnew(jcid_GameConfigurationSingleton, jsize_GameConfigurationSingleton);
+    GameConfigurationSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameConfigurationSingleton__m_getInstanceByName_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    return jm_get_1__hS(GameConfigurationSingleton__uget_hashtable(v_this), l_name);
+}
+fn GameConfigurationSingleton__m_getOptionsBasicArrayList_0(i64 v_this) -> i64 {
+    return GameConfigurationSingleton__uget_list(v_this);
+}
+fn GameConfigurationSingleton__m_add_1__pO(i64 v_this, i64 p_gameConfiguration) -> i64 {
+    l_gameConfiguration: i64 = p_gameConfiguration;
+    jm_add_1__hO(GameConfigurationSingleton__uget_list(v_this), l_gameConfiguration);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameConfigurationSingleton__m_getHashtable_0(i64 v_this) -> i64 {
+    return GameConfigurationSingleton__uget_hashtable(v_this);
+}
+

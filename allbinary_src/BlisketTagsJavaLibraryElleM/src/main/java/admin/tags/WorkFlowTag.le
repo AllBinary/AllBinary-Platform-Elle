@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass WorkFlowTag extends TableTag
+let WorkFlowTag__sinit: i64 = 0;
+fn WorkFlowTag__clinit() -> i64 {
+    if WorkFlowTag__sinit != 0 {
+        return 0;
+    }
+    WorkFlowTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn WorkFlowTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WorkFlowTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, WorkFlowHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, WorkFlowHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowTag__new_0() -> i64 {
+    WorkFlowTag__clinit();
+    v_this: i64 = jnew(jcid_WorkFlowTag, jsize_WorkFlowTag);
+    WorkFlowTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,32 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlCheckBoxInput extends Object
+let HtmlCheckBoxInput__sinit: i64 = 0;
+fn HtmlCheckBoxInput__clinit() -> i64 {
+    if HtmlCheckBoxInput__sinit != 0 {
+        return 0;
+    }
+    HtmlCheckBoxInput__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HtmlCheckBoxInput__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HtmlCheckBoxInput__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlCheckBoxInput__initFields(v_this);
+    return 0;
+}
+fn HtmlCheckBoxInput__new_0() -> i64 {
+    HtmlCheckBoxInput__clinit();
+    v_this: i64 = jnew(jcid_HtmlCheckBoxInput, jsize_HtmlCheckBoxInput);
+    HtmlCheckBoxInput__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

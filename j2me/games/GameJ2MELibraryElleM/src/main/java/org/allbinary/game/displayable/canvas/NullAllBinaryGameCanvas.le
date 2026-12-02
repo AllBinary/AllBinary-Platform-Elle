@@ -1,0 +1,87 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass NullAllBinaryGameCanvas extends Object implements AllBinaryGameCanvasInterface
+let NullAllBinaryGameCanvas__sinit: i64 = 0;
+let NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS: i64 = 0;
+fn NullAllBinaryGameCanvas__sget_NULL_ALLBINARY_GAME_CANVAS() -> i64 {
+    NullAllBinaryGameCanvas__clinit();
+    return NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS;
+}
+fn NullAllBinaryGameCanvas__sset_NULL_ALLBINARY_GAME_CANVAS(i64 v_v) -> i64 {
+    NullAllBinaryGameCanvas__clinit();
+    NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = v_v;
+    return v_v;
+}
+fn NullAllBinaryGameCanvas__clinit() -> i64 {
+    if NullAllBinaryGameCanvas__sinit != 0 {
+        return 0;
+    }
+    NullAllBinaryGameCanvas__sinit = 1;
+    Object__clinit();
+    NullAllBinaryGameCanvas__sv_NULL_ALLBINARY_GAME_CANVAS = NullAllBinaryGameCanvas__new_0();
+    return 0;
+}
+fn NullAllBinaryGameCanvas__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullAllBinaryGameCanvas__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullAllBinaryGameCanvas__initFields(v_this);
+}
+fn NullAllBinaryGameCanvas__new_0() -> i64 {
+    NullAllBinaryGameCanvas__clinit();
+    v_this: i64 = jnew(jcid_NullAllBinaryGameCanvas, jsize_NullAllBinaryGameCanvas);
+    NullAllBinaryGameCanvas__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullAllBinaryGameCanvas__m_getLayerManager_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullAllBinaryGameCanvas__m_addCommand_1__pO(i64 v_this, i64 p_cmd) -> i64 {
+    l_cmd: i64 = p_cmd;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullAllBinaryGameCanvas__m_getHeight_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullAllBinaryGameCanvas__m_getWidth_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullAllBinaryGameCanvas__m_removeCommand_1__pO(i64 v_this, i64 p_cmd) -> i64 {
+    l_cmd: i64 = p_cmd;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullAllBinaryGameCanvas__m_setCommandListener_1__pO(i64 v_this, i64 p_l) -> i64 {
+    l_l: i64 = p_l;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

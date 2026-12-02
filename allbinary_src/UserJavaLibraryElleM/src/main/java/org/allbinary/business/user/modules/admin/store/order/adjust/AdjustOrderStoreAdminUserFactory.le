@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.admin.store.order.adjust
+// jclass AdjustOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
+let AdjustOrderStoreAdminUserFactory__sinit: i64 = 0;
+fn AdjustOrderStoreAdminUserFactory__clinit() -> i64 {
+    if AdjustOrderStoreAdminUserFactory__sinit != 0 {
+        return 0;
+    }
+    AdjustOrderStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AdjustOrderStoreAdminUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustOrderStoreAdminUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustOrderStoreAdminUserFactory__initFields(v_this);
+    return 0;
+}
+fn AdjustOrderStoreAdminUserFactory__new_0() -> i64 {
+    AdjustOrderStoreAdminUserFactory__clinit();
+    v_this: i64 = jnew(jcid_AdjustOrderStoreAdminUserFactory, jsize_AdjustOrderStoreAdminUserFactory);
+    AdjustOrderStoreAdminUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustOrderStoreAdminUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return AdjustOrderStoreAdminUser__new_0();
+}
+fn AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return AdjustOrderStoreAdminUser__new_1(l_hashMap);
+}
+

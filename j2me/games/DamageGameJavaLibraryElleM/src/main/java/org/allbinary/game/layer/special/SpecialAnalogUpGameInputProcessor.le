@@ -1,0 +1,43 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialAnalogUpGameInputProcessor extends SpecialGameInputProcessor
+let SpecialAnalogUpGameInputProcessor__sinit: i64 = 0;
+fn SpecialAnalogUpGameInputProcessor__clinit() -> i64 {
+    if SpecialAnalogUpGameInputProcessor__sinit != 0 {
+        return 0;
+    }
+    SpecialAnalogUpGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinit();
+    return 0;
+}
+fn SpecialAnalogUpGameInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialAnalogUpGameInputProcessor__init_1(i64 v_this, i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(v_this, l_collidableDestroyableDamageableLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    SpecialAnalogUpGameInputProcessor__initFields(v_this);
+    return 0;
+}
+fn SpecialAnalogUpGameInputProcessor__new_1(i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    SpecialAnalogUpGameInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_SpecialAnalogUpGameInputProcessor, jsize_SpecialAnalogUpGameInputProcessor);
+    SpecialAnalogUpGameInputProcessor__init_1(v_this, p_collidableDestroyableDamageableLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent, i64 p_yAnalogValue) -> i64 {
+    l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    l_yAnalogValue: i64 = p_yAnalogValue;
+    jm_upAnalog_1__hI(SpecialAnalogUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(v_this), l_yAnalogValue);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

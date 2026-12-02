@@ -1,0 +1,53 @@
+// jpackage org.allbinary.canvas
+// jclass Processor extends Object
+let Processor__sinit: i64 = 0;
+let Processor__sv_SINGLETON: i64 = 0;
+fn Processor__sget_SINGLETON() -> i64 {
+    Processor__clinit();
+    return Processor__sv_SINGLETON;
+}
+fn Processor__sset_SINGLETON(i64 v_v) -> i64 {
+    Processor__clinit();
+    Processor__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn Processor__clinit() -> i64 {
+    if Processor__sinit != 0 {
+        return 0;
+    }
+    Processor__sinit = 1;
+    Object__clinit();
+    Processor__sv_SINGLETON = Processor__new_0();
+    return 0;
+}
+fn Processor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Processor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return Processor__initFields(v_this);
+}
+fn Processor__new_0() -> i64 {
+    Processor__clinit();
+    v_this: i64 = jnew(jcid_Processor, jsize_Processor);
+    Processor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Processor__s_getInstance_0() -> i64 {
+    Processor__clinit();
+    return Processor__sget_SINGLETON();
+}
+fn Processor__m_process_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn Processor__m_processt_1__pL(i64 v_this, i64 p_timeDelta) -> i64 {
+    l_timeDelta: i64 = p_timeDelta;
+    return 0;
+}
+

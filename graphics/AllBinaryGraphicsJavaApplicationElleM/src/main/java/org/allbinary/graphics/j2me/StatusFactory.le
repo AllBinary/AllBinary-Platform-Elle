@@ -1,0 +1,79 @@
+// jpackage org.allbinary.graphics.j2me
+// jclass StatusFactory extends Object
+// jfield StatusFactory logUtil SETSTATUS STATUS_LABEL
+let StatusFactory__sinit: i64 = 0;
+let StatusFactory__sv_instance: i64 = 0;
+fn StatusFactory__sget_instance() -> i64 {
+    StatusFactory__clinit();
+    return StatusFactory__sv_instance;
+}
+fn StatusFactory__sset_instance(i64 v_v) -> i64 {
+    StatusFactory__clinit();
+    StatusFactory__sv_instance = v_v;
+    return v_v;
+}
+fn StatusFactory__clinit() -> i64 {
+    if StatusFactory__sinit != 0 {
+        return 0;
+    }
+    StatusFactory__sinit = 1;
+    Object__clinit();
+    StatusFactory__sv_instance = StatusFactory__new_0();
+    return 0;
+}
+fn StatusFactory__initFields(i64 v_this) -> i64 {
+    StatusFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    StatusFactory__uset_SETSTATUS(v_this, jr_str(jr_lit("setStatus")));
+    if jexc != 0 {
+        return 0;
+    }
+    StatusFactory__uset_STATUS_LABEL(v_this, jr_str(jr_lit("Status: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StatusFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return StatusFactory__initFields(v_this);
+}
+fn StatusFactory__new_0() -> i64 {
+    StatusFactory__clinit();
+    v_this: i64 = jnew(jcid_StatusFactory, jsize_StatusFactory);
+    StatusFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StatusFactory__s_getInstance_0() -> i64 {
+    StatusFactory__clinit();
+    return StatusFactory__sget_instance();
+}
+fn StatusFactory__m_setStatusNoLog_1__pS(i64 v_this, i64 p_status) -> i64 {
+    l_status: i64 = p_status;
+    jm_setText_1__hS(MyFrame__sget_statusJLabel(), l_status);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StatusFactory__m_setStatus_1__pS(i64 v_this, i64 p_status) -> i64 {
+    l_status: i64 = p_status;
+    jm_setStatusNoLog_1__hS(v_this, l_status);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(StatusFactory__uget_logUtil(v_this), jr_concat(StatusFactory__uget_STATUS_LABEL(v_this), l_status), v_this, StatusFactory__uget_SETSTATUS(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

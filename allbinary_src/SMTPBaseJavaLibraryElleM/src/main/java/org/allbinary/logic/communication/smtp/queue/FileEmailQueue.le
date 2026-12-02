@@ -1,0 +1,33 @@
+// jpackage org.allbinary.logic.communication.smtp.queue
+// jclass FileEmailQueue extends Object
+// jfield FileEmailQueue domDocumentQueueInterface
+let FileEmailQueue__sinit: i64 = 0;
+fn FileEmailQueue__clinit() -> i64 {
+    if FileEmailQueue__sinit != 0 {
+        return 0;
+    }
+    FileEmailQueue__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn FileEmailQueue__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FileEmailQueue__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FileEmailQueue__initFields(v_this);
+    return 0;
+}
+fn FileEmailQueue__new_0() -> i64 {
+    FileEmailQueue__clinit();
+    v_this: i64 = jnew(jcid_FileEmailQueue, jsize_FileEmailQueue);
+    FileEmailQueue__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

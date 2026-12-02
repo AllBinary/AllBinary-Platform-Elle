@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation
+// jclass InputAutomationData extends Object
+let InputAutomationData__sinit: i64 = 0;
+let InputAutomationData__sv_NAME: i64 = 0;
+fn InputAutomationData__sget_NAME() -> i64 {
+    InputAutomationData__clinit();
+    return InputAutomationData__sv_NAME;
+}
+fn InputAutomationData__sset_NAME(i64 v_v) -> i64 {
+    InputAutomationData__clinit();
+    InputAutomationData__sv_NAME = v_v;
+    return v_v;
+}
+let InputAutomationData__sv_INSTALLATION: i64 = 0;
+fn InputAutomationData__sget_INSTALLATION() -> i64 {
+    InputAutomationData__clinit();
+    return InputAutomationData__sv_INSTALLATION;
+}
+fn InputAutomationData__sset_INSTALLATION(i64 v_v) -> i64 {
+    InputAutomationData__clinit();
+    InputAutomationData__sv_INSTALLATION = v_v;
+    return v_v;
+}
+fn InputAutomationData__clinit() -> i64 {
+    if InputAutomationData__sinit != 0 {
+        return 0;
+    }
+    InputAutomationData__sinit = 1;
+    Object__clinit();
+    InputAutomationData__sv_NAME = jr_str(jr_lit("INPUT_AUTOMATION"));
+    InputAutomationData__sv_INSTALLATION = jr_str(jr_lit("INPUT_AUTOMATION_INSTALLATION"));
+    return 0;
+}
+fn InputAutomationData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationData__initFields(v_this);
+    return 0;
+}
+fn InputAutomationData__new_0() -> i64 {
+    InputAutomationData__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationData, jsize_InputAutomationData);
+    InputAutomationData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

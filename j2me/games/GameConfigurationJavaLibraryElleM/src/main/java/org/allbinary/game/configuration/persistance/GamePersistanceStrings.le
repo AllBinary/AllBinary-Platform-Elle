@@ -1,0 +1,63 @@
+// jpackage org.allbinary.game.configuration.persistance
+// jclass GamePersistanceStrings extends Object
+// jfield GamePersistanceStrings SAVED_GAME_RECORD_ID SAVED_GAME_CONFIGURATION_RECORD_ID DEFAULT_INPUT_MAPPING_RECORD_ID SAVED_INPUT_CONFIGURATION_RECORD_ID
+let GamePersistanceStrings__sinit: i64 = 0;
+let GamePersistanceStrings__sv_instance: i64 = 0;
+fn GamePersistanceStrings__sget_instance() -> i64 {
+    GamePersistanceStrings__clinit();
+    return GamePersistanceStrings__sv_instance;
+}
+fn GamePersistanceStrings__sset_instance(i64 v_v) -> i64 {
+    GamePersistanceStrings__clinit();
+    GamePersistanceStrings__sv_instance = v_v;
+    return v_v;
+}
+fn GamePersistanceStrings__clinit() -> i64 {
+    if GamePersistanceStrings__sinit != 0 {
+        return 0;
+    }
+    GamePersistanceStrings__sinit = 1;
+    Object__clinit();
+    GamePersistanceStrings__sv_instance = GamePersistanceStrings__new_0();
+    return 0;
+}
+fn GamePersistanceStrings__initFields(i64 v_this) -> i64 {
+    GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(v_this, jr_str(jr_lit("_SG")));
+    if jexc != 0 {
+        return 0;
+    }
+    GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(v_this, jr_str(jr_lit("_SGC")));
+    if jexc != 0 {
+        return 0;
+    }
+    GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(v_this, jr_str(jr_lit("_DIM")));
+    if jexc != 0 {
+        return 0;
+    }
+    GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(v_this, jr_str(jr_lit("_SIC")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GamePersistanceStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GamePersistanceStrings__initFields(v_this);
+}
+fn GamePersistanceStrings__new_0() -> i64 {
+    GamePersistanceStrings__clinit();
+    v_this: i64 = jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings);
+    GamePersistanceStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GamePersistanceStrings__s_getInstance_0() -> i64 {
+    GamePersistanceStrings__clinit();
+    return GamePersistanceStrings__sget_instance();
+}
+

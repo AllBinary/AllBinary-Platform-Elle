@@ -1,0 +1,61 @@
+// jpackage org.allbinary.business.init.db
+// jclass StaticPagesDbInitInfo extends DbInitInfo
+let StaticPagesDbInitInfo__sinit: i64 = 0;
+let StaticPagesDbInitInfo__sv_INITFILE: i64 = 0;
+fn StaticPagesDbInitInfo__sget_INITFILE() -> i64 {
+    StaticPagesDbInitInfo__clinit();
+    return StaticPagesDbInitInfo__sv_INITFILE;
+}
+fn StaticPagesDbInitInfo__sset_INITFILE(i64 v_v) -> i64 {
+    StaticPagesDbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = v_v;
+    return v_v;
+}
+fn StaticPagesDbInitInfo__clinit() -> i64 {
+    if StaticPagesDbInitInfo__sinit != 0 {
+        return 0;
+    }
+    StaticPagesDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = jr_str(jr_lit("staticpagesbinitdata.dat"));
+    return 0;
+}
+fn StaticPagesDbInitInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn StaticPagesDbInitInfo__init_0(i64 v_this) -> i64 {
+    DbInitInfo__init_2(v_this, StaticPagesDbInitInfo__uget_INITFILE(v_this), 1);
+    if jexc != 0 {
+        return 0;
+    }
+    StaticPagesDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn StaticPagesDbInitInfo__new_0() -> i64 {
+    StaticPagesDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StaticPagesDbInitInfo__init_1(i64 v_this, i64 p_read) -> i64 {
+    l_read: i64 = p_read;
+    DbInitInfo__init_2(v_this, StaticPagesDbInitInfo__uget_INITFILE(v_this), l_read);
+    if jexc != 0 {
+        return 0;
+    }
+    StaticPagesDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn StaticPagesDbInitInfo__new_1(i64 p_read) -> i64 {
+    StaticPagesDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_1(v_this, p_read);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

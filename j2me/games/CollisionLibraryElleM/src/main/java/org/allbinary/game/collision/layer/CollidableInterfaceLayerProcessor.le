@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.collision.layer
+// jclass CollidableInterfaceLayerProcessor extends LayerProcessor
+let CollidableInterfaceLayerProcessor__sinit: i64 = 0;
+fn CollidableInterfaceLayerProcessor__clinit() -> i64 {
+    if CollidableInterfaceLayerProcessor__sinit != 0 {
+        return 0;
+    }
+    CollidableInterfaceLayerProcessor__sinit = 1;
+    LayerProcessor__clinit();
+    return 0;
+}
+fn CollidableInterfaceLayerProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CollidableInterfaceLayerProcessor__init_0(i64 v_this) -> i64 {
+    LayerProcessor__init_1(v_this, CollidableInterfaceLayerManager__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    CollidableInterfaceLayerProcessor__initFields(v_this);
+    return 0;
+}
+fn CollidableInterfaceLayerProcessor__new_0() -> i64 {
+    CollidableInterfaceLayerProcessor__clinit();
+    v_this: i64 = jnew(jcid_CollidableInterfaceLayerProcessor, jsize_CollidableInterfaceLayerProcessor);
+    CollidableInterfaceLayerProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(i64 v_this, i64 p_allBinaryLayerManager, i64 p_layerInterface, i64 p_index) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    l_layerInterface: i64 = p_layerInterface;
+    l_index: i64 = p_index;
+    l_collidableInterfaceCompositeInterface: i64 = l_layerInterface;
+    if jt(jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) {
+        jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(v_this), l_collidableInterfaceCompositeInterface, l_index);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    if jt(jm_implmentsCollidableInterface_0(l_layerInterface)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+

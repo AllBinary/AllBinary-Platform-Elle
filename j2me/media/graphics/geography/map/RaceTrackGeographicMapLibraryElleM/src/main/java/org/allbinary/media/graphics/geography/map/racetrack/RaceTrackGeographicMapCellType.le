@@ -1,0 +1,42 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass RaceTrackGeographicMapCellType extends GeographicMapCellType
+// jfield RaceTrackGeographicMapCellType name travelCost
+let RaceTrackGeographicMapCellType__sinit: i64 = 0;
+fn RaceTrackGeographicMapCellType__clinit() -> i64 {
+    if RaceTrackGeographicMapCellType__sinit != 0 {
+        return 0;
+    }
+    RaceTrackGeographicMapCellType__sinit = 1;
+    GeographicMapCellType__clinit();
+    return 0;
+}
+fn RaceTrackGeographicMapCellType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RaceTrackGeographicMapCellType__init_4(i64 v_this, i64 p_name, i64 p_type, i64 p_travelCost, i64 p_reset) -> i64 {
+    l_name: i64 = p_name;
+    l_type: i64 = p_type;
+    l_travelCost: i64 = p_travelCost;
+    l_reset: i64 = p_reset;
+    GeographicMapCellType__init_2(v_this, l_type, l_reset);
+    if jexc != 0 {
+        return 0;
+    }
+    RaceTrackGeographicMapCellType__initFields(v_this);
+    RaceTrackGeographicMapCellType__uset_name(v_this, l_name);
+    RaceTrackGeographicMapCellType__uset_travelCost(v_this, l_travelCost);
+    return 0;
+}
+fn RaceTrackGeographicMapCellType__new_4(i64 p_name, i64 p_type, i64 p_travelCost, i64 p_reset) -> i64 {
+    RaceTrackGeographicMapCellType__clinit();
+    v_this: i64 = jnew(jcid_RaceTrackGeographicMapCellType, jsize_RaceTrackGeographicMapCellType);
+    RaceTrackGeographicMapCellType__init_4(v_this, p_name, p_type, p_travelCost, p_reset);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RaceTrackGeographicMapCellType__m_getTravelCost_0(i64 v_this) -> i64 {
+    return RaceTrackGeographicMapCellType__uget_travelCost(v_this);
+}
+

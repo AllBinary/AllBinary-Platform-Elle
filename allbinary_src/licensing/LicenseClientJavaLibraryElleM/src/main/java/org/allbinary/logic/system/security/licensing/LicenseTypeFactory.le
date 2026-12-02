@@ -1,0 +1,68 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LicenseTypeFactory extends Object
+// jfield LicenseTypeFactory UNKNOWN DEMO NORMAL
+let LicenseTypeFactory__sinit: i64 = 0;
+let LicenseTypeFactory__sv_instance: i64 = 0;
+fn LicenseTypeFactory__sget_instance() -> i64 {
+    LicenseTypeFactory__clinit();
+    return LicenseTypeFactory__sv_instance;
+}
+fn LicenseTypeFactory__sset_instance(i64 v_v) -> i64 {
+    LicenseTypeFactory__clinit();
+    LicenseTypeFactory__sv_instance = v_v;
+    return v_v;
+}
+fn LicenseTypeFactory__clinit() -> i64 {
+    if LicenseTypeFactory__sinit != 0 {
+        return 0;
+    }
+    LicenseTypeFactory__sinit = 1;
+    Object__clinit();
+    LicenseTypeFactory__sv_instance = LicenseTypeFactory__new_0();
+    return 0;
+}
+fn LicenseTypeFactory__initFields(i64 v_this) -> i64 {
+    LicenseTypeFactory__uset_UNKNOWN(v_this, LicenseType__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseTypeFactory__uset_DEMO(v_this, LicenseType__new_1(jr_str(jr_lit("Demo"))));
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseTypeFactory__uset_NORMAL(v_this, LicenseType__new_1(jr_str(jr_lit("Normal"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LicenseTypeFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LicenseTypeFactory__initFields(v_this);
+}
+fn LicenseTypeFactory__new_0() -> i64 {
+    LicenseTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_LicenseTypeFactory, jsize_LicenseTypeFactory);
+    LicenseTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseTypeFactory__s_getInstance_0() -> i64 {
+    LicenseTypeFactory__clinit();
+    return LicenseTypeFactory__sget_instance();
+}
+fn LicenseTypeFactory__m_getInstance_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    if jt(jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_DEMO(v_this)), l_name) == 0) {
+        return LicenseTypeFactory__uget_DEMO(v_this);
+    } else if jt(jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_NORMAL(v_this)), l_name) == 0) {
+        return LicenseTypeFactory__uget_NORMAL(v_this);
+    }
+    return LicenseTypeFactory__uget_UNKNOWN(v_this);
+}
+

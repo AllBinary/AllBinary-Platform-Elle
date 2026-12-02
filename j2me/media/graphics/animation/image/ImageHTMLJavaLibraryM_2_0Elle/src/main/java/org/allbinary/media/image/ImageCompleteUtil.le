@@ -1,0 +1,105 @@
+// jpackage org.allbinary.media.image
+// jclass ImageCompleteUtil extends Object
+// jfield ImageCompleteUtil ISREADY COMPLETE
+let ImageCompleteUtil__sinit: i64 = 0;
+let ImageCompleteUtil__sv_instance: i64 = 0;
+fn ImageCompleteUtil__sget_instance() -> i64 {
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sv_instance;
+}
+fn ImageCompleteUtil__sset_instance(i64 v_v) -> i64 {
+    ImageCompleteUtil__clinit();
+    ImageCompleteUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageCompleteUtil__clinit() -> i64 {
+    if ImageCompleteUtil__sinit != 0 {
+        return 0;
+    }
+    ImageCompleteUtil__sinit = 1;
+    Object__clinit();
+    ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0();
+    return 0;
+}
+fn ImageCompleteUtil__initFields(i64 v_this) -> i64 {
+    ImageCompleteUtil__uset_ISREADY(v_this, jr_str(jr_lit("isReady")));
+    if jexc != 0 {
+        return 0;
+    }
+    ImageCompleteUtil__uset_COMPLETE(v_this, jr_str(jr_lit("Image loading complete for: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageCompleteUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageCompleteUtil__initFields(v_this);
+}
+fn ImageCompleteUtil__new_0() -> i64 {
+    ImageCompleteUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil);
+    ImageCompleteUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageCompleteUtil__s_getInstance_0() -> i64 {
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sget_instance();
+}
+fn ImageCompleteUtil__m_waitForImage_2__pOS(i64 v_this, i64 p_image, i64 p_name) -> i64 {
+    l_image: i64 = p_image;
+    l_name: i64 = p_name;
+    return 0;
+}
+fn ImageCompleteUtil__m_isReady_3__pOSO(i64 v_this, i64 p_image, i64 p_name, i64 p_timeDelayHelper) -> i64 {
+    l_image: i64 = p_image;
+    l_name: i64 = p_name;
+    l_timeDelayHelper: i64 = p_timeDelayHelper;
+    l_playnImage: i64 = l_image;
+    l_playnCoreImage: i64 = jm_getImage_0(l_playnImage);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)) {
+        jm_handleTimeout_1__hS(v_this, l_name);
+        if jexc != 0 {
+            return 0;
+        }
+        return 0;
+    }
+    if jt(jnot(jm_isReady_0(l_image))) {
+        jm_init_1__hU(l_image, jm_getImage_0(l_image));
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(jnot(jm_isReady_0(l_image))) {
+            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("Waiting for Not Ready Image: ")), jm_getName_0(l_image)), v_this, ImageCompleteUtil__uget_ISREADY(v_this));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(ImageCompleteUtil__uget_COMPLETE(v_this), jm_getName_0(l_image)), v_this, jgetf_SUCCESS(l_commonStrings));
+    if jexc != 0 {
+        return 0;
+    }
+    return 1;
+}
+fn ImageCompleteUtil__m_handleTimeout_1__pS(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    return 0;
+}
+fn ImageCompleteUtil__m_waitForAll_0(i64 v_this) -> i64 {
+    return 0;
+}
+

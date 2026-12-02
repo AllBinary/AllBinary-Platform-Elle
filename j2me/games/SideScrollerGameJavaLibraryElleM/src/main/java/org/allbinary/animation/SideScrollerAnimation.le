@@ -1,0 +1,44 @@
+// jpackage org.allbinary.animation
+// jclass SideScrollerAnimation extends Object
+let SideScrollerAnimation__sinit: i64 = 0;
+fn SideScrollerAnimation__clinit() -> i64 {
+    if SideScrollerAnimation__sinit != 0 {
+        return 0;
+    }
+    SideScrollerAnimation__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SideScrollerAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SideScrollerAnimation__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SideScrollerAnimation__initFields(v_this);
+    return 0;
+}
+fn SideScrollerAnimation__new_0() -> i64 {
+    SideScrollerAnimation__clinit();
+    v_this: i64 = jnew(jcid_SideScrollerAnimation, jsize_SideScrollerAnimation);
+    SideScrollerAnimation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SideScrollerAnimation__m_jump_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SideScrollerAnimation__m_walk_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SideScrollerAnimation__m_run_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SideScrollerAnimation__m_crouch_0(i64 v_this) -> i64 {
+    return 0;
+}
+

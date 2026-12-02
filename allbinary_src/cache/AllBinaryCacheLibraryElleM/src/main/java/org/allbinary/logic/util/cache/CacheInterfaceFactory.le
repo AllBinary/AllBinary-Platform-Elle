@@ -1,0 +1,42 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass CacheInterfaceFactory extends Object
+let CacheInterfaceFactory__sinit: i64 = 0;
+fn CacheInterfaceFactory__clinit() -> i64 {
+    if CacheInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    CacheInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CacheInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CacheInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CacheInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn CacheInterfaceFactory__new_0() -> i64 {
+    CacheInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_CacheInterfaceFactory, jsize_CacheInterfaceFactory);
+    CacheInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CacheInterfaceFactory__s_getInstance_2__pOO(i64 p_cacheType, i64 p_cachePolicy) -> i64 {
+    CacheInterfaceFactory__clinit();
+    l_cacheType: i64 = p_cacheType;
+    l_cachePolicy: i64 = p_cachePolicy;
+    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("No such ")), jm_toString_0(l_cacheType))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,74 @@
+// jpackage org.allbinary.animation.vector
+// jclass CircleAnimation extends Animation implements ColorCompositeInterface
+// jfield CircleAnimation TOTAL_ANGLE width height
+let CircleAnimation__sinit: i64 = 0;
+fn CircleAnimation__clinit() -> i64 {
+    if CircleAnimation__sinit != 0 {
+        return 0;
+    }
+    CircleAnimation__sinit = 1;
+    Animation__clinit();
+    return 0;
+}
+fn CircleAnimation__initFields(i64 v_this) -> i64 {
+    CircleAnimation__uset_TOTAL_ANGLE(v_this, ji(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CircleAnimation__init_3(i64 v_this, i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_basicColor: i64 = p_basicColor;
+    Animation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CircleAnimation__initFields(v_this);
+    CircleAnimation__uset_width(v_this, l_width);
+    CircleAnimation__uset_height(v_this, l_height);
+    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CircleAnimation__new_3(i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    CircleAnimation__clinit();
+    v_this: i64 = jnew(jcid_CircleAnimation, jsize_CircleAnimation);
+    CircleAnimation__init_3(v_this, p_width, p_height, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CircleAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn CircleAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOOI(CircleAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_drawArc_6__hIIIIII(l_graphics, l_x, l_y, CircleAnimation__uget_width(v_this), CircleAnimation__uget_height(v_this), 0, CircleAnimation__uget_TOTAL_ANGLE(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CircleAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
+    return Animation__m_getBasicColorP_0(v_this);
+}
+fn CircleAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    Animation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

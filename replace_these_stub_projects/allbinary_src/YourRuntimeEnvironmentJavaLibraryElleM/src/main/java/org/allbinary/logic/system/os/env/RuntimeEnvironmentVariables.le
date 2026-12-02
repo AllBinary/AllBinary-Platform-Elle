@@ -1,0 +1,346 @@
+// jpackage org.allbinary.logic.system.os.env
+// jclass RuntimeEnvironmentVariables extends Object
+// jfield RuntimeEnvironmentVariables logUtil commonStrings
+let RuntimeEnvironmentVariables__sinit: i64 = 0;
+fn RuntimeEnvironmentVariables__clinit() -> i64 {
+    if RuntimeEnvironmentVariables__sinit != 0 {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RuntimeEnvironmentVariables__initFields(i64 v_this) -> i64 {
+    RuntimeEnvironmentVariables__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__initFields(v_this);
+    return 0;
+}
+fn RuntimeEnvironmentVariables__new_0() -> i64 {
+    RuntimeEnvironmentVariables__clinit();
+    v_this: i64 = jnew(jcid_RuntimeEnvironmentVariables, jsize_RuntimeEnvironmentVariables);
+    RuntimeEnvironmentVariables__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RuntimeEnvironmentVariables__m_getTest1_0(i64 v_this) -> i64 {
+    return System__s_getProperty_1__hS(jr_str(jr_lit("java.java.home")));
+}
+fn RuntimeEnvironmentVariables__m_getVariable_1__pS(i64 v_this, i64 p_var) -> i64 {
+    l_var: i64 = p_var;
+    l_environmentVariables: i64 = jm_get_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getProperty_1__hS(l_environmentVariables, l_var);
+}
+fn RuntimeEnvironmentVariables__m_get_0(i64 v_this) -> i64 {
+    while true {
+        l_process: i64 = 0;
+        l_environmentVariables: i64 = Properties__new_0();
+        if jexc != 0 {
+            break;
+        }
+        l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+        if jexc != 0 {
+            break;
+        }
+        l_osName: i64 = jm_getName_0(l_operatingSystemInterface);
+        if jexc != 0 {
+            break;
+        }
+        l_linuxCommand: i64 = jr_str(jr_lit("env"));
+        l_windowsCommand: i64 = jr_str(jr_lit("cmd.exe /c set"));
+        l_solarisCommand: i64 = l_linuxCommand;
+        l_operatingSystems: i64 = OperatingSystems__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        if jt(jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_linuxCommand);
+            if jexc != 0 {
+                break;
+            }
+        } else if jt(jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_windowsCommand);
+            if jexc != 0 {
+                break;
+            }
+        } else if jt(jm_compareTo_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) == 0) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_solarisCommand);
+            if jexc != 0 {
+                break;
+            }
+        } else {
+            jthrow(Exception__new_0());
+            if jexc != 0 {
+                break;
+            }
+        }
+        l_processInputStreamReader: i64 = InputStreamReader__new_1(jm_getInputStream_0(l_process));
+        if jexc != 0 {
+            break;
+        }
+        l_bufferedReader: i64 = BufferedReader__new_1(l_processInputStreamReader);
+        if jexc != 0 {
+            break;
+        }
+        l_keyValuePair: i64 = 0;
+        while jt(jasg(&l_keyValuePair, jm_readLine_0(l_bufferedReader)) != 0) {
+            l_index: i64 = String__m_indexOfChar_1(l_keyValuePair, 61);
+            if jexc != 0 {
+                break;
+            }
+            l_key: i64 = jm_substring_2__hII(l_keyValuePair, 0, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_value: i64 = jm_substring_1__hI(l_keyValuePair, ji(l_index + 1));
+            if jexc != 0 {
+                break;
+            }
+            jm_put_2__hSS(l_environmentVariables, l_key, l_value);
+            if jexc != 0 {
+                break;
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        return l_environmentVariables;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("get()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_getTempDir_0(i64 v_this) -> i64 {
+    while true {
+        return System__s_getProperty_1__hS(jr_str(jr_lit("java.io.tmpdir")));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getTempDir()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_getLibraryPath_0(i64 v_this) -> i64 {
+    while true {
+        return System__s_getProperty_1__hS(jr_str(jr_lit("java.library.path")));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getLibraryPath()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_getClassPath_0(i64 v_this) -> i64 {
+    while true {
+        return System__s_getProperty_1__hS(jr_str(jr_lit("java.class.path")));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getClassPath()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_updateLibraryPath_1__pS(i64 v_this, i64 p_libPath) -> i64 {
+    l_libPath: i64 = p_libPath;
+    while true {
+        l_existingPath: i64 = jm_getLibraryPath_0(v_this);
+        if jexc != 0 {
+            break;
+        }
+        System__s_setProperty_2__hSS(jr_str(jr_lit("java.library.path")), jr_concat(jr_concat(l_libPath, jr_str(jr_lit(":"))), l_existingPath));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("updateLibraryPath()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_getUserHome_0(i64 v_this) -> i64 {
+    while true {
+        return System__s_getProperty_1__hS(jr_str(jr_lit("user.home")));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getUserHome()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_getUserDir_0(i64 v_this) -> i64 {
+    while true {
+        return System__s_getProperty_1__hS(jr_str(jr_lit("user.dir")));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getUserDir()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_set_0(i64 v_this) -> i64 {
+    while true {
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("get()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RuntimeEnvironmentVariables__m_setVariable_2__pSS(i64 v_this, i64 p_var, i64 p_val) -> i64 {
+    l_var: i64 = p_var;
+    l_val: i64 = p_val;
+    while true {
+        l_process: i64 = 0;
+        l_operatingSystemInterface: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+        if jexc != 0 {
+            break;
+        }
+        l_operatingSystems: i64 = OperatingSystems__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        l_osName: i64 = jm_getName_0(l_operatingSystemInterface);
+        if jexc != 0 {
+            break;
+        }
+        l_windowsCommand: i64 = jr_concat(jr_concat(jr_concat(jr_str(jr_lit("cmd.exe /c set")), l_var), jr_str(jr_lit("="))), l_val);
+        if jt(jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0) {
+            jthrow(Exception__new_0());
+            if jexc != 0 {
+                break;
+            }
+        } else if jt(jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_windowsCommand);
+            if jexc != 0 {
+                break;
+            }
+        } else if jt(jm_compareTo_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) == 0) {
+            jthrow(Exception__new_0());
+            if jexc != 0 {
+                break;
+            }
+        } else {
+            jthrow(Exception__new_0());
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(v_this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("setVariable()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

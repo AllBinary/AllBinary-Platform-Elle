@@ -1,0 +1,38 @@
+// jpackage org.allbinary.logic.visual.transform.data
+// jclass TransformHttpRequestDocumentFactory extends Object
+let TransformHttpRequestDocumentFactory__sinit: i64 = 0;
+fn TransformHttpRequestDocumentFactory__clinit() -> i64 {
+    if TransformHttpRequestDocumentFactory__sinit != 0 {
+        return 0;
+    }
+    TransformHttpRequestDocumentFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TransformHttpRequestDocumentFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformHttpRequestDocumentFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformHttpRequestDocumentFactory__initFields(v_this);
+    return 0;
+}
+fn TransformHttpRequestDocumentFactory__new_0() -> i64 {
+    TransformHttpRequestDocumentFactory__clinit();
+    v_this: i64 = jnew(jcid_TransformHttpRequestDocumentFactory, jsize_TransformHttpRequestDocumentFactory);
+    TransformHttpRequestDocumentFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformHttpRequestDocumentFactory__s_getInstance_2__pOO(i64 p_pageContext, i64 p_weblisketSession) -> i64 {
+    TransformHttpRequestDocumentFactory__clinit();
+    l_pageContext: i64 = p_pageContext;
+    l_weblisketSession: i64 = p_weblisketSession;
+    return TransformHttpRequestDocument__new_2(l_pageContext, l_weblisketSession);
+}
+

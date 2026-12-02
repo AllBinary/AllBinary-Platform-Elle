@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.admin.store.payment
+// jclass PaymentStoreAdminUserFactory extends Object implements UserFactoryInterface
+let PaymentStoreAdminUserFactory__sinit: i64 = 0;
+fn PaymentStoreAdminUserFactory__clinit() -> i64 {
+    if PaymentStoreAdminUserFactory__sinit != 0 {
+        return 0;
+    }
+    PaymentStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PaymentStoreAdminUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentStoreAdminUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentStoreAdminUserFactory__initFields(v_this);
+    return 0;
+}
+fn PaymentStoreAdminUserFactory__new_0() -> i64 {
+    PaymentStoreAdminUserFactory__clinit();
+    v_this: i64 = jnew(jcid_PaymentStoreAdminUserFactory, jsize_PaymentStoreAdminUserFactory);
+    PaymentStoreAdminUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PaymentStoreAdminUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return PaymentStoreAdminUser__new_0();
+}
+fn PaymentStoreAdminUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return PaymentStoreAdminUser__new_1(l_hashMap);
+}
+

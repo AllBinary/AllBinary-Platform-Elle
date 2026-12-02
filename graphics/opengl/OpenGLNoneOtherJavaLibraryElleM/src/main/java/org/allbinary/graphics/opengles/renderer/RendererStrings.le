@@ -1,0 +1,67 @@
+// jpackage org.allbinary.graphics.opengles.renderer
+// jclass RendererStrings extends Object
+// jfield RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
+let RendererStrings__sinit: i64 = 0;
+let RendererStrings__sv_instance: i64 = 0;
+fn RendererStrings__sget_instance() -> i64 {
+    RendererStrings__clinit();
+    return RendererStrings__sv_instance;
+}
+fn RendererStrings__sset_instance(i64 v_v) -> i64 {
+    RendererStrings__clinit();
+    RendererStrings__sv_instance = v_v;
+    return v_v;
+}
+fn RendererStrings__clinit() -> i64 {
+    if RendererStrings__sinit != 0 {
+        return 0;
+    }
+    RendererStrings__sinit = 1;
+    Object__clinit();
+    RendererStrings__sv_instance = RendererStrings__new_0();
+    return 0;
+}
+fn RendererStrings__initFields(i64 v_this) -> i64 {
+    RendererStrings__uset_ON_SURFACE_CREATED(v_this, jr_str(jr_lit("onSurfaceCreated")));
+    if jexc != 0 {
+        return 0;
+    }
+    RendererStrings__uset_ON_SURFACE_CHANGED(v_this, jr_str(jr_lit("onSurfaceChanged")));
+    if jexc != 0 {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME(v_this, jr_str(jr_lit("onDrawFrame")));
+    if jexc != 0 {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_THREED(v_this, jr_str(jr_lit("onDrawFrameThreed")));
+    if jexc != 0 {
+        return 0;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_2D(v_this, jr_str(jr_lit("onDrawFrame2d")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RendererStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RendererStrings__initFields(v_this);
+}
+fn RendererStrings__new_0() -> i64 {
+    RendererStrings__clinit();
+    v_this: i64 = jnew(jcid_RendererStrings, jsize_RendererStrings);
+    RendererStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RendererStrings__s_getInstance_0() -> i64 {
+    RendererStrings__clinit();
+    return RendererStrings__sget_instance();
+}
+

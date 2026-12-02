@@ -1,0 +1,12 @@
+// jpackage org.allbinary.game.layer
+// jinterface SpriteFactoryInterface
+// jabstract SpriteFactoryInterface createSprite_3
+let SpriteFactoryInterface__sinit: i64 = 0;
+fn SpriteFactoryInterface__clinit() -> i64 {
+    if SpriteFactoryInterface__sinit != 0 {
+        return 0;
+    }
+    SpriteFactoryInterface__sinit = 1;
+    return 0;
+}
+

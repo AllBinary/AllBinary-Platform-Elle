@@ -1,0 +1,80 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass SensorFeatureFactory extends Object
+// jfield SensorFeatureFactory NO_ORIENTATION ORIENTATION_SENSORS SIMULATED_ORIENTATION_SENSORS YAW YAW_MINUS_RIGHT_PLUS_LEFT YAW_MINUS_LEFT_PLUS_RIGHT PITCH ROLL
+let SensorFeatureFactory__sinit: i64 = 0;
+let SensorFeatureFactory__sv_instance: i64 = 0;
+fn SensorFeatureFactory__sget_instance() -> i64 {
+    SensorFeatureFactory__clinit();
+    return SensorFeatureFactory__sv_instance;
+}
+fn SensorFeatureFactory__sset_instance(i64 v_v) -> i64 {
+    SensorFeatureFactory__clinit();
+    SensorFeatureFactory__sv_instance = v_v;
+    return v_v;
+}
+fn SensorFeatureFactory__clinit() -> i64 {
+    if SensorFeatureFactory__sinit != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__sinit = 1;
+    Object__clinit();
+    SensorFeatureFactory__sv_instance = SensorFeatureFactory__new_0();
+    return 0;
+}
+fn SensorFeatureFactory__initFields(i64 v_this) -> i64 {
+    SensorFeatureFactory__uset_NO_ORIENTATION(v_this, SensorFeature__new_1(jr_str(jr_lit("No Orientation"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_ORIENTATION_SENSORS(v_this, SensorFeature__new_1(jr_str(jr_lit("Orientation Sensors"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_SIMULATED_ORIENTATION_SENSORS(v_this, SensorFeature__new_1(jr_str(jr_lit("Simulated Orientation Sensors"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_YAW(v_this, SensorFeature__new_1(jr_str(jr_lit("Yaw"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_RIGHT_PLUS_LEFT(v_this, SensorFeature__new_1(jr_str(jr_lit("Yaw -Right +Left"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_LEFT_PLUS_RIGHT(v_this, SensorFeature__new_1(jr_str(jr_lit("Yaw -Left +Right "))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_PITCH(v_this, SensorFeature__new_1(jr_str(jr_lit("Pitch"))));
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__uset_ROLL(v_this, SensorFeature__new_1(jr_str(jr_lit("Roll"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SensorFeatureFactory__s_getInstance_0() -> i64 {
+    SensorFeatureFactory__clinit();
+    return SensorFeatureFactory__sget_instance();
+}
+fn SensorFeatureFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SensorFeatureFactory__initFields(v_this);
+    return 0;
+}
+fn SensorFeatureFactory__new_0() -> i64 {
+    SensorFeatureFactory__clinit();
+    v_this: i64 = jnew(jcid_SensorFeatureFactory, jsize_SensorFeatureFactory);
+    SensorFeatureFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

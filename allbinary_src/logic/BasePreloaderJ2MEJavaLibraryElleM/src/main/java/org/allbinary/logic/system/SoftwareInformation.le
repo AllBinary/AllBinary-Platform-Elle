@@ -1,0 +1,80 @@
+// jpackage org.allbinary.logic.system
+// jclass SoftwareInformation extends Object
+// jfield SoftwareInformation name shortName version
+let SoftwareInformation__sinit: i64 = 0;
+fn SoftwareInformation__clinit() -> i64 {
+    if SoftwareInformation__sinit != 0 {
+        return 0;
+    }
+    SoftwareInformation__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SoftwareInformation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SoftwareInformation__init_3(i64 v_this, i64 p_name, i64 p_version, i64 p_shortName) -> i64 {
+    l_name: i64 = p_name;
+    l_version: i64 = p_version;
+    l_shortName: i64 = p_shortName;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SoftwareInformation__initFields(v_this);
+    SoftwareInformation__uset_name(v_this, l_name);
+    SoftwareInformation__uset_version(v_this, l_version);
+    SoftwareInformation__uset_shortName(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SoftwareInformation__new_3(i64 p_name, i64 p_version, i64 p_shortName) -> i64 {
+    SoftwareInformation__clinit();
+    v_this: i64 = jnew(jcid_SoftwareInformation, jsize_SoftwareInformation);
+    SoftwareInformation__init_3(v_this, p_name, p_version, p_shortName);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SoftwareInformation__m_getName_0(i64 v_this) -> i64 {
+    return SoftwareInformation__uget_name(v_this);
+}
+fn SoftwareInformation__m_getVersion_0(i64 v_this) -> i64 {
+    return SoftwareInformation__uget_version(v_this);
+}
+fn SoftwareInformation__m_toShortString_0(i64 v_this) -> i64 {
+    return SoftwareInformation__uget_shortName(v_this);
+}
+fn SoftwareInformation__m_toString_0(i64 v_this) -> i64 {
+    l_NAME: i64 = jr_str(jr_lit("Name: "));
+    l_VERSION: i64 = jr_str(jr_lit("Version: "));
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_NAME);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_VERSION);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

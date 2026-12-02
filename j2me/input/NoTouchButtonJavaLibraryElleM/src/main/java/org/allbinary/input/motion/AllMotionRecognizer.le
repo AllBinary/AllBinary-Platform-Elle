@@ -1,0 +1,83 @@
+// jpackage org.allbinary.input.motion
+// jclass AllMotionRecognizer extends Object
+// jfield AllMotionRecognizer id
+let AllMotionRecognizer__sinit: i64 = 0;
+let AllMotionRecognizer__sv_index: i64 = 0;
+fn AllMotionRecognizer__sget_index() -> i64 {
+    AllMotionRecognizer__clinit();
+    return AllMotionRecognizer__sv_index;
+}
+fn AllMotionRecognizer__sset_index(i64 v_v) -> i64 {
+    AllMotionRecognizer__clinit();
+    AllMotionRecognizer__sv_index = v_v;
+    return v_v;
+}
+fn AllMotionRecognizer__clinit() -> i64 {
+    if AllMotionRecognizer__sinit != 0 {
+        return 0;
+    }
+    AllMotionRecognizer__sinit = 1;
+    Object__clinit();
+    AllMotionRecognizer__sv_index = 0;
+    return 0;
+}
+fn AllMotionRecognizer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllMotionRecognizer__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AllMotionRecognizer__initFields(v_this);
+    AllMotionRecognizer__uset_id(v_this, ji(AllMotionRecognizer__sset_index(ji(AllMotionRecognizer__sget_index() + 1)) - 1));
+    return 0;
+}
+fn AllMotionRecognizer__new_0() -> i64 {
+    AllMotionRecognizer__clinit();
+    v_this: i64 = jnew(jcid_AllMotionRecognizer, jsize_AllMotionRecognizer);
+    AllMotionRecognizer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    return 0;
+}
+fn AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    return 0;
+}
+fn AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    return 0;
+}
+fn AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    return 0;
+}
+fn AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(i64 v_this, i64 p_x, i64 p_y, i64 p_deviceId, i64 p_modifiers) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_deviceId: i64 = p_deviceId;
+    l_modifiers: i64 = p_modifiers;
+    return 0;
+}
+fn AllMotionRecognizer__m_getId_0(i64 v_this) -> i64 {
+    return AllMotionRecognizer__uget_id(v_this);
+}
+

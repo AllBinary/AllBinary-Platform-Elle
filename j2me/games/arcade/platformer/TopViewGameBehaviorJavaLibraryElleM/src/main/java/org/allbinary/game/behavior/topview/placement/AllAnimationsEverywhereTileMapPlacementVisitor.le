@@ -1,0 +1,101 @@
+// jpackage org.allbinary.game.behavior.topview.placement
+// jclass AllAnimationsEverywhereTileMapPlacementVisitor extends TileMapPlacementVisitor
+let AllAnimationsEverywhereTileMapPlacementVisitor__sinit: i64 = 0;
+fn AllAnimationsEverywhereTileMapPlacementVisitor__clinit() -> i64 {
+    if AllAnimationsEverywhereTileMapPlacementVisitor__sinit != 0 {
+        return 0;
+    }
+    AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 1;
+    TileMapPlacementVisitor__clinit();
+    return 0;
+}
+fn AllAnimationsEverywhereTileMapPlacementVisitor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllAnimationsEverywhereTileMapPlacementVisitor__init_0(i64 v_this) -> i64 {
+    TileMapPlacementVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AllAnimationsEverywhereTileMapPlacementVisitor__initFields(v_this);
+}
+fn AllAnimationsEverywhereTileMapPlacementVisitor__new_0() -> i64 {
+    AllAnimationsEverywhereTileMapPlacementVisitor__clinit();
+    v_this: i64 = jnew(jcid_AllAnimationsEverywhereTileMapPlacementVisitor, jsize_AllAnimationsEverywhereTileMapPlacementVisitor);
+    AllAnimationsEverywhereTileMapPlacementVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(i64 v_this, i64 p_lastMap, i64 p_mapData) -> i64 {
+    l_lastMap: i64 = p_lastMap;
+    l_mapData: i64 = p_mapData;
+    l_size: i64 = jr_alen(l_mapData);
+    l_size2: i64 = ji(jr_alen(jr_aget(l_mapData, 0)) - 7);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67621: i64 = 1;
+        while true {
+            if v_jfirst_N67621 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67621 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            {
+                l_index2: i64 = 0;
+                v_jfirst_N67629: i64 = 1;
+                while true {
+                    if v_jfirst_N67629 == 0 {
+                        l_index2 = ji(l_index2 + 7);
+                    }
+                    v_jfirst_N67629 = 0;
+                    if jt(l_index2 < l_size2) == 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), l_index2, 1);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 1), 17);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 2), 33);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 3), 49);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 4), 65);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 5), 81);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 6), 97);
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,107 @@
+// jpackage views.generic.inventory
+// jclass InventoryColumnUtil extends Object
+// jfield InventoryColumnUtil logUtil basicItemData
+let InventoryColumnUtil__sinit: i64 = 0;
+let InventoryColumnUtil__sv_instance: i64 = 0;
+fn InventoryColumnUtil__sget_instance() -> i64 {
+    InventoryColumnUtil__clinit();
+    return InventoryColumnUtil__sv_instance;
+}
+fn InventoryColumnUtil__sset_instance(i64 v_v) -> i64 {
+    InventoryColumnUtil__clinit();
+    InventoryColumnUtil__sv_instance = v_v;
+    return v_v;
+}
+fn InventoryColumnUtil__clinit() -> i64 {
+    if InventoryColumnUtil__sinit != 0 {
+        return 0;
+    }
+    InventoryColumnUtil__sinit = 1;
+    Object__clinit();
+    InventoryColumnUtil__sv_instance = InventoryColumnUtil__new_0();
+    return 0;
+}
+fn InventoryColumnUtil__initFields(i64 v_this) -> i64 {
+    InventoryColumnUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    InventoryColumnUtil__uset_basicItemData(v_this, BasicItemData__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InventoryColumnUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return InventoryColumnUtil__initFields(v_this);
+}
+fn InventoryColumnUtil__new_0() -> i64 {
+    InventoryColumnUtil__clinit();
+    v_this: i64 = jnew(jcid_InventoryColumnUtil, jsize_InventoryColumnUtil);
+    InventoryColumnUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InventoryColumnUtil__s_getInstance_0() -> i64 {
+    InventoryColumnUtil__clinit();
+    return InventoryColumnUtil__sget_instance();
+}
+fn InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(i64 v_this, i64 p_inventoryEntity, i64 p_category, i64 p_column) -> i64 {
+    l_inventoryEntity: i64 = p_inventoryEntity;
+    l_category: i64 = p_category;
+    l_column: i64 = p_column;
+    jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Start Category: ")), l_category), v_this, jr_str(jr_lit("getKeywords")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_keywords: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_vectorOfHashMaps: i64 = jm_getAllRows_0(l_inventoryEntity);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_vectorOfHashMaps);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N71716: i64 = 1;
+        while true {
+            if v_jfirst_N71716 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N71716 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_hashMap: i64 = jm_get_1__hI(l_vectorOfHashMaps, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_categoryName: i64 = jm_get_1__hS(l_hashMap, jgetf_CATEGORY(InventoryColumnUtil__uget_basicItemData(v_this)));
+            if jexc != 0 {
+                break;
+            }
+            if jt(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category))) {
+                jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_keywords;
+}
+

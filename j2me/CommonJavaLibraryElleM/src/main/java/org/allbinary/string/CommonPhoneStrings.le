@@ -1,0 +1,115 @@
+// jpackage org.allbinary.string
+// jclass CommonPhoneStrings extends Object
+// jfield CommonPhoneStrings UP DOWN LEFT RIGHT ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE POUND STAR FIRE
+let CommonPhoneStrings__sinit: i64 = 0;
+let CommonPhoneStrings__sv_instance: i64 = 0;
+fn CommonPhoneStrings__sget_instance() -> i64 {
+    CommonPhoneStrings__clinit();
+    return CommonPhoneStrings__sv_instance;
+}
+fn CommonPhoneStrings__sset_instance(i64 v_v) -> i64 {
+    CommonPhoneStrings__clinit();
+    CommonPhoneStrings__sv_instance = v_v;
+    return v_v;
+}
+fn CommonPhoneStrings__clinit() -> i64 {
+    if CommonPhoneStrings__sinit != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__sinit = 1;
+    Object__clinit();
+    CommonPhoneStrings__sv_instance = CommonPhoneStrings__new_0();
+    return 0;
+}
+fn CommonPhoneStrings__initFields(i64 v_this) -> i64 {
+    CommonPhoneStrings__uset_UP(v_this, jr_str(jr_lit("UP")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_DOWN(v_this, jr_str(jr_lit("DOWN")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_LEFT(v_this, jr_str(jr_lit("LEFT")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_RIGHT(v_this, jr_str(jr_lit("RIGHT")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_ZERO(v_this, jr_str(jr_lit("0")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_ONE(v_this, jr_str(jr_lit("1")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_TWO(v_this, jr_str(jr_lit("2")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_THREE(v_this, jr_str(jr_lit("3")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FOUR(v_this, jr_str(jr_lit("4")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FIVE(v_this, jr_str(jr_lit("5")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_SIX(v_this, jr_str(jr_lit("6")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_SEVEN(v_this, jr_str(jr_lit("7")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_EIGHT(v_this, jr_str(jr_lit("8")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_NINE(v_this, jr_str(jr_lit("9")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_POUND(v_this, jr_str(jr_lit("#")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_STAR(v_this, jr_str(jr_lit("*")));
+    if jexc != 0 {
+        return 0;
+    }
+    CommonPhoneStrings__uset_FIRE(v_this, jr_str(jr_lit("FIRE")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CommonPhoneStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CommonPhoneStrings__initFields(v_this);
+}
+fn CommonPhoneStrings__new_0() -> i64 {
+    CommonPhoneStrings__clinit();
+    v_this: i64 = jnew(jcid_CommonPhoneStrings, jsize_CommonPhoneStrings);
+    CommonPhoneStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CommonPhoneStrings__s_getInstance_0() -> i64 {
+    CommonPhoneStrings__clinit();
+    return CommonPhoneStrings__sget_instance();
+}
+

@@ -1,0 +1,71 @@
+// jpackage org.allbinary.android.input.api1
+// jclass VirtualKeyboardAPI1 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
+let VirtualKeyboardAPI1__sinit: i64 = 0;
+let VirtualKeyboardAPI1__sv_MIN_API: i64 = 0;
+fn VirtualKeyboardAPI1__sget_MIN_API() -> i64 {
+    VirtualKeyboardAPI1__clinit();
+    return VirtualKeyboardAPI1__sv_MIN_API;
+}
+fn VirtualKeyboardAPI1__sset_MIN_API(i64 v_v) -> i64 {
+    VirtualKeyboardAPI1__clinit();
+    VirtualKeyboardAPI1__sv_MIN_API = v_v;
+    return v_v;
+}
+let VirtualKeyboardAPI1__sv_MAX_API: i64 = 0;
+fn VirtualKeyboardAPI1__sget_MAX_API() -> i64 {
+    VirtualKeyboardAPI1__clinit();
+    return VirtualKeyboardAPI1__sv_MAX_API;
+}
+fn VirtualKeyboardAPI1__sset_MAX_API(i64 v_v) -> i64 {
+    VirtualKeyboardAPI1__clinit();
+    VirtualKeyboardAPI1__sv_MAX_API = v_v;
+    return v_v;
+}
+fn VirtualKeyboardAPI1__clinit() -> i64 {
+    if VirtualKeyboardAPI1__sinit != 0 {
+        return 0;
+    }
+    VirtualKeyboardAPI1__sinit = 1;
+    VirtualKeyboard__clinit();
+    VirtualKeyboardAPI1__sv_MIN_API = 1;
+    VirtualKeyboardAPI1__sv_MAX_API = 2;
+    return 0;
+}
+fn VirtualKeyboardAPI1__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn VirtualKeyboardAPI1__init_1(i64 v_this, i64 p_activity) -> i64 {
+    l_activity: i64 = p_activity;
+    VirtualKeyboard__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    VirtualKeyboardAPI1__initFields(v_this);
+    return 0;
+}
+fn VirtualKeyboardAPI1__new_1(i64 p_activity) -> i64 {
+    VirtualKeyboardAPI1__clinit();
+    v_this: i64 = jnew(jcid_VirtualKeyboardAPI1, jsize_VirtualKeyboardAPI1);
+    VirtualKeyboardAPI1__init_1(v_this, p_activity);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(i64 v_this, i64 p_virtualKeyboardEvent) -> i64 {
+    l_virtualKeyboardEvent: i64 = p_virtualKeyboardEvent;
+    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(v_this, l_virtualKeyboardEvent);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VirtualKeyboardAPI1__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    VirtualKeyboard__m_onEvent_1__hO(v_this, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

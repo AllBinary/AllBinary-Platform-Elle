@@ -1,0 +1,62 @@
+// jpackage org.platform
+// jclass ThreedObjResources extends Object
+// jfield ThreedObjResources hashtable
+let ThreedObjResources__sinit: i64 = 0;
+let ThreedObjResources__sv_instance: i64 = 0;
+fn ThreedObjResources__sget_instance() -> i64 {
+    ThreedObjResources__clinit();
+    return ThreedObjResources__sv_instance;
+}
+fn ThreedObjResources__sset_instance(i64 v_v) -> i64 {
+    ThreedObjResources__clinit();
+    ThreedObjResources__sv_instance = v_v;
+    return v_v;
+}
+fn ThreedObjResources__clinit() -> i64 {
+    if ThreedObjResources__sinit != 0 {
+        return 0;
+    }
+    ThreedObjResources__sinit = 1;
+    Object__clinit();
+    ThreedObjResources__sv_instance = ThreedObjResources__new_0();
+    return 0;
+}
+fn ThreedObjResources__initFields(i64 v_this) -> i64 {
+    ThreedObjResources__uset_hashtable(v_this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThreedObjResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ThreedObjResources__initFields(v_this);
+}
+fn ThreedObjResources__new_0() -> i64 {
+    ThreedObjResources__clinit();
+    v_this: i64 = jnew(jcid_ThreedObjResources, jsize_ThreedObjResources);
+    ThreedObjResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ThreedObjResources__s_getInstance_0() -> i64 {
+    ThreedObjResources__clinit();
+    return ThreedObjResources__sget_instance();
+}
+fn ThreedObjResources__m_get_1__pS(i64 v_this, i64 p_resourceName) -> i64 {
+    l_resourceName: i64 = p_resourceName;
+    l_resourceName2: i64 = jm_get_1__hS(ThreedObjResources__uget_hashtable(v_this), l_resourceName);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_resourceName2 != 0) {
+        return l_resourceName2;
+    }
+    return l_resourceName;
+}
+

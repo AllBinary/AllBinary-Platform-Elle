@@ -1,0 +1,82 @@
+// jpackage org.allbinary.animation.vector
+// jclass RectangleFilledAdjustedAnimation extends RectangleFilledAnimation implements ColorCompositeInterface
+// jfield RectangleFilledAdjustedAnimation offsetX offsetY
+let RectangleFilledAdjustedAnimation__sinit: i64 = 0;
+fn RectangleFilledAdjustedAnimation__clinit() -> i64 {
+    if RectangleFilledAdjustedAnimation__sinit != 0 {
+        return 0;
+    }
+    RectangleFilledAdjustedAnimation__sinit = 1;
+    RectangleFilledAnimation__clinit();
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__init_5(i64 v_this, i64 p_width, i64 p_height, i64 p_offsetX, i64 p_offsetY, i64 p_basicColor) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_offsetX: i64 = p_offsetX;
+    l_offsetY: i64 = p_offsetY;
+    l_basicColor: i64 = p_basicColor;
+    RectangleFilledAnimation__init_3(v_this, l_width, l_height, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    RectangleFilledAdjustedAnimation__initFields(v_this);
+    RectangleFilledAdjustedAnimation__uset_offsetX(v_this, l_offsetX);
+    RectangleFilledAdjustedAnimation__uset_offsetY(v_this, l_offsetY);
+    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__new_5(i64 p_width, i64 p_height, i64 p_offsetX, i64 p_offsetY, i64 p_basicColor) -> i64 {
+    RectangleFilledAdjustedAnimation__clinit();
+    v_this: i64 = jnew(jcid_RectangleFilledAdjustedAnimation, jsize_RectangleFilledAdjustedAnimation);
+    RectangleFilledAdjustedAnimation__init_5(v_this, p_width, p_height, p_offsetX, p_offsetY, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RectangleFilledAdjustedAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOOI(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    RectangleFilledAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + RectangleFilledAdjustedAnimation__uget_offsetX(v_this)), ji(l_y + RectangleFilledAdjustedAnimation__uget_offsetY(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__m_setOffsetX_1__pI(i64 v_this, i64 p_offsetX) -> i64 {
+    l_offsetX: i64 = p_offsetX;
+    RectangleFilledAdjustedAnimation__uset_offsetX(v_this, l_offsetX);
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__m_setOffsetY_1__pI(i64 v_this, i64 p_offsetY) -> i64 {
+    l_offsetY: i64 = p_offsetY;
+    RectangleFilledAdjustedAnimation__uset_offsetY(v_this, l_offsetY);
+    return 0;
+}
+fn RectangleFilledAdjustedAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
+    return RectangleFilledAnimation__m_getBasicColorP_0(v_this);
+}
+fn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    RectangleFilledAnimation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,104 @@
+// jpackage org.allbinary.logic.system.os
+// jclass OperatingSystems extends Object
+// jfield OperatingSystems LINUX WINDOWS SOLARIS WINDOWS2000 WINDOWS_NT WINDOWS_10 WINDOWS_11 WINDOWS_VISTA WINDOWS_XP ANDROID HARMONY unknownSpecificOSAllowed
+let OperatingSystems__sinit: i64 = 0;
+let OperatingSystems__sv_instance: i64 = 0;
+fn OperatingSystems__sget_instance() -> i64 {
+    OperatingSystems__clinit();
+    return OperatingSystems__sv_instance;
+}
+fn OperatingSystems__sset_instance(i64 v_v) -> i64 {
+    OperatingSystems__clinit();
+    OperatingSystems__sv_instance = v_v;
+    return v_v;
+}
+fn OperatingSystems__clinit() -> i64 {
+    if OperatingSystems__sinit != 0 {
+        return 0;
+    }
+    OperatingSystems__sinit = 1;
+    Object__clinit();
+    OperatingSystems__sv_instance = OperatingSystems__new_0();
+    return 0;
+}
+fn OperatingSystems__initFields(i64 v_this) -> i64 {
+    OperatingSystems__uset_LINUX(v_this, jr_str(jr_lit("Linux")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS(v_this, jr_str(jr_lit("Windows")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_SOLARIS(v_this, jr_str(jr_lit("Solaris")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS2000(v_this, jr_str(jr_lit("Windows 2000")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS_NT(v_this, jr_str(jr_lit("Windows NT")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS_10(v_this, jr_str(jr_lit("Windows 10")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS_11(v_this, jr_str(jr_lit("Windows 11")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS_VISTA(v_this, jr_str(jr_lit("Windows Vista")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_WINDOWS_XP(v_this, jr_str(jr_lit("Windows XP")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_ANDROID(v_this, OperatingSystems__uget_LINUX(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_HARMONY(v_this, jr_str(jr_lit("HarmonyOS")));
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__uset_unknownSpecificOSAllowed(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OperatingSystems__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OperatingSystems__initFields(v_this);
+    return 0;
+}
+fn OperatingSystems__new_0() -> i64 {
+    OperatingSystems__clinit();
+    v_this: i64 = jnew(jcid_OperatingSystems, jsize_OperatingSystems);
+    OperatingSystems__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OperatingSystems__m_isUnknownSpecificOSAllowed_0(i64 v_this) -> i64 {
+    return OperatingSystems__uget_unknownSpecificOSAllowed(v_this);
+}
+fn OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(i64 v_this, i64 p_aUnknownSpecificOSAllowed) -> i64 {
+    l_aUnknownSpecificOSAllowed: i64 = p_aUnknownSpecificOSAllowed;
+    OperatingSystems__uset_unknownSpecificOSAllowed(v_this, l_aUnknownSpecificOSAllowed);
+    return 0;
+}
+fn OperatingSystems__s_getInstance_0() -> i64 {
+    OperatingSystems__clinit();
+    return OperatingSystems__sget_instance();
+}
+

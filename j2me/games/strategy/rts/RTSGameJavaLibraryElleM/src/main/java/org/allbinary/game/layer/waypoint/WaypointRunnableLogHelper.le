@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.layer.waypoint
+// jclass WaypointRunnableLogHelper extends Object
+let WaypointRunnableLogHelper__sinit: i64 = 0;
+let WaypointRunnableLogHelper__sv_instance: i64 = 0;
+fn WaypointRunnableLogHelper__sget_instance() -> i64 {
+    WaypointRunnableLogHelper__clinit();
+    return WaypointRunnableLogHelper__sv_instance;
+}
+fn WaypointRunnableLogHelper__sset_instance(i64 v_v) -> i64 {
+    WaypointRunnableLogHelper__clinit();
+    WaypointRunnableLogHelper__sv_instance = v_v;
+    return v_v;
+}
+fn WaypointRunnableLogHelper__clinit() -> i64 {
+    if WaypointRunnableLogHelper__sinit != 0 {
+        return 0;
+    }
+    WaypointRunnableLogHelper__sinit = 1;
+    Object__clinit();
+    WaypointRunnableLogHelper__sv_instance = WaypointRunnableLogHelper__new_0();
+    return 0;
+}
+fn WaypointRunnableLogHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WaypointRunnableLogHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return WaypointRunnableLogHelper__initFields(v_this);
+}
+fn WaypointRunnableLogHelper__new_0() -> i64 {
+    WaypointRunnableLogHelper__clinit();
+    v_this: i64 = jnew(jcid_WaypointRunnableLogHelper, jsize_WaypointRunnableLogHelper);
+    WaypointRunnableLogHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WaypointRunnableLogHelper__s_getInstance_0() -> i64 {
+    WaypointRunnableLogHelper__clinit();
+    return WaypointRunnableLogHelper__sget_instance();
+}
+fn WaypointRunnableLogHelper__m_start_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    return 0;
+}
+fn WaypointRunnableLogHelper__m_end_1__pO(i64 v_this, i64 p_pathFindingLayerInterface) -> i64 {
+    l_pathFindingLayerInterface: i64 = p_pathFindingLayerInterface;
+    return 0;
+}
+

@@ -1,0 +1,64 @@
+// jpackage org.allbinary.input.automation.module.osgi
+// jclass InputAutomationModuleServiceFactory extends Object implements ServiceFactory
+// jfield InputAutomationModuleServiceFactory logUtil commonStrings inputAutomationModuleInterfaceArray
+let InputAutomationModuleServiceFactory__sinit: i64 = 0;
+fn InputAutomationModuleServiceFactory__clinit() -> i64 {
+    if InputAutomationModuleServiceFactory__sinit != 0 {
+        return 0;
+    }
+    InputAutomationModuleServiceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputAutomationModuleServiceFactory__initFields(i64 v_this) -> i64 {
+    InputAutomationModuleServiceFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationModuleServiceFactory__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationModuleServiceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationModuleServiceFactory__initFields(v_this);
+    return 0;
+}
+fn InputAutomationModuleServiceFactory__new_0() -> i64 {
+    InputAutomationModuleServiceFactory__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationModuleServiceFactory, jsize_InputAutomationModuleServiceFactory);
+    InputAutomationModuleServiceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationModuleServiceFactory__m_getService_2__pOO(i64 v_this, i64 p_bundle, i64 p_registration) -> i64 {
+    l_bundle: i64 = p_bundle;
+    l_registration: i64 = p_registration;
+    jm_putF_3__hSOS(InputAutomationModuleServiceFactory__uget_logUtil(v_this), jgetf_START(InputAutomationModuleServiceFactory__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getService")));
+    if jexc != 0 {
+        return 0;
+    }
+    return InputAutomationModuleService__new_1(jm_getInputAutomationModuleInterfaceArray_0(v_this));
+}
+fn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO(i64 v_this, i64 p_bundle, i64 p_registration, i64 p_service) -> i64 {
+    l_bundle: i64 = p_bundle;
+    l_registration: i64 = p_registration;
+    l_service: i64 = p_service;
+    return 0;
+}
+fn InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceArray_0(i64 v_this) -> i64 {
+    return InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray(v_this);
+}
+fn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA(i64 v_this, i64 p_inputAutomationModuleInterfaceArray) -> i64 {
+    l_inputAutomationModuleInterfaceArray: i64 = p_inputAutomationModuleInterfaceArray;
+    InputAutomationModuleServiceFactory__uset_inputAutomationModuleInterfaceArray(v_this, l_inputAutomationModuleInterfaceArray);
+    return 0;
+}
+

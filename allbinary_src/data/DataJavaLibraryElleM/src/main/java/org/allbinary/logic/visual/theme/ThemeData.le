@@ -1,0 +1,64 @@
+// jpackage org.allbinary.logic.visual.theme
+// jclass ThemeData extends Object
+// jfield ThemeData NAME PATH PREVIEW_IMAGE_NAME PREVIEW_IMAGE_PATH
+let ThemeData__sinit: i64 = 0;
+let ThemeData__sv_instance: i64 = 0;
+fn ThemeData__sget_instance() -> i64 {
+    ThemeData__clinit();
+    return ThemeData__sv_instance;
+}
+fn ThemeData__sset_instance(i64 v_v) -> i64 {
+    ThemeData__clinit();
+    ThemeData__sv_instance = v_v;
+    return v_v;
+}
+fn ThemeData__clinit() -> i64 {
+    if ThemeData__sinit != 0 {
+        return 0;
+    }
+    ThemeData__sinit = 1;
+    Object__clinit();
+    ThemeData__sv_instance = ThemeData__new_0();
+    return 0;
+}
+fn ThemeData__initFields(i64 v_this) -> i64 {
+    ThemeData__uset_NAME(v_this, jr_str(jr_lit("THEME_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    ThemeData__uset_PATH(v_this, jr_str(jr_lit("THEME_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_NAME(v_this, jr_str(jr_lit("THEME_PREVIEW_IMAGE_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_PATH(v_this, jr_str(jr_lit("THEME_PREVIEW_IMAGE_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ThemeData__s_getInstance_0() -> i64 {
+    ThemeData__clinit();
+    return ThemeData__sget_instance();
+}
+fn ThemeData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ThemeData__initFields(v_this);
+    return 0;
+}
+fn ThemeData__new_0() -> i64 {
+    ThemeData__clinit();
+    v_this: i64 = jnew(jcid_ThemeData, jsize_ThemeData);
+    ThemeData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

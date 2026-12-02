@@ -1,0 +1,33 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item
+// jclass ItemInfo extends Object
+// jfield ItemInfo type view data creationDate lastModified
+let ItemInfo__sinit: i64 = 0;
+fn ItemInfo__clinit() -> i64 {
+    if ItemInfo__sinit != 0 {
+        return 0;
+    }
+    ItemInfo__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ItemInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ItemInfo__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ItemInfo__initFields(v_this);
+    return 0;
+}
+fn ItemInfo__new_0() -> i64 {
+    ItemInfo__clinit();
+    v_this: i64 = jnew(jcid_ItemInfo, jsize_ItemInfo);
+    ItemInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

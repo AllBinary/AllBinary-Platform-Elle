@@ -1,0 +1,66 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeEventFactory extends Object
+// jfield ShakeEventFactory MICRO SMALL MEDIUM LARGE
+let ShakeEventFactory__sinit: i64 = 0;
+let ShakeEventFactory__sv_instance: i64 = 0;
+fn ShakeEventFactory__sget_instance() -> i64 {
+    ShakeEventFactory__clinit();
+    return ShakeEventFactory__sv_instance;
+}
+fn ShakeEventFactory__sset_instance(i64 v_v) -> i64 {
+    ShakeEventFactory__clinit();
+    ShakeEventFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ShakeEventFactory__clinit() -> i64 {
+    if ShakeEventFactory__sinit != 0 {
+        return 0;
+    }
+    ShakeEventFactory__sinit = 1;
+    Object__clinit();
+    ShakeEventFactory__sv_instance = ShakeEventFactory__new_0();
+    return 0;
+}
+fn ShakeEventFactory__initFields(i64 v_this) -> i64 {
+    ShakeEventFactory__uset_MICRO(v_this, ShakeEvent__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ShakeEventFactory__uset_SMALL(v_this, ShakeEvent__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ShakeEventFactory__uset_MEDIUM(v_this, ShakeEvent__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ShakeEventFactory__uset_LARGE(v_this, ShakeEvent__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ShakeEventFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ShakeEventFactory__initFields(v_this);
+}
+fn ShakeEventFactory__new_0() -> i64 {
+    ShakeEventFactory__clinit();
+    v_this: i64 = jnew(jcid_ShakeEventFactory, jsize_ShakeEventFactory);
+    ShakeEventFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ShakeEventFactory__s_getInstance_0() -> i64 {
+    ShakeEventFactory__clinit();
+    return ShakeEventFactory__sget_instance();
+}
+fn ShakeEventFactory__m_init_0(i64 v_this) -> i64 {
+    return 0;
+}
+

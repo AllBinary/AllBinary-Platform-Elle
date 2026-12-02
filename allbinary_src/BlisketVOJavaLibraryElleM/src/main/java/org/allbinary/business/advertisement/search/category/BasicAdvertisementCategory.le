@@ -1,0 +1,38 @@
+// jpackage org.allbinary.business.advertisement.search.category
+// jclass BasicAdvertisementCategory extends Object implements AdvertisementCategoryInterface
+// jfield BasicAdvertisementCategory categoryId
+let BasicAdvertisementCategory__sinit: i64 = 0;
+fn BasicAdvertisementCategory__clinit() -> i64 {
+    if BasicAdvertisementCategory__sinit != 0 {
+        return 0;
+    }
+    BasicAdvertisementCategory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BasicAdvertisementCategory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicAdvertisementCategory__init_1(i64 v_this, i64 p_categoryId) -> i64 {
+    l_categoryId: i64 = p_categoryId;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicAdvertisementCategory__initFields(v_this);
+    BasicAdvertisementCategory__uset_categoryId(v_this, l_categoryId);
+    return 0;
+}
+fn BasicAdvertisementCategory__new_1(i64 p_categoryId) -> i64 {
+    BasicAdvertisementCategory__clinit();
+    v_this: i64 = jnew(jcid_BasicAdvertisementCategory, jsize_BasicAdvertisementCategory);
+    BasicAdvertisementCategory__init_1(v_this, p_categoryId);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicAdvertisementCategory__m_toString_0(i64 v_this) -> i64 {
+    return BasicAdvertisementCategory__uget_categoryId(v_this);
+}
+

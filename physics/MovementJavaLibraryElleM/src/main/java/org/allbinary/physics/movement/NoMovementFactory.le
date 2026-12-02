@@ -1,0 +1,54 @@
+// jpackage org.allbinary.physics.movement
+// jclass NoMovementFactory extends Object
+// jfield NoMovementFactory movement
+let NoMovementFactory__sinit: i64 = 0;
+let NoMovementFactory__sv_instance: i64 = 0;
+fn NoMovementFactory__sget_instance() -> i64 {
+    NoMovementFactory__clinit();
+    return NoMovementFactory__sv_instance;
+}
+fn NoMovementFactory__sset_instance(i64 v_v) -> i64 {
+    NoMovementFactory__clinit();
+    NoMovementFactory__sv_instance = v_v;
+    return v_v;
+}
+fn NoMovementFactory__clinit() -> i64 {
+    if NoMovementFactory__sinit != 0 {
+        return 0;
+    }
+    NoMovementFactory__sinit = 1;
+    Object__clinit();
+    NoMovementFactory__sv_instance = NoMovementFactory__new_0();
+    return 0;
+}
+fn NoMovementFactory__initFields(i64 v_this) -> i64 {
+    NoMovementFactory__uset_movement(v_this, Movement__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NoMovementFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NoMovementFactory__initFields(v_this);
+}
+fn NoMovementFactory__new_0() -> i64 {
+    NoMovementFactory__clinit();
+    v_this: i64 = jnew(jcid_NoMovementFactory, jsize_NoMovementFactory);
+    NoMovementFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoMovementFactory__s_getInstance_0() -> i64 {
+    NoMovementFactory__clinit();
+    return NoMovementFactory__sget_instance();
+}
+fn NoMovementFactory__m_getMovmentInstance_0(i64 v_this) -> i64 {
+    return NoMovementFactory__uget_movement(v_this);
+}
+

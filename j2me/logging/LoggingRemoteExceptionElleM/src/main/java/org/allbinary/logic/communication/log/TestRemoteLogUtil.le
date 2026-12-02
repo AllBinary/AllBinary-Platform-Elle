@@ -1,0 +1,68 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass TestRemoteLogUtil extends Object
+let TestRemoteLogUtil__sinit: i64 = 0;
+let TestRemoteLogUtil__sv_PATH: i64 = 0;
+fn TestRemoteLogUtil__sget_PATH() -> i64 {
+    TestRemoteLogUtil__clinit();
+    return TestRemoteLogUtil__sv_PATH;
+}
+fn TestRemoteLogUtil__sset_PATH(i64 v_v) -> i64 {
+    TestRemoteLogUtil__clinit();
+    TestRemoteLogUtil__sv_PATH = v_v;
+    return v_v;
+}
+fn TestRemoteLogUtil__clinit() -> i64 {
+    if TestRemoteLogUtil__sinit != 0 {
+        return 0;
+    }
+    TestRemoteLogUtil__sinit = 1;
+    Object__clinit();
+    TestRemoteLogUtil__sv_PATH = jr_str(jr_lit("G:~005Cmnt~005Cbc~005Cmydev~005Cwork~005Callbinary_src~005Clicensing~005Cdata~005C"));
+    return 0;
+}
+fn TestRemoteLogUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TestRemoteLogUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TestRemoteLogUtil__initFields(v_this);
+    jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(v_this)), TestRemoteLogUtil__sget_PATH());
+    if jexc != 0 {
+        return 0;
+    }
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("Test")), jr_str(jr_lit("TestClass")), Exception__new_1(jr_str(jr_lit("Pretend Exception"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TestRemoteLogUtil__new_0() -> i64 {
+    TestRemoteLogUtil__clinit();
+    v_this: i64 = jnew(jcid_TestRemoteLogUtil, jsize_TestRemoteLogUtil);
+    TestRemoteLogUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TestRemoteLogUtil__s_main_1__pA(i64 p_args) -> i64 {
+    TestRemoteLogUtil__clinit();
+    l_args: i64 = p_args;
+    TestRemoteLogUtil__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

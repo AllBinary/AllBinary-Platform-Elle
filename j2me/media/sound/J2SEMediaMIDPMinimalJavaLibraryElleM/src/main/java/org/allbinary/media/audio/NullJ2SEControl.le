@@ -1,0 +1,33 @@
+// jpackage org.allbinary.media.audio
+// jclass NullJ2SEControl extends Control
+let NullJ2SEControl__sinit: i64 = 0;
+fn NullJ2SEControl__clinit() -> i64 {
+    if NullJ2SEControl__sinit != 0 {
+        return 0;
+    }
+    NullJ2SEControl__sinit = 1;
+    Control__clinit();
+    return 0;
+}
+fn NullJ2SEControl__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullJ2SEControl__init_1(i64 v_this, i64 p_type) -> i64 {
+    l_type: i64 = p_type;
+    Control__init_1(v_this, l_type);
+    if jexc != 0 {
+        return 0;
+    }
+    NullJ2SEControl__initFields(v_this);
+    return 0;
+}
+fn NullJ2SEControl__new_1(i64 p_type) -> i64 {
+    NullJ2SEControl__clinit();
+    v_this: i64 = jnew(jcid_NullJ2SEControl, jsize_NullJ2SEControl);
+    NullJ2SEControl__init_1(v_this, p_type);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

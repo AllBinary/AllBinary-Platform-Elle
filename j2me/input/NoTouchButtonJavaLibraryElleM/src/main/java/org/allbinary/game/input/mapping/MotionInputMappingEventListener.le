@@ -1,0 +1,43 @@
+// jpackage org.allbinary.game.input.mapping
+// jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface
+let MotionInputMappingEventListener__sinit: i64 = 0;
+fn MotionInputMappingEventListener__clinit() -> i64 {
+    if MotionInputMappingEventListener__sinit != 0 {
+        return 0;
+    }
+    MotionInputMappingEventListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn MotionInputMappingEventListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MotionInputMappingEventListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MotionInputMappingEventListener__initFields(v_this);
+}
+fn MotionInputMappingEventListener__new_0() -> i64 {
+    MotionInputMappingEventListener__clinit();
+    v_this: i64 = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener);
+    MotionInputMappingEventListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MotionInputMappingEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(i64 v_this, i64 p_inputMappingEvent) -> i64 {
+    l_inputMappingEvent: i64 = p_inputMappingEvent;
+    return 0;
+}
+

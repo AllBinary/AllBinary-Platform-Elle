@@ -1,0 +1,78 @@
+// jpackage org.allbinary.animation.image
+// jclass AnimationFactoryInitializationVisitor extends Object
+// jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
+let AnimationFactoryInitializationVisitor__sinit: i64 = 0;
+fn AnimationFactoryInitializationVisitor__clinit() -> i64 {
+    if AnimationFactoryInitializationVisitor__sinit != 0 {
+        return 0;
+    }
+    AnimationFactoryInitializationVisitor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AnimationFactoryInitializationVisitor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnimationFactoryInitializationVisitor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnimationFactoryInitializationVisitor__initFields(v_this);
+}
+fn AnimationFactoryInitializationVisitor__new_0() -> i64 {
+    AnimationFactoryInitializationVisitor__clinit();
+    v_this: i64 = jnew(jcid_AnimationFactoryInitializationVisitor, jsize_AnimationFactoryInitializationVisitor);
+    AnimationFactoryInitializationVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnimationFactoryInitializationVisitor__m_visit_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnimationFactoryInitializationVisitor__m_toString_0(i64 v_this) -> i64 {
+    l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dx(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jd2f(jl2d(AnimationFactoryInitializationVisitor__uget_dy(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

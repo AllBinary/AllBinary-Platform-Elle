@@ -1,0 +1,49 @@
+// jpackage org.allbinary.animation
+// jclass AnimationBehavior extends Object
+let AnimationBehavior__sinit: i64 = 0;
+let AnimationBehavior__sv_instance: i64 = 0;
+fn AnimationBehavior__sget_instance() -> i64 {
+    AnimationBehavior__clinit();
+    return AnimationBehavior__sv_instance;
+}
+fn AnimationBehavior__sset_instance(i64 v_v) -> i64 {
+    AnimationBehavior__clinit();
+    AnimationBehavior__sv_instance = v_v;
+    return v_v;
+}
+fn AnimationBehavior__clinit() -> i64 {
+    if AnimationBehavior__sinit != 0 {
+        return 0;
+    }
+    AnimationBehavior__sinit = 1;
+    Object__clinit();
+    AnimationBehavior__sv_instance = AnimationBehavior__new_0();
+    return 0;
+}
+fn AnimationBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnimationBehavior__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnimationBehavior__initFields(v_this);
+}
+fn AnimationBehavior__new_0() -> i64 {
+    AnimationBehavior__clinit();
+    v_this: i64 = jnew(jcid_AnimationBehavior, jsize_AnimationBehavior);
+    AnimationBehavior__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnimationBehavior__s_getInstance_0() -> i64 {
+    AnimationBehavior__clinit();
+    return AnimationBehavior__sget_instance();
+}
+fn AnimationBehavior__m_reset_0(i64 v_this) -> i64 {
+    return 0;
+}
+

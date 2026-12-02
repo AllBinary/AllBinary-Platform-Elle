@@ -1,0 +1,91 @@
+// jpackage bundle.input.automation
+// jclass ServiceReferenceMap extends Object implements Map
+// jfield ServiceReferenceMap serviceReference
+let ServiceReferenceMap__sinit: i64 = 0;
+fn ServiceReferenceMap__clinit() -> i64 {
+    if ServiceReferenceMap__sinit != 0 {
+        return 0;
+    }
+    ServiceReferenceMap__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ServiceReferenceMap__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceReferenceMap__init_1(i64 v_this, i64 p_serviceReference) -> i64 {
+    l_serviceReference: i64 = p_serviceReference;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ServiceReferenceMap__initFields(v_this);
+    ServiceReferenceMap__uset_serviceReference(v_this, l_serviceReference);
+    return 0;
+}
+fn ServiceReferenceMap__new_1(i64 p_serviceReference) -> i64 {
+    ServiceReferenceMap__clinit();
+    v_this: i64 = jnew(jcid_ServiceReferenceMap, jsize_ServiceReferenceMap);
+    ServiceReferenceMap__init_1(v_this, p_serviceReference);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ServiceReferenceMap__m_size_0(i64 v_this) -> i64 {
+    return (-1);
+}
+fn ServiceReferenceMap__m_isEmpty_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceReferenceMap__m_containsKey_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    return 0;
+}
+fn ServiceReferenceMap__m_containsValue_1__pO(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    return 0;
+}
+fn ServiceReferenceMap__m_get_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(v_this), l_key);
+}
+fn ServiceReferenceMap__m_put_2__pOO(i64 v_this, i64 p_key, i64 p_value) -> i64 {
+    l_key: i64 = p_key;
+    l_value: i64 = p_value;
+    return 0;
+}
+fn ServiceReferenceMap__m_remove_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    return 0;
+}
+fn ServiceReferenceMap__m_putAll_1__pO(i64 v_this, i64 p_m) -> i64 {
+    l_m: i64 = p_m;
+    return 0;
+}
+fn ServiceReferenceMap__m_clear_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceReferenceMap__m_keySet_0(i64 v_this) -> i64 {
+    l_keyStringArray: i64 = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ServiceReferenceMap__m_values_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceReferenceMap__m_entrySet_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ServiceReferenceMap__s_toString_1__pO(i64 p_map) -> i64 {
+    ServiceReferenceMap__clinit();
+    l_map: i64 = p_map;
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

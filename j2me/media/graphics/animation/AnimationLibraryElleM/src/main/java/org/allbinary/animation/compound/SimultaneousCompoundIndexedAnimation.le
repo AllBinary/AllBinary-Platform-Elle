@@ -1,0 +1,191 @@
+// jpackage org.allbinary.animation.compound
+// jclass SimultaneousCompoundIndexedAnimation extends IndexedAnimation
+// jfield SimultaneousCompoundIndexedAnimation animationInterfaceArray
+let SimultaneousCompoundIndexedAnimation__sinit: i64 = 0;
+fn SimultaneousCompoundIndexedAnimation__clinit() -> i64 {
+    if SimultaneousCompoundIndexedAnimation__sinit != 0 {
+        return 0;
+    }
+    SimultaneousCompoundIndexedAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__init_2(i64 v_this, i64 p_animationInterfaceArray, i64 p_animationBehavior) -> i64 {
+    l_animationInterfaceArray: i64 = p_animationInterfaceArray;
+    l_animationBehavior: i64 = p_animationBehavior;
+    IndexedAnimation__init_1(v_this, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    SimultaneousCompoundIndexedAnimation__initFields(v_this);
+    SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(v_this, l_animationInterfaceArray);
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__new_2(i64 p_animationInterfaceArray, i64 p_animationBehavior) -> i64 {
+    SimultaneousCompoundIndexedAnimation__clinit();
+    v_this: i64 = jnew(jcid_SimultaneousCompoundIndexedAnimation, jsize_SimultaneousCompoundIndexedAnimation);
+    SimultaneousCompoundIndexedAnimation__init_2(v_this, p_animationInterfaceArray, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(i64 v_this, i64 p_frameIndex) -> i64 {
+    l_frameIndex: i64 = p_frameIndex;
+    l_indexedAnimation: i64 = 0;
+    {
+        l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this));
+        v_jfirst_N68138: i64 = 1;
+        while true {
+            v_jfirst_N68138 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_setFrame_1__hI(l_indexedAnimation, l_frameIndex);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_getFrame_0(i64 v_this) -> i64 {
+    l_indexedAnimation: i64 = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getFrame_0(l_indexedAnimation);
+}
+fn SimultaneousCompoundIndexedAnimation__m_getSize_0(i64 v_this) -> i64 {
+    l_indexedAnimation: i64 = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getSize_0(l_indexedAnimation);
+}
+fn SimultaneousCompoundIndexedAnimation__m_previousFrame_0(i64 v_this) -> i64 {
+    l_indexedAnimation: i64 = 0;
+    {
+        l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this));
+        v_jfirst_N68625: i64 = 1;
+        while true {
+            v_jfirst_N68625 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            jm_previousFrame_0(l_indexedAnimation);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+    l_sequence: i64 = p_sequence;
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_getSequence_0(i64 v_this) -> i64 {
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+}
+fn SimultaneousCompoundIndexedAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    {
+        l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this));
+        v_jfirst_N68929: i64 = 1;
+        while true {
+            v_jfirst_N68929 = 0;
+            if jt(jr_predec(&l_index) >= 0) == 0 {
+                break;
+            }
+            jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), l_index));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this));
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69127: i64 = 1;
+        while true {
+            if v_jfirst_N69127 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69127 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), l_index), l_graphics, l_x, l_y);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this));
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69408: i64 = 1;
+        while true {
+            if v_jfirst_N69408 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69408 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this), l_index), l_graphics, l_x, l_y, l_z);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(i64 v_this) -> i64 {
+    return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(v_this);
+}
+fn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(i64 v_this, i64 p_animationInterfaceArray) -> i64 {
+    l_animationInterfaceArray: i64 = p_animationInterfaceArray;
+    SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(v_this, l_animationInterfaceArray);
+    return 0;
+}
+

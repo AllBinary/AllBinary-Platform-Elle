@@ -1,0 +1,38 @@
+// jpackage org.allbinary.animation.image
+// jclass AllBinaryPlatformImageRotationAnimationFactory extends AllBinaryJ2SEImageRotationAnimationFactory
+let AllBinaryPlatformImageRotationAnimationFactory__sinit: i64 = 0;
+fn AllBinaryPlatformImageRotationAnimationFactory__clinit() -> i64 {
+    if AllBinaryPlatformImageRotationAnimationFactory__sinit != 0 {
+        return 0;
+    }
+    AllBinaryPlatformImageRotationAnimationFactory__sinit = 1;
+    AllBinaryJ2SEImageRotationAnimationFactory__clinit();
+    return 0;
+}
+fn AllBinaryPlatformImageRotationAnimationFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AllBinaryPlatformImageRotationAnimationFactory__init_6(i64 v_this, i64 p_image, i64 p_width, i64 p_height, i64 p_angleIncrement, i64 p_animationBehaviorFactory, i64 p_resizeCanvasForRotation) -> i64 {
+    l_image: i64 = p_image;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_angleIncrement: i64 = p_angleIncrement;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    l_resizeCanvasForRotation: i64 = p_resizeCanvasForRotation;
+    AllBinaryJ2SEImageRotationAnimationFactory__init_6(v_this, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryPlatformImageRotationAnimationFactory__initFields(v_this);
+    return 0;
+}
+fn AllBinaryPlatformImageRotationAnimationFactory__new_6(i64 p_image, i64 p_width, i64 p_height, i64 p_angleIncrement, i64 p_animationBehaviorFactory, i64 p_resizeCanvasForRotation) -> i64 {
+    AllBinaryPlatformImageRotationAnimationFactory__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryPlatformImageRotationAnimationFactory, jsize_AllBinaryPlatformImageRotationAnimationFactory);
+    AllBinaryPlatformImageRotationAnimationFactory__init_6(v_this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory, p_resizeCanvasForRotation);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

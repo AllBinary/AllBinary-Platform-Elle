@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialFireGameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
+let SpecialFireGameInputInterfaceProcessor__sinit: i64 = 0;
+fn SpecialFireGameInputInterfaceProcessor__clinit() -> i64 {
+    if SpecialFireGameInputInterfaceProcessor__sinit != 0 {
+        return 0;
+    }
+    SpecialFireGameInputInterfaceProcessor__sinit = 1;
+    SpecialGameInputInterfaceProcessor__clinit();
+    return 0;
+}
+fn SpecialFireGameInputInterfaceProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialFireGameInputInterfaceProcessor__init_1(i64 v_this, i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputInterfaceProcessor__init_1(v_this, l_collidableDestroyableDamageableLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    SpecialFireGameInputInterfaceProcessor__initFields(v_this);
+    return 0;
+}
+fn SpecialFireGameInputInterfaceProcessor__new_1(i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    SpecialFireGameInputInterfaceProcessor__clinit();
+    v_this: i64 = jnew(jcid_SpecialFireGameInputInterfaceProcessor, jsize_SpecialFireGameInputInterfaceProcessor);
+    SpecialFireGameInputInterfaceProcessor__init_1(v_this, p_collidableDestroyableDamageableLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+    l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(v_this), l_allbinaryLayerManager, l_gameKeyEvent);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

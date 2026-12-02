@@ -1,0 +1,47 @@
+// jpackage javax.microedition.lcdui
+// jclass NullCommandListener extends Object implements CommandListener
+let NullCommandListener__sinit: i64 = 0;
+let NullCommandListener__sv_NULL_COMMAND_LISTENER: i64 = 0;
+fn NullCommandListener__sget_NULL_COMMAND_LISTENER() -> i64 {
+    NullCommandListener__clinit();
+    return NullCommandListener__sv_NULL_COMMAND_LISTENER;
+}
+fn NullCommandListener__sset_NULL_COMMAND_LISTENER(i64 v_v) -> i64 {
+    NullCommandListener__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = v_v;
+    return v_v;
+}
+fn NullCommandListener__clinit() -> i64 {
+    if NullCommandListener__sinit != 0 {
+        return 0;
+    }
+    NullCommandListener__sinit = 1;
+    Object__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = NullCommandListener__new_0();
+    return 0;
+}
+fn NullCommandListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullCommandListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullCommandListener__initFields(v_this);
+}
+fn NullCommandListener__new_0() -> i64 {
+    NullCommandListener__clinit();
+    v_this: i64 = jnew(jcid_NullCommandListener, jsize_NullCommandListener);
+    NullCommandListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullCommandListener__m_commandAction_2__pOO(i64 v_this, i64 p_c, i64 p_d) -> i64 {
+    l_c: i64 = p_c;
+    l_d: i64 = p_d;
+    return 0;
+}
+

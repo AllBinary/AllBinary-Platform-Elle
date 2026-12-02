@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass PermissionItemsTag extends TableTag
+let PermissionItemsTag__sinit: i64 = 0;
+fn PermissionItemsTag__clinit() -> i64 {
+    if PermissionItemsTag__sinit != 0 {
+        return 0;
+    }
+    PermissionItemsTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn PermissionItemsTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PermissionItemsTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PermissionItemsTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, PermissionItemsHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, PermissionItemsRequestHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PermissionItemsTag__new_0() -> i64 {
+    PermissionItemsTag__clinit();
+    v_this: i64 = jnew(jcid_PermissionItemsTag, jsize_PermissionItemsTag);
+    PermissionItemsTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,60 @@
+// jpackage org.allbinary.business.installer
+// jclass DynamicInitDb extends InitDb
+let DynamicInitDb__sinit: i64 = 0;
+fn DynamicInitDb__clinit() -> i64 {
+    if DynamicInitDb__sinit != 0 {
+        return 0;
+    }
+    DynamicInitDb__sinit = 1;
+    InitDb__clinit();
+    return 0;
+}
+fn DynamicInitDb__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DynamicInitDb__init_1(i64 v_this, i64 p_abeClientInformation) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    InitDb__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DynamicInitDb__initFields(v_this);
+    jm_setHelper_1__hU(v_this, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DynamicInitDb__new_1(i64 p_abeClientInformation) -> i64 {
+    DynamicInitDb__clinit();
+    v_this: i64 = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_1(v_this, p_abeClientInformation);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DynamicInitDb__init_2(i64 v_this, i64 p_abeClientInformation, i64 p_databaseConnectionInfoInterface) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_databaseConnectionInfoInterface: i64 = p_databaseConnectionInfoInterface;
+    InitDb__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DynamicInitDb__initFields(v_this);
+    jm_setHelper_1__hU(v_this, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DynamicInitDb__new_2(i64 p_abeClientInformation, i64 p_databaseConnectionInfoInterface) -> i64 {
+    DynamicInitDb__clinit();
+    v_this: i64 = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_2(v_this, p_abeClientInformation, p_databaseConnectionInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

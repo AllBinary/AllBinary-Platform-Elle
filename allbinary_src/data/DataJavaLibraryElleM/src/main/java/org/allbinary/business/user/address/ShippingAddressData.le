@@ -1,0 +1,197 @@
+// jpackage org.allbinary.business.user.address
+// jclass ShippingAddressData extends Object
+let ShippingAddressData__sinit: i64 = 0;
+let ShippingAddressData__sv_SETTOBILLINGADDRESS: i64 = 0;
+fn ShippingAddressData__sget_SETTOBILLINGADDRESS() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_SETTOBILLINGADDRESS;
+}
+fn ShippingAddressData__sset_SETTOBILLINGADDRESS(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_SETTOBILLINGADDRESS = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_SELECT: i64 = 0;
+fn ShippingAddressData__sget_SELECT() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_SELECT;
+}
+fn ShippingAddressData__sset_SELECT(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_SELECT = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_SELECTNAME: i64 = 0;
+fn ShippingAddressData__sget_SELECTNAME() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_SELECTNAME;
+}
+fn ShippingAddressData__sset_SELECTNAME(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_SELECTNAME = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_MULTIPLE: i64 = 0;
+fn ShippingAddressData__sget_MULTIPLE() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_MULTIPLE;
+}
+fn ShippingAddressData__sset_MULTIPLE(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_MULTIPLE = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_SHIPPINGADDRESSES: i64 = 0;
+fn ShippingAddressData__sget_SHIPPINGADDRESSES() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_SHIPPINGADDRESSES;
+}
+fn ShippingAddressData__sset_SHIPPINGADDRESSES(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_SHIPPINGADDRESSES = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_SHIPPINGADDRESS: i64 = 0;
+fn ShippingAddressData__sget_SHIPPINGADDRESS() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_SHIPPINGADDRESS;
+}
+fn ShippingAddressData__sset_SHIPPINGADDRESS(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_SHIPPINGADDRESS = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_ID: i64 = 0;
+fn ShippingAddressData__sget_ID() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_ID;
+}
+fn ShippingAddressData__sset_ID(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_ID = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_ADDRESS: i64 = 0;
+fn ShippingAddressData__sget_ADDRESS() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_ADDRESS;
+}
+fn ShippingAddressData__sset_ADDRESS(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_ADDRESS = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_NAME: i64 = 0;
+fn ShippingAddressData__sget_NAME() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_NAME;
+}
+fn ShippingAddressData__sset_NAME(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_NAME = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_STREET: i64 = 0;
+fn ShippingAddressData__sget_STREET() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_STREET;
+}
+fn ShippingAddressData__sset_STREET(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_STREET = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_CITY: i64 = 0;
+fn ShippingAddressData__sget_CITY() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_CITY;
+}
+fn ShippingAddressData__sset_CITY(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_CITY = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_STATE: i64 = 0;
+fn ShippingAddressData__sget_STATE() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_STATE;
+}
+fn ShippingAddressData__sset_STATE(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_STATE = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_CODE: i64 = 0;
+fn ShippingAddressData__sget_CODE() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_CODE;
+}
+fn ShippingAddressData__sset_CODE(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_CODE = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_COUNTRY: i64 = 0;
+fn ShippingAddressData__sget_COUNTRY() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_COUNTRY;
+}
+fn ShippingAddressData__sset_COUNTRY(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_COUNTRY = v_v;
+    return v_v;
+}
+let ShippingAddressData__sv_TAX: i64 = 0;
+fn ShippingAddressData__sget_TAX() -> i64 {
+    ShippingAddressData__clinit();
+    return ShippingAddressData__sv_TAX;
+}
+fn ShippingAddressData__sset_TAX(i64 v_v) -> i64 {
+    ShippingAddressData__clinit();
+    ShippingAddressData__sv_TAX = v_v;
+    return v_v;
+}
+fn ShippingAddressData__clinit() -> i64 {
+    if ShippingAddressData__sinit != 0 {
+        return 0;
+    }
+    ShippingAddressData__sinit = 1;
+    Object__clinit();
+    ShippingAddressData__sv_SETTOBILLINGADDRESS = jr_str(jr_lit("Set To Billing Address"));
+    ShippingAddressData__sv_SELECT = jr_str(jr_lit("Select Shipping Address"));
+    ShippingAddressData__sv_SELECTNAME = jr_str(jr_lit("SELECTSHIPPINGADDRESS"));
+    ShippingAddressData__sv_MULTIPLE = jr_str(jr_lit("SHIPPINGADDRESSES"));
+    ShippingAddressData__sv_SHIPPINGADDRESSES = jr_str(jr_lit("SHIPPINGADDRESSES"));
+    ShippingAddressData__sv_SHIPPINGADDRESS = jr_str(jr_lit("SHIPPINGADDRESS"));
+    ShippingAddressData__sv_ID = jr_str(jr_lit("SHIPPINGADDRESS_ID"));
+    ShippingAddressData__sv_ADDRESS = jr_str(jr_lit("SHIPPINGADDRESS_ADDRESS"));
+    ShippingAddressData__sv_NAME = jr_str(jr_lit("SHIPPINGADDRESS_NAME"));
+    ShippingAddressData__sv_STREET = jr_str(jr_lit("SHIPPINGADDRESS_STREET"));
+    ShippingAddressData__sv_CITY = jr_str(jr_lit("SHIPPINGADDRESS_CITY"));
+    ShippingAddressData__sv_STATE = jr_str(jr_lit("SHIPPINGADDRESS_STATE"));
+    ShippingAddressData__sv_CODE = jr_str(jr_lit("SHIPPINGADDRESS_CODE"));
+    ShippingAddressData__sv_COUNTRY = jr_str(jr_lit("SHIPPINGADDRESS_COUNTRY"));
+    ShippingAddressData__sv_TAX = jr_str(jr_lit("SHIPPINGADDRESS_TAX"));
+    return 0;
+}
+fn ShippingAddressData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShippingAddressData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ShippingAddressData__initFields(v_this);
+    return 0;
+}
+fn ShippingAddressData__new_0() -> i64 {
+    ShippingAddressData__clinit();
+    v_this: i64 = jnew(jcid_ShippingAddressData, jsize_ShippingAddressData);
+    ShippingAddressData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

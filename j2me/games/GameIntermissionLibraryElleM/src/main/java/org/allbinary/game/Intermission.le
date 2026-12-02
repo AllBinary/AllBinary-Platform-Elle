@@ -1,0 +1,67 @@
+// jpackage org.allbinary.game
+// jclass Intermission extends Object implements IntermissionInterface
+// jfield Intermission enabled timeElapsedHelper intermissionEnableListener
+let Intermission__sinit: i64 = 0;
+fn Intermission__clinit() -> i64 {
+    if Intermission__sinit != 0 {
+        return 0;
+    }
+    Intermission__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Intermission__initFields(i64 v_this) -> i64 {
+    Intermission__uset_timeElapsedHelper(v_this, TimeDelayHelper__new_1(0));
+    if jexc != 0 {
+        return 0;
+    }
+    Intermission__uset_intermissionEnableListener(v_this, NullIntermissionEnableListener__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Intermission__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Intermission__initFields(v_this);
+    return 0;
+}
+fn Intermission__new_0() -> i64 {
+    Intermission__clinit();
+    v_this: i64 = jnew(jcid_Intermission, jsize_Intermission);
+    Intermission__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Intermission__m_setListener_1__pO(i64 v_this, i64 p_enableListener) -> i64 {
+    l_enableListener: i64 = p_enableListener;
+    Intermission__uset_intermissionEnableListener(v_this, l_enableListener);
+    return 0;
+}
+fn Intermission__m_getTimeDelayHelper_0(i64 v_this) -> i64 {
+    return Intermission__uget_timeElapsedHelper(v_this);
+}
+fn Intermission__m_setEnabled_1__pZ(i64 v_this, i64 p_enabled) -> i64 {
+    l_enabled: i64 = p_enabled;
+    Intermission__uset_enabled(v_this, l_enabled);
+    if jt(jm_isEnabled_0(v_this)) {
+        jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(v_this), l_enabled);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Intermission__m_isEnabled_0(i64 v_this) -> i64 {
+    return Intermission__uget_enabled(v_this);
+}
+

@@ -1,0 +1,41 @@
+// jpackage org.allbinary.emulator.device
+// jclass TrueTypeFontUtilBase extends Object
+let TrueTypeFontUtilBase__sinit: i64 = 0;
+fn TrueTypeFontUtilBase__clinit() -> i64 {
+    if TrueTypeFontUtilBase__sinit != 0 {
+        return 0;
+    }
+    TrueTypeFontUtilBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TrueTypeFontUtilBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TrueTypeFontUtilBase__init_1(i64 v_this, i64 p_scale) -> i64 {
+    l_scale: i64 = p_scale;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TrueTypeFontUtilBase__initFields(v_this);
+    return 0;
+}
+fn TrueTypeFontUtilBase__new_1(i64 p_scale) -> i64 {
+    TrueTypeFontUtilBase__clinit();
+    v_this: i64 = jnew(jcid_TrueTypeFontUtilBase, jsize_TrueTypeFontUtilBase);
+    TrueTypeFontUtilBase__init_1(v_this, p_scale);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(i64 v_this, i64 p_textureSize) -> i64 {
+    l_textureSize: i64 = p_textureSize;
+    return (-1);
+}
+fn TrueTypeFontUtilBase__m_getCellSize_1__pI(i64 v_this, i64 p_cellSize) -> i64 {
+    l_cellSize: i64 = p_cellSize;
+    return (-1);
+}
+

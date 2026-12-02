@@ -1,0 +1,248 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass ClientInformation extends Object implements AbeClientInformationInterface
+// jfield ClientInformation operatingSystemInterface tsUtil name shortName version specialName hardSale licenseId licenseServers
+let ClientInformation__sinit: i64 = 0;
+fn ClientInformation__clinit() -> i64 {
+    if ClientInformation__sinit != 0 {
+        return 0;
+    }
+    ClientInformation__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ClientInformation__initFields(i64 v_this) -> i64 {
+    ClientInformation__uset_operatingSystemInterface(v_this, NoOperatingSystem__sget_NO_OPERATING_SYSTEM());
+    if jexc != 0 {
+        return 0;
+    }
+    ClientInformation__uset_tsUtil(v_this, TsUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ClientInformation__uset_hardSale(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    ClientInformation__uset_licenseId(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    ClientInformation__uset_licenseServers(v_this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ClientInformation__init_4(i64 v_this, i64 p_name, i64 p_version, i64 p_specialName, i64 p_shortName) -> i64 {
+    l_name: i64 = p_name;
+    l_version: i64 = p_version;
+    l_specialName: i64 = p_specialName;
+    l_shortName: i64 = p_shortName;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ClientInformation__initFields(v_this);
+    ClientInformation__uset_name(v_this, l_name);
+    ClientInformation__uset_version(v_this, l_version);
+    ClientInformation__uset_specialName(v_this, l_specialName);
+    ClientInformation__uset_shortName(v_this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ClientInformation__new_4(i64 p_name, i64 p_version, i64 p_specialName, i64 p_shortName) -> i64 {
+    ClientInformation__clinit();
+    v_this: i64 = jnew(jcid_ClientInformation, jsize_ClientInformation);
+    ClientInformation__init_4(v_this, p_name, p_version, p_specialName, p_shortName);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ClientInformation__m_init_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ClientInformation__m_getOperatingSystemInterface_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_operatingSystemInterface(v_this);
+}
+fn ClientInformation__m_getName_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_name(v_this);
+}
+fn ClientInformation__m_getSpecialName_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_specialName(v_this);
+}
+fn ClientInformation__m_getVersion_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_version(v_this);
+}
+fn ClientInformation__m_getLicenseId_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_licenseId(v_this);
+}
+fn ClientInformation__m_getLicenseServers_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_licenseServers(v_this);
+}
+fn ClientInformation__m_getLicenseServer_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(v_this)), l_index);
+}
+fn ClientInformation__m_getNumberOfLicenseServers_0(i64 v_this) -> i64 {
+    return jm_size_0(ClientInformation__uget_licenseServers(v_this));
+}
+fn ClientInformation__m_toHashtable_0(i64 v_this) -> i64 {
+    l_abeClientInformationData: i64 = AbeClientInformationData__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_genericOperatingSystem: i64 = jm_getOperatingSystemInterface_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_clientInfoHashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_NAME(l_abeClientInformationData), ClientInformation__uget_name(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_VERSION(l_abeClientInformationData), ClientInformation__uget_version(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_SPECIALNAME(l_abeClientInformationData), ClientInformation__uget_specialName(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSO(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSNAME(l_abeClientInformationData), jm_getName_0(l_genericOperatingSystem));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSARCH(l_abeClientInformationData), jm_getArch_0(l_genericOperatingSystem));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem));
+    if jexc != 0 {
+        return 0;
+    }
+    l_hardwareInterface: i64 = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+    if jexc != 0 {
+        return 0;
+    }
+    l_hardwareString: i64 = jm_toString_0(l_hardwareInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_clientInfoHashtable, jgetf_HARDWARE(l_abeClientInformationData), l_hardwareString);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_clientInfoHashtable;
+}
+fn ClientInformation__m_isSameId_1__pS(i64 v_this, i64 p_alicenseId) -> i64 {
+    l_alicenseId: i64 = p_alicenseId;
+    if jt(jm_compareTo_2__hOS(ClientInformation__uget_tsUtil(v_this), jm_getLicenseId_0(v_this), l_alicenseId) == 0) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(i64 v_this, i64 p_list) -> i64 {
+    l_list: i64 = p_list;
+    l_size: i64 = ji(jm_size_0(l_list) - 1);
+    if jexc != 0 {
+        return 0;
+    }
+    l_currentSize: i64 = ji(jm_size_0(ClientInformation__uget_licenseServers(v_this)) - 1);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_size > l_currentSize) {
+        return 1;
+    }
+    {
+        l_index: i64 = l_size;
+        v_jfirst_N89900: i64 = 1;
+        while true {
+            if v_jfirst_N89900 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N89900 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            l_newServerName: i64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if jexc != 0 {
+                break;
+            }
+            {
+                l_index2: i64 = l_currentSize;
+                v_jfirst_N89982: i64 = 1;
+                while true {
+                    if v_jfirst_N89982 == 0 {
+                        l_index2 = ji(l_index2 - 1);
+                    }
+                    v_jfirst_N89982 = 0;
+                    if jt(l_index2 >= 0) == 0 {
+                        break;
+                    }
+                    l_nextOldServerName: i64 = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(v_this)), l_index);
+                    if jexc != 0 {
+                        break;
+                    }
+                    if jt(jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(v_this), l_newServerName, l_nextOldServerName) != 0) {
+                        return 1;
+                    }
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ClientInformation__m_setHardSale_1__pZ(i64 v_this, i64 p_hardSale) -> i64 {
+    l_hardSale: i64 = p_hardSale;
+    ClientInformation__uset_hardSale(v_this, l_hardSale);
+    return 0;
+}
+fn ClientInformation__m_isHardSale_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_hardSale(v_this);
+}
+fn ClientInformation__m_setOperatingSystemInterface_1__pO(i64 v_this, i64 p_operatingSystemInterface) -> i64 {
+    l_operatingSystemInterface: i64 = p_operatingSystemInterface;
+    ClientInformation__uset_operatingSystemInterface(v_this, l_operatingSystemInterface);
+    return 0;
+}
+fn ClientInformation__m_setLicenseId_1__pS(i64 v_this, i64 p_licenseId) -> i64 {
+    l_licenseId: i64 = p_licenseId;
+    ClientInformation__uset_licenseId(v_this, l_licenseId);
+    return 0;
+}
+fn ClientInformation__m_setLicenseServers_1__pO(i64 v_this, i64 p_licenseServers) -> i64 {
+    l_licenseServers: i64 = p_licenseServers;
+    ClientInformation__uset_licenseServers(v_this, l_licenseServers);
+    return 0;
+}
+fn ClientInformation__m_toShortString_0(i64 v_this) -> i64 {
+    return ClientInformation__uget_shortName(v_this);
+}
+

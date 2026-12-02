@@ -1,0 +1,32 @@
+// jpackage org.allbinary.media.image.search
+// jclass StatisticalMatchConstraints extends Object
+let StatisticalMatchConstraints__sinit: i64 = 0;
+fn StatisticalMatchConstraints__clinit() -> i64 {
+    if StatisticalMatchConstraints__sinit != 0 {
+        return 0;
+    }
+    StatisticalMatchConstraints__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn StatisticalMatchConstraints__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn StatisticalMatchConstraints__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StatisticalMatchConstraints__initFields(v_this);
+    return 0;
+}
+fn StatisticalMatchConstraints__new_0() -> i64 {
+    StatisticalMatchConstraints__clinit();
+    v_this: i64 = jnew(jcid_StatisticalMatchConstraints, jsize_StatisticalMatchConstraints);
+    StatisticalMatchConstraints__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

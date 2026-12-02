@@ -1,0 +1,42 @@
+// jpackage org.allbinary.input.gyro
+// jclass NoGyroSensor extends AllBinaryOrientationSensor implements AllBinarySensorListener
+let NoGyroSensor__sinit: i64 = 0;
+fn NoGyroSensor__clinit() -> i64 {
+    if NoGyroSensor__sinit != 0 {
+        return 0;
+    }
+    NoGyroSensor__sinit = 1;
+    AllBinaryOrientationSensor__clinit();
+    return 0;
+}
+fn NoGyroSensor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoGyroSensor__init_0(i64 v_this) -> i64 {
+    AllBinaryOrientationSensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoGyroSensor__initFields(v_this);
+    jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(v_this), jgetf_START(NoGyroSensor__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NoGyroSensor__new_0() -> i64 {
+    NoGyroSensor__clinit();
+    v_this: i64 = jnew(jcid_NoGyroSensor, jsize_NoGyroSensor);
+    NoGyroSensor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoGyroSensor__m_getOrientation_0(i64 v_this) -> i64 {
+    return Orientation__sget_NONE();
+}
+fn NoGyroSensor__m_onSensorChange_0(i64 v_this) -> i64 {
+    return 0;
+}
+

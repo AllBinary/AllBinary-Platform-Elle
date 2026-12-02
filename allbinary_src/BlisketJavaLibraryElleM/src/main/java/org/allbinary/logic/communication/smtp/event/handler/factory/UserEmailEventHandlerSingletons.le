@@ -1,0 +1,119 @@
+// jpackage org.allbinary.logic.communication.smtp.event.handler.factory
+// jclass UserEmailEventHandlerSingletons extends Object
+// jfield UserEmailEventHandlerSingletons logUtil commonStrings userEmailEventHandlerHashMap
+let UserEmailEventHandlerSingletons__sinit: i64 = 0;
+let UserEmailEventHandlerSingletons__sv_instance: i64 = 0;
+fn UserEmailEventHandlerSingletons__sget_instance() -> i64 {
+    UserEmailEventHandlerSingletons__clinit();
+    return UserEmailEventHandlerSingletons__sv_instance;
+}
+fn UserEmailEventHandlerSingletons__sset_instance(i64 v_v) -> i64 {
+    UserEmailEventHandlerSingletons__clinit();
+    UserEmailEventHandlerSingletons__sv_instance = v_v;
+    return v_v;
+}
+fn UserEmailEventHandlerSingletons__clinit() -> i64 {
+    if UserEmailEventHandlerSingletons__sinit != 0 {
+        return 0;
+    }
+    UserEmailEventHandlerSingletons__sinit = 1;
+    Object__clinit();
+    UserEmailEventHandlerSingletons__sv_instance = UserEmailEventHandlerSingletons__new_0();
+    return 0;
+}
+fn UserEmailEventHandlerSingletons__initFields(i64 v_this) -> i64 {
+    UserEmailEventHandlerSingletons__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    UserEmailEventHandlerSingletons__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    UserEmailEventHandlerSingletons__uset_userEmailEventHandlerHashMap(v_this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UserEmailEventHandlerSingletons__s_getInstance_0() -> i64 {
+    UserEmailEventHandlerSingletons__clinit();
+    return UserEmailEventHandlerSingletons__sget_instance();
+}
+fn UserEmailEventHandlerSingletons__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UserEmailEventHandlerSingletons__initFields(v_this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(v_this), jgetf_START(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)), v_this, jgetf_CONSTRUCTOR(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn UserEmailEventHandlerSingletons__new_0() -> i64 {
+    UserEmailEventHandlerSingletons__clinit();
+    v_this: i64 = jnew(jcid_UserEmailEventHandlerSingletons, jsize_UserEmailEventHandlerSingletons);
+    UserEmailEventHandlerSingletons__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(i64 v_this, i64 p_abeClientInformation, i64 p_userEmailEventNameData, i64 p_userInterface) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_userEmailEventNameData: i64 = p_userEmailEventNameData;
+    l_userInterface: i64 = p_userInterface;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(v_this), jgetf_START(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)), v_this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_userEmailEventHandler: i64 = jm_get_1__hO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(v_this), l_userEmailEventNameData);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_userEmailEventHandler == 0) {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(v_this), jr_str(jr_lit("Creating New Named UserEmailEventHandler")), v_this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        l_newUserEmailEventHandler: i64 = UserEmailEventHandler__new_0();
+        if jexc != 0 {
+            return 0;
+        }
+        l_vector: i64 = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_addListener_1__hO(l_newUserEmailEventHandler, l_vector);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_addListener_1__hO(l_newUserEmailEventHandler, LogUserEmailEventListenerModule__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_2__hOO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(v_this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+        if jexc != 0 {
+            return 0;
+        }
+        return l_newUserEmailEventHandler;
+    } else {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(v_this), jr_str(jr_lit("Returning existing UserEmailEventHandler")), v_this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(v_this)));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        return l_userEmailEventHandler;
+    }
+    return 0;
+}
+

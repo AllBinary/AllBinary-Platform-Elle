@@ -1,0 +1,112 @@
+// jpackage org.allbinary.animation.image
+// jclass TopToBottomImageAnimation extends ImageSegmentAnimation
+// jfield TopToBottomImageAnimation currentHeight anchor
+let TopToBottomImageAnimation__sinit: i64 = 0;
+fn TopToBottomImageAnimation__clinit() -> i64 {
+    if TopToBottomImageAnimation__sinit != 0 {
+        return 0;
+    }
+    TopToBottomImageAnimation__sinit = 1;
+    ImageSegmentAnimation__clinit();
+    return 0;
+}
+fn TopToBottomImageAnimation__initFields(i64 v_this) -> i64 {
+    TopToBottomImageAnimation__uset_anchor(v_this, Anchor__sget_TOP_LEFT());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__init_3(i64 v_this, i64 p_image, i64 p_sequenceArray, i64 p_animationBehavior) -> i64 {
+    l_image: i64 = p_image;
+    l_sequenceArray: i64 = p_sequenceArray;
+    l_animationBehavior: i64 = p_animationBehavior;
+    ImageSegmentAnimation__init_3(v_this, l_image, l_sequenceArray, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    TopToBottomImageAnimation__initFields(v_this);
+    TopToBottomImageAnimation__uset_currentHeight(v_this, 0);
+    if jt(jr_aget(jm_getSequence_0(v_this), 0) == (-1)) {
+        jm_setFrame_1__hI(v_this, ji(jm_getSize_0(v_this) - 1));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__new_3(i64 p_image, i64 p_sequenceArray, i64 p_animationBehavior) -> i64 {
+    TopToBottomImageAnimation__clinit();
+    v_this: i64 = jnew(jcid_TopToBottomImageAnimation, jsize_TopToBottomImageAnimation);
+    TopToBottomImageAnimation__init_3(v_this, p_image, p_sequenceArray, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TopToBottomImageAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    if jt(jr_aget(jm_getSequence_0(v_this), 0) == (-1)) {
+        ImageSegmentAnimation__m_previousFrame_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        ImageSegmentAnimation__m_nextFrame_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__m_previousFrame_0(i64 v_this) -> i64 {
+    if jt(jr_aget(jm_getSequence_0(v_this), 0) == (-1)) {
+        ImageSegmentAnimation__m_nextFrame_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        ImageSegmentAnimation__m_previousFrame_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__m_setFrame_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    ImageSegmentAnimation__m_setFrame_1__hI(v_this, l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_update_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__m_update_0(i64 v_this) -> i64 {
+    TopToBottomImageAnimation__uset_currentHeight(v_this, jidiv(ji(jm_getDrawHeight_0(v_this) * jm_getFrame_0(v_this)), jm_getSize_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TopToBottomImageAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(v_this), jm_getStartX_0(v_this), jm_getStartY_0(v_this), jm_getDrawWidth_0(v_this), TopToBottomImageAnimation__uget_currentHeight(v_this), Sprite__sget_TRANS_NONE(), l_x, l_y, TopToBottomImageAnimation__uget_anchor(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

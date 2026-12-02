@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.gyro
+// jclass GyroSensorFactory extends Object
+let GyroSensorFactory__sinit: i64 = 0;
+let GyroSensorFactory__sv_allBinaryGyroSensor: i64 = 0;
+fn GyroSensorFactory__sget_allBinaryGyroSensor() -> i64 {
+    GyroSensorFactory__clinit();
+    return GyroSensorFactory__sv_allBinaryGyroSensor;
+}
+fn GyroSensorFactory__sset_allBinaryGyroSensor(i64 v_v) -> i64 {
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sv_allBinaryGyroSensor = v_v;
+    return v_v;
+}
+fn GyroSensorFactory__clinit() -> i64 {
+    if GyroSensorFactory__sinit != 0 {
+        return 0;
+    }
+    GyroSensorFactory__sinit = 1;
+    Object__clinit();
+    GyroSensorFactory__sv_allBinaryGyroSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR();
+    return 0;
+}
+fn GyroSensorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GyroSensorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GyroSensorFactory__initFields(v_this);
+}
+fn GyroSensorFactory__new_0() -> i64 {
+    GyroSensorFactory__clinit();
+    v_this: i64 = jnew(jcid_GyroSensorFactory, jsize_GyroSensorFactory);
+    GyroSensorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GyroSensorFactory__s_init_0() -> i64 {
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GyroSensorFactory__s_getInstance_0() -> i64 {
+    GyroSensorFactory__clinit();
+    return GyroSensorFactory__sget_allBinaryGyroSensor();
+}
+

@@ -1,0 +1,98 @@
+// jpackage org.allbinary.logic.communication.sql
+// jclass AbSqlData extends Object
+let AbSqlData__sinit: i64 = 0;
+let AbSqlData__sv_ANYSINGLECHARACTERMATCH: i64 = 0;
+fn AbSqlData__sget_ANYSINGLECHARACTERMATCH() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_ANYSINGLECHARACTERMATCH;
+}
+fn AbSqlData__sset_ANYSINGLECHARACTERMATCH(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_ANYSINGLECHARACTERMATCH = v_v;
+    return v_v;
+}
+let AbSqlData__sv_ANYMULTICHARACTERMATCH: i64 = 0;
+fn AbSqlData__sget_ANYMULTICHARACTERMATCH() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_ANYMULTICHARACTERMATCH;
+}
+fn AbSqlData__sset_ANYMULTICHARACTERMATCH(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_ANYMULTICHARACTERMATCH = v_v;
+    return v_v;
+}
+let AbSqlData__sv_MAXNUM: i64 = 0;
+fn AbSqlData__sget_MAXNUM() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXNUM;
+}
+fn AbSqlData__sset_MAXNUM(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXNUM = v_v;
+    return v_v;
+}
+let AbSqlData__sv_MINSTRING: i64 = 0;
+fn AbSqlData__sget_MINSTRING() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MINSTRING;
+}
+fn AbSqlData__sset_MINSTRING(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MINSTRING = v_v;
+    return v_v;
+}
+let AbSqlData__sv_MAXSTRING: i64 = 0;
+fn AbSqlData__sget_MAXSTRING() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXSTRING;
+}
+fn AbSqlData__sset_MAXSTRING(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXSTRING = v_v;
+    return v_v;
+}
+let AbSqlData__sv_MAXBLOB: i64 = 0;
+fn AbSqlData__sget_MAXBLOB() -> i64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXBLOB;
+}
+fn AbSqlData__sset_MAXBLOB(i64 v_v) -> i64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXBLOB = v_v;
+    return v_v;
+}
+fn AbSqlData__clinit() -> i64 {
+    if AbSqlData__sinit != 0 {
+        return 0;
+    }
+    AbSqlData__sinit = 1;
+    Object__clinit();
+    AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_str(jr_lit("_"));
+    AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_str(jr_lit("%"));
+    AbSqlData__sv_MAXNUM = 19;
+    AbSqlData__sv_MINSTRING = 1;
+    AbSqlData__sv_MAXSTRING = 255;
+    AbSqlData__sv_MAXBLOB = 32000;
+    return 0;
+}
+fn AbSqlData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbSqlData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbSqlData__initFields(v_this);
+    return 0;
+}
+fn AbSqlData__new_0() -> i64 {
+    AbSqlData__clinit();
+    v_this: i64 = jnew(jcid_AbSqlData, jsize_AbSqlData);
+    AbSqlData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

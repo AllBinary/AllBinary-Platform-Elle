@@ -1,0 +1,43 @@
+// jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+// jclass GenericProfileActionsData extends Object
+let GenericProfileActionsData__sinit: i64 = 0;
+let GenericProfileActionsData__sv_NAME: i64 = 0;
+fn GenericProfileActionsData__sget_NAME() -> i64 {
+    GenericProfileActionsData__clinit();
+    return GenericProfileActionsData__sv_NAME;
+}
+fn GenericProfileActionsData__sset_NAME(i64 v_v) -> i64 {
+    GenericProfileActionsData__clinit();
+    GenericProfileActionsData__sv_NAME = v_v;
+    return v_v;
+}
+fn GenericProfileActionsData__clinit() -> i64 {
+    if GenericProfileActionsData__sinit != 0 {
+        return 0;
+    }
+    GenericProfileActionsData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionsData__sv_NAME = jr_str(jr_lit("GENERIC_CONFIGURATION_PROFILE_ACTIONS_NAME"));
+    return 0;
+}
+fn GenericProfileActionsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericProfileActionsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericProfileActionsData__initFields(v_this);
+    return 0;
+}
+fn GenericProfileActionsData__new_0() -> i64 {
+    GenericProfileActionsData__clinit();
+    v_this: i64 = jnew(jcid_GenericProfileActionsData, jsize_GenericProfileActionsData);
+    GenericProfileActionsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

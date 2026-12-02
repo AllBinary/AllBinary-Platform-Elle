@@ -1,0 +1,35 @@
+// jpackage org.allbinary.graphics.form
+// jclass ScrollSelectionFormNoneFactory extends Object
+let ScrollSelectionFormNoneFactory__sinit: i64 = 0;
+fn ScrollSelectionFormNoneFactory__clinit() -> i64 {
+    if ScrollSelectionFormNoneFactory__sinit != 0 {
+        return 0;
+    }
+    ScrollSelectionFormNoneFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ScrollSelectionFormNoneFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScrollSelectionFormNoneFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ScrollSelectionFormNoneFactory__initFields(v_this);
+}
+fn ScrollSelectionFormNoneFactory__new_0() -> i64 {
+    ScrollSelectionFormNoneFactory__clinit();
+    v_this: i64 = jnew(jcid_ScrollSelectionFormNoneFactory, jsize_ScrollSelectionFormNoneFactory);
+    ScrollSelectionFormNoneFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScrollSelectionFormNoneFactory__s_getInstance_0() -> i64 {
+    ScrollSelectionFormNoneFactory__clinit();
+    return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0();
+}
+

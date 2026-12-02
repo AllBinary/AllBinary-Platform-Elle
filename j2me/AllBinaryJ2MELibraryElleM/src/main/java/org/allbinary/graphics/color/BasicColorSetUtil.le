@@ -1,0 +1,66 @@
+// jpackage org.allbinary.graphics.color
+// jclass BasicColorSetUtil extends Object
+let BasicColorSetUtil__sinit: i64 = 0;
+let BasicColorSetUtil__sv_instance: i64 = 0;
+fn BasicColorSetUtil__sget_instance() -> i64 {
+    BasicColorSetUtil__clinit();
+    return BasicColorSetUtil__sv_instance;
+}
+fn BasicColorSetUtil__sset_instance(i64 v_v) -> i64 {
+    BasicColorSetUtil__clinit();
+    BasicColorSetUtil__sv_instance = v_v;
+    return v_v;
+}
+fn BasicColorSetUtil__clinit() -> i64 {
+    if BasicColorSetUtil__sinit != 0 {
+        return 0;
+    }
+    BasicColorSetUtil__sinit = 1;
+    Object__clinit();
+    BasicColorSetUtil__sv_instance = BasicColorSetUtil__new_0();
+    return 0;
+}
+fn BasicColorSetUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicColorSetUtil__s_getInstance_0() -> i64 {
+    BasicColorSetUtil__clinit();
+    return BasicColorSetUtil__sget_instance();
+}
+fn BasicColorSetUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicColorSetUtil__initFields(v_this);
+    return 0;
+}
+fn BasicColorSetUtil__new_0() -> i64 {
+    BasicColorSetUtil__clinit();
+    v_this: i64 = jnew(jcid_BasicColorSetUtil, jsize_BasicColorSetUtil);
+    BasicColorSetUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicColorSetUtil__m_setBasicColorP_2__pOO(i64 v_this, i64 p_graphics, i64 p_basicColor) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_basicColor: i64 = p_basicColor;
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI(i64 v_this, i64 p_graphics, i64 p_basicColor, i64 p_value) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_basicColor: i64 = p_basicColor;
+    l_value: i64 = p_value;
+    jm_setColor_1__hI(l_graphics, l_value);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

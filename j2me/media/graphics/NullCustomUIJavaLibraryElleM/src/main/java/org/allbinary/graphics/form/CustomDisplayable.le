@@ -1,0 +1,35 @@
+// jpackage org.allbinary.graphics.form
+// jclass CustomDisplayable extends Object
+let CustomDisplayable__sinit: i64 = 0;
+fn CustomDisplayable__clinit() -> i64 {
+    if CustomDisplayable__sinit != 0 {
+        return 0;
+    }
+    CustomDisplayable__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CustomDisplayable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomDisplayable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CustomDisplayable__initFields(v_this);
+}
+fn CustomDisplayable__new_0() -> i64 {
+    CustomDisplayable__clinit();
+    v_this: i64 = jnew(jcid_CustomDisplayable, jsize_CustomDisplayable);
+    CustomDisplayable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CustomDisplayable__m_setTitle_1__pS(i64 v_this, i64 p_title) -> i64 {
+    l_title: i64 = p_title;
+    return 0;
+}
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.input.automation.robot.osgi
+// jclass InputAutomationRobotInterfaceWrapper extends Object
+// jfield InputAutomationRobotInterfaceWrapper inputRobotInterface
+let InputAutomationRobotInterfaceWrapper__sinit: i64 = 0;
+fn InputAutomationRobotInterfaceWrapper__clinit() -> i64 {
+    if InputAutomationRobotInterfaceWrapper__sinit != 0 {
+        return 0;
+    }
+    InputAutomationRobotInterfaceWrapper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputAutomationRobotInterfaceWrapper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationRobotInterfaceWrapper__init_1(i64 v_this, i64 p_inputRobotInterface) -> i64 {
+    l_inputRobotInterface: i64 = p_inputRobotInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationRobotInterfaceWrapper__initFields(v_this);
+    jm_setInputRobotInterface_1__hO(v_this, l_inputRobotInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputAutomationRobotInterfaceWrapper__new_1(i64 p_inputRobotInterface) -> i64 {
+    InputAutomationRobotInterfaceWrapper__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationRobotInterfaceWrapper, jsize_InputAutomationRobotInterfaceWrapper);
+    InputAutomationRobotInterfaceWrapper__init_1(v_this, p_inputRobotInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputAutomationRobotInterfaceWrapper__m_getInputRobotInterface_0(i64 v_this) -> i64 {
+    return InputAutomationRobotInterfaceWrapper__uget_inputRobotInterface(v_this);
+}
+fn InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO(i64 v_this, i64 p_inputRobotInterface) -> i64 {
+    l_inputRobotInterface: i64 = p_inputRobotInterface;
+    InputAutomationRobotInterfaceWrapper__uset_inputRobotInterface(v_this, l_inputRobotInterface);
+    return 0;
+}
+

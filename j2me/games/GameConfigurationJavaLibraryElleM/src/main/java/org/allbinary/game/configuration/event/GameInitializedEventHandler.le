@@ -1,0 +1,57 @@
+// jpackage org.allbinary.game.configuration.event
+// jclass GameInitializedEventHandler extends BasicEventHandler
+let GameInitializedEventHandler__sinit: i64 = 0;
+let GameInitializedEventHandler__sv_gameKeyEventHandler: i64 = 0;
+fn GameInitializedEventHandler__sget_gameKeyEventHandler() -> i64 {
+    GameInitializedEventHandler__clinit();
+    return GameInitializedEventHandler__sv_gameKeyEventHandler;
+}
+fn GameInitializedEventHandler__sset_gameKeyEventHandler(i64 v_v) -> i64 {
+    GameInitializedEventHandler__clinit();
+    GameInitializedEventHandler__sv_gameKeyEventHandler = v_v;
+    return v_v;
+}
+fn GameInitializedEventHandler__clinit() -> i64 {
+    if GameInitializedEventHandler__sinit != 0 {
+        return 0;
+    }
+    GameInitializedEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    GameInitializedEventHandler__sv_gameKeyEventHandler = GameInitializedEventHandler__new_0();
+    return 0;
+}
+fn GameInitializedEventHandler__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameInitializedEventHandler__init_0(i64 v_this) -> i64 {
+    BasicEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameInitializedEventHandler__initFields(v_this);
+    return 0;
+}
+fn GameInitializedEventHandler__new_0() -> i64 {
+    GameInitializedEventHandler__clinit();
+    v_this: i64 = jnew(jcid_GameInitializedEventHandler, jsize_GameInitializedEventHandler);
+    GameInitializedEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameInitializedEventHandler__s_getInstance_0() -> i64 {
+    GameInitializedEventHandler__clinit();
+    return GameInitializedEventHandler__sget_gameKeyEventHandler();
+}
+fn GameInitializedEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    l_gameInitializedListenerInterface: i64 = l_eventListenerInterface;
+    jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

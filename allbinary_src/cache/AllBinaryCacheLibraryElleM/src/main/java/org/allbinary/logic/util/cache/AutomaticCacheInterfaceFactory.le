@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass AutomaticCacheInterfaceFactory extends Object
+let AutomaticCacheInterfaceFactory__sinit: i64 = 0;
+fn AutomaticCacheInterfaceFactory__clinit() -> i64 {
+    if AutomaticCacheInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    AutomaticCacheInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AutomaticCacheInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AutomaticCacheInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AutomaticCacheInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn AutomaticCacheInterfaceFactory__new_0() -> i64 {
+    AutomaticCacheInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_AutomaticCacheInterfaceFactory, jsize_AutomaticCacheInterfaceFactory);
+    AutomaticCacheInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AutomaticCacheInterfaceFactory__s_getInstance_3__pOOO(i64 p_cacheableInterfaceFactoryInterface, i64 p_cacheType, i64 p_cachePolicy) -> i64 {
+    AutomaticCacheInterfaceFactory__clinit();
+    l_cacheableInterfaceFactoryInterface: i64 = p_cacheableInterfaceFactoryInterface;
+    l_cacheType: i64 = p_cacheType;
+    l_cachePolicy: i64 = p_cachePolicy;
+    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("No such ")), jm_toString_0(l_cacheType))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

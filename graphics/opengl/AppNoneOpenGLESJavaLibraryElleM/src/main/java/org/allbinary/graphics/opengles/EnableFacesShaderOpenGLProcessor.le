@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass EnableFacesShaderOpenGLProcessor extends ObjectThreedOpenGLProcessor
+let EnableFacesShaderOpenGLProcessor__sinit: i64 = 0;
+let EnableFacesShaderOpenGLProcessor__sv_instance: i64 = 0;
+fn EnableFacesShaderOpenGLProcessor__sget_instance() -> i64 {
+    EnableFacesShaderOpenGLProcessor__clinit();
+    return EnableFacesShaderOpenGLProcessor__sv_instance;
+}
+fn EnableFacesShaderOpenGLProcessor__sset_instance(i64 v_v) -> i64 {
+    EnableFacesShaderOpenGLProcessor__clinit();
+    EnableFacesShaderOpenGLProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn EnableFacesShaderOpenGLProcessor__clinit() -> i64 {
+    if EnableFacesShaderOpenGLProcessor__sinit != 0 {
+        return 0;
+    }
+    EnableFacesShaderOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    EnableFacesShaderOpenGLProcessor__sv_instance = EnableFacesShaderOpenGLProcessor__new_0();
+    return 0;
+}
+fn EnableFacesShaderOpenGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn EnableFacesShaderOpenGLProcessor__s_getInstance_0() -> i64 {
+    EnableFacesShaderOpenGLProcessor__clinit();
+    return EnableFacesShaderOpenGLProcessor__sget_instance();
+}
+fn EnableFacesShaderOpenGLProcessor__init_0(i64 v_this) -> i64 {
+    ObjectThreedOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    EnableFacesShaderOpenGLProcessor__initFields(v_this);
+    return 0;
+}
+fn EnableFacesShaderOpenGLProcessor__new_0() -> i64 {
+    EnableFacesShaderOpenGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_EnableFacesShaderOpenGLProcessor, jsize_EnableFacesShaderOpenGLProcessor);
+    EnableFacesShaderOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn EnableFacesShaderOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_anyType) -> i64 {
+    l_gl: i64 = p_gl;
+    l_anyType: i64 = p_anyType;
+    return 0;
+}
+

@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.communication.log.config.type
+// jclass LogConfigTypes extends Object
+let LogConfigTypes__sinit: i64 = 0;
+let LogConfigTypes__sv_LOGGING: i64 = 0;
+fn LogConfigTypes__sget_LOGGING() -> i64 {
+    LogConfigTypes__clinit();
+    return LogConfigTypes__sv_LOGGING;
+}
+fn LogConfigTypes__sset_LOGGING(i64 v_v) -> i64 {
+    LogConfigTypes__clinit();
+    LogConfigTypes__sv_LOGGING = v_v;
+    return v_v;
+}
+fn LogConfigTypes__clinit() -> i64 {
+    if LogConfigTypes__sinit != 0 {
+        return 0;
+    }
+    LogConfigTypes__sinit = 1;
+    Object__clinit();
+    LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0();
+    return 0;
+}
+fn LogConfigTypes__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LogConfigTypes__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogConfigTypes__initFields(v_this);
+    return 0;
+}
+fn LogConfigTypes__new_0() -> i64 {
+    LogConfigTypes__clinit();
+    v_this: i64 = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes);
+    LogConfigTypes__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,152 @@
+// jpackage views.business.context.modules.storefront.customizer.template.objectConfig
+// jclass InsertTemplateCustomizerTransformInfoObjectConfig extends NoTemplateTransformInfoObjectConfig
+// jfield InsertTemplateCustomizerTransformInfoObjectConfig logUtil
+let InsertTemplateCustomizerTransformInfoObjectConfig__sinit: i64 = 0;
+fn InsertTemplateCustomizerTransformInfoObjectConfig__clinit() -> i64 {
+    if InsertTemplateCustomizerTransformInfoObjectConfig__sinit != 0 {
+        return 0;
+    }
+    InsertTemplateCustomizerTransformInfoObjectConfig__sinit = 1;
+    NoTemplateTransformInfoObjectConfig__clinit();
+    return 0;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__initFields(i64 v_this) -> i64 {
+    InsertTemplateCustomizerTransformInfoObjectConfig__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    NoTemplateTransformInfoObjectConfig__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    InsertTemplateCustomizerTransformInfoObjectConfig__initFields(v_this);
+    return 0;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__new_1(i64 p_transformInfoInterface) -> i64 {
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    v_this: i64 = jnew(jcid_InsertTemplateCustomizerTransformInfoObjectConfig, jsize_InsertTemplateCustomizerTransformInfoObjectConfig);
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__init_2(i64 v_this, i64 p_transformInfoInterface, i64 p_document) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_document: i64 = p_document;
+    NoTemplateTransformInfoObjectConfig__init_2(v_this, l_transformInfoInterface, l_document);
+    if jexc != 0 {
+        return 0;
+    }
+    InsertTemplateCustomizerTransformInfoObjectConfig__initFields(v_this);
+    jm_setDocument_1__hU(v_this, jm_generate_1__hU(v_this, jm_toXmlDoc_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__new_2(i64 p_transformInfoInterface, i64 p_document) -> i64 {
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    v_this: i64 = jnew(jcid_InsertTemplateCustomizerTransformInfoObjectConfig, jsize_InsertTemplateCustomizerTransformInfoObjectConfig);
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_2(v_this, p_transformInfoInterface, p_document);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__init_3(i64 v_this, i64 p_transformInfoInterface, i64 p_name, i64 p_type) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_name: i64 = p_name;
+    l_type: i64 = p_type;
+    NoTemplateTransformInfoObjectConfig__init_3(v_this, l_transformInfoInterface, l_name, l_type);
+    if jexc != 0 {
+        return 0;
+    }
+    InsertTemplateCustomizerTransformInfoObjectConfig__initFields(v_this);
+    jm_setDocument_1__hU(v_this, jm_generate_1__hU(v_this, jm_toXmlDoc_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__new_3(i64 p_transformInfoInterface, i64 p_name, i64 p_type) -> i64 {
+    InsertTemplateCustomizerTransformInfoObjectConfig__clinit();
+    v_this: i64 = jnew(jcid_InsertTemplateCustomizerTransformInfoObjectConfig, jsize_InsertTemplateCustomizerTransformInfoObjectConfig);
+    InsertTemplateCustomizerTransformInfoObjectConfig__init_3(v_this, p_transformInfoInterface, p_name, p_type);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(i64 v_this, i64 p_aParentViewName) -> i64 {
+    l_aParentViewName: i64 = p_aParentViewName;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Setting: ")), l_aParentViewName), v_this, jr_str(jr_lit("set()")));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_document: i64 = jm_toXmlDoc_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_parentComponentsNodeList: i64 = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(TransformInfosData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(l_parentComponentsNodeList != 0) && jt(jm_getLength_0(l_parentComponentsNodeList) > 0)) {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(v_this), jr_str(jr_lit("Replacing")), v_this, jr_str(jr_lit("set()")));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        l_componentNode: i64 = jm_item_1__hI(jm_getChildNodes_0(jm_item_1__hI(l_parentComponentsNodeList, 0)), 0);
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(l_componentNode != 0) {
+            jm_removeChild_1__hO(l_document, l_componentNode);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(v_this), jr_str(jr_lit("Setting")), v_this, jr_str(jr_lit("set()")));
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        l_objectConfigNode: i64 = jm_item_1__hI(jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0);
+        if jexc != 0 {
+            return 0;
+        }
+        l_parentComponentsNode: i64 = jm_createElement_1__hS(l_document, jgetf_NAME(TransformInfosData__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendChild_1__hO(l_objectConfigNode, l_parentComponentsNode);
+        if jexc != 0 {
+            return 0;
+        }
+        l_transformInfoDomNodeView: i64 = TransformInfoDomNodeView__new_1(l_aParentViewName);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO(l_transformInfoDomNodeView, l_document));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

@@ -1,0 +1,125 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass NullGameCanvasRunnable extends Object implements GameCanvasRunnableInterface
+// jfield NullGameCanvasRunnable gameStateFactory
+let NullGameCanvasRunnable__sinit: i64 = 0;
+let NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE: i64 = 0;
+fn NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE() -> i64 {
+    NullGameCanvasRunnable__clinit();
+    return NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE;
+}
+fn NullGameCanvasRunnable__sset_NULL_GAME_CANVAS_RUNNABLE(i64 v_v) -> i64 {
+    NullGameCanvasRunnable__clinit();
+    NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = v_v;
+    return v_v;
+}
+fn NullGameCanvasRunnable__clinit() -> i64 {
+    if NullGameCanvasRunnable__sinit != 0 {
+        return 0;
+    }
+    NullGameCanvasRunnable__sinit = 1;
+    Object__clinit();
+    NullGameCanvasRunnable__sv_NULL_GAME_CANVAS_RUNNABLE = NullGameCanvasRunnable__new_0();
+    return 0;
+}
+fn NullGameCanvasRunnable__initFields(i64 v_this) -> i64 {
+    NullGameCanvasRunnable__uset_gameStateFactory(v_this, GameStateFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullGameCanvasRunnable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullGameCanvasRunnable__initFields(v_this);
+}
+fn NullGameCanvasRunnable__new_0() -> i64 {
+    NullGameCanvasRunnable__clinit();
+    v_this: i64 = jnew(jcid_NullGameCanvasRunnable, jsize_NullGameCanvasRunnable);
+    NullGameCanvasRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullGameCanvasRunnable__m_getTitle_0(i64 v_this) -> i64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn NullGameCanvasRunnable__m_isInitialized_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_isPaused_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_unPause_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_pause_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_isHighScoreSubmitted_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_setHighScoreSubmitted_1__pZ(i64 v_this, i64 p_highScoreSubmitted) -> i64 {
+    l_highScoreSubmitted: i64 = p_highScoreSubmitted;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_processGameOver_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_isGameOver_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+    l_cmdListener: i64 = p_cmdListener;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_getCurrentStateHashtable_0(i64 v_this) -> i64 {
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+}
+fn NullGameCanvasRunnable__m_getLoadStateHashtable_0(i64 v_this) -> i64 {
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+}
+fn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(i64 v_this, i64 p_hashtable) -> i64 {
+    l_hashtable: i64 = p_hashtable;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_getType_0(i64 v_this) -> i64 {
+    return (-1);
+}
+fn NullGameCanvasRunnable__m_setGameState_1__pO(i64 v_this, i64 p_gameState) -> i64 {
+    l_gameState: i64 = p_gameState;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_getGameState_0(i64 v_this) -> i64 {
+    return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(v_this));
+}
+fn NullGameCanvasRunnable__m_itemStateChanged_1__pO(i64 v_this, i64 p_item) -> i64 {
+    l_item: i64 = p_item;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_isRunning_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullGameCanvasRunnable__m_setRunning_1__pZ(i64 v_this, i64 p_isRunning) -> i64 {
+    l_isRunning: i64 = p_isRunning;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_setThread_1__pO(i64 v_this, i64 p_thread) -> i64 {
+    l_thread: i64 = p_thread;
+    return 0;
+}
+fn NullGameCanvasRunnable__m_run_0(i64 v_this) -> i64 {
+    return 0;
+}
+

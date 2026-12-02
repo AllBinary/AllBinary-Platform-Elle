@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.form.item
+// jclass ABCustomImageItem extends ABCustomItem
+// jfield ABCustomImageItem yOffset
+let ABCustomImageItem__sinit: i64 = 0;
+fn ABCustomImageItem__clinit() -> i64 {
+    if ABCustomImageItem__sinit != 0 {
+        return 0;
+    }
+    ABCustomImageItem__sinit = 1;
+    ABCustomItem__clinit();
+    return 0;
+}
+fn ABCustomImageItem__initFields(i64 v_this) -> i64 {
+    ABCustomImageItem__uset_yOffset(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ABCustomImageItem__init_6(i64 v_this, i64 p_label, i64 p_image, i64 p_layout, i64 p_altText, i64 p_basicColor, i64 p_yOffset) -> i64 {
+    l_label: i64 = p_label;
+    l_image: i64 = p_image;
+    l_layout: i64 = p_layout;
+    l_altText: i64 = p_altText;
+    l_basicColor: i64 = p_basicColor;
+    l_yOffset: i64 = p_yOffset;
+    ABCustomItem__init_3(v_this, l_label, l_basicColor, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    ABCustomImageItem__initFields(v_this);
+    return 0;
+}
+fn ABCustomImageItem__new_6(i64 p_label, i64 p_image, i64 p_layout, i64 p_altText, i64 p_basicColor, i64 p_yOffset) -> i64 {
+    ABCustomImageItem__clinit();
+    v_this: i64 = jnew(jcid_ABCustomImageItem, jsize_ABCustomImageItem);
+    ABCustomImageItem__init_6(v_this, p_label, p_image, p_layout, p_altText, p_basicColor, p_yOffset);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ABCustomImageItem__m_getImage_0(i64 v_this) -> i64 {
+    return NullImage__sget_NULL_IMAGE();
+}
+

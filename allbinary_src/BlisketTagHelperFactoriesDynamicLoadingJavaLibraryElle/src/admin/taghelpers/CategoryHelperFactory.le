@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass CategoryHelperFactory extends Object implements TagHelperFactoryInterface
+let CategoryHelperFactory__sinit: i64 = 0;
+let CategoryHelperFactory__sv_CLASSNAME: i64 = 0;
+fn CategoryHelperFactory__sget_CLASSNAME() -> i64 {
+    CategoryHelperFactory__clinit();
+    return CategoryHelperFactory__sv_CLASSNAME;
+}
+fn CategoryHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    CategoryHelperFactory__clinit();
+    CategoryHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let CategoryHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn CategoryHelperFactory__sget_FACTORYNAME() -> i64 {
+    CategoryHelperFactory__clinit();
+    return CategoryHelperFactory__sv_FACTORYNAME;
+}
+fn CategoryHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    CategoryHelperFactory__clinit();
+    CategoryHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn CategoryHelperFactory__clinit() -> i64 {
+    if CategoryHelperFactory__sinit != 0 {
+        return 0;
+    }
+    CategoryHelperFactory__sinit = 1;
+    Object__clinit();
+    CategoryHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.CategoryHelper"));
+    CategoryHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("CategoryHelperFactory"));
+    return 0;
+}
+fn CategoryHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CategoryHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryHelperFactory__initFields(v_this);
+    return 0;
+}
+fn CategoryHelperFactory__new_0() -> i64 {
+    CategoryHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_CategoryHelperFactory, jsize_CategoryHelperFactory);
+    CategoryHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(CategoryHelperFactory__uget_FACTORYNAME(v_this), CategoryHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

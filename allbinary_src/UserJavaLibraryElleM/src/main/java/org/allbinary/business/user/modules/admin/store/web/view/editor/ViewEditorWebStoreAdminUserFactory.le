@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.admin.store.web.view.editor
+// jclass ViewEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
+let ViewEditorWebStoreAdminUserFactory__sinit: i64 = 0;
+fn ViewEditorWebStoreAdminUserFactory__clinit() -> i64 {
+    if ViewEditorWebStoreAdminUserFactory__sinit != 0 {
+        return 0;
+    }
+    ViewEditorWebStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ViewEditorWebStoreAdminUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ViewEditorWebStoreAdminUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ViewEditorWebStoreAdminUserFactory__initFields(v_this);
+    return 0;
+}
+fn ViewEditorWebStoreAdminUserFactory__new_0() -> i64 {
+    ViewEditorWebStoreAdminUserFactory__clinit();
+    v_this: i64 = jnew(jcid_ViewEditorWebStoreAdminUserFactory, jsize_ViewEditorWebStoreAdminUserFactory);
+    ViewEditorWebStoreAdminUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ViewEditorWebStoreAdminUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return ViewEditorWebStoreAdminUser__new_0();
+}
+fn ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return ViewEditorWebStoreAdminUser__new_1(l_hashMap);
+}
+

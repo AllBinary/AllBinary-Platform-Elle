@@ -1,0 +1,51 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass RaceTrackStartPointUtil extends Object
+let RaceTrackStartPointUtil__sinit: i64 = 0;
+fn RaceTrackStartPointUtil__clinit() -> i64 {
+    if RaceTrackStartPointUtil__sinit != 0 {
+        return 0;
+    }
+    RaceTrackStartPointUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RaceTrackStartPointUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RaceTrackStartPointUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RaceTrackStartPointUtil__initFields(v_this);
+}
+fn RaceTrackStartPointUtil__new_0() -> i64 {
+    RaceTrackStartPointUtil__clinit();
+    v_this: i64 = jnew(jcid_RaceTrackStartPointUtil, jsize_RaceTrackStartPointUtil);
+    RaceTrackStartPointUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RaceTrackStartPointUtil__s_get_3__pOOI(i64 p_geographicMapInterface, i64 p_pathFindingInfo, i64 p_index) -> i64 {
+    RaceTrackStartPointUtil__clinit();
+    l_geographicMapInterface: i64 = p_geographicMapInterface;
+    l_pathFindingInfo: i64 = p_pathFindingInfo;
+    l_index: i64 = p_index;
+    l_list: i64 = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
+    if jexc != 0 {
+        return 0;
+    }
+    l_startPathFindingNode: i64 = jm_get_1__hI(l_list, l_index);
+    if jexc != 0 {
+        return 0;
+    }
+    l_geographicMapCellPosition: i64 = jgetf_geographicMapCellPosition(l_startPathFindingNode);
+    l_point: i64 = jm_getPoint_0(l_geographicMapCellPosition);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji(jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))));
+}
+

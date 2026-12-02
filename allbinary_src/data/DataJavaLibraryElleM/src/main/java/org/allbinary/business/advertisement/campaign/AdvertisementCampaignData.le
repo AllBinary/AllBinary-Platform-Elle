@@ -1,0 +1,60 @@
+// jpackage org.allbinary.business.advertisement.campaign
+// jclass AdvertisementCampaignData extends Object
+// jfield AdvertisementCampaignData NAME DESCRIPTION CONFIG
+let AdvertisementCampaignData__sinit: i64 = 0;
+let AdvertisementCampaignData__sv_instance: i64 = 0;
+fn AdvertisementCampaignData__sget_instance() -> i64 {
+    AdvertisementCampaignData__clinit();
+    return AdvertisementCampaignData__sv_instance;
+}
+fn AdvertisementCampaignData__sset_instance(i64 v_v) -> i64 {
+    AdvertisementCampaignData__clinit();
+    AdvertisementCampaignData__sv_instance = v_v;
+    return v_v;
+}
+fn AdvertisementCampaignData__clinit() -> i64 {
+    if AdvertisementCampaignData__sinit != 0 {
+        return 0;
+    }
+    AdvertisementCampaignData__sinit = 1;
+    Object__clinit();
+    AdvertisementCampaignData__sv_instance = AdvertisementCampaignData__new_0();
+    return 0;
+}
+fn AdvertisementCampaignData__initFields(i64 v_this) -> i64 {
+    AdvertisementCampaignData__uset_NAME(v_this, jr_str(jr_lit("ADVERTISEMENTCAMPAIGN_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementCampaignData__uset_DESCRIPTION(v_this, jr_str(jr_lit("ADVERTISEMENTCAMPAIGN_DESCRIPTION")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementCampaignData__uset_CONFIG(v_this, jr_str(jr_lit("ADVERTISEMENTCAMPAIGN_CONFIG")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvertisementCampaignData__s_getInstance_0() -> i64 {
+    AdvertisementCampaignData__clinit();
+    return AdvertisementCampaignData__sget_instance();
+}
+fn AdvertisementCampaignData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementCampaignData__initFields(v_this);
+    return 0;
+}
+fn AdvertisementCampaignData__new_0() -> i64 {
+    AdvertisementCampaignData__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementCampaignData, jsize_AdvertisementCampaignData);
+    AdvertisementCampaignData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,117 @@
+// jpackage org.allbinary.game.init
+// jclass DefaultGameInitializationListener extends Object implements GameInitializedListenerInterface
+// jfield DefaultGameInitializationListener logUtil swtJOGLProcessor firstTime
+let DefaultGameInitializationListener__sinit: i64 = 0;
+fn DefaultGameInitializationListener__clinit() -> i64 {
+    if DefaultGameInitializationListener__sinit != 0 {
+        return 0;
+    }
+    DefaultGameInitializationListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DefaultGameInitializationListener__initFields(i64 v_this) -> i64 {
+    DefaultGameInitializationListener__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DefaultGameInitializationListener__uset_swtJOGLProcessor(v_this, SWTJOGLProcessor__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DefaultGameInitializationListener__uset_firstTime(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultGameInitializationListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DefaultGameInitializationListener__initFields(v_this);
+    l_gameInitializedEventHandler: i64 = GameInitializedEventHandler__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeAllListeners_0(l_gameInitializedEventHandler);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultGameInitializationListener__new_0() -> i64 {
+    DefaultGameInitializationListener__clinit();
+    v_this: i64 = jnew(jcid_DefaultGameInitializationListener, jsize_DefaultGameInitializationListener);
+    DefaultGameInitializationListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DefaultGameInitializationListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(i64 v_this, i64 p_gameInitializedEvent) -> i64 {
+    l_gameInitializedEvent: i64 = p_gameInitializedEvent;
+    l_ON_GAME_INITIALIZED: i64 = jr_str(jr_lit("onGameInitialized"));
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    while true {
+        jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(v_this), jgetf_START(l_commonStrings), v_this, l_ON_GAME_INITIALIZED);
+        if jexc != 0 {
+            break;
+        }
+        while jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(v_this)))) {
+            jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(v_this), jgetf_UPDATE(l_commonStrings), v_this, l_ON_GAME_INITIALIZED);
+            if jexc != 0 {
+                break;
+            }
+            Thread__s_sleep_1__hI(20);
+            if jexc != 0 {
+                break;
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        jm_init_1__hI(FeatureResourceInitializationUtil__s_getInstance_0(), jm_getLevel_0(l_gameInitializedEvent));
+        if jexc != 0 {
+            break;
+        }
+        if jt(DefaultGameInitializationListener__uget_firstTime(v_this)) {
+            DefaultGameInitializationListener__uset_firstTime(v_this, 0);
+        } else {
+            jm_onSurfaceChanged_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(v_this));
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(DefaultGameInitializationListener__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, l_ON_GAME_INITIALIZED, l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

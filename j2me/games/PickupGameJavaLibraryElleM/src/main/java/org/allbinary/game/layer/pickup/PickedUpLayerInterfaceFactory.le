@@ -1,0 +1,48 @@
+// jpackage org.allbinary.game.layer.pickup
+// jclass PickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactoryBase
+// jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
+let PickedUpLayerInterfaceFactory__sinit: i64 = 0;
+fn PickedUpLayerInterfaceFactory__clinit() -> i64 {
+    if PickedUpLayerInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    PickedUpLayerInterfaceFactory__sinit = 1;
+    PickedUpLayerInterfaceFactoryBase__clinit();
+    return 0;
+}
+fn PickedUpLayerInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PickedUpLayerInterfaceFactory__init_3(i64 v_this, i64 p_pickeUpLayerType, i64 p_iconLayer, i64 p_animationInterface) -> i64 {
+    l_pickeUpLayerType: i64 = p_pickeUpLayerType;
+    l_iconLayer: i64 = p_iconLayer;
+    l_animationInterface: i64 = p_animationInterface;
+    PickedUpLayerInterfaceFactoryBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PickedUpLayerInterfaceFactory__initFields(v_this);
+    PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(v_this, l_pickeUpLayerType);
+    PickedUpLayerInterfaceFactory__uset_animationInterface(v_this, l_animationInterface);
+    PickedUpLayerInterfaceFactory__uset_iconLayer(v_this, l_iconLayer);
+    return 0;
+}
+fn PickedUpLayerInterfaceFactory__new_3(i64 p_pickeUpLayerType, i64 p_iconLayer, i64 p_animationInterface) -> i64 {
+    PickedUpLayerInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_PickedUpLayerInterfaceFactory, jsize_PickedUpLayerInterfaceFactory);
+    PickedUpLayerInterfaceFactory__init_3(v_this, p_pickeUpLayerType, p_iconLayer, p_animationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PickedUpLayerInterfaceFactory__m_getIconLayer_0(i64 v_this) -> i64 {
+    return PickedUpLayerInterfaceFactory__uget_iconLayer(v_this);
+}
+fn PickedUpLayerInterfaceFactory__m_getAnimationInterface_0(i64 v_this) -> i64 {
+    return PickedUpLayerInterfaceFactory__uget_animationInterface(v_this);
+}
+fn PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0(i64 v_this) -> i64 {
+    return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(v_this);
+}
+

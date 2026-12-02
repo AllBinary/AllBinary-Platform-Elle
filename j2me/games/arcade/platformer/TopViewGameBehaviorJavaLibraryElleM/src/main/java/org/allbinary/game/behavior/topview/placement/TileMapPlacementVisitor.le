@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.behavior.topview.placement
+// jclass TileMapPlacementVisitor extends Object
+let TileMapPlacementVisitor__sinit: i64 = 0;
+fn TileMapPlacementVisitor__clinit() -> i64 {
+    if TileMapPlacementVisitor__sinit != 0 {
+        return 0;
+    }
+    TileMapPlacementVisitor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TileMapPlacementVisitor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TileMapPlacementVisitor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TileMapPlacementVisitor__initFields(v_this);
+}
+fn TileMapPlacementVisitor__new_0() -> i64 {
+    TileMapPlacementVisitor__clinit();
+    v_this: i64 = jnew(jcid_TileMapPlacementVisitor, jsize_TileMapPlacementVisitor);
+    TileMapPlacementVisitor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TileMapPlacementVisitor__m_visit_2__pOA(i64 v_this, i64 p_lastMap, i64 p_mapData) -> i64 {
+    l_lastMap: i64 = p_lastMap;
+    l_mapData: i64 = p_mapData;
+    return 0;
+}
+

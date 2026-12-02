@@ -1,0 +1,54 @@
+// jpackage org.allbinary.android
+// jclass NullParcelable extends Object implements Parcelable
+let NullParcelable__sinit: i64 = 0;
+let NullParcelable__sv_NULL_PARCELABLE: i64 = 0;
+fn NullParcelable__sget_NULL_PARCELABLE() -> i64 {
+    NullParcelable__clinit();
+    return NullParcelable__sv_NULL_PARCELABLE;
+}
+fn NullParcelable__sset_NULL_PARCELABLE(i64 v_v) -> i64 {
+    NullParcelable__clinit();
+    NullParcelable__sv_NULL_PARCELABLE = v_v;
+    return v_v;
+}
+fn NullParcelable__clinit() -> i64 {
+    if NullParcelable__sinit != 0 {
+        return 0;
+    }
+    NullParcelable__sinit = 1;
+    Object__clinit();
+    NullParcelable__sv_NULL_PARCELABLE = NullParcelable__new_0();
+    return 0;
+}
+fn NullParcelable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullParcelable__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullParcelable__initFields(v_this);
+}
+fn NullParcelable__new_0() -> i64 {
+    NullParcelable__clinit();
+    v_this: i64 = jnew(jcid_NullParcelable, jsize_NullParcelable);
+    NullParcelable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullParcelable__m_describeContents_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullParcelable__m_writeToParcel_2__pOI(i64 v_this, i64 p_dest, i64 p_flags) -> i64 {
+    l_dest: i64 = p_dest;
+    l_flags: i64 = p_flags;
+    return 0;
+}
+

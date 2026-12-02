@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLThreadUtil extends Object
+let OpenGLThreadUtil__sinit: i64 = 0;
+let OpenGLThreadUtil__sv_instance: i64 = 0;
+fn OpenGLThreadUtil__sget_instance() -> i64 {
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sv_instance;
+}
+fn OpenGLThreadUtil__sset_instance(i64 v_v) -> i64 {
+    OpenGLThreadUtil__clinit();
+    OpenGLThreadUtil__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLThreadUtil__clinit() -> i64 {
+    if OpenGLThreadUtil__sinit != 0 {
+        return 0;
+    }
+    OpenGLThreadUtil__sinit = 1;
+    Object__clinit();
+    OpenGLThreadUtil__sv_instance = OpenGLThreadUtil__new_0();
+    return 0;
+}
+fn OpenGLThreadUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLThreadUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLThreadUtil__initFields(v_this);
+}
+fn OpenGLThreadUtil__new_0() -> i64 {
+    OpenGLThreadUtil__clinit();
+    v_this: i64 = jnew(jcid_OpenGLThreadUtil, jsize_OpenGLThreadUtil);
+    OpenGLThreadUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLThreadUtil__s_getInstance_0() -> i64 {
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sget_instance();
+}
+fn OpenGLThreadUtil__m_set_1__pO(i64 v_this, i64 p_glSurfaceView) -> i64 {
+    l_glSurfaceView: i64 = p_glSurfaceView;
+    return 0;
+}
+fn OpenGLThreadUtil__m_onPause_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLThreadUtil__m_onResume_0(i64 v_this) -> i64 {
+    return 0;
+}
+

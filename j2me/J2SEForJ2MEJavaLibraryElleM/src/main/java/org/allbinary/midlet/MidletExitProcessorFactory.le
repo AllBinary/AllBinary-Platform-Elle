@@ -1,0 +1,55 @@
+// jpackage org.allbinary.midlet
+// jclass MidletExitProcessorFactory extends Object
+let MidletExitProcessorFactory__sinit: i64 = 0;
+let MidletExitProcessorFactory__sv_instance: i64 = 0;
+fn MidletExitProcessorFactory__sget_instance() -> i64 {
+    MidletExitProcessorFactory__clinit();
+    return MidletExitProcessorFactory__sv_instance;
+}
+fn MidletExitProcessorFactory__sset_instance(i64 v_v) -> i64 {
+    MidletExitProcessorFactory__clinit();
+    MidletExitProcessorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn MidletExitProcessorFactory__clinit() -> i64 {
+    if MidletExitProcessorFactory__sinit != 0 {
+        return 0;
+    }
+    MidletExitProcessorFactory__sinit = 1;
+    Object__clinit();
+    MidletExitProcessorFactory__sv_instance = MidletExitProcessorFactory__new_0();
+    return 0;
+}
+fn MidletExitProcessorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MidletExitProcessorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MidletExitProcessorFactory__initFields(v_this);
+}
+fn MidletExitProcessorFactory__new_0() -> i64 {
+    MidletExitProcessorFactory__clinit();
+    v_this: i64 = jnew(jcid_MidletExitProcessorFactory, jsize_MidletExitProcessorFactory);
+    MidletExitProcessorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MidletExitProcessorFactory__s_getInstance_0() -> i64 {
+    MidletExitProcessorFactory__clinit();
+    return MidletExitProcessorFactory__sget_instance();
+}
+fn MidletExitProcessorFactory__m_getExitInstance_1__pO(i64 v_this, i64 p_midlet) -> i64 {
+    l_midlet: i64 = p_midlet;
+    if jt(jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())) {
+        return Processor__s_getInstance_0();
+    } else {
+        return MidletExitProcessor__new_1(l_midlet);
+    }
+    return 0;
+}
+

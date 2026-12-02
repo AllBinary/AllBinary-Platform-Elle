@@ -1,0 +1,54 @@
+// jpackage org.allbinary.logic.io
+// jclass BufferedLineReader extends Object
+// jfield BufferedLineReader tmpIn
+let BufferedLineReader__sinit: i64 = 0;
+fn BufferedLineReader__clinit() -> i64 {
+    if BufferedLineReader__sinit != 0 {
+        return 0;
+    }
+    BufferedLineReader__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BufferedLineReader__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BufferedLineReader__init_1(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BufferedLineReader__initFields(v_this);
+    BufferedLineReader__uset_tmpIn(v_this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BufferedLineReader__new_1(i64 p_file) -> i64 {
+    BufferedLineReader__clinit();
+    v_this: i64 = jnew(jcid_BufferedLineReader, jsize_BufferedLineReader);
+    BufferedLineReader__init_1(v_this, p_file);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BufferedLineReader__m_readUpToLines_1__pL(i64 v_this, i64 p_readAheadIndex) -> i64 {
+    l_readAheadIndex: i64 = p_readAheadIndex;
+    return 0;
+}
+fn BufferedLineReader__m_readLine_0(i64 v_this) -> i64 {
+    return jm_readLine_0(BufferedLineReader__uget_tmpIn(v_this));
+}
+fn BufferedLineReader__m_ready_0(i64 v_this) -> i64 {
+    return jm_ready_0(BufferedLineReader__uget_tmpIn(v_this));
+}
+fn BufferedLineReader__m_getSize_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn BufferedLineReader__m_getCurrent_0(i64 v_this) -> i64 {
+    return 0;
+}
+

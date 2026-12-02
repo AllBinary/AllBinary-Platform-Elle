@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.input
+// jclass ScrollMapLeftGameInputProcessor extends ScrollMapGameInputProcessor
+let ScrollMapLeftGameInputProcessor__sinit: i64 = 0;
+fn ScrollMapLeftGameInputProcessor__clinit() -> i64 {
+    if ScrollMapLeftGameInputProcessor__sinit != 0 {
+        return 0;
+    }
+    ScrollMapLeftGameInputProcessor__sinit = 1;
+    ScrollMapGameInputProcessor__clinit();
+    return 0;
+}
+fn ScrollMapLeftGameInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScrollMapLeftGameInputProcessor__init_1(i64 v_this, i64 p_scrollMapPlayerGameInput) -> i64 {
+    l_scrollMapPlayerGameInput: i64 = p_scrollMapPlayerGameInput;
+    ScrollMapGameInputProcessor__init_1(v_this, l_scrollMapPlayerGameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    ScrollMapLeftGameInputProcessor__initFields(v_this);
+    return 0;
+}
+fn ScrollMapLeftGameInputProcessor__new_1(i64 p_scrollMapPlayerGameInput) -> i64 {
+    ScrollMapLeftGameInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_ScrollMapLeftGameInputProcessor, jsize_ScrollMapLeftGameInputProcessor);
+    ScrollMapLeftGameInputProcessor__init_1(v_this, p_scrollMapPlayerGameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+    l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+    l_gameKeyEvent: i64 = p_gameKeyEvent;
+    jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

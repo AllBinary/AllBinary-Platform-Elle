@@ -1,0 +1,95 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonInput extends Input implements GameKeyEventSourceInterface
+// jfield TouchButtonInput logUtil gameKeyEventFactory TOUCH_BUTTON_SOURCE_ID gameKeyEvent
+let TouchButtonInput__sinit: i64 = 0;
+fn TouchButtonInput__clinit() -> i64 {
+    if TouchButtonInput__sinit != 0 {
+        return 0;
+    }
+    TouchButtonInput__sinit = 1;
+    Input__clinit();
+    return 0;
+}
+fn TouchButtonInput__initFields(i64 v_this) -> i64 {
+    TouchButtonInput__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonInput__uset_gameKeyEventFactory(v_this, GameKeyEventFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonInput__uset_TOUCH_BUTTON_SOURCE_ID(v_this, jgetf_TOUCH_BUTTON_SOURCE_ID(TouchButtonInput__uget_gameKeyEventFactory(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonInput__uset_gameKeyEvent(v_this, GameKeyEvent__sget_NONE());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchButtonInput__init_2(i64 v_this, i64 p_id, i64 p_name) -> i64 {
+    l_id: i64 = p_id;
+    l_name: i64 = p_name;
+    Input__init_2(v_this, l_id, l_name);
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonInput__initFields(v_this);
+    l_inputFactory: i64 = InputFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_2__hIO(l_inputFactory, jm_getId_0(v_this), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchButtonInput__new_2(i64 p_id, i64 p_name) -> i64 {
+    TouchButtonInput__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonInput, jsize_TouchButtonInput);
+    TouchButtonInput__init_2(v_this, p_id, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchButtonInput__m_update_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
+    l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+    while true {
+        l_gameKey: i64 = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(v_this));
+        if jexc != 0 {
+            break;
+        }
+        TouchButtonInput__uset_gameKeyEvent(v_this, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(v_this), v_this, l_gameKey));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_UPDATE(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchButtonInput__m_getSourceId_0(i64 v_this) -> i64 {
+    return TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(v_this);
+}
+fn TouchButtonInput__m_getGameKeyEvent_0(i64 v_this) -> i64 {
+    return TouchButtonInput__uget_gameKeyEvent(v_this);
+}
+

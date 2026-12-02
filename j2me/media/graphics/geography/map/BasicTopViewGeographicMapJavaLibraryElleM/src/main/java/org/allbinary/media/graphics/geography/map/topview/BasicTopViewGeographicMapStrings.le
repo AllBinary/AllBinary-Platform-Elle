@@ -1,0 +1,79 @@
+// jpackage org.allbinary.media.graphics.geography.map.topview
+// jclass BasicTopViewGeographicMapStrings extends Object
+// jfield BasicTopViewGeographicMapStrings DEFAULT OTHER WALL OFF_MAP FLOOR DOOR STAIRS_UP STAIRS_DOWN
+let BasicTopViewGeographicMapStrings__sinit: i64 = 0;
+let BasicTopViewGeographicMapStrings__sv_instance: i64 = 0;
+fn BasicTopViewGeographicMapStrings__sget_instance() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sv_instance;
+}
+fn BasicTopViewGeographicMapStrings__sset_instance(i64 v_v) -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = v_v;
+    return v_v;
+}
+fn BasicTopViewGeographicMapStrings__clinit() -> i64 {
+    if BasicTopViewGeographicMapStrings__sinit != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__sinit = 1;
+    Object__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = BasicTopViewGeographicMapStrings__new_0();
+    return 0;
+}
+fn BasicTopViewGeographicMapStrings__initFields(i64 v_this) -> i64 {
+    BasicTopViewGeographicMapStrings__uset_DEFAULT(v_this, jr_str(jr_lit("Default")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_OTHER(v_this, jr_str(jr_lit("Other")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_WALL(v_this, jr_str(jr_lit("Wall")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_OFF_MAP(v_this, jr_str(jr_lit("OffMap")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_FLOOR(v_this, jr_str(jr_lit("Floor")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_DOOR(v_this, jr_str(jr_lit("Door")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_UP(v_this, jr_str(jr_lit("StairsUp")));
+    if jexc != 0 {
+        return 0;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_DOWN(v_this, jr_str(jr_lit("StairsDown")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicTopViewGeographicMapStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicTopViewGeographicMapStrings__initFields(v_this);
+}
+fn BasicTopViewGeographicMapStrings__new_0() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    v_this: i64 = jnew(jcid_BasicTopViewGeographicMapStrings, jsize_BasicTopViewGeographicMapStrings);
+    BasicTopViewGeographicMapStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicTopViewGeographicMapStrings__s_getInstance_0() -> i64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sget_instance();
+}
+

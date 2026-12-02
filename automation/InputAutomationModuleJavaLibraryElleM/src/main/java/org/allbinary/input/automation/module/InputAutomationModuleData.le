@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.module
+// jclass InputAutomationModuleData extends Object
+let InputAutomationModuleData__sinit: i64 = 0;
+let InputAutomationModuleData__sv_NAME: i64 = 0;
+fn InputAutomationModuleData__sget_NAME() -> i64 {
+    InputAutomationModuleData__clinit();
+    return InputAutomationModuleData__sv_NAME;
+}
+fn InputAutomationModuleData__sset_NAME(i64 v_v) -> i64 {
+    InputAutomationModuleData__clinit();
+    InputAutomationModuleData__sv_NAME = v_v;
+    return v_v;
+}
+let InputAutomationModuleData__sv_MODULE_NAME_END: i64 = 0;
+fn InputAutomationModuleData__sget_MODULE_NAME_END() -> i64 {
+    InputAutomationModuleData__clinit();
+    return InputAutomationModuleData__sv_MODULE_NAME_END;
+}
+fn InputAutomationModuleData__sset_MODULE_NAME_END(i64 v_v) -> i64 {
+    InputAutomationModuleData__clinit();
+    InputAutomationModuleData__sv_MODULE_NAME_END = v_v;
+    return v_v;
+}
+fn InputAutomationModuleData__clinit() -> i64 {
+    if InputAutomationModuleData__sinit != 0 {
+        return 0;
+    }
+    InputAutomationModuleData__sinit = 1;
+    Object__clinit();
+    InputAutomationModuleData__sv_NAME = jr_str(jr_lit("INPUT_AUTOMATION_MODULE"));
+    InputAutomationModuleData__sv_MODULE_NAME_END = jr_str(jr_lit(" Module"));
+    return 0;
+}
+fn InputAutomationModuleData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputAutomationModuleData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputAutomationModuleData__initFields(v_this);
+    return 0;
+}
+fn InputAutomationModuleData__new_0() -> i64 {
+    InputAutomationModuleData__clinit();
+    v_this: i64 = jnew(jcid_InputAutomationModuleData, jsize_InputAutomationModuleData);
+    InputAutomationModuleData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,61 @@
+// jpackage org.allbinary.business.init.db
+// jclass HistoryDbInitInfo extends DbInitInfo
+let HistoryDbInitInfo__sinit: i64 = 0;
+let HistoryDbInitInfo__sv_INITFILE: i64 = 0;
+fn HistoryDbInitInfo__sget_INITFILE() -> i64 {
+    HistoryDbInitInfo__clinit();
+    return HistoryDbInitInfo__sv_INITFILE;
+}
+fn HistoryDbInitInfo__sset_INITFILE(i64 v_v) -> i64 {
+    HistoryDbInitInfo__clinit();
+    HistoryDbInitInfo__sv_INITFILE = v_v;
+    return v_v;
+}
+fn HistoryDbInitInfo__clinit() -> i64 {
+    if HistoryDbInitInfo__sinit != 0 {
+        return 0;
+    }
+    HistoryDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    HistoryDbInitInfo__sv_INITFILE = jr_str(jr_lit("historydbinitdata.dat"));
+    return 0;
+}
+fn HistoryDbInitInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HistoryDbInitInfo__init_0(i64 v_this) -> i64 {
+    DbInitInfo__init_2(v_this, HistoryDbInitInfo__uget_INITFILE(v_this), 1);
+    if jexc != 0 {
+        return 0;
+    }
+    HistoryDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn HistoryDbInitInfo__new_0() -> i64 {
+    HistoryDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
+    HistoryDbInitInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HistoryDbInitInfo__init_1(i64 v_this, i64 p_read) -> i64 {
+    l_read: i64 = p_read;
+    DbInitInfo__init_2(v_this, HistoryDbInitInfo__uget_INITFILE(v_this), l_read);
+    if jexc != 0 {
+        return 0;
+    }
+    HistoryDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn HistoryDbInitInfo__new_1(i64 p_read) -> i64 {
+    HistoryDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_HistoryDbInitInfo, jsize_HistoryDbInitInfo);
+    HistoryDbInitInfo__init_1(v_this, p_read);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

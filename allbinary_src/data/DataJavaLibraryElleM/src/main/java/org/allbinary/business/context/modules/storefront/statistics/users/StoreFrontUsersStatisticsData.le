@@ -1,0 +1,56 @@
+// jpackage org.allbinary.business.context.modules.storefront.statistics.users
+// jclass StoreFrontUsersStatisticsData extends Object
+// jfield StoreFrontUsersStatisticsData NAME NUMBEROFUSERS
+let StoreFrontUsersStatisticsData__sinit: i64 = 0;
+let StoreFrontUsersStatisticsData__sv_instance: i64 = 0;
+fn StoreFrontUsersStatisticsData__sget_instance() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    return StoreFrontUsersStatisticsData__sv_instance;
+}
+fn StoreFrontUsersStatisticsData__sset_instance(i64 v_v) -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = v_v;
+    return v_v;
+}
+fn StoreFrontUsersStatisticsData__clinit() -> i64 {
+    if StoreFrontUsersStatisticsData__sinit != 0 {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontUsersStatisticsData__sv_instance = StoreFrontUsersStatisticsData__new_0();
+    return 0;
+}
+fn StoreFrontUsersStatisticsData__initFields(i64 v_this) -> i64 {
+    StoreFrontUsersStatisticsData__uset_NAME(v_this, jr_str(jr_lit("STOREFRONT_USERS_STATISTICS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__uset_NUMBEROFUSERS(v_this, jr_str(jr_lit("STOREFRONT_USERS_STATISTICS_NUMBER_OF_USERS")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreFrontUsersStatisticsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontUsersStatisticsData__initFields(v_this);
+    return 0;
+}
+fn StoreFrontUsersStatisticsData__new_0() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    v_this: i64 = jnew(jcid_StoreFrontUsersStatisticsData, jsize_StoreFrontUsersStatisticsData);
+    StoreFrontUsersStatisticsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StoreFrontUsersStatisticsData__s_getInstance_0() -> i64 {
+    StoreFrontUsersStatisticsData__clinit();
+    return StoreFrontUsersStatisticsData__sget_instance();
+}
+

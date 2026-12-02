@@ -1,0 +1,42 @@
+// jpackage org.allbinary.logic.control.crypt
+// jclass Encoder extends Object
+let Encoder__sinit: i64 = 0;
+fn Encoder__clinit() -> i64 {
+    if Encoder__sinit != 0 {
+        return 0;
+    }
+    Encoder__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Encoder__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Encoder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Encoder__initFields(v_this);
+    return 0;
+}
+fn Encoder__new_0() -> i64 {
+    Encoder__clinit();
+    v_this: i64 = jnew(jcid_Encoder, jsize_Encoder);
+    Encoder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Encoder__s_encode_1__pA(i64 p_value) -> i64 {
+    Encoder__clinit();
+    l_value: i64 = p_value;
+    return 0;
+}
+fn Encoder__s_decode_1__pS(i64 p_value) -> i64 {
+    Encoder__clinit();
+    l_value: i64 = p_value;
+    return 0;
+}
+

@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPElle</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPElle</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryElleM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryElleM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryElleM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryElleM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryElleM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryElleM</module>-->
+        <module>../j2me/PCResourceLibraryElleM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryElleM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryElleM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryElleM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryElleM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryElleM</module>
+        -->
+    </modules>
+
+</project>
+

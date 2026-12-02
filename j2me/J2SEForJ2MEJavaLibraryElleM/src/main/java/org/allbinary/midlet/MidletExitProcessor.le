@@ -1,0 +1,42 @@
+// jpackage org.allbinary.midlet
+// jclass MidletExitProcessor extends Processor
+// jfield MidletExitProcessor midlet
+let MidletExitProcessor__sinit: i64 = 0;
+fn MidletExitProcessor__clinit() -> i64 {
+    if MidletExitProcessor__sinit != 0 {
+        return 0;
+    }
+    MidletExitProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+}
+fn MidletExitProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MidletExitProcessor__init_1(i64 v_this, i64 p_midlet) -> i64 {
+    l_midlet: i64 = p_midlet;
+    Processor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MidletExitProcessor__initFields(v_this);
+    MidletExitProcessor__uset_midlet(v_this, l_midlet);
+    return 0;
+}
+fn MidletExitProcessor__new_1(i64 p_midlet) -> i64 {
+    MidletExitProcessor__clinit();
+    v_this: i64 = jnew(jcid_MidletExitProcessor, jsize_MidletExitProcessor);
+    MidletExitProcessor__init_1(v_this, p_midlet);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MidletExitProcessor__m_process_0(i64 v_this) -> i64 {
+    System__s_exit_1__hI(0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

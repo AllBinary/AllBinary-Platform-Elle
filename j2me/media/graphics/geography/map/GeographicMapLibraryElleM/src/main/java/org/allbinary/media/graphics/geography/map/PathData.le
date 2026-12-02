@@ -1,0 +1,51 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass PathData extends Object
+// jfield PathData OFFSET
+let PathData__sinit: i64 = 0;
+let PathData__sv_instance: i64 = 0;
+fn PathData__sget_instance() -> i64 {
+    PathData__clinit();
+    return PathData__sv_instance;
+}
+fn PathData__sset_instance(i64 v_v) -> i64 {
+    PathData__clinit();
+    PathData__sv_instance = v_v;
+    return v_v;
+}
+fn PathData__clinit() -> i64 {
+    if PathData__sinit != 0 {
+        return 0;
+    }
+    PathData__sinit = 1;
+    Object__clinit();
+    PathData__sv_instance = PathData__new_0();
+    return 0;
+}
+fn PathData__initFields(i64 v_this) -> i64 {
+    PathData__uset_OFFSET(v_this, 400);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PathData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PathData__initFields(v_this);
+}
+fn PathData__new_0() -> i64 {
+    PathData__clinit();
+    v_this: i64 = jnew(jcid_PathData, jsize_PathData);
+    PathData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PathData__s_getInstance_0() -> i64 {
+    PathData__clinit();
+    return PathData__sget_instance();
+}
+

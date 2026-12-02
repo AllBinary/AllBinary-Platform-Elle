@@ -1,0 +1,50 @@
+// jpackage org.allbinary.graphics.displayable.screen
+// jclass DisplayPointScalar extends Object
+let DisplayPointScalar__sinit: i64 = 0;
+let DisplayPointScalar__sv_instance: i64 = 0;
+fn DisplayPointScalar__sget_instance() -> i64 {
+    DisplayPointScalar__clinit();
+    return DisplayPointScalar__sv_instance;
+}
+fn DisplayPointScalar__sset_instance(i64 v_v) -> i64 {
+    DisplayPointScalar__clinit();
+    DisplayPointScalar__sv_instance = v_v;
+    return v_v;
+}
+fn DisplayPointScalar__clinit() -> i64 {
+    if DisplayPointScalar__sinit != 0 {
+        return 0;
+    }
+    DisplayPointScalar__sinit = 1;
+    Object__clinit();
+    DisplayPointScalar__sv_instance = DisplayPointScalar__new_0();
+    return 0;
+}
+fn DisplayPointScalar__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DisplayPointScalar__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DisplayPointScalar__initFields(v_this);
+}
+fn DisplayPointScalar__new_0() -> i64 {
+    DisplayPointScalar__clinit();
+    v_this: i64 = jnew(jcid_DisplayPointScalar, jsize_DisplayPointScalar);
+    DisplayPointScalar__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DisplayPointScalar__s_getInstance_0() -> i64 {
+    DisplayPointScalar__clinit();
+    return DisplayPointScalar__sget_instance();
+}
+fn DisplayPointScalar__m_process_1__pO(i64 v_this, i64 p_point) -> i64 {
+    l_point: i64 = p_point;
+    return l_point;
+}
+

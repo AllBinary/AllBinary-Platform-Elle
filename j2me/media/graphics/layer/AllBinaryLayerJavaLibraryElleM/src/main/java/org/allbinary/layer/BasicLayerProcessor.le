@@ -1,0 +1,73 @@
+// jpackage org.allbinary.layer
+// jclass BasicLayerProcessor extends Object
+// jfield BasicLayerProcessor logUtil list
+let BasicLayerProcessor__sinit: i64 = 0;
+let BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR: i64 = 0;
+fn BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR() -> i64 {
+    BasicLayerProcessor__clinit();
+    return BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR;
+}
+fn BasicLayerProcessor__sset_NULL_LAYER_PROCESSOR(i64 v_v) -> i64 {
+    BasicLayerProcessor__clinit();
+    BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = v_v;
+    return v_v;
+}
+fn BasicLayerProcessor__clinit() -> i64 {
+    if BasicLayerProcessor__sinit != 0 {
+        return 0;
+    }
+    BasicLayerProcessor__sinit = 1;
+    Object__clinit();
+    BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = BasicLayerProcessor__new_0();
+    return 0;
+}
+fn BasicLayerProcessor__initFields(i64 v_this) -> i64 {
+    BasicLayerProcessor__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    BasicLayerProcessor__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicLayerProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicLayerProcessor__initFields(v_this);
+    return 0;
+}
+fn BasicLayerProcessor__new_0() -> i64 {
+    BasicLayerProcessor__clinit();
+    v_this: i64 = jnew(jcid_BasicLayerProcessor, jsize_BasicLayerProcessor);
+    BasicLayerProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicLayerProcessor__m_add_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    if jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(v_this), l_layerInterface))) {
+        jm_add_1__hO(BasicLayerProcessor__uget_list(v_this), l_layerInterface);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn BasicLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BasicLayerProcessor__m_getList_0(i64 v_this) -> i64 {
+    return BasicLayerProcessor__uget_list(v_this);
+}
+

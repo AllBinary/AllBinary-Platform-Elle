@@ -1,0 +1,42 @@
+// jpackage org.allbinary.business.advertisement.image
+// jclass AdvertisementImage extends Object implements AdvertisementImageInterface
+// jfield AdvertisementImage imageFileName imageUrl constraint
+let AdvertisementImage__sinit: i64 = 0;
+fn AdvertisementImage__clinit() -> i64 {
+    if AdvertisementImage__sinit != 0 {
+        return 0;
+    }
+    AdvertisementImage__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AdvertisementImage__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdvertisementImage__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementImage__initFields(v_this);
+    return 0;
+}
+fn AdvertisementImage__new_0() -> i64 {
+    AdvertisementImage__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementImage, jsize_AdvertisementImage);
+    AdvertisementImage__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdvertisementImage__m_getFileName_0(i64 v_this) -> i64 {
+    return AdvertisementImage__uget_imageFileName(v_this);
+}
+fn AdvertisementImage__m_getUrl_0(i64 v_this) -> i64 {
+    return AdvertisementImage__uget_imageUrl(v_this);
+}
+fn AdvertisementImage__m_getTwoDimensionalConstraint_0(i64 v_this) -> i64 {
+    return AdvertisementImage__uget_constraint(v_this);
+}
+

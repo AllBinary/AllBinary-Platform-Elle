@@ -1,0 +1,72 @@
+// jpackage org.allbinary.game.combat.destroy.event
+// jclass DestroyEventCircularStaticPool extends Object
+// jfield DestroyEventCircularStaticPool EVENT_POOL
+let DestroyEventCircularStaticPool__sinit: i64 = 0;
+let DestroyEventCircularStaticPool__sv_instance: i64 = 0;
+fn DestroyEventCircularStaticPool__sget_instance() -> i64 {
+    DestroyEventCircularStaticPool__clinit();
+    return DestroyEventCircularStaticPool__sv_instance;
+}
+fn DestroyEventCircularStaticPool__sset_instance(i64 v_v) -> i64 {
+    DestroyEventCircularStaticPool__clinit();
+    DestroyEventCircularStaticPool__sv_instance = v_v;
+    return v_v;
+}
+fn DestroyEventCircularStaticPool__clinit() -> i64 {
+    if DestroyEventCircularStaticPool__sinit != 0 {
+        return 0;
+    }
+    DestroyEventCircularStaticPool__sinit = 1;
+    Object__clinit();
+    DestroyEventCircularStaticPool__sv_instance = DestroyEventCircularStaticPool__new_0();
+    return 0;
+}
+fn DestroyEventCircularStaticPool__initFields(i64 v_this) -> i64 {
+    DestroyEventCircularStaticPool__uset_EVENT_POOL(v_this, AllBinaryEventCircularPool__new_1(20));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DestroyEventCircularStaticPool__s_getInstance_0() -> i64 {
+    DestroyEventCircularStaticPool__clinit();
+    return DestroyEventCircularStaticPool__sget_instance();
+}
+fn DestroyEventCircularStaticPool__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DestroyEventCircularStaticPool__initFields(v_this);
+    return 0;
+}
+fn DestroyEventCircularStaticPool__new_0() -> i64 {
+    DestroyEventCircularStaticPool__clinit();
+    v_this: i64 = jnew(jcid_DestroyEventCircularStaticPool, jsize_DestroyEventCircularStaticPool);
+    DestroyEventCircularStaticPool__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DestroyEventCircularStaticPool__m_init_1__pO(i64 v_this, i64 p_combatGameCanvas) -> i64 {
+    l_combatGameCanvas: i64 = p_combatGameCanvas;
+    jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(v_this), DestroyEventFactory__new_1(l_combatGameCanvas));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_destroyedEvent: i64 = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_destroyedEvent, l_layerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_destroyedEvent;
+}
+

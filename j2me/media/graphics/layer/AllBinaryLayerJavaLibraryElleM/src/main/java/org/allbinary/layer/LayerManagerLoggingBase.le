@@ -1,0 +1,53 @@
+// jpackage org.allbinary.layer
+// jclass LayerManagerLoggingBase extends Object
+let LayerManagerLoggingBase__sinit: i64 = 0;
+fn LayerManagerLoggingBase__clinit() -> i64 {
+    if LayerManagerLoggingBase__sinit != 0 {
+        return 0;
+    }
+    LayerManagerLoggingBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LayerManagerLoggingBase__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LayerManagerLoggingBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LayerManagerLoggingBase__initFields(v_this);
+}
+fn LayerManagerLoggingBase__new_0() -> i64 {
+    LayerManagerLoggingBase__clinit();
+    v_this: i64 = jnew(jcid_LayerManagerLoggingBase, jsize_LayerManagerLoggingBase);
+    LayerManagerLoggingBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LayerManagerLoggingBase__m_append_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    return 0;
+}
+fn LayerManagerLoggingBase__m_appendAt_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_index) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_index: i64 = p_index;
+    return 0;
+}
+fn LayerManagerLoggingBase__m_remove_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    return 0;
+}
+fn LayerManagerLoggingBase__m_removeResult_3__pOOZ(i64 v_this, i64 p_layerManager, i64 p_layerInterface, i64 p_result) -> i64 {
+    l_layerManager: i64 = p_layerManager;
+    l_layerInterface: i64 = p_layerInterface;
+    l_result: i64 = p_result;
+    return 0;
+}
+fn LayerManagerLoggingBase__m_clear_0(i64 v_this) -> i64 {
+    return 0;
+}
+

@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.customer.wholesale
+// jclass WholesaleUserFactory extends Object implements UserFactoryInterface
+let WholesaleUserFactory__sinit: i64 = 0;
+fn WholesaleUserFactory__clinit() -> i64 {
+    if WholesaleUserFactory__sinit != 0 {
+        return 0;
+    }
+    WholesaleUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn WholesaleUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WholesaleUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WholesaleUserFactory__initFields(v_this);
+    return 0;
+}
+fn WholesaleUserFactory__new_0() -> i64 {
+    WholesaleUserFactory__clinit();
+    v_this: i64 = jnew(jcid_WholesaleUserFactory, jsize_WholesaleUserFactory);
+    WholesaleUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WholesaleUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return WholesaleUser__new_0();
+}
+fn WholesaleUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return WholesaleUser__new_1(l_hashMap);
+}
+

@@ -1,0 +1,52 @@
+// jpackage org.allbinary.logic.visual.dhtml.html
+// jclass HtmlTags extends Object
+// jfield HtmlTags htmlTagVector
+let HtmlTags__sinit: i64 = 0;
+fn HtmlTags__clinit() -> i64 {
+    if HtmlTags__sinit != 0 {
+        return 0;
+    }
+    HtmlTags__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn HtmlTags__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn HtmlTags__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlTags__initFields(v_this);
+    HtmlTags__uset_htmlTagVector(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlTags__new_0() -> i64 {
+    HtmlTags__clinit();
+    v_this: i64 = jnew(jcid_HtmlTags, jsize_HtmlTags);
+    HtmlTags__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlTags__m_get_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jm_get_1__hI(HtmlTags__uget_htmlTagVector(v_this), l_index);
+}
+fn HtmlTags__m_add_1__pO(i64 v_this, i64 p_htmlTag) -> i64 {
+    l_htmlTag: i64 = p_htmlTag;
+    jm_add_1__hO(HtmlTags__uget_htmlTagVector(v_this), l_htmlTag);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlTags__m_size_0(i64 v_this) -> i64 {
+    return jm_size_0(HtmlTags__uget_htmlTagVector(v_this));
+}
+

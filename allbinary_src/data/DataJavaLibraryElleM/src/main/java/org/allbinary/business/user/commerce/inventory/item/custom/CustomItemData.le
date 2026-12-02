@@ -1,0 +1,42 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.custom
+// jclass CustomItemData extends Object
+let CustomItemData__sinit: i64 = 0;
+let CustomItemData__sv_PACKAGE: i64 = 0;
+fn CustomItemData__sget_PACKAGE() -> i64 {
+    CustomItemData__clinit();
+    return CustomItemData__sv_PACKAGE;
+}
+fn CustomItemData__sset_PACKAGE(i64 v_v) -> i64 {
+    CustomItemData__clinit();
+    CustomItemData__sv_PACKAGE = v_v;
+    return v_v;
+}
+fn CustomItemData__clinit() -> i64 {
+    if CustomItemData__sinit != 0 {
+        return 0;
+    }
+    CustomItemData__sinit = 1;
+    Object__clinit();
+    CustomItemData__sv_PACKAGE = jr_str(jr_lit("CUSTOMITEM_PACKAGE"));
+    return 0;
+}
+fn CustomItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CustomItemData__initFields(v_this);
+}
+fn CustomItemData__new_0() -> i64 {
+    CustomItemData__clinit();
+    v_this: i64 = jnew(jcid_CustomItemData, jsize_CustomItemData);
+    CustomItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,77 @@
+// jpackage org.allbinary.input.media.image.capture
+// jclass ScreenScavangerRobot extends Object
+// jfield ScreenScavangerRobot logUtil commonStrings
+let ScreenScavangerRobot__sinit: i64 = 0;
+fn ScreenScavangerRobot__clinit() -> i64 {
+    if ScreenScavangerRobot__sinit != 0 {
+        return 0;
+    }
+    ScreenScavangerRobot__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ScreenScavangerRobot__initFields(i64 v_this) -> i64 {
+    ScreenScavangerRobot__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ScreenScavangerRobot__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ScreenScavangerRobot__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ScreenScavangerRobot__initFields(v_this);
+    return 0;
+}
+fn ScreenScavangerRobot__new_0() -> i64 {
+    ScreenScavangerRobot__clinit();
+    v_this: i64 = jnew(jcid_ScreenScavangerRobot, jsize_ScreenScavangerRobot);
+    ScreenScavangerRobot__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ScreenScavangerRobot__m_getScreenAsBufferedImages_0(i64 v_this) -> i64 {
+    jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(v_this), jgetf_START(ScreenScavangerRobot__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("getScreenAsBufferedImages")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_dimScreenSize: i64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_rectScreenSize: i64 = Rectangle__new_1(l_dimScreenSize);
+    if jexc != 0 {
+        return 0;
+    }
+    l_robotHashtable: i64 = jm_get_0(InputRobotFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    l_bufferedImageArray: i64 = jr_newArray(1);
+    if jexc != 0 {
+        return 0;
+    }
+    l_index: i64 = 0;
+    l_inputRobotInterface: i64 = jm_get_1__hS(l_robotHashtable, jr_str(jr_lit("Java Robot")));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO(l_inputRobotInterface, l_rectScreenSize));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(v_this), jr_str(jr_lit("Finish")), v_this, jr_str(jr_lit("getScreenAsBufferedImages")));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_bufferedImageArray;
+}
+

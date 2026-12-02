@@ -1,0 +1,55 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass MotionEventCircularPool extends Object
+// jfield MotionEventCircularPool MIN eventPool
+let MotionEventCircularPool__sinit: i64 = 0;
+fn MotionEventCircularPool__clinit() -> i64 {
+    if MotionEventCircularPool__sinit != 0 {
+        return 0;
+    }
+    MotionEventCircularPool__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn MotionEventCircularPool__initFields(i64 v_this) -> i64 {
+    MotionEventCircularPool__uset_MIN(v_this, jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    MotionEventCircularPool__uset_eventPool(v_this, AllBinaryEventCircularPool__new_1(ji(ji(jgetf_MAX(InputFactory__s_getInstance_0()) - 1) - MotionEventCircularPool__uget_MIN(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MotionEventCircularPool__s_createPool_1__pI(i64 p_id) -> i64 {
+    MotionEventCircularPool__clinit();
+    l_id: i64 = p_id;
+    return MotionEventCircularPool__new_1(l_id);
+}
+fn MotionEventCircularPool__init_1(i64 v_this, i64 p_id) -> i64 {
+    l_id: i64 = p_id;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MotionEventCircularPool__initFields(v_this);
+    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(v_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(v_this), l_id));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MotionEventCircularPool__new_1(i64 p_id) -> i64 {
+    MotionEventCircularPool__clinit();
+    v_this: i64 = jnew(jcid_MotionEventCircularPool, jsize_MotionEventCircularPool);
+    MotionEventCircularPool__init_1(v_this, p_id);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MotionEventCircularPool__m_getInstance_1__pO(i64 v_this, i64 p_motionGestureInput) -> i64 {
+    l_motionGestureInput: i64 = p_motionGestureInput;
+    return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(v_this), ji(jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(v_this)));
+}
+

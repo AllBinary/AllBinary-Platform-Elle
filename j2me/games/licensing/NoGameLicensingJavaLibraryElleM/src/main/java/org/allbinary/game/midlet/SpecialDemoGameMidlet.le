@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.midlet
+// jclass SpecialDemoGameMidlet extends DemoGameMidlet
+let SpecialDemoGameMidlet__sinit: i64 = 0;
+fn SpecialDemoGameMidlet__clinit() -> i64 {
+    if SpecialDemoGameMidlet__sinit != 0 {
+        return 0;
+    }
+    SpecialDemoGameMidlet__sinit = 1;
+    DemoGameMidlet__clinit();
+    return 0;
+}
+fn SpecialDemoGameMidlet__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialDemoGameMidlet__init_4(i64 v_this, i64 p_clientInformationFactory, i64 p_licenseLoadingType, i64 p_demoSetupFactory, i64 p_licenseCheckRunnableFactory) -> i64 {
+    l_clientInformationFactory: i64 = p_clientInformationFactory;
+    l_licenseLoadingType: i64 = p_licenseLoadingType;
+    l_demoSetupFactory: i64 = p_demoSetupFactory;
+    l_licenseCheckRunnableFactory: i64 = p_licenseCheckRunnableFactory;
+    DemoGameMidlet__init_1(v_this, l_clientInformationFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    SpecialDemoGameMidlet__initFields(v_this);
+    return 0;
+}
+fn SpecialDemoGameMidlet__new_4(i64 p_clientInformationFactory, i64 p_licenseLoadingType, i64 p_demoSetupFactory, i64 p_licenseCheckRunnableFactory) -> i64 {
+    SpecialDemoGameMidlet__clinit();
+    v_this: i64 = jnew(jcid_SpecialDemoGameMidlet, jsize_SpecialDemoGameMidlet);
+    SpecialDemoGameMidlet__init_4(v_this, p_clientInformationFactory, p_licenseLoadingType, p_demoSetupFactory, p_licenseCheckRunnableFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SpecialDemoGameMidlet__m_initView_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialDemoGameMidlet__m_preInit_0(i64 v_this) -> i64 {
+    jm_init_0(LicenseServerInitFileUtil__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

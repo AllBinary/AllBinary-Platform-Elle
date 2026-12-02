@@ -1,0 +1,104 @@
+// jpackage org.allbinary.game.layer.special
+// jclass AnalogInputBuilder extends Object
+let AnalogInputBuilder__sinit: i64 = 0;
+let AnalogInputBuilder__sv_instance: i64 = 0;
+fn AnalogInputBuilder__sget_instance() -> i64 {
+    AnalogInputBuilder__clinit();
+    return AnalogInputBuilder__sv_instance;
+}
+fn AnalogInputBuilder__sset_instance(i64 v_v) -> i64 {
+    AnalogInputBuilder__clinit();
+    AnalogInputBuilder__sv_instance = v_v;
+    return v_v;
+}
+fn AnalogInputBuilder__clinit() -> i64 {
+    if AnalogInputBuilder__sinit != 0 {
+        return 0;
+    }
+    AnalogInputBuilder__sinit = 1;
+    Object__clinit();
+    AnalogInputBuilder__sv_instance = AnalogInputBuilder__new_0();
+    return 0;
+}
+fn AnalogInputBuilder__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AnalogInputBuilder__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AnalogInputBuilder__initFields(v_this);
+}
+fn AnalogInputBuilder__new_0() -> i64 {
+    AnalogInputBuilder__clinit();
+    v_this: i64 = jnew(jcid_AnalogInputBuilder, jsize_AnalogInputBuilder);
+    AnalogInputBuilder__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnalogInputBuilder__s_getInstance_0() -> i64 {
+    AnalogInputBuilder__clinit();
+    return AnalogInputBuilder__sget_instance();
+}
+fn AnalogInputBuilder__m_disable_2__pAO(i64 v_this, i64 p_inputProcessorArray, i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    l_inputProcessorArray: i64 = p_inputProcessorArray;
+    l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), Special1GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), Special3GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnalogInputBuilder__m_enable_2__pAO(i64 v_this, i64 p_inputProcessorArray, i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    l_inputProcessorArray: i64 = p_inputProcessorArray;
+    l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialAnalogDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialAnalogRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialAnalogLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), SpecialAnalogLeftTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), SpecialAnalogRightTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

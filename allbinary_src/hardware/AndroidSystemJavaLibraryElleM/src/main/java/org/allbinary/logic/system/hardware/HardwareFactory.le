@@ -1,0 +1,92 @@
+// jpackage org.allbinary.logic.system.hardware
+// jclass HardwareFactory extends Object
+// jfield HardwareFactory logUtil tsUtil
+let HardwareFactory__sinit: i64 = 0;
+let HardwareFactory__sv_instance: i64 = 0;
+fn HardwareFactory__sget_instance() -> i64 {
+    HardwareFactory__clinit();
+    return HardwareFactory__sv_instance;
+}
+fn HardwareFactory__sset_instance(i64 v_v) -> i64 {
+    HardwareFactory__clinit();
+    HardwareFactory__sv_instance = v_v;
+    return v_v;
+}
+fn HardwareFactory__clinit() -> i64 {
+    if HardwareFactory__sinit != 0 {
+        return 0;
+    }
+    HardwareFactory__sinit = 1;
+    Object__clinit();
+    HardwareFactory__sv_instance = HardwareFactory__new_0();
+    return 0;
+}
+fn HardwareFactory__initFields(i64 v_this) -> i64 {
+    HardwareFactory__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    HardwareFactory__uset_tsUtil(v_this, TsUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HardwareFactory__s_getInstance_0() -> i64 {
+    HardwareFactory__clinit();
+    return HardwareFactory__sget_instance();
+}
+fn HardwareFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HardwareFactory__initFields(v_this);
+    return 0;
+}
+fn HardwareFactory__new_0() -> i64 {
+    HardwareFactory__clinit();
+    v_this: i64 = jnew(jcid_HardwareFactory, jsize_HardwareFactory);
+    HardwareFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HardwareFactory__m_getInstance_1__pO(i64 v_this, i64 p_os) -> i64 {
+    l_os: i64 = p_os;
+    while true {
+        l_operatingSystems: i64 = OperatingSystems__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        if jt(jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(v_this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) == 0) {
+            return AndroidHardware__new_0();
+        } else if jt(jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(v_this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) == 0) {
+            return AndroidHardware__new_0();
+        }
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("No Hardware Imp for: ")), jm_getName_0(l_os))));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(HardwareFactory__uget_logUtil(v_this), jr_str(jr_lit("Ignoring Exception Returning NoHardware")), v_this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        return NoHardware__new_0();
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,262 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.option
+// jclass BasicOptionItemData extends Object
+let BasicOptionItemData__sinit: i64 = 0;
+let BasicOptionItemData__sv_OPTION_ONE_TITLE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_TITLE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TITLE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_TITLE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TITLE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_DEFAULT_OPTION_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_DEFAULT_OPTION_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_DEFAULT_OPTION_ITEM;
+}
+fn BasicOptionItemData__sset_DEFAULT_OPTION_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_DEFAULT_OPTION_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_DEFAULT_OPTION_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_DEFAULT_OPTION_VALUE;
+}
+fn BasicOptionItemData__sset_DEFAULT_OPTION_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_ONE_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_ONE_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_TWO_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_TWO_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_THREE_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_THREE_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_FOUR_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_FOUR_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_FIVE_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_FIVE_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_SIX_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_SIX_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_SEVEN_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_SEVEN_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_EIGHT_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_EIGHT_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_NINE_ITEM(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = v_v;
+    return v_v;
+}
+let BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE: i64 = 0;
+fn BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE() -> i64 {
+    BasicOptionItemData__clinit();
+    return BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE;
+}
+fn BasicOptionItemData__sset_OPTION_ONE_NINE_VALUE(i64 v_v) -> i64 {
+    BasicOptionItemData__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = v_v;
+    return v_v;
+}
+fn BasicOptionItemData__clinit() -> i64 {
+    if BasicOptionItemData__sinit != 0 {
+        return 0;
+    }
+    BasicOptionItemData__sinit = 1;
+    Object__clinit();
+    BasicOptionItemData__sv_OPTION_ONE_TITLE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_TITLE"));
+    BasicOptionItemData__sv_DEFAULT_OPTION_ITEM = jr_str(jr_lit("BASICOPTIONITEM_DEFAULT_OPTION_ITEM"));
+    BasicOptionItemData__sv_DEFAULT_OPTION_VALUE = jr_str(jr_lit("BASICOPTIONITEM_DEFAULT_OPTION_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_ONE_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_ONE_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_ONE_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_ONE_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_TWO_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_TWO_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_TWO_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_TWO_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_THREE_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_THREE_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_THREE_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_THREE_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_FOUR_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_FOUR_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_FOUR_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_FIVE_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_FIVE_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_FIVE_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_SIX_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_SIX_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_SIX_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_SIX_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_SEVEN_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_SEVEN_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_SEVEN_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_EIGHT_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_EIGHT_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_EIGHT_VALUE"));
+    BasicOptionItemData__sv_OPTION_ONE_NINE_ITEM = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_NINE_ITEM"));
+    BasicOptionItemData__sv_OPTION_ONE_NINE_VALUE = jr_str(jr_lit("BASICOPTIONITEM_OPTION_ONE_NINE_VALUE"));
+    return 0;
+}
+fn BasicOptionItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicOptionItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BasicOptionItemData__initFields(v_this);
+}
+fn BasicOptionItemData__new_0() -> i64 {
+    BasicOptionItemData__clinit();
+    v_this: i64 = jnew(jcid_BasicOptionItemData, jsize_BasicOptionItemData);
+    BasicOptionItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

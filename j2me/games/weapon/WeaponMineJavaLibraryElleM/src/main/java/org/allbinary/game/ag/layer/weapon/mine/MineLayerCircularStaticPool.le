@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.ag.layer.weapon.mine
+// jclass MineLayerCircularStaticPool extends Object
+let MineLayerCircularStaticPool__sinit: i64 = 0;
+let MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL: i64 = 0;
+fn MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() -> i64 {
+    MineLayerCircularStaticPool__clinit();
+    return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL;
+}
+fn MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(i64 v_v) -> i64 {
+    MineLayerCircularStaticPool__clinit();
+    MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v_v;
+    return v_v;
+}
+fn MineLayerCircularStaticPool__clinit() -> i64 {
+    if MineLayerCircularStaticPool__sinit != 0 {
+        return 0;
+    }
+    MineLayerCircularStaticPool__sinit = 1;
+    Object__clinit();
+    MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = WeaponLayerCircularPool__new_0();
+    return 0;
+}
+fn MineLayerCircularStaticPool__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MineLayerCircularStaticPool__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MineLayerCircularStaticPool__initFields(v_this);
+}
+fn MineLayerCircularStaticPool__new_0() -> i64 {
+    MineLayerCircularStaticPool__clinit();
+    v_this: i64 = jnew(jcid_MineLayerCircularStaticPool, jsize_MineLayerCircularStaticPool);
+    MineLayerCircularStaticPool__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MineLayerCircularStaticPool__s_init_1__pO(i64 p_viewPositionFactoryInterface) -> i64 {
+    MineLayerCircularStaticPool__clinit();
+    l_viewPositionFactoryInterface: i64 = p_viewPositionFactoryInterface;
+    MineCountedPickedUpLayerInterfaceFactory__s_init_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MineLayerCircularStaticPool__s_getInstance_0() -> i64 {
+    MineLayerCircularStaticPool__clinit();
+    return MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL();
+}
+

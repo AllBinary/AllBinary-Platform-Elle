@@ -1,0 +1,112 @@
+// jpackage org.allbinary.logic.io.file
+// jclass FileData extends Object
+// jfield FileData NAME ISFILE ISDIRECTORY ISHIDDEN ISABSOLUTE ROOT_NAME PATH ABSOLUTE_PATH CANONICAL_PATH PARENT MINLEN MAXLEN MAXIMAGEFILESIZE MINIMAGEFILESIZE MAXDOWNLOADABLEFILESIZE MINDOWNLOADABLEFILESIZE
+let FileData__sinit: i64 = 0;
+let FileData__sv_instance: i64 = 0;
+fn FileData__sget_instance() -> i64 {
+    FileData__clinit();
+    return FileData__sv_instance;
+}
+fn FileData__sset_instance(i64 v_v) -> i64 {
+    FileData__clinit();
+    FileData__sv_instance = v_v;
+    return v_v;
+}
+fn FileData__clinit() -> i64 {
+    if FileData__sinit != 0 {
+        return 0;
+    }
+    FileData__sinit = 1;
+    Object__clinit();
+    FileData__sv_instance = FileData__new_0();
+    return 0;
+}
+fn FileData__initFields(i64 v_this) -> i64 {
+    FileData__uset_NAME(v_this, jr_str(jr_lit("FILE_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ISFILE(v_this, jr_str(jr_lit("FILE_ISFILE")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ISDIRECTORY(v_this, jr_str(jr_lit("FILE_ISDIRECTORY")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ISHIDDEN(v_this, jr_str(jr_lit("FILE_ISHIDDEN")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ISABSOLUTE(v_this, jr_str(jr_lit("FILE_ISABSOLUTE")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ROOT_NAME(v_this, jr_str(jr_lit("FILE_ROOT_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_PATH(v_this, jr_str(jr_lit("FILE_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_ABSOLUTE_PATH(v_this, jr_str(jr_lit("FILE_ABSOLUTE_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_CANONICAL_PATH(v_this, jr_str(jr_lit("FILE_CANONICAL_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_PARENT(v_this, jr_str(jr_lit("FILE_PARENT")));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MINLEN(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MAXLEN(v_this, 120);
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MAXIMAGEFILESIZE(v_this, 1048576);
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MINIMAGEFILESIZE(v_this, 32);
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MAXDOWNLOADABLEFILESIZE(v_this, ji(20971520));
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__uset_MINDOWNLOADABLEFILESIZE(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FileData__s_getInstance_0() -> i64 {
+    FileData__clinit();
+    return FileData__sget_instance();
+}
+fn FileData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FileData__initFields(v_this);
+    return 0;
+}
+fn FileData__new_0() -> i64 {
+    FileData__clinit();
+    v_this: i64 = jnew(jcid_FileData, jsize_FileData);
+    FileData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

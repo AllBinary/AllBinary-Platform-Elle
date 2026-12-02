@@ -1,0 +1,31 @@
+// jpackage org.allbinary.util
+// jclass ABStack extends Stack
+let ABStack__sinit: i64 = 0;
+fn ABStack__clinit() -> i64 {
+    if ABStack__sinit != 0 {
+        return 0;
+    }
+    ABStack__sinit = 1;
+    Stack__clinit();
+    return 0;
+}
+fn ABStack__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ABStack__init_0(i64 v_this) -> i64 {
+    Stack__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ABStack__initFields(v_this);
+}
+fn ABStack__new_0() -> i64 {
+    ABStack__clinit();
+    v_this: i64 = jnew(jcid_ABStack, jsize_ABStack);
+    ABStack__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

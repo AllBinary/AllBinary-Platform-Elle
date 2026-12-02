@@ -1,0 +1,74 @@
+// jpackage org.allbinary.math
+// jclass AngleIncrementInfoFactory extends Object
+// jfield AngleIncrementInfoFactory angleIncrementInfo
+let AngleIncrementInfoFactory__sinit: i64 = 0;
+let AngleIncrementInfoFactory__sv_instance: i64 = 0;
+fn AngleIncrementInfoFactory__sget_instance() -> i64 {
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sv_instance;
+}
+fn AngleIncrementInfoFactory__sset_instance(i64 v_v) -> i64 {
+    AngleIncrementInfoFactory__clinit();
+    AngleIncrementInfoFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AngleIncrementInfoFactory__clinit() -> i64 {
+    if AngleIncrementInfoFactory__sinit != 0 {
+        return 0;
+    }
+    AngleIncrementInfoFactory__sinit = 1;
+    Object__clinit();
+    AngleIncrementInfoFactory__sv_instance = AngleIncrementInfoFactory__new_0();
+    return 0;
+}
+fn AngleIncrementInfoFactory__initFields(i64 v_this) -> i64 {
+    AngleIncrementInfoFactory__uset_angleIncrementInfo(v_this, jr_newArray(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AngleIncrementInfoFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AngleIncrementInfoFactory__initFields(v_this);
+}
+fn AngleIncrementInfoFactory__new_0() -> i64 {
+    AngleIncrementInfoFactory__clinit();
+    v_this: i64 = jnew(jcid_AngleIncrementInfoFactory, jsize_AngleIncrementInfoFactory);
+    AngleIncrementInfoFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AngleIncrementInfoFactory__s_getInstance_0() -> i64 {
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sget_instance();
+}
+fn AngleIncrementInfoFactory__m_getAt_1__pI(i64 v_this, i64 p_angleIncrement) -> i64 {
+    l_angleIncrement: i64 = p_angleIncrement;
+    l_halfAngleIncrement: i64 = jishr(l_angleIncrement, 1);
+    l_angleIncrementInfo: i64 = 0;
+    l_angleIncrementInfoCanBeNull: i64 = jr_aget(AngleIncrementInfoFactory__uget_angleIncrementInfo(v_this), l_halfAngleIncrement);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_angleIncrementInfoCanBeNull == 0) {
+        l_angleIncrementInfo = AngleIncrementInfo__new_1(l_angleIncrement);
+        if jexc != 0 {
+            return 0;
+        }
+        jr_aset(AngleIncrementInfoFactory__uget_angleIncrementInfo(v_this), l_halfAngleIncrement, l_angleIncrementInfo);
+        if jexc != 0 {
+            return 0;
+        }
+        return l_angleIncrementInfo;
+    } else {
+        l_angleIncrementInfo = l_angleIncrementInfoCanBeNull;
+    }
+    return l_angleIncrementInfo;
+}
+

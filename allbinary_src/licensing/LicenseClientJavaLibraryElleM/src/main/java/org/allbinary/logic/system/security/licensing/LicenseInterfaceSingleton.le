@@ -1,0 +1,54 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LicenseInterfaceSingleton extends Object
+let LicenseInterfaceSingleton__sinit: i64 = 0;
+let LicenseInterfaceSingleton__sv_licenseInterface: i64 = 0;
+fn LicenseInterfaceSingleton__sget_licenseInterface() -> i64 {
+    LicenseInterfaceSingleton__clinit();
+    return LicenseInterfaceSingleton__sv_licenseInterface;
+}
+fn LicenseInterfaceSingleton__sset_licenseInterface(i64 v_v) -> i64 {
+    LicenseInterfaceSingleton__clinit();
+    LicenseInterfaceSingleton__sv_licenseInterface = v_v;
+    return v_v;
+}
+fn LicenseInterfaceSingleton__clinit() -> i64 {
+    if LicenseInterfaceSingleton__sinit != 0 {
+        return 0;
+    }
+    LicenseInterfaceSingleton__sinit = 1;
+    Object__clinit();
+    LicenseInterfaceSingleton__sv_licenseInterface = AbeNoLicense__s_getInstance_0();
+    return 0;
+}
+fn LicenseInterfaceSingleton__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LicenseInterfaceSingleton__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LicenseInterfaceSingleton__initFields(v_this);
+}
+fn LicenseInterfaceSingleton__new_0() -> i64 {
+    LicenseInterfaceSingleton__clinit();
+    v_this: i64 = jnew(jcid_LicenseInterfaceSingleton, jsize_LicenseInterfaceSingleton);
+    LicenseInterfaceSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LicenseInterfaceSingleton__s_getInstance_0() -> i64 {
+    LicenseInterfaceSingleton__clinit();
+    return LicenseInterfaceSingleton__sget_licenseInterface();
+}
+fn LicenseInterfaceSingleton__s_init_1__pO(i64 p_licenseInterface) -> i64 {
+    LicenseInterfaceSingleton__clinit();
+    l_licenseInterface: i64 = p_licenseInterface;
+    if jt(l_licenseInterface != 0) {
+        LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface);
+    }
+    return 0;
+}
+

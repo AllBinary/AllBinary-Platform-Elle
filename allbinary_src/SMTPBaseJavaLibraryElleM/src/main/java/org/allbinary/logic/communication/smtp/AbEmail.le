@@ -1,0 +1,73 @@
+// jpackage org.allbinary.logic.communication.smtp
+// jclass AbEmail extends Object implements EmailInterface
+// jfield AbEmail email
+let AbEmail__sinit: i64 = 0;
+fn AbEmail__clinit() -> i64 {
+    if AbEmail__sinit != 0 {
+        return 0;
+    }
+    AbEmail__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AbEmail__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbEmail__init_7(i64 v_this, i64 p_server, i64 p_from, i64 p_to, i64 p_subject, i64 p_textBody, i64 p_htmlAttachment, i64 p_contentBase) -> i64 {
+    l_server: i64 = p_server;
+    l_from: i64 = p_from;
+    l_to: i64 = p_to;
+    l_subject: i64 = p_subject;
+    l_textBody: i64 = p_textBody;
+    l_htmlAttachment: i64 = p_htmlAttachment;
+    l_contentBase: i64 = p_contentBase;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbEmail__initFields(v_this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+        AbEmail__uset_email(v_this, Email__new_8(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase, 1));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        AbEmail__uset_email(v_this, Email__new_7(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn AbEmail__new_7(i64 p_server, i64 p_from, i64 p_to, i64 p_subject, i64 p_textBody, i64 p_htmlAttachment, i64 p_contentBase) -> i64 {
+    AbEmail__clinit();
+    v_this: i64 = jnew(jcid_AbEmail, jsize_AbEmail);
+    AbEmail__init_7(v_this, p_server, p_from, p_to, p_subject, p_textBody, p_htmlAttachment, p_contentBase);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbEmail__m_getMimeMessage_0(i64 v_this) -> i64 {
+    return jm_getMimeMessage_0(AbEmail__uget_email(v_this));
+}
+fn AbEmail__m_getDebugInfo_0(i64 v_this) -> i64 {
+    return jm_getDebugInfo_0(AbEmail__uget_email(v_this));
+}
+fn AbEmail__m_log_0(i64 v_this) -> i64 {
+    return jm_log_0(AbEmail__uget_email(v_this));
+}
+fn AbEmail__m_toHashMap_0(i64 v_this) -> i64 {
+    return jm_toHashMap_0(AbEmail__uget_email(v_this));
+}
+fn AbEmail__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return jm_toXmlNode_1__hO(AbEmail__uget_email(v_this), l_document);
+}
+fn AbEmail__m_getEmail_0(i64 v_this) -> i64 {
+    return AbEmail__uget_email(v_this);
+}
+fn AbEmail__m_toXmlDoc_0(i64 v_this) -> i64 {
+    return jm_toXmlDoc_0(AbEmail__uget_email(v_this));
+}
+

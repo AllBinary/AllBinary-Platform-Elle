@@ -1,0 +1,133 @@
+// jpackage org.allbinary.business.advertisement
+// jclass Advertisement extends Object implements AdvertisementInterface
+// jfield Advertisement artist artistLink title dateAdded directory framedLink rank listPrice ourPrice image product thumbnail displayInBrowserContraintsInterface
+let Advertisement__sinit: i64 = 0;
+fn Advertisement__clinit() -> i64 {
+    if Advertisement__sinit != 0 {
+        return 0;
+    }
+    Advertisement__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Advertisement__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Advertisement__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Advertisement__initFields(v_this);
+    Advertisement__uset_displayInBrowserContraintsInterface(v_this, 0);
+    return 0;
+}
+fn Advertisement__new_0() -> i64 {
+    Advertisement__clinit();
+    v_this: i64 = jnew(jcid_Advertisement, jsize_Advertisement);
+    Advertisement__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Advertisement__m_getArtist_0(i64 v_this) -> i64 {
+    return Advertisement__uget_artist(v_this);
+}
+fn Advertisement__m_setArtist_1__pS(i64 v_this, i64 p_artist) -> i64 {
+    l_artist: i64 = p_artist;
+    Advertisement__uset_artist(v_this, l_artist);
+    return 0;
+}
+fn Advertisement__m_getArtistLink_0(i64 v_this) -> i64 {
+    return Advertisement__uget_artistLink(v_this);
+}
+fn Advertisement__m_setArtistLink_1__pS(i64 v_this, i64 p_artistLink) -> i64 {
+    l_artistLink: i64 = p_artistLink;
+    Advertisement__uset_artistLink(v_this, l_artistLink);
+    return 0;
+}
+fn Advertisement__m_getTitle_0(i64 v_this) -> i64 {
+    return Advertisement__uget_title(v_this);
+}
+fn Advertisement__m_setTitle_1__pS(i64 v_this, i64 p_title) -> i64 {
+    l_title: i64 = p_title;
+    Advertisement__uset_title(v_this, l_title);
+    return 0;
+}
+fn Advertisement__m_getDateAdded_0(i64 v_this) -> i64 {
+    return Advertisement__uget_dateAdded(v_this);
+}
+fn Advertisement__m_setDateAdded_1__pS(i64 v_this, i64 p_dateAdded) -> i64 {
+    l_dateAdded: i64 = p_dateAdded;
+    Advertisement__uset_dateAdded(v_this, l_dateAdded);
+    return 0;
+}
+fn Advertisement__m_getDirectory_0(i64 v_this) -> i64 {
+    return Advertisement__uget_directory(v_this);
+}
+fn Advertisement__m_setDirectory_1__pS(i64 v_this, i64 p_directory) -> i64 {
+    l_directory: i64 = p_directory;
+    Advertisement__uset_directory(v_this, l_directory);
+    return 0;
+}
+fn Advertisement__m_getFramedLink_0(i64 v_this) -> i64 {
+    return Advertisement__uget_framedLink(v_this);
+}
+fn Advertisement__m_setFramedLink_1__pS(i64 v_this, i64 p_framedLink) -> i64 {
+    l_framedLink: i64 = p_framedLink;
+    Advertisement__uset_framedLink(v_this, l_framedLink);
+    return 0;
+}
+fn Advertisement__m_getListPrice_0(i64 v_this) -> i64 {
+    return Advertisement__uget_listPrice(v_this);
+}
+fn Advertisement__m_setListPrice_1__pO(i64 v_this, i64 p_listPrice) -> i64 {
+    l_listPrice: i64 = p_listPrice;
+    Advertisement__uset_listPrice(v_this, l_listPrice);
+    return 0;
+}
+fn Advertisement__m_getOurPrice_0(i64 v_this) -> i64 {
+    return Advertisement__uget_ourPrice(v_this);
+}
+fn Advertisement__m_setOurPrice_1__pO(i64 v_this, i64 p_ourPrice) -> i64 {
+    l_ourPrice: i64 = p_ourPrice;
+    Advertisement__uset_ourPrice(v_this, l_ourPrice);
+    return 0;
+}
+fn Advertisement__m_getRank_0(i64 v_this) -> i64 {
+    return Advertisement__uget_rank(v_this);
+}
+fn Advertisement__m_setRank_1__pI(i64 v_this, i64 p_rank) -> i64 {
+    l_rank: i64 = p_rank;
+    Advertisement__uset_rank(v_this, l_rank);
+    return 0;
+}
+fn Advertisement__m_getImage_0(i64 v_this) -> i64 {
+    return Advertisement__uget_image(v_this);
+}
+fn Advertisement__m_setImage_1__pO(i64 v_this, i64 p_image) -> i64 {
+    l_image: i64 = p_image;
+    Advertisement__uset_image(v_this, l_image);
+    return 0;
+}
+fn Advertisement__m_getProduct_0(i64 v_this) -> i64 {
+    return Advertisement__uget_product(v_this);
+}
+fn Advertisement__m_setProduct_1__pO(i64 v_this, i64 p_product) -> i64 {
+    l_product: i64 = p_product;
+    Advertisement__uset_product(v_this, l_product);
+    return 0;
+}
+fn Advertisement__m_getThumbnail_0(i64 v_this) -> i64 {
+    return Advertisement__uget_thumbnail(v_this);
+}
+fn Advertisement__m_setThumbnail_1__pO(i64 v_this, i64 p_thumbnail) -> i64 {
+    l_thumbnail: i64 = p_thumbnail;
+    Advertisement__uset_thumbnail(v_this, l_thumbnail);
+    return 0;
+}
+fn Advertisement__m_getDisplayInBrowserContraintsInterface_0(i64 v_this) -> i64 {
+    return Advertisement__uget_displayInBrowserContraintsInterface(v_this);
+}
+

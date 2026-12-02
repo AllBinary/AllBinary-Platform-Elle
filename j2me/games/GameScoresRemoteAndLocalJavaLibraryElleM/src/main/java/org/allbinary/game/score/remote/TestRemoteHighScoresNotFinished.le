@@ -1,0 +1,52 @@
+// jpackage org.allbinary.game.score.remote
+// jclass TestRemoteHighScoresNotFinished extends Object
+let TestRemoteHighScoresNotFinished__sinit: i64 = 0;
+let TestRemoteHighScoresNotFinished__sv_PATH: i64 = 0;
+fn TestRemoteHighScoresNotFinished__sget_PATH() -> i64 {
+    TestRemoteHighScoresNotFinished__clinit();
+    return TestRemoteHighScoresNotFinished__sv_PATH;
+}
+fn TestRemoteHighScoresNotFinished__sset_PATH(i64 v_v) -> i64 {
+    TestRemoteHighScoresNotFinished__clinit();
+    TestRemoteHighScoresNotFinished__sv_PATH = v_v;
+    return v_v;
+}
+fn TestRemoteHighScoresNotFinished__clinit() -> i64 {
+    if TestRemoteHighScoresNotFinished__sinit != 0 {
+        return 0;
+    }
+    TestRemoteHighScoresNotFinished__sinit = 1;
+    Object__clinit();
+    TestRemoteHighScoresNotFinished__sv_PATH = jr_str(jr_lit("G:~005Cmnt~005Cbc~005Cmydev~005Cwork~005Callbinary_src~005Clicensing~005Cdata~005C"));
+    return 0;
+}
+fn TestRemoteHighScoresNotFinished__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TestRemoteHighScoresNotFinished__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TestRemoteHighScoresNotFinished__initFields(v_this);
+    return 0;
+}
+fn TestRemoteHighScoresNotFinished__new_0() -> i64 {
+    TestRemoteHighScoresNotFinished__clinit();
+    v_this: i64 = jnew(jcid_TestRemoteHighScoresNotFinished, jsize_TestRemoteHighScoresNotFinished);
+    TestRemoteHighScoresNotFinished__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TestRemoteHighScoresNotFinished__s_main_1__pA(i64 p_args) -> i64 {
+    TestRemoteHighScoresNotFinished__clinit();
+    l_args: i64 = p_args;
+    TestRemoteHighScoresNotFinished__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

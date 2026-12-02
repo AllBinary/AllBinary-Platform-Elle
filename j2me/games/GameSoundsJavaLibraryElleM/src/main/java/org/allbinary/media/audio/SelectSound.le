@@ -1,0 +1,47 @@
+// jpackage org.allbinary.media.audio
+// jclass SelectSound extends CompositeSound
+let SelectSound__sinit: i64 = 0;
+let SelectSound__sv_soundInterface: i64 = 0;
+fn SelectSound__sget_soundInterface() -> i64 {
+    SelectSound__clinit();
+    return SelectSound__sv_soundInterface;
+}
+fn SelectSound__sset_soundInterface(i64 v_v) -> i64 {
+    SelectSound__clinit();
+    SelectSound__sv_soundInterface = v_v;
+    return v_v;
+}
+fn SelectSound__clinit() -> i64 {
+    if SelectSound__sinit != 0 {
+        return 0;
+    }
+    SelectSound__sinit = 1;
+    CompositeSound__clinit();
+    SelectSound__sv_soundInterface = SelectSound__new_0();
+    return 0;
+}
+fn SelectSound__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SelectSound__init_0(i64 v_this) -> i64 {
+    CompositeSound__init_1(v_this, jr_str(jr_lit("resource:/wav/select.wav")));
+    if jexc != 0 {
+        return 0;
+    }
+    SelectSound__initFields(v_this);
+    return 0;
+}
+fn SelectSound__new_0() -> i64 {
+    SelectSound__clinit();
+    v_this: i64 = jnew(jcid_SelectSound, jsize_SelectSound);
+    SelectSound__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SelectSound__s_getInstance_0() -> i64 {
+    SelectSound__clinit();
+    return SelectSound__sget_soundInterface();
+}
+

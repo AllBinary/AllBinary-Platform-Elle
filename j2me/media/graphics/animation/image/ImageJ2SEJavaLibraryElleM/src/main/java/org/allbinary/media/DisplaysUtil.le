@@ -1,0 +1,104 @@
+// jpackage org.allbinary.media
+// jclass DisplaysUtil extends Object
+let DisplaysUtil__sinit: i64 = 0;
+let DisplaysUtil__sv_instance: i64 = 0;
+fn DisplaysUtil__sget_instance() -> i64 {
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sv_instance;
+}
+fn DisplaysUtil__sset_instance(i64 v_v) -> i64 {
+    DisplaysUtil__clinit();
+    DisplaysUtil__sv_instance = v_v;
+    return v_v;
+}
+fn DisplaysUtil__clinit() -> i64 {
+    if DisplaysUtil__sinit != 0 {
+        return 0;
+    }
+    DisplaysUtil__sinit = 1;
+    Object__clinit();
+    DisplaysUtil__sv_instance = DisplaysUtil__new_0();
+    return 0;
+}
+fn DisplaysUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DisplaysUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DisplaysUtil__initFields(v_this);
+}
+fn DisplaysUtil__new_0() -> i64 {
+    DisplaysUtil__clinit();
+    v_this: i64 = jnew(jcid_DisplaysUtil, jsize_DisplaysUtil);
+    DisplaysUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DisplaysUtil__s_getInstance_0() -> i64 {
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sget_instance();
+}
+fn DisplaysUtil__m_getPrimaryScreenSize_0(i64 v_this) -> i64 {
+    l_dimension: i64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension));
+}
+fn DisplaysUtil__m_getScreenSizesAsRectangleArray_0(i64 v_this) -> i64 {
+    l_graphicsEnvironment: i64 = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_graphicsDeviceArray: i64 = jm_getScreenDevices_0(l_graphicsEnvironment);
+    if jexc != 0 {
+        return 0;
+    }
+    l_graphicsDevice: i64 = 0;
+    l_displayMode: i64 = 0;
+    l_rectangle: i64 = 0;
+    l_size: i64 = jr_alen(l_graphicsDeviceArray);
+    l_rectangleArray: i64 = jr_newArray(l_size);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67116: i64 = 1;
+        while true {
+            if v_jfirst_N67116 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67116 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_displayMode = jm_getDisplayMode_0(l_graphicsDevice);
+            if jexc != 0 {
+                break;
+            }
+            l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode));
+            if jexc != 0 {
+                break;
+            }
+            jr_aset(l_rectangleArray, l_index, l_rectangle);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_rectangleArray;
+}
+

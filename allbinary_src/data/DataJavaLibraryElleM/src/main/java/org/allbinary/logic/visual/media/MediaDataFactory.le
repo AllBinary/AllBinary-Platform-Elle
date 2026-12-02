@@ -1,0 +1,127 @@
+// jpackage org.allbinary.logic.visual.media
+// jclass MediaDataFactory extends Object
+// jfield MediaDataFactory AVI BMP CEL FITS FLI GBR GIF GIH JPG PIX PNG PNM PSD PSP PS SGI SWF TGA TIFF WMF
+let MediaDataFactory__sinit: i64 = 0;
+let MediaDataFactory__sv_instance: i64 = 0;
+fn MediaDataFactory__sget_instance() -> i64 {
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sv_instance;
+}
+fn MediaDataFactory__sset_instance(i64 v_v) -> i64 {
+    MediaDataFactory__clinit();
+    MediaDataFactory__sv_instance = v_v;
+    return v_v;
+}
+fn MediaDataFactory__clinit() -> i64 {
+    if MediaDataFactory__sinit != 0 {
+        return 0;
+    }
+    MediaDataFactory__sinit = 1;
+    Object__clinit();
+    MediaDataFactory__sv_instance = MediaDataFactory__new_0();
+    return 0;
+}
+fn MediaDataFactory__initFields(i64 v_this) -> i64 {
+    MediaDataFactory__uset_AVI(v_this, MediaData__new_1(jr_str(jr_lit("avi"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_BMP(v_this, MediaData__new_1(jr_str(jr_lit("bmp"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_CEL(v_this, MediaData__new_1(jr_str(jr_lit("cel"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_FITS(v_this, MediaData__new_1(jr_str(jr_lit("fits"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_FLI(v_this, MediaData__new_1(jr_str(jr_lit("fli"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_GBR(v_this, MediaData__new_1(jr_str(jr_lit("gbr"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_GIF(v_this, MediaData__new_1(jr_str(jr_lit("gif"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_GIH(v_this, MediaData__new_1(jr_str(jr_lit("gih"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_JPG(v_this, MediaData__new_1(jr_str(jr_lit("jpg"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PIX(v_this, MediaData__new_1(jr_str(jr_lit("pix"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PNG(v_this, MediaData__new_1(jr_str(jr_lit("png"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PNM(v_this, MediaData__new_1(jr_str(jr_lit("pnm"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PSD(v_this, MediaData__new_1(jr_str(jr_lit("psd"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PSP(v_this, MediaData__new_1(jr_str(jr_lit("psp"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_PS(v_this, MediaData__new_1(jr_str(jr_lit("ps"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_SGI(v_this, MediaData__new_1(jr_str(jr_lit("SGI"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_SWF(v_this, MediaData__new_1(jr_str(jr_lit("swf"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_TGA(v_this, MediaData__new_1(jr_str(jr_lit("tga"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_TIFF(v_this, MediaData__new_1(jr_str(jr_lit("tiff"))));
+    if jexc != 0 {
+        return 0;
+    }
+    MediaDataFactory__uset_WMF(v_this, MediaData__new_1(jr_str(jr_lit("wmf"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MediaDataFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return MediaDataFactory__initFields(v_this);
+}
+fn MediaDataFactory__new_0() -> i64 {
+    MediaDataFactory__clinit();
+    v_this: i64 = jnew(jcid_MediaDataFactory, jsize_MediaDataFactory);
+    MediaDataFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MediaDataFactory__s_getInstance_0() -> i64 {
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sget_instance();
+}
+

@@ -1,0 +1,79 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass URIResolverStrings extends Object
+// jfield URIResolverStrings IMPORT_URL ATTEMPT BASE NEW_PATH NOTE URL_GLOBAL REQUIRED_EXTENSION RESOLVE
+let URIResolverStrings__sinit: i64 = 0;
+let URIResolverStrings__sv_instance: i64 = 0;
+fn URIResolverStrings__sget_instance() -> i64 {
+    URIResolverStrings__clinit();
+    return URIResolverStrings__sv_instance;
+}
+fn URIResolverStrings__sset_instance(i64 v_v) -> i64 {
+    URIResolverStrings__clinit();
+    URIResolverStrings__sv_instance = v_v;
+    return v_v;
+}
+fn URIResolverStrings__clinit() -> i64 {
+    if URIResolverStrings__sinit != 0 {
+        return 0;
+    }
+    URIResolverStrings__sinit = 1;
+    Object__clinit();
+    URIResolverStrings__sv_instance = URIResolverStrings__new_0();
+    return 0;
+}
+fn URIResolverStrings__initFields(i64 v_this) -> i64 {
+    URIResolverStrings__uset_IMPORT_URL(v_this, jr_str(jr_lit("/~007Bimport url~007D")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_ATTEMPT(v_this, jr_str(jr_lit("attempt to use xsl:import: href=")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_BASE(v_this, jr_str(jr_lit("~000ABase= ")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_NEW_PATH(v_this, jr_str(jr_lit("~000ANew path= ")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_NOTE(v_this, jr_str(jr_lit("~000ANote: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_URL_GLOBAL(v_this, jr_str(jr_lit(" is a urlglobal")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_REQUIRED_EXTENSION(v_this, jr_str(jr_lit("~000ARequired Extension: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    URIResolverStrings__uset_RESOLVE(v_this, jr_str(jr_lit("resolve")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn URIResolverStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return URIResolverStrings__initFields(v_this);
+}
+fn URIResolverStrings__new_0() -> i64 {
+    URIResolverStrings__clinit();
+    v_this: i64 = jnew(jcid_URIResolverStrings, jsize_URIResolverStrings);
+    URIResolverStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn URIResolverStrings__s_getInstance_0() -> i64 {
+    URIResolverStrings__clinit();
+    return URIResolverStrings__sget_instance();
+}
+

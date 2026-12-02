@@ -1,0 +1,83 @@
+// jpackage org.allbinary.media.image.cache
+// jclass BufferedImagePoolSingleton extends Object
+let BufferedImagePoolSingleton__sinit: i64 = 0;
+let BufferedImagePoolSingleton__sv_poolInterface: i64 = 0;
+fn BufferedImagePoolSingleton__sget_poolInterface() -> i64 {
+    BufferedImagePoolSingleton__clinit();
+    return BufferedImagePoolSingleton__sv_poolInterface;
+}
+fn BufferedImagePoolSingleton__sset_poolInterface(i64 v_v) -> i64 {
+    BufferedImagePoolSingleton__clinit();
+    BufferedImagePoolSingleton__sv_poolInterface = v_v;
+    return v_v;
+}
+fn BufferedImagePoolSingleton__clinit() -> i64 {
+    if BufferedImagePoolSingleton__sinit != 0 {
+        return 0;
+    }
+    BufferedImagePoolSingleton__sinit = 1;
+    Object__clinit();
+    BufferedImagePoolSingleton__sv_poolInterface = 0;
+    l_logUtil: i64 = LogUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_STATIC_BLOCK: i64 = jr_str(jr_lit("Static Block"));
+    l_instance: i64 = jr_str(jr_lit("BufferedImagePoolSingleton"));
+    while true {
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if jexc != 0 {
+            break;
+        }
+        BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOUU(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())));
+        if jexc != 0 {
+            break;
+        }
+        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BufferedImagePoolSingleton__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BufferedImagePoolSingleton__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BufferedImagePoolSingleton__initFields(v_this);
+    return 0;
+}
+fn BufferedImagePoolSingleton__new_0() -> i64 {
+    BufferedImagePoolSingleton__clinit();
+    v_this: i64 = jnew(jcid_BufferedImagePoolSingleton, jsize_BufferedImagePoolSingleton);
+    BufferedImagePoolSingleton__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BufferedImagePoolSingleton__s_getInstance_0() -> i64 {
+    BufferedImagePoolSingleton__clinit();
+    return BufferedImagePoolSingleton__sget_poolInterface();
+}
+

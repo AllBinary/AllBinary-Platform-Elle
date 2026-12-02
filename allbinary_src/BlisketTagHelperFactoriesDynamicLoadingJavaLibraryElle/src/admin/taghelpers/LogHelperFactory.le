@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass LogHelperFactory extends Object implements TagHelperFactoryInterface
+let LogHelperFactory__sinit: i64 = 0;
+let LogHelperFactory__sv_CLASSNAME: i64 = 0;
+fn LogHelperFactory__sget_CLASSNAME() -> i64 {
+    LogHelperFactory__clinit();
+    return LogHelperFactory__sv_CLASSNAME;
+}
+fn LogHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    LogHelperFactory__clinit();
+    LogHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let LogHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn LogHelperFactory__sget_FACTORYNAME() -> i64 {
+    LogHelperFactory__clinit();
+    return LogHelperFactory__sv_FACTORYNAME;
+}
+fn LogHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    LogHelperFactory__clinit();
+    LogHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn LogHelperFactory__clinit() -> i64 {
+    if LogHelperFactory__sinit != 0 {
+        return 0;
+    }
+    LogHelperFactory__sinit = 1;
+    Object__clinit();
+    LogHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.LogHelper"));
+    LogHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("LogelperFactory"));
+    return 0;
+}
+fn LogHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LogHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogHelperFactory__initFields(v_this);
+    return 0;
+}
+fn LogHelperFactory__new_0() -> i64 {
+    LogHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_LogHelperFactory, jsize_LogHelperFactory);
+    LogHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LogHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(LogHelperFactory__uget_FACTORYNAME(v_this), LogHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

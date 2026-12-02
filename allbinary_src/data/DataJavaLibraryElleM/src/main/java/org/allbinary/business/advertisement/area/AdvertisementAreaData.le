@@ -1,0 +1,60 @@
+// jpackage org.allbinary.business.advertisement.area
+// jclass AdvertisementAreaData extends Object
+// jfield AdvertisementAreaData NAME DESCRIPTION CONSTRAINTS
+let AdvertisementAreaData__sinit: i64 = 0;
+let AdvertisementAreaData__sv_instance: i64 = 0;
+fn AdvertisementAreaData__sget_instance() -> i64 {
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sv_instance;
+}
+fn AdvertisementAreaData__sset_instance(i64 v_v) -> i64 {
+    AdvertisementAreaData__clinit();
+    AdvertisementAreaData__sv_instance = v_v;
+    return v_v;
+}
+fn AdvertisementAreaData__clinit() -> i64 {
+    if AdvertisementAreaData__sinit != 0 {
+        return 0;
+    }
+    AdvertisementAreaData__sinit = 1;
+    Object__clinit();
+    AdvertisementAreaData__sv_instance = AdvertisementAreaData__new_0();
+    return 0;
+}
+fn AdvertisementAreaData__initFields(i64 v_this) -> i64 {
+    AdvertisementAreaData__uset_NAME(v_this, jr_str(jr_lit("ADVERTISEMENT_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementAreaData__uset_DESCRIPTION(v_this, jr_str(jr_lit("ADVERTISEMENT_DESCRIPTION")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementAreaData__uset_CONSTRAINTS(v_this, jr_str(jr_lit("ADVERTISEMENT_CONSTRAINTS")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvertisementAreaData__s_getInstance_0() -> i64 {
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sget_instance();
+}
+fn AdvertisementAreaData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementAreaData__initFields(v_this);
+    return 0;
+}
+fn AdvertisementAreaData__new_0() -> i64 {
+    AdvertisementAreaData__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementAreaData, jsize_AdvertisementAreaData);
+    AdvertisementAreaData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

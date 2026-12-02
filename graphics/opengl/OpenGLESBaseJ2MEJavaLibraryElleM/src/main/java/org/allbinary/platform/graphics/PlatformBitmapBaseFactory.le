@@ -1,0 +1,50 @@
+// jpackage org.allbinary.platform.graphics
+// jclass PlatformBitmapBaseFactory extends Object
+let PlatformBitmapBaseFactory__sinit: i64 = 0;
+let PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY: i64 = 0;
+fn PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY() -> i64 {
+    PlatformBitmapBaseFactory__clinit();
+    return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY;
+}
+fn PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY(i64 v_v) -> i64 {
+    PlatformBitmapBaseFactory__clinit();
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = v_v;
+    return v_v;
+}
+fn PlatformBitmapBaseFactory__clinit() -> i64 {
+    if PlatformBitmapBaseFactory__sinit != 0 {
+        return 0;
+    }
+    PlatformBitmapBaseFactory__sinit = 1;
+    Object__clinit();
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = PlatformBitmapBaseFactory__new_0();
+    return 0;
+}
+fn PlatformBitmapBaseFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PlatformBitmapBaseFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PlatformBitmapBaseFactory__initFields(v_this);
+}
+fn PlatformBitmapBaseFactory__new_0() -> i64 {
+    PlatformBitmapBaseFactory__clinit();
+    v_this: i64 = jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory);
+    PlatformBitmapBaseFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PlatformBitmapBaseFactory__m_createBitmap_1__pO(i64 v_this, i64 p_image) -> i64 {
+    l_image: i64 = p_image;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

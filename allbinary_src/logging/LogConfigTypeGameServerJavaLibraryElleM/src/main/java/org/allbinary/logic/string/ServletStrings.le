@@ -1,0 +1,59 @@
+// jpackage org.allbinary.logic.string
+// jclass ServletStrings extends Object
+// jfield ServletStrings DOPOST DOGET REQUEST_EXCEPTION
+let ServletStrings__sinit: i64 = 0;
+let ServletStrings__sv_instance: i64 = 0;
+fn ServletStrings__sget_instance() -> i64 {
+    ServletStrings__clinit();
+    return ServletStrings__sv_instance;
+}
+fn ServletStrings__sset_instance(i64 v_v) -> i64 {
+    ServletStrings__clinit();
+    ServletStrings__sv_instance = v_v;
+    return v_v;
+}
+fn ServletStrings__clinit() -> i64 {
+    if ServletStrings__sinit != 0 {
+        return 0;
+    }
+    ServletStrings__sinit = 1;
+    Object__clinit();
+    ServletStrings__sv_instance = ServletStrings__new_0();
+    return 0;
+}
+fn ServletStrings__initFields(i64 v_this) -> i64 {
+    ServletStrings__uset_DOPOST(v_this, jr_str(jr_lit("doPost")));
+    if jexc != 0 {
+        return 0;
+    }
+    ServletStrings__uset_DOGET(v_this, jr_str(jr_lit("doGet")));
+    if jexc != 0 {
+        return 0;
+    }
+    ServletStrings__uset_REQUEST_EXCEPTION(v_this, jr_str(jr_lit("Request Failed")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ServletStrings__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ServletStrings__initFields(v_this);
+}
+fn ServletStrings__new_0() -> i64 {
+    ServletStrings__clinit();
+    v_this: i64 = jnew(jcid_ServletStrings, jsize_ServletStrings);
+    ServletStrings__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ServletStrings__s_getInstance_0() -> i64 {
+    ServletStrings__clinit();
+    return ServletStrings__sget_instance();
+}
+

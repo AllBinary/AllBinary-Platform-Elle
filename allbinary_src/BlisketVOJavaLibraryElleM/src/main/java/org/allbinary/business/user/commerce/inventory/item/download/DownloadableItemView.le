@@ -1,0 +1,196 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.download
+// jclass DownloadableItemView extends Object implements DomNodeInterface
+// jfield DownloadableItemView logUtil commonStrings downloadableItem
+let DownloadableItemView__sinit: i64 = 0;
+fn DownloadableItemView__clinit() -> i64 {
+    if DownloadableItemView__sinit != 0 {
+        return 0;
+    }
+    DownloadableItemView__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DownloadableItemView__initFields(i64 v_this) -> i64 {
+    DownloadableItemView__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableItemView__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DownloadableItemView__init_1(i64 v_this, i64 p_downloadableItem) -> i64 {
+    l_downloadableItem: i64 = p_downloadableItem;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DownloadableItemView__initFields(v_this);
+    DownloadableItemView__uset_downloadableItem(v_this, l_downloadableItem);
+    return 0;
+}
+fn DownloadableItemView__new_1(i64 p_downloadableItem) -> i64 {
+    DownloadableItemView__clinit();
+    v_this: i64 = jnew(jcid_DownloadableItemView, jsize_DownloadableItemView);
+    DownloadableItemView__init_1(v_this, p_downloadableItem);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DownloadableItemView__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(DownloadableItemView__uget_logUtil(v_this), jgetf_START(DownloadableItemView__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("toXmlNode")));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_hashMap: i64 = jm_toHashMap_0(DownloadableItemView__uget_downloadableItem(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_totalTime: i64 = jm_longValue_0(jm_getValidTime_0(DownloadableItemView__uget_downloadableItem(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_calendar: i64 = Calendar__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_year: i64 = jm_get_1__hI(l_calendar, Calendar__sget_YEAR());
+    if jexc != 0 {
+        return 0;
+    }
+    l_month: i64 = jm_get_1__hI(l_calendar, Calendar__sget_MONTH());
+    if jexc != 0 {
+        return 0;
+    }
+    l_day: i64 = jm_get_1__hI(l_calendar, Calendar__sget_DAY_OF_MONTH());
+    if jexc != 0 {
+        return 0;
+    }
+    l_hour: i64 = jm_get_1__hI(l_calendar, Calendar__sget_HOUR());
+    if jexc != 0 {
+        return 0;
+    }
+    l_minute: i64 = jm_get_1__hI(l_calendar, Calendar__sget_MINUTE());
+    if jexc != 0 {
+        return 0;
+    }
+    l_second: i64 = jm_get_1__hI(l_calendar, Calendar__sget_SECOND());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTimeInMillis_1__hL(l_calendar, jladd(jm_getTimeInMillis_0(l_calendar), l_totalTime));
+    if jexc != 0 {
+        return 0;
+    }
+    l_yearDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_YEAR());
+    if jexc != 0 {
+        return 0;
+    }
+    l_monthDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_MONTH());
+    if jexc != 0 {
+        return 0;
+    }
+    l_dayDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_DAY_OF_MONTH());
+    if jexc != 0 {
+        return 0;
+    }
+    l_hourDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_HOUR());
+    if jexc != 0 {
+        return 0;
+    }
+    l_minuteDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_MINUTE());
+    if jexc != 0 {
+        return 0;
+    }
+    l_secondDelta: i64 = jm_get_1__hI(l_calendar, Calendar__sget_SECOND());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI(ji(l_yearDelta - l_year)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI(ji(l_monthDelta - l_month)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI(ji(l_dayDelta - l_day)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI(ji(l_hourDelta - l_hour)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI(ji(l_minuteDelta - l_minute)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI(ji(l_secondDelta - l_second)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_keySet: i64 = jm_keySet_0(l_hashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    l_node: i64 = jm_createElement_1__hS(l_document, DownloadItemData__sget_NAME());
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_nameArray: i64 = jm_toArray_0(l_keySet);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_nameArray);
+    {
+        l_index: i64 = 0;
+        v_jfirst_N72093: i64 = 1;
+        while true {
+            if v_jfirst_N72093 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N72093 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_name: i64 = jr_aget(l_nameArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_value: i64 = jm_get_1__hS(l_hashMap, l_name);
+            if jexc != 0 {
+                break;
+            }
+            l_value = jm_getNonNull_1__hS(l_stringUtil, l_value);
+            if jexc != 0 {
+                break;
+            }
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_node;
+}
+fn DownloadableItemView__m_toXmlDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn DownloadableItemView__m_view_0(i64 v_this) -> i64 {
+    return 0;
+}
+

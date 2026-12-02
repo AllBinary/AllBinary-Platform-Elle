@@ -1,0 +1,55 @@
+// jpackage org.allbinary.physics.movement
+// jclass DelayedConstantVelocityMovement extends BasicConstantVelocityMovement
+// jfield DelayedConstantVelocityMovement timeDelayHelper
+let DelayedConstantVelocityMovement__sinit: i64 = 0;
+fn DelayedConstantVelocityMovement__clinit() -> i64 {
+    if DelayedConstantVelocityMovement__sinit != 0 {
+        return 0;
+    }
+    DelayedConstantVelocityMovement__sinit = 1;
+    BasicConstantVelocityMovement__clinit();
+    return 0;
+}
+fn DelayedConstantVelocityMovement__initFields(i64 v_this) -> i64 {
+    DelayedConstantVelocityMovement__uset_timeDelayHelper(v_this, TimeDelayHelper__new_1(60));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DelayedConstantVelocityMovement__init_2(i64 v_this, i64 p_basicDecimal, i64 p_velocityProperties) -> i64 {
+    l_basicDecimal: i64 = p_basicDecimal;
+    l_velocityProperties: i64 = p_velocityProperties;
+    BasicConstantVelocityMovement__init_2(v_this, l_basicDecimal, l_velocityProperties);
+    if jexc != 0 {
+        return 0;
+    }
+    DelayedConstantVelocityMovement__initFields(v_this);
+    return 0;
+}
+fn DelayedConstantVelocityMovement__new_2(i64 p_basicDecimal, i64 p_velocityProperties) -> i64 {
+    DelayedConstantVelocityMovement__clinit();
+    v_this: i64 = jnew(jcid_DelayedConstantVelocityMovement, jsize_DelayedConstantVelocityMovement);
+    DelayedConstantVelocityMovement__init_2(v_this, p_basicDecimal, p_velocityProperties);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DelayedConstantVelocityMovement__m_init_3__pOII(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+    l_speedBasicDecimal: i64 = p_speedBasicDecimal;
+    l_angle: i64 = p_angle;
+    l_otherAngle: i64 = p_otherAngle;
+    return 0;
+}
+fn DelayedConstantVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
+    l_layer: i64 = p_layer;
+    if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(v_this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+        BasicConstantVelocityMovement__m_process_1__hO(v_this, l_layer);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

@@ -1,0 +1,115 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlInput extends HtmlTag
+// jfield HtmlInput END STARTINPUT ENDINPUT TYPE NAME before type name after
+let HtmlInput__sinit: i64 = 0;
+fn HtmlInput__clinit() -> i64 {
+    if HtmlInput__sinit != 0 {
+        return 0;
+    }
+    HtmlInput__sinit = 1;
+    HtmlTag__clinit();
+    return 0;
+}
+fn HtmlInput__initFields(i64 v_this) -> i64 {
+    HtmlInput__uset_END(v_this, jr_str(jr_lit(">")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlInput__uset_STARTINPUT(v_this, jr_str(jr_lit("<INPUT ")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlInput__uset_ENDINPUT(v_this, jr_str(jr_lit("</INPUT>")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlInput__uset_TYPE(v_this, jr_str(jr_lit("TYPE=~0022")));
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlInput__uset_NAME(v_this, jr_str(jr_lit("NAME=~0022")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlInput__init_4(i64 v_this, i64 p_before, i64 p_type, i64 p_name, i64 p_after) -> i64 {
+    l_before: i64 = p_before;
+    l_type: i64 = p_type;
+    l_name: i64 = p_name;
+    l_after: i64 = p_after;
+    HtmlTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlInput__initFields(v_this);
+    HtmlInput__uset_before(v_this, l_before);
+    HtmlInput__uset_type(v_this, l_type);
+    HtmlInput__uset_name(v_this, l_name);
+    HtmlInput__uset_after(v_this, l_after);
+    return 0;
+}
+fn HtmlInput__new_4(i64 p_before, i64 p_type, i64 p_name, i64 p_after) -> i64 {
+    HtmlInput__clinit();
+    v_this: i64 = jnew(jcid_HtmlInput, jsize_HtmlInput);
+    HtmlInput__init_4(v_this, p_before, p_type, p_name, p_after);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlInput__m_toString_0(i64 v_this) -> i64 {
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_result: i64 = jgetf_EMPTY_STRING(l_stringUtil);
+    l_attributeKeys: i64 = jm_toArray_0(jm_keySet_0(HtmlInput__uget_otherAttributes(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_attributeSize: i64 = jr_alen(l_attributeKeys);
+    l_result = HtmlInput__uget_before(v_this);
+    l_result = jr_concat(l_result, HtmlInput__uget_STARTINPUT(v_this));
+    l_result = jr_concat(l_result, HtmlInput__uget_TYPE(v_this));
+    l_result = jr_concat(l_result, HtmlInput__uget_type(v_this));
+    l_result = jr_concat(l_result, jr_str(jr_lit("~0022 ")));
+    l_result = jr_concat(l_result, HtmlInput__uget_NAME(v_this));
+    l_result = jr_concat(l_result, HtmlInput__uget_name(v_this));
+    l_result = jr_concat(l_result, jr_str(jr_lit("~0022 ")));
+    {
+        l_i: i64 = 0;
+        v_jfirst_N67178: i64 = 1;
+        while true {
+            if v_jfirst_N67178 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N67178 = 0;
+            if jt(l_i < l_attributeSize) == 0 {
+                break;
+            }
+            l_key: i64 = jr_aget(l_attributeKeys, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_value: i64 = jm_get_1__hS(HtmlInput__uget_otherAttributes(v_this), l_key);
+            if jexc != 0 {
+                break;
+            }
+            if jt(jt(l_value != 0) && jt(jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_str(jr_lit("=~0022")));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_str(jr_lit("~0022 ")));
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlInput__uget_END(v_this));
+    l_result = jr_concat(l_result, HtmlInput__uget_ENDINPUT(v_this));
+    l_result = jr_concat(l_result, HtmlInput__uget_after(v_this));
+    return l_result;
+}
+

@@ -1,0 +1,111 @@
+// jpackage org.allbinary.game.rts.technology
+// jclass UnitTechnologySingletonFactory extends Object
+// jfield UnitTechnologySingletonFactory damage health reload repair speed
+let UnitTechnologySingletonFactory__sinit: i64 = 0;
+let UnitTechnologySingletonFactory__sv_instance: i64 = 0;
+fn UnitTechnologySingletonFactory__sget_instance() -> i64 {
+    UnitTechnologySingletonFactory__clinit();
+    return UnitTechnologySingletonFactory__sv_instance;
+}
+fn UnitTechnologySingletonFactory__sset_instance(i64 v_v) -> i64 {
+    UnitTechnologySingletonFactory__clinit();
+    UnitTechnologySingletonFactory__sv_instance = v_v;
+    return v_v;
+}
+fn UnitTechnologySingletonFactory__clinit() -> i64 {
+    if UnitTechnologySingletonFactory__sinit != 0 {
+        return 0;
+    }
+    UnitTechnologySingletonFactory__sinit = 1;
+    Object__clinit();
+    UnitTechnologySingletonFactory__sv_instance = UnitTechnologySingletonFactory__new_0();
+    return 0;
+}
+fn UnitTechnologySingletonFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UnitTechnologySingletonFactory__s_getInstance_0() -> i64 {
+    UnitTechnologySingletonFactory__clinit();
+    return UnitTechnologySingletonFactory__sget_instance();
+}
+fn UnitTechnologySingletonFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UnitTechnologySingletonFactory__initFields(v_this);
+    return 0;
+}
+fn UnitTechnologySingletonFactory__new_0() -> i64 {
+    UnitTechnologySingletonFactory__clinit();
+    v_this: i64 = jnew(jcid_UnitTechnologySingletonFactory, jsize_UnitTechnologySingletonFactory);
+    UnitTechnologySingletonFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UnitTechnologySingletonFactory__m_init_0(i64 v_this) -> i64 {
+    jm_setDamage_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHealth_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setReload_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setRepair_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setSpeed_1__hI(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn UnitTechnologySingletonFactory__m_getDamage_0(i64 v_this) -> i64 {
+    return UnitTechnologySingletonFactory__uget_damage(v_this);
+}
+fn UnitTechnologySingletonFactory__m_setDamage_1__pI(i64 v_this, i64 p_damage) -> i64 {
+    l_damage: i64 = p_damage;
+    UnitTechnologySingletonFactory__uset_damage(v_this, l_damage);
+    return 0;
+}
+fn UnitTechnologySingletonFactory__m_getHealth_0(i64 v_this) -> i64 {
+    return UnitTechnologySingletonFactory__uget_health(v_this);
+}
+fn UnitTechnologySingletonFactory__m_setHealth_1__pI(i64 v_this, i64 p_health) -> i64 {
+    l_health: i64 = p_health;
+    UnitTechnologySingletonFactory__uset_health(v_this, l_health);
+    return 0;
+}
+fn UnitTechnologySingletonFactory__m_getReload_0(i64 v_this) -> i64 {
+    return UnitTechnologySingletonFactory__uget_reload(v_this);
+}
+fn UnitTechnologySingletonFactory__m_setReload_1__pI(i64 v_this, i64 p_reload) -> i64 {
+    l_reload: i64 = p_reload;
+    UnitTechnologySingletonFactory__uset_reload(v_this, l_reload);
+    return 0;
+}
+fn UnitTechnologySingletonFactory__m_getRepair_0(i64 v_this) -> i64 {
+    return UnitTechnologySingletonFactory__uget_repair(v_this);
+}
+fn UnitTechnologySingletonFactory__m_setRepair_1__pI(i64 v_this, i64 p_repair) -> i64 {
+    l_repair: i64 = p_repair;
+    UnitTechnologySingletonFactory__uset_repair(v_this, l_repair);
+    return 0;
+}
+fn UnitTechnologySingletonFactory__m_getSpeed_0(i64 v_this) -> i64 {
+    return UnitTechnologySingletonFactory__uget_speed(v_this);
+}
+fn UnitTechnologySingletonFactory__m_setSpeed_1__pI(i64 v_this, i64 p_speed) -> i64 {
+    l_speed: i64 = p_speed;
+    UnitTechnologySingletonFactory__uset_speed(v_this, l_speed);
+    return 0;
+}
+

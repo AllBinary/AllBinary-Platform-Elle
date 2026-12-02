@@ -1,0 +1,51 @@
+// jpackage org.allbinary.logic.communication.log.config
+// jclass LogConfigsData extends Object
+// jfield LogConfigsData NAME
+let LogConfigsData__sinit: i64 = 0;
+let LogConfigsData__sv_instance: i64 = 0;
+fn LogConfigsData__sget_instance() -> i64 {
+    LogConfigsData__clinit();
+    return LogConfigsData__sv_instance;
+}
+fn LogConfigsData__sset_instance(i64 v_v) -> i64 {
+    LogConfigsData__clinit();
+    LogConfigsData__sv_instance = v_v;
+    return v_v;
+}
+fn LogConfigsData__clinit() -> i64 {
+    if LogConfigsData__sinit != 0 {
+        return 0;
+    }
+    LogConfigsData__sinit = 1;
+    Object__clinit();
+    LogConfigsData__sv_instance = LogConfigsData__new_0();
+    return 0;
+}
+fn LogConfigsData__initFields(i64 v_this) -> i64 {
+    LogConfigsData__uset_NAME(v_this, jr_str(jr_lit("LOG_CONFIGS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogConfigsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LogConfigsData__initFields(v_this);
+}
+fn LogConfigsData__new_0() -> i64 {
+    LogConfigsData__clinit();
+    v_this: i64 = jnew(jcid_LogConfigsData, jsize_LogConfigsData);
+    LogConfigsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LogConfigsData__s_getInstance_0() -> i64 {
+    LogConfigsData__clinit();
+    return LogConfigsData__sget_instance();
+}
+

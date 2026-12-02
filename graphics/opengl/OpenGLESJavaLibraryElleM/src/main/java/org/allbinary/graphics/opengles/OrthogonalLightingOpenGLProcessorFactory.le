@@ -1,0 +1,55 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OrthogonalLightingOpenGLProcessorFactory extends Object
+// jfield OrthogonalLightingOpenGLProcessorFactory sceneLightingOrthogonalModeOpenGLProcessor sceneLightsOrthogonalModeOpenGLProcessor
+let OrthogonalLightingOpenGLProcessorFactory__sinit: i64 = 0;
+let OrthogonalLightingOpenGLProcessorFactory__sv_instance: i64 = 0;
+fn OrthogonalLightingOpenGLProcessorFactory__sget_instance() -> i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    return OrthogonalLightingOpenGLProcessorFactory__sv_instance;
+}
+fn OrthogonalLightingOpenGLProcessorFactory__sset_instance(i64 v_v) -> i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    OrthogonalLightingOpenGLProcessorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn OrthogonalLightingOpenGLProcessorFactory__clinit() -> i64 {
+    if OrthogonalLightingOpenGLProcessorFactory__sinit != 0 {
+        return 0;
+    }
+    OrthogonalLightingOpenGLProcessorFactory__sinit = 1;
+    Object__clinit();
+    OrthogonalLightingOpenGLProcessorFactory__sv_instance = OrthogonalLightingOpenGLProcessorFactory__new_0();
+    return 0;
+}
+fn OrthogonalLightingOpenGLProcessorFactory__initFields(i64 v_this) -> i64 {
+    OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightingOrthogonalModeOpenGLProcessor(v_this, NullOpenGLProcessorFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OrthogonalLightingOpenGLProcessorFactory__uset_sceneLightsOrthogonalModeOpenGLProcessor(v_this, NullOpenGLProcessorFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OrthogonalLightingOpenGLProcessorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OrthogonalLightingOpenGLProcessorFactory__initFields(v_this);
+}
+fn OrthogonalLightingOpenGLProcessorFactory__new_0() -> i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    v_this: i64 = jnew(jcid_OrthogonalLightingOpenGLProcessorFactory, jsize_OrthogonalLightingOpenGLProcessorFactory);
+    OrthogonalLightingOpenGLProcessorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OrthogonalLightingOpenGLProcessorFactory__s_getInstance_0() -> i64 {
+    OrthogonalLightingOpenGLProcessorFactory__clinit();
+    return OrthogonalLightingOpenGLProcessorFactory__sget_instance();
+}
+

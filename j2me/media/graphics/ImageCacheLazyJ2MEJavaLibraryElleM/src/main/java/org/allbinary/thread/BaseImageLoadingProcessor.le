@@ -1,0 +1,49 @@
+// jpackage org.allbinary.thread
+// jclass BaseImageLoadingProcessor extends Object
+let BaseImageLoadingProcessor__sinit: i64 = 0;
+let BaseImageLoadingProcessor__sv_instance: i64 = 0;
+fn BaseImageLoadingProcessor__sget_instance() -> i64 {
+    BaseImageLoadingProcessor__clinit();
+    return BaseImageLoadingProcessor__sv_instance;
+}
+fn BaseImageLoadingProcessor__sset_instance(i64 v_v) -> i64 {
+    BaseImageLoadingProcessor__clinit();
+    BaseImageLoadingProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn BaseImageLoadingProcessor__clinit() -> i64 {
+    if BaseImageLoadingProcessor__sinit != 0 {
+        return 0;
+    }
+    BaseImageLoadingProcessor__sinit = 1;
+    Object__clinit();
+    BaseImageLoadingProcessor__sv_instance = BaseImageLoadingProcessor__new_0();
+    return 0;
+}
+fn BaseImageLoadingProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BaseImageLoadingProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BaseImageLoadingProcessor__initFields(v_this);
+}
+fn BaseImageLoadingProcessor__new_0() -> i64 {
+    BaseImageLoadingProcessor__clinit();
+    v_this: i64 = jnew(jcid_BaseImageLoadingProcessor, jsize_BaseImageLoadingProcessor);
+    BaseImageLoadingProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseImageLoadingProcessor__s_getInstance_0() -> i64 {
+    BaseImageLoadingProcessor__clinit();
+    return BaseImageLoadingProcessor__sget_instance();
+}
+fn BaseImageLoadingProcessor__m_runTask_0(i64 v_this) -> i64 {
+    return 0;
+}
+

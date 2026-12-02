@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.input
+// jclass InputProcessor extends Object
+// jfield InputProcessor gameInputStrings
+let InputProcessor__sinit: i64 = 0;
+fn InputProcessor__clinit() -> i64 {
+    if InputProcessor__sinit != 0 {
+        return 0;
+    }
+    InputProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputProcessor__initFields(i64 v_this) -> i64 {
+    InputProcessor__uset_gameInputStrings(v_this, GameInputStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn InputProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return InputProcessor__initFields(v_this);
+}
+fn InputProcessor__new_0() -> i64 {
+    InputProcessor__clinit();
+    v_this: i64 = jnew(jcid_InputProcessor, jsize_InputProcessor);
+    InputProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputProcessor__m_keyPressedByDevice_2__pII(i64 v_this, i64 p_keyCode, i64 p_deviceId) -> i64 {
+    l_keyCode: i64 = p_keyCode;
+    l_deviceId: i64 = p_deviceId;
+    return 0;
+}
+fn InputProcessor__m_keyReleasedByDevice_3__pOII(i64 v_this, i64 p_canvas, i64 p_keyCode, i64 p_deviceId) -> i64 {
+    l_canvas: i64 = p_canvas;
+    l_keyCode: i64 = p_keyCode;
+    l_deviceId: i64 = p_deviceId;
+    return 0;
+}
+

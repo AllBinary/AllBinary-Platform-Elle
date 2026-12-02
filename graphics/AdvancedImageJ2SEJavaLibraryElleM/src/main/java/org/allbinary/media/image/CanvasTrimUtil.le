@@ -1,0 +1,102 @@
+// jpackage org.allbinary.media.image
+// jclass CanvasTrimUtil extends Object
+// jfield CanvasTrimUtil logUtil stringUtil
+let CanvasTrimUtil__sinit: i64 = 0;
+let CanvasTrimUtil__sv_instance: i64 = 0;
+fn CanvasTrimUtil__sget_instance() -> i64 {
+    CanvasTrimUtil__clinit();
+    return CanvasTrimUtil__sv_instance;
+}
+fn CanvasTrimUtil__sset_instance(i64 v_v) -> i64 {
+    CanvasTrimUtil__clinit();
+    CanvasTrimUtil__sv_instance = v_v;
+    return v_v;
+}
+fn CanvasTrimUtil__clinit() -> i64 {
+    if CanvasTrimUtil__sinit != 0 {
+        return 0;
+    }
+    CanvasTrimUtil__sinit = 1;
+    Object__clinit();
+    CanvasTrimUtil__sv_instance = CanvasTrimUtil__new_0();
+    return 0;
+}
+fn CanvasTrimUtil__initFields(i64 v_this) -> i64 {
+    CanvasTrimUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    CanvasTrimUtil__uset_stringUtil(v_this, StringUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CanvasTrimUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CanvasTrimUtil__initFields(v_this);
+}
+fn CanvasTrimUtil__new_0() -> i64 {
+    CanvasTrimUtil__clinit();
+    v_this: i64 = jnew(jcid_CanvasTrimUtil, jsize_CanvasTrimUtil);
+    CanvasTrimUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CanvasTrimUtil__s_getInstance_0() -> i64 {
+    CanvasTrimUtil__clinit();
+    return CanvasTrimUtil__sget_instance();
+}
+fn CanvasTrimUtil__m_process_6__pOIIIIO(i64 v_this, i64 p_imageProcessorInput, i64 p_cutCanvasFromLeftReduction, i64 p_cutCanvasFromTopReduction, i64 p_cutCanvasFromRightReduction, i64 p_cutCanvasFromBottomReduction, i64 p_visitor) -> i64 {
+    l_imageProcessorInput: i64 = p_imageProcessorInput;
+    l_cutCanvasFromLeftReduction: i64 = p_cutCanvasFromLeftReduction;
+    l_cutCanvasFromTopReduction: i64 = p_cutCanvasFromTopReduction;
+    l_cutCanvasFromRightReduction: i64 = p_cutCanvasFromRightReduction;
+    l_cutCanvasFromBottomReduction: i64 = p_cutCanvasFromBottomReduction;
+    l_visitor: i64 = p_visitor;
+    l_bufferedImageArray: i64 = jm_getBufferedImageArray_0(l_imageProcessorInput);
+    if jexc != 0 {
+        return 0;
+    }
+    l_subBufferedImageArray: i64 = jr_newArray(jr_alen(l_bufferedImageArray));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_bufferedImageArray);
+    l_bufferedImage: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N67711: i64 = 1;
+        while true {
+            if v_jfirst_N67711 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N67711 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index);
+            if jexc != 0 {
+                break;
+            }
+            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji(ji(jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction) - l_cutCanvasFromRightReduction), ji(ji(jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction) - l_cutCanvasFromBottomReduction)));
+            if jexc != 0 {
+                break;
+            }
+            jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(v_this)), l_index);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,52 @@
+// jpackage org.allbinary.business.context.configuration
+// jclass ContextConfigurationTableMapping extends Object implements TableMappingInterface
+// jfield ContextConfigurationTableMapping contextConfigurationInterface
+let ContextConfigurationTableMapping__sinit: i64 = 0;
+fn ContextConfigurationTableMapping__clinit() -> i64 {
+    if ContextConfigurationTableMapping__sinit != 0 {
+        return 0;
+    }
+    ContextConfigurationTableMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ContextConfigurationTableMapping__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ContextConfigurationTableMapping__init_1(i64 v_this, i64 p_contextConfigurationInterface) -> i64 {
+    l_contextConfigurationInterface: i64 = p_contextConfigurationInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ContextConfigurationTableMapping__initFields(v_this);
+    ContextConfigurationTableMapping__uset_contextConfigurationInterface(v_this, l_contextConfigurationInterface);
+    return 0;
+}
+fn ContextConfigurationTableMapping__new_1(i64 p_contextConfigurationInterface) -> i64 {
+    ContextConfigurationTableMapping__clinit();
+    v_this: i64 = jnew(jcid_ContextConfigurationTableMapping, jsize_ContextConfigurationTableMapping);
+    ContextConfigurationTableMapping__init_1(v_this, p_contextConfigurationInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ContextConfigurationTableMapping__m_toHashMap_0(i64 v_this) -> i64 {
+    l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return l_hashMap;
+}
+fn ContextConfigurationTableMapping__m_getKey_0(i64 v_this) -> i64 {
+    return jgetf_NAME(ContextConfigurationData__s_getInstance_0());
+}
+fn ContextConfigurationTableMapping__m_toVector_0(i64 v_this) -> i64 {
+    l_vector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    return l_vector;
+}
+

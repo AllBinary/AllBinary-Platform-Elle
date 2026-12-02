@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass NullWaitGameRunnable extends GameRunnable
+let NullWaitGameRunnable__sinit: i64 = 0;
+let NullWaitGameRunnable__sv_instance: i64 = 0;
+fn NullWaitGameRunnable__sget_instance() -> i64 {
+    NullWaitGameRunnable__clinit();
+    return NullWaitGameRunnable__sv_instance;
+}
+fn NullWaitGameRunnable__sset_instance(i64 v_v) -> i64 {
+    NullWaitGameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = v_v;
+    return v_v;
+}
+fn NullWaitGameRunnable__clinit() -> i64 {
+    if NullWaitGameRunnable__sinit != 0 {
+        return 0;
+    }
+    NullWaitGameRunnable__sinit = 1;
+    GameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = NullWaitGameRunnable__new_0();
+    return 0;
+}
+fn NullWaitGameRunnable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullWaitGameRunnable__init_0(i64 v_this) -> i64 {
+    GameRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullWaitGameRunnable__initFields(v_this);
+}
+fn NullWaitGameRunnable__new_0() -> i64 {
+    NullWaitGameRunnable__clinit();
+    v_this: i64 = jnew(jcid_NullWaitGameRunnable, jsize_NullWaitGameRunnable);
+    NullWaitGameRunnable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullWaitGameRunnable__s_getInstance_0() -> i64 {
+    NullWaitGameRunnable__clinit();
+    return NullWaitGameRunnable__sget_instance();
+}
+

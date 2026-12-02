@@ -1,0 +1,70 @@
+// jpackage org.allbinary.animation.vector
+// jclass CircleFilledAnimation extends Animation implements ColorCompositeInterface
+// jfield CircleFilledAnimation width height
+let CircleFilledAnimation__sinit: i64 = 0;
+fn CircleFilledAnimation__clinit() -> i64 {
+    if CircleFilledAnimation__sinit != 0 {
+        return 0;
+    }
+    CircleFilledAnimation__sinit = 1;
+    Animation__clinit();
+    return 0;
+}
+fn CircleFilledAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CircleFilledAnimation__init_3(i64 v_this, i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_basicColor: i64 = p_basicColor;
+    Animation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CircleFilledAnimation__initFields(v_this);
+    CircleFilledAnimation__uset_width(v_this, l_width);
+    CircleFilledAnimation__uset_height(v_this, l_height);
+    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CircleFilledAnimation__new_3(i64 p_width, i64 p_height, i64 p_basicColor) -> i64 {
+    CircleFilledAnimation__clinit();
+    v_this: i64 = jnew(jcid_CircleFilledAnimation, jsize_CircleFilledAnimation);
+    CircleFilledAnimation__init_3(v_this, p_width, p_height, p_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CircleFilledAnimation__m_nextFrame_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn CircleFilledAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    jm_setBasicColorP3_3__hOOI(CircleFilledAnimation__uget_basicSetColorUtil(v_this), l_graphics, jm_getBasicColorP_0(v_this), jm_getColor_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_fillRect_4__hIIII(l_graphics, l_x, l_y, CircleFilledAnimation__uget_width(v_this), CircleFilledAnimation__uget_height(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CircleFilledAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
+    return Animation__m_getBasicColorP_0(v_this);
+}
+fn CircleFilledAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+    l_basicColor: i64 = p_basicColor;
+    Animation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

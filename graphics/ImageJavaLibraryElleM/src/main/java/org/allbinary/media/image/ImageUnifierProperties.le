@@ -1,0 +1,63 @@
+// jpackage org.allbinary.media.image
+// jclass ImageUnifierProperties extends Object
+// jfield ImageUnifierProperties rows columns imageUnifierCell
+let ImageUnifierProperties__sinit: i64 = 0;
+fn ImageUnifierProperties__clinit() -> i64 {
+    if ImageUnifierProperties__sinit != 0 {
+        return 0;
+    }
+    ImageUnifierProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ImageUnifierProperties__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageUnifierProperties__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageUnifierProperties__initFields(v_this);
+    return 0;
+}
+fn ImageUnifierProperties__new_0() -> i64 {
+    ImageUnifierProperties__clinit();
+    v_this: i64 = jnew(jcid_ImageUnifierProperties, jsize_ImageUnifierProperties);
+    ImageUnifierProperties__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageUnifierProperties__m_getWidth_0(i64 v_this) -> i64 {
+    return ji(jm_intValue_0(jm_getColumns_0(v_this)) * jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(v_this))));
+}
+fn ImageUnifierProperties__m_getHeight_0(i64 v_this) -> i64 {
+    return ji(jm_intValue_0(jm_getRows_0(v_this)) * jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(v_this))));
+}
+fn ImageUnifierProperties__m_getRows_0(i64 v_this) -> i64 {
+    return ImageUnifierProperties__uget_rows(v_this);
+}
+fn ImageUnifierProperties__m_setRows_1__pO(i64 v_this, i64 p_rows) -> i64 {
+    l_rows: i64 = p_rows;
+    ImageUnifierProperties__uset_rows(v_this, l_rows);
+    return 0;
+}
+fn ImageUnifierProperties__m_getColumns_0(i64 v_this) -> i64 {
+    return ImageUnifierProperties__uget_columns(v_this);
+}
+fn ImageUnifierProperties__m_setColumns_1__pO(i64 v_this, i64 p_columns) -> i64 {
+    l_columns: i64 = p_columns;
+    ImageUnifierProperties__uset_columns(v_this, l_columns);
+    return 0;
+}
+fn ImageUnifierProperties__m_getImageUnifierCell_0(i64 v_this) -> i64 {
+    return ImageUnifierProperties__uget_imageUnifierCell(v_this);
+}
+fn ImageUnifierProperties__m_setImageUnifierCell_1__pO(i64 v_this, i64 p_imageUnifierCell) -> i64 {
+    l_imageUnifierCell: i64 = p_imageUnifierCell;
+    ImageUnifierProperties__uset_imageUnifierCell(v_this, l_imageUnifierCell);
+    return 0;
+}
+

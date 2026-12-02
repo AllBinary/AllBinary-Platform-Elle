@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass UpdateOrderHelperFactory extends Object implements TagHelperFactoryInterface
+let UpdateOrderHelperFactory__sinit: i64 = 0;
+let UpdateOrderHelperFactory__sv_CLASSNAME: i64 = 0;
+fn UpdateOrderHelperFactory__sget_CLASSNAME() -> i64 {
+    UpdateOrderHelperFactory__clinit();
+    return UpdateOrderHelperFactory__sv_CLASSNAME;
+}
+fn UpdateOrderHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    UpdateOrderHelperFactory__clinit();
+    UpdateOrderHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let UpdateOrderHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn UpdateOrderHelperFactory__sget_FACTORYNAME() -> i64 {
+    UpdateOrderHelperFactory__clinit();
+    return UpdateOrderHelperFactory__sv_FACTORYNAME;
+}
+fn UpdateOrderHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    UpdateOrderHelperFactory__clinit();
+    UpdateOrderHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn UpdateOrderHelperFactory__clinit() -> i64 {
+    if UpdateOrderHelperFactory__sinit != 0 {
+        return 0;
+    }
+    UpdateOrderHelperFactory__sinit = 1;
+    Object__clinit();
+    UpdateOrderHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.UpdateOrderHelper"));
+    UpdateOrderHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("UpdateOrderHelperFactory"));
+    return 0;
+}
+fn UpdateOrderHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UpdateOrderHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UpdateOrderHelperFactory__initFields(v_this);
+    return 0;
+}
+fn UpdateOrderHelperFactory__new_0() -> i64 {
+    UpdateOrderHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_UpdateOrderHelperFactory, jsize_UpdateOrderHelperFactory);
+    UpdateOrderHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UpdateOrderHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(UpdateOrderHelperFactory__uget_FACTORYNAME(v_this), UpdateOrderHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

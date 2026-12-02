@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.tracking
+// jclass TrackingEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+let TrackingEventFactory__sinit: i64 = 0;
+fn TrackingEventFactory__clinit() -> i64 {
+    if TrackingEventFactory__sinit != 0 {
+        return 0;
+    }
+    TrackingEventFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TrackingEventFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TrackingEventFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TrackingEventFactory__initFields(v_this);
+    return 0;
+}
+fn TrackingEventFactory__new_0() -> i64 {
+    TrackingEventFactory__clinit();
+    v_this: i64 = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory);
+    TrackingEventFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TrackingEventFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0());
+}
+

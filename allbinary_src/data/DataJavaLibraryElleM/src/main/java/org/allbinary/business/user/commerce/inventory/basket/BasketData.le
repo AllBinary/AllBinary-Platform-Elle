@@ -1,0 +1,153 @@
+// jpackage org.allbinary.business.user.commerce.inventory.basket
+// jclass BasketData extends Object
+let BasketData__sinit: i64 = 0;
+let BasketData__sv_BASKET: i64 = 0;
+fn BasketData__sget_BASKET() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKET;
+}
+fn BasketData__sset_BASKET(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_BASKET = v_v;
+    return v_v;
+}
+let BasketData__sv_NAME: i64 = 0;
+fn BasketData__sget_NAME() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_NAME;
+}
+fn BasketData__sset_NAME(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_NAME = v_v;
+    return v_v;
+}
+let BasketData__sv_BASKETREVIEW: i64 = 0;
+fn BasketData__sget_BASKETREVIEW() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKETREVIEW;
+}
+fn BasketData__sset_BASKETREVIEW(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_BASKETREVIEW = v_v;
+    return v_v;
+}
+let BasketData__sv_TOTALWEIGHT: i64 = 0;
+fn BasketData__sget_TOTALWEIGHT() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_TOTALWEIGHT;
+}
+fn BasketData__sset_TOTALWEIGHT(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_TOTALWEIGHT = v_v;
+    return v_v;
+}
+let BasketData__sv_ITEMTOTAL: i64 = 0;
+fn BasketData__sget_ITEMTOTAL() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTAL;
+}
+fn BasketData__sset_ITEMTOTAL(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTAL = v_v;
+    return v_v;
+}
+let BasketData__sv_ITEMTOTALINBASKET: i64 = 0;
+fn BasketData__sget_ITEMTOTALINBASKET() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTALINBASKET;
+}
+fn BasketData__sset_ITEMTOTALINBASKET(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTALINBASKET = v_v;
+    return v_v;
+}
+let BasketData__sv_SUBTOTAL: i64 = 0;
+fn BasketData__sget_SUBTOTAL() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_SUBTOTAL;
+}
+fn BasketData__sset_SUBTOTAL(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_SUBTOTAL = v_v;
+    return v_v;
+}
+let BasketData__sv_ISEMPTY: i64 = 0;
+fn BasketData__sget_ISEMPTY() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ISEMPTY;
+}
+fn BasketData__sset_ISEMPTY(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ISEMPTY = v_v;
+    return v_v;
+}
+let BasketData__sv_INSERT: i64 = 0;
+fn BasketData__sget_INSERT() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_INSERT;
+}
+fn BasketData__sset_INSERT(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_INSERT = v_v;
+    return v_v;
+}
+let BasketData__sv_DELETE: i64 = 0;
+fn BasketData__sget_DELETE() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_DELETE;
+}
+fn BasketData__sset_DELETE(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_DELETE = v_v;
+    return v_v;
+}
+let BasketData__sv_ADJUST: i64 = 0;
+fn BasketData__sget_ADJUST() -> i64 {
+    BasketData__clinit();
+    return BasketData__sv_ADJUST;
+}
+fn BasketData__sset_ADJUST(i64 v_v) -> i64 {
+    BasketData__clinit();
+    BasketData__sv_ADJUST = v_v;
+    return v_v;
+}
+fn BasketData__clinit() -> i64 {
+    if BasketData__sinit != 0 {
+        return 0;
+    }
+    BasketData__sinit = 1;
+    Object__clinit();
+    BasketData__sv_BASKET = jr_str(jr_lit("BASKET"));
+    BasketData__sv_NAME = jr_str(jr_lit("NAME"));
+    BasketData__sv_BASKETREVIEW = jr_str(jr_lit("BASKET_REVIEW"));
+    BasketData__sv_TOTALWEIGHT = jr_str(jr_lit("BASKET_TOTALWEIGTH"));
+    BasketData__sv_ITEMTOTAL = jr_str(jr_lit("BASKET_ITEMTOTAL"));
+    BasketData__sv_ITEMTOTALINBASKET = jr_str(jr_lit("BASKET_ITEMTOTALINBASKET"));
+    BasketData__sv_SUBTOTAL = jr_str(jr_lit("BASKET_SUBTOTAL"));
+    BasketData__sv_ISEMPTY = jr_str(jr_lit("BASKET_ISEMPTY"));
+    BasketData__sv_INSERT = jr_str(jr_lit("BASKET_INSERT"));
+    BasketData__sv_DELETE = jr_str(jr_lit("BASKET_DELETE"));
+    BasketData__sv_ADJUST = jr_str(jr_lit("BASKET_ADJUST"));
+    return 0;
+}
+fn BasketData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasketData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasketData__initFields(v_this);
+    return 0;
+}
+fn BasketData__new_0() -> i64 {
+    BasketData__clinit();
+    v_this: i64 = jnew(jcid_BasketData, jsize_BasketData);
+    BasketData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

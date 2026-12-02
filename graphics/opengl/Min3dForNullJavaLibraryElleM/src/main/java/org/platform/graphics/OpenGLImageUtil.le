@@ -1,0 +1,46 @@
+// jpackage org.platform.graphics
+// jclass OpenGLImageUtil extends OpenGLImageUtilBase
+let OpenGLImageUtil__sinit: i64 = 0;
+let OpenGLImageUtil__sv_instance: i64 = 0;
+fn OpenGLImageUtil__sget_instance() -> i64 {
+    OpenGLImageUtil__clinit();
+    return OpenGLImageUtil__sv_instance;
+}
+fn OpenGLImageUtil__sset_instance(i64 v_v) -> i64 {
+    OpenGLImageUtil__clinit();
+    OpenGLImageUtil__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLImageUtil__clinit() -> i64 {
+    if OpenGLImageUtil__sinit != 0 {
+        return 0;
+    }
+    OpenGLImageUtil__sinit = 1;
+    OpenGLImageUtilBase__clinit();
+    OpenGLImageUtil__sv_instance = OpenGLImageUtil__new_0();
+    return 0;
+}
+fn OpenGLImageUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLImageUtil__init_0(i64 v_this) -> i64 {
+    OpenGLImageUtilBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return OpenGLImageUtil__initFields(v_this);
+}
+fn OpenGLImageUtil__new_0() -> i64 {
+    OpenGLImageUtil__clinit();
+    v_this: i64 = jnew(jcid_OpenGLImageUtil, jsize_OpenGLImageUtil);
+    OpenGLImageUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLImageUtil__s_getInstance_0() -> i64 {
+    OpenGLImageUtil__clinit();
+    return OpenGLImageUtil__sget_instance();
+}
+

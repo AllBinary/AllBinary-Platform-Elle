@@ -1,0 +1,45 @@
+// jpackage org.allbinary.game.health
+// jclass NullHealthListener extends Object implements HealthListenerInterface
+let NullHealthListener__sinit: i64 = 0;
+let NullHealthListener__sv_NULL_HEALTH_LISTENER: i64 = 0;
+fn NullHealthListener__sget_NULL_HEALTH_LISTENER() -> i64 {
+    NullHealthListener__clinit();
+    return NullHealthListener__sv_NULL_HEALTH_LISTENER;
+}
+fn NullHealthListener__sset_NULL_HEALTH_LISTENER(i64 v_v) -> i64 {
+    NullHealthListener__clinit();
+    NullHealthListener__sv_NULL_HEALTH_LISTENER = v_v;
+    return v_v;
+}
+fn NullHealthListener__clinit() -> i64 {
+    if NullHealthListener__sinit != 0 {
+        return 0;
+    }
+    NullHealthListener__sinit = 1;
+    Object__clinit();
+    NullHealthListener__sv_NULL_HEALTH_LISTENER = NullHealthListener__new_0();
+    return 0;
+}
+fn NullHealthListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullHealthListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullHealthListener__initFields(v_this);
+}
+fn NullHealthListener__new_0() -> i64 {
+    NullHealthListener__clinit();
+    v_this: i64 = jnew(jcid_NullHealthListener, jsize_NullHealthListener);
+    NullHealthListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullHealthListener__m_onHealthChange_0(i64 v_this) -> i64 {
+    return 0;
+}
+

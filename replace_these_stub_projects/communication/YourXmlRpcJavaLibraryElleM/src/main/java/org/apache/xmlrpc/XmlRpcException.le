@@ -1,0 +1,34 @@
+// jpackage org.apache.xmlrpc
+// jclass XmlRpcException extends Exception
+let XmlRpcException__sinit: i64 = 0;
+fn XmlRpcException__clinit() -> i64 {
+    if XmlRpcException__sinit != 0 {
+        return 0;
+    }
+    XmlRpcException__sinit = 1;
+    Exception__clinit();
+    return 0;
+}
+fn XmlRpcException__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn XmlRpcException__init_2(i64 v_this, i64 p_code, i64 p_message) -> i64 {
+    l_code: i64 = p_code;
+    l_message: i64 = p_message;
+    Exception__init_1(v_this, l_message);
+    if jexc != 0 {
+        return 0;
+    }
+    XmlRpcException__initFields(v_this);
+    return 0;
+}
+fn XmlRpcException__new_2(i64 p_code, i64 p_message) -> i64 {
+    XmlRpcException__clinit();
+    v_this: i64 = jnew(jcid_XmlRpcException, jsize_XmlRpcException);
+    XmlRpcException__init_2(v_this, p_code, p_message);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

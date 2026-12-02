@@ -1,0 +1,52 @@
+// jpackage org.allbinary.business.context.modules.storefront.statistics
+// jclass StoreFrontStatisticsData extends Object
+// jfield StoreFrontStatisticsData NAME
+let StoreFrontStatisticsData__sinit: i64 = 0;
+let StoreFrontStatisticsData__sv_instance: i64 = 0;
+fn StoreFrontStatisticsData__sget_instance() -> i64 {
+    StoreFrontStatisticsData__clinit();
+    return StoreFrontStatisticsData__sv_instance;
+}
+fn StoreFrontStatisticsData__sset_instance(i64 v_v) -> i64 {
+    StoreFrontStatisticsData__clinit();
+    StoreFrontStatisticsData__sv_instance = v_v;
+    return v_v;
+}
+fn StoreFrontStatisticsData__clinit() -> i64 {
+    if StoreFrontStatisticsData__sinit != 0 {
+        return 0;
+    }
+    StoreFrontStatisticsData__sinit = 1;
+    Object__clinit();
+    StoreFrontStatisticsData__sv_instance = StoreFrontStatisticsData__new_0();
+    return 0;
+}
+fn StoreFrontStatisticsData__initFields(i64 v_this) -> i64 {
+    StoreFrontStatisticsData__uset_NAME(v_this, jr_str(jr_lit("STOREFRONT_STATISTICS_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StoreFrontStatisticsData__s_getInstance_0() -> i64 {
+    StoreFrontStatisticsData__clinit();
+    return StoreFrontStatisticsData__sget_instance();
+}
+fn StoreFrontStatisticsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontStatisticsData__initFields(v_this);
+    return 0;
+}
+fn StoreFrontStatisticsData__new_0() -> i64 {
+    StoreFrontStatisticsData__clinit();
+    v_this: i64 = jnew(jcid_StoreFrontStatisticsData, jsize_StoreFrontStatisticsData);
+    StoreFrontStatisticsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

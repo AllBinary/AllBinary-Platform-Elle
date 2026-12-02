@@ -1,0 +1,49 @@
+// jpackage views.generic.basket.mini
+// jclass ValidationView extends MiniBasketView implements ValidationComponentInterface
+let ValidationView__sinit: i64 = 0;
+fn ValidationView__clinit() -> i64 {
+    if ValidationView__sinit != 0 {
+        return 0;
+    }
+    ValidationView__sinit = 1;
+    MiniBasketView__clinit();
+    return 0;
+}
+fn ValidationView__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ValidationView__init_1(i64 v_this, i64 p_transformInfoInterface) -> i64 {
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    MiniBasketView__init_1(v_this, l_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    ValidationView__initFields(v_this);
+    return 0;
+}
+fn ValidationView__new_1(i64 p_transformInfoInterface) -> i64 {
+    ValidationView__clinit();
+    v_this: i64 = jnew(jcid_ValidationView, jsize_ValidationView);
+    ValidationView__init_1(v_this, p_transformInfoInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ValidationView__m_isValid_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn ValidationView__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ValidationView__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn ValidationView__m_validationInfo_0(i64 v_this) -> i64 {
+    return MESSAGES__sget_CONTACTADMIN();
+}
+fn ValidationView__m_getTransformInfoInterface_0(i64 v_this) -> i64 {
+    return MiniBasketView__m_getTransformInfoInterface_0(v_this);
+}
+

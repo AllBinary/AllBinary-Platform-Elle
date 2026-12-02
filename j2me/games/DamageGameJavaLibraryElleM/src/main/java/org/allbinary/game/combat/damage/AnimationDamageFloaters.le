@@ -1,0 +1,157 @@
+// jpackage org.allbinary.game.combat.damage
+// jclass AnimationDamageFloaters extends DamageFloaters
+// jfield AnimationDamageFloaters logUtil layerInterface animationInterfaceArray circularIndexUtil dx dy
+let AnimationDamageFloaters__sinit: i64 = 0;
+fn AnimationDamageFloaters__clinit() -> i64 {
+    if AnimationDamageFloaters__sinit != 0 {
+        return 0;
+    }
+    AnimationDamageFloaters__sinit = 1;
+    DamageFloaters__clinit();
+    return 0;
+}
+fn AnimationDamageFloaters__initFields(i64 v_this) -> i64 {
+    AnimationDamageFloaters__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnimationDamageFloaters__init_4(i64 v_this, i64 p_layerInterface, i64 p_animationInterfaceArray, i64 p_dx, i64 p_dy) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_animationInterfaceArray: i64 = p_animationInterfaceArray;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    DamageFloaters__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationDamageFloaters__initFields(v_this);
+    AnimationDamageFloaters__uset_animationInterfaceArray(v_this, l_animationInterfaceArray);
+    {
+        l_index: i64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(v_this)) - 1);
+        v_jfirst_N71420: i64 = 1;
+        while true {
+            if v_jfirst_N71420 == 0 {
+                l_index = ji(l_index - 1);
+            }
+            v_jfirst_N71420 = 0;
+            if jt(l_index >= 0) == 0 {
+                break;
+            }
+            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(v_this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(v_this), l_index)) - 1));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationDamageFloaters__uset_layerInterface(v_this, l_layerInterface);
+    AnimationDamageFloaters__uset_circularIndexUtil(v_this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    AnimationDamageFloaters__uset_dx(v_this, l_dx);
+    AnimationDamageFloaters__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AnimationDamageFloaters__new_4(i64 p_layerInterface, i64 p_animationInterfaceArray, i64 p_dx, i64 p_dy) -> i64 {
+    AnimationDamageFloaters__clinit();
+    v_this: i64 = jnew(jcid_AnimationDamageFloaters, jsize_AnimationDamageFloaters);
+    AnimationDamageFloaters__init_4(v_this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AnimationDamageFloaters__m_add_1__pI(i64 v_this, i64 p_damage) -> i64 {
+    l_damage: i64 = p_damage;
+    l_i: i64 = jm_getIndex_0(AnimationDamageFloaters__uget_circularIndexUtil(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(v_this), l_i), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_next_0(AnimationDamageFloaters__uget_circularIndexUtil(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AnimationDamageFloaters__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    while true {
+        l_viewPosition: i64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(v_this));
+        if jexc != 0 {
+            break;
+        }
+        l_x: i64 = jm_getX_0(l_viewPosition);
+        if jexc != 0 {
+            break;
+        }
+        l_y: i64 = jm_getY_0(l_viewPosition);
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N72148: i64 = 1;
+            while true {
+                if v_jfirst_N72148 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N72148 = 0;
+                if jt(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(v_this))) == 0 {
+                    break;
+                }
+                l_animationInterface: i64 = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(v_this), l_index);
+                if jexc != 0 {
+                    break;
+                }
+                if jt(jm_getFrame_0(l_animationInterface) < ji(jm_getAnimationSize_0(l_animationInterface) - 1)) {
+                    l_delta: i64 = ji(jm_getFrame_0(l_animationInterface) * 20);
+                    if jexc != 0 {
+                        break;
+                    }
+                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(v_this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(v_this)));
+                    if jexc != 0 {
+                        break;
+                    }
+                    jm_nextFrame_0(l_animationInterface);
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        l_canvasStrings: i64 = CanvasStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(AnimationDamageFloaters__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_PAINT(l_canvasStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

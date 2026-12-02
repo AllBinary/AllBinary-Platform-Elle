@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass CustomItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+let CustomItemsRequestHelperFactory__sinit: i64 = 0;
+let CustomItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
+fn CustomItemsRequestHelperFactory__sget_CLASSNAME() -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    return CustomItemsRequestHelperFactory__sv_CLASSNAME;
+}
+fn CustomItemsRequestHelperFactory__sset_CLASSNAME(i64 v_v) -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    CustomItemsRequestHelperFactory__sv_CLASSNAME = v_v;
+    return v_v;
+}
+let CustomItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn CustomItemsRequestHelperFactory__sget_FACTORYNAME() -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    return CustomItemsRequestHelperFactory__sv_FACTORYNAME;
+}
+fn CustomItemsRequestHelperFactory__sset_FACTORYNAME(i64 v_v) -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    CustomItemsRequestHelperFactory__sv_FACTORYNAME = v_v;
+    return v_v;
+}
+fn CustomItemsRequestHelperFactory__clinit() -> i64 {
+    if CustomItemsRequestHelperFactory__sinit != 0 {
+        return 0;
+    }
+    CustomItemsRequestHelperFactory__sinit = 1;
+    Object__clinit();
+    CustomItemsRequestHelperFactory__sv_CLASSNAME = jr_str(jr_lit("admin.taghelpers.CustomItemsRequestHelper"));
+    CustomItemsRequestHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("CustomItemsRequestHelperFactory"));
+    return 0;
+}
+fn CustomItemsRequestHelperFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomItemsRequestHelperFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CustomItemsRequestHelperFactory__initFields(v_this);
+    return 0;
+}
+fn CustomItemsRequestHelperFactory__new_0() -> i64 {
+    CustomItemsRequestHelperFactory__clinit();
+    v_this: i64 = jnew(jcid_CustomItemsRequestHelperFactory, jsize_CustomItemsRequestHelperFactory);
+    CustomItemsRequestHelperFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CustomItemsRequestHelperFactory__m_getInstance_2__pOO(i64 v_this, i64 p_hashMap, i64 p_pageContext) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_pageContext: i64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(CustomItemsRequestHelperFactory__uget_FACTORYNAME(v_this), CustomItemsRequestHelperFactory__uget_CLASSNAME(v_this), l_hashMap, l_pageContext);
+}
+

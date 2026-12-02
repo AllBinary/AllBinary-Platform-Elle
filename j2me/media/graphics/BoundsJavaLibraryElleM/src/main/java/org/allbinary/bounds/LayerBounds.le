@@ -1,0 +1,62 @@
+// jpackage org.allbinary.bounds
+// jclass LayerBounds extends Object implements BoundsChangeEventListener
+// jfield LayerBounds logUtil rectangle
+let LayerBounds__sinit: i64 = 0;
+fn LayerBounds__clinit() -> i64 {
+    if LayerBounds__sinit != 0 {
+        return 0;
+    }
+    LayerBounds__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LayerBounds__initFields(i64 v_this) -> i64 {
+    LayerBounds__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LayerBounds__init_1(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LayerBounds__initFields(v_this);
+    LayerBounds__uset_rectangle(v_this, l_rectangle);
+    return 0;
+}
+fn LayerBounds__new_1(i64 p_rectangle) -> i64 {
+    LayerBounds__clinit();
+    v_this: i64 = jnew(jcid_LayerBounds, jsize_LayerBounds);
+    LayerBounds__init_1(v_this, p_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LayerBounds__m_getRectangleP_0(i64 v_this) -> i64 {
+    return LayerBounds__uget_rectangle(v_this);
+}
+fn LayerBounds__m_visit_1__pO(i64 v_this, i64 p_boundsVisitorInterface) -> i64 {
+    l_boundsVisitorInterface: i64 = p_boundsVisitorInterface;
+    return 0;
+}
+fn LayerBounds__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LayerBounds__m_onBoundsChangeEvent_1__pO(i64 v_this, i64 p_boundsChangeEvent) -> i64 {
+    l_boundsChangeEvent: i64 = p_boundsChangeEvent;
+    LayerBounds__uset_rectangle(v_this, jm_getRectangle_0(l_boundsChangeEvent));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

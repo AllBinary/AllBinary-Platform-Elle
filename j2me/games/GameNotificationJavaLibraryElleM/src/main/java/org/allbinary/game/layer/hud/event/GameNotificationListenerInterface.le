@@ -1,0 +1,12 @@
+// jpackage org.allbinary.game.layer.hud.event
+// jinterface GameNotificationListenerInterface extends EventListenerInterface
+// jabstract GameNotificationListenerInterface onGameNotificationEvent_1
+let GameNotificationListenerInterface__sinit: i64 = 0;
+fn GameNotificationListenerInterface__clinit() -> i64 {
+    if GameNotificationListenerInterface__sinit != 0 {
+        return 0;
+    }
+    GameNotificationListenerInterface__sinit = 1;
+    return 0;
+}
+

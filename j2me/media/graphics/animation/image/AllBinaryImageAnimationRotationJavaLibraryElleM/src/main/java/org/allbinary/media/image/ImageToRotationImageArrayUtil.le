@@ -1,0 +1,86 @@
+// jpackage org.allbinary.media.image
+// jclass ImageToRotationImageArrayUtil extends Object
+let ImageToRotationImageArrayUtil__sinit: i64 = 0;
+let ImageToRotationImageArrayUtil__sv_instance: i64 = 0;
+fn ImageToRotationImageArrayUtil__sget_instance() -> i64 {
+    ImageToRotationImageArrayUtil__clinit();
+    return ImageToRotationImageArrayUtil__sv_instance;
+}
+fn ImageToRotationImageArrayUtil__sset_instance(i64 v_v) -> i64 {
+    ImageToRotationImageArrayUtil__clinit();
+    ImageToRotationImageArrayUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageToRotationImageArrayUtil__clinit() -> i64 {
+    if ImageToRotationImageArrayUtil__sinit != 0 {
+        return 0;
+    }
+    ImageToRotationImageArrayUtil__sinit = 1;
+    Object__clinit();
+    ImageToRotationImageArrayUtil__sv_instance = ImageToRotationImageArrayUtil__new_0();
+    return 0;
+}
+fn ImageToRotationImageArrayUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageToRotationImageArrayUtil__s_getInstance_0() -> i64 {
+    ImageToRotationImageArrayUtil__clinit();
+    return ImageToRotationImageArrayUtil__sget_instance();
+}
+fn ImageToRotationImageArrayUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageToRotationImageArrayUtil__initFields(v_this);
+    return 0;
+}
+fn ImageToRotationImageArrayUtil__new_0() -> i64 {
+    ImageToRotationImageArrayUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageToRotationImageArrayUtil, jsize_ImageToRotationImageArrayUtil);
+    ImageToRotationImageArrayUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageToRotationImageArrayUtil__m_generate_3__pOII(i64 v_this, i64 p_image, i64 p_angleIncrement, i64 p_totalAngle) -> i64 {
+    l_image: i64 = p_image;
+    l_angleIncrement: i64 = p_angleIncrement;
+    l_totalAngle: i64 = p_totalAngle;
+    l_imageRotationUtil: i64 = ImageRotationUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_totalFrames: i64 = jidiv(l_totalAngle, l_angleIncrement);
+    l_imageArray: i64 = jr_newArray(l_totalFrames);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(l_imageArray, 0, l_image);
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 1;
+        v_jfirst_N70815: i64 = 1;
+        while true {
+            if v_jfirst_N70815 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N70815 = 0;
+            if jt(l_index < l_totalFrames) == 0 {
+                break;
+            }
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_imageArray;
+}
+

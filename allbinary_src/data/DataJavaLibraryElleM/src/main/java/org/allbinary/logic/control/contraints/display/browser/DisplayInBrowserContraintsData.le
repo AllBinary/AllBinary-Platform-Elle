@@ -1,0 +1,87 @@
+// jpackage org.allbinary.logic.control.contraints.display.browser
+// jclass DisplayInBrowserContraintsData extends Object
+let DisplayInBrowserContraintsData__sinit: i64 = 0;
+let DisplayInBrowserContraintsData__sv_NAME: i64 = 0;
+fn DisplayInBrowserContraintsData__sget_NAME() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_NAME;
+}
+fn DisplayInBrowserContraintsData__sset_NAME(i64 v_v) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = v_v;
+    return v_v;
+}
+let DisplayInBrowserContraintsData__sv_FRAMEABLE: i64 = 0;
+fn DisplayInBrowserContraintsData__sget_FRAMEABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_FRAMEABLE;
+}
+fn DisplayInBrowserContraintsData__sset_FRAMEABLE(i64 v_v) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = v_v;
+    return v_v;
+}
+let DisplayInBrowserContraintsData__sv_MOUNTABLE: i64 = 0;
+fn DisplayInBrowserContraintsData__sget_MOUNTABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLE;
+}
+fn DisplayInBrowserContraintsData__sset_MOUNTABLE(i64 v_v) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = v_v;
+    return v_v;
+}
+let DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE: i64 = 0;
+fn DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE;
+}
+fn DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE(i64 v_v) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = v_v;
+    return v_v;
+}
+let DisplayInBrowserContraintsData__sv_MOUNTABLELINK: i64 = 0;
+fn DisplayInBrowserContraintsData__sget_MOUNTABLELINK() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLELINK;
+}
+fn DisplayInBrowserContraintsData__sset_MOUNTABLELINK(i64 v_v) -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = v_v;
+    return v_v;
+}
+fn DisplayInBrowserContraintsData__clinit() -> i64 {
+    if DisplayInBrowserContraintsData__sinit != 0 {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__sinit = 1;
+    Object__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = jr_str(jr_lit("DISPLAYBROWSERCONSTRAINTS_NAME"));
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_str(jr_lit("DISPLAYBROWSERCONSTRAINTS_FRAMEABLE"));
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_str(jr_lit("DISPLAYBROWSERCONSTRAINTS_MOUNTABLE"));
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_str(jr_lit("DISPLAYBROWSERCONSTRAINTS_QUICKFRAMEABLE"));
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_str(jr_lit("DISPLAYBROWSERCONSTRAINTS_MOUNTABLELINK"));
+    return 0;
+}
+fn DisplayInBrowserContraintsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn DisplayInBrowserContraintsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__initFields(v_this);
+    return 0;
+}
+fn DisplayInBrowserContraintsData__new_0() -> i64 {
+    DisplayInBrowserContraintsData__clinit();
+    v_this: i64 = jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData);
+    DisplayInBrowserContraintsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

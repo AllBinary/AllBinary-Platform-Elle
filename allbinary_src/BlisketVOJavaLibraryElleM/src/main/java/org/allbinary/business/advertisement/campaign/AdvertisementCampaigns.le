@@ -1,0 +1,57 @@
+// jpackage org.allbinary.business.advertisement.campaign
+// jclass AdvertisementCampaigns extends Object implements AdvertisementCampaignsInterface
+// jfield AdvertisementCampaigns advertisementsVector
+let AdvertisementCampaigns__sinit: i64 = 0;
+fn AdvertisementCampaigns__clinit() -> i64 {
+    if AdvertisementCampaigns__sinit != 0 {
+        return 0;
+    }
+    AdvertisementCampaigns__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AdvertisementCampaigns__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdvertisementCampaigns__init_1(i64 v_this, i64 p_vector) -> i64 {
+    l_vector: i64 = p_vector;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementCampaigns__initFields(v_this);
+    AdvertisementCampaigns__uset_advertisementsVector(v_this, AdvertisementCampaigns__uget_advertisementsVector(v_this));
+    return 0;
+}
+fn AdvertisementCampaigns__new_1(i64 p_vector) -> i64 {
+    AdvertisementCampaigns__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementCampaigns, jsize_AdvertisementCampaigns);
+    AdvertisementCampaigns__init_1(v_this, p_vector);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdvertisementCampaigns__m_add_1__pO(i64 v_this, i64 p_advertisementInterface) -> i64 {
+    l_advertisementInterface: i64 = p_advertisementInterface;
+    jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(v_this), l_advertisementInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvertisementCampaigns__m_get_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jm_get_1__hI(AdvertisementCampaigns__uget_advertisementsVector(v_this), l_index);
+}
+fn AdvertisementCampaigns__m_size_0(i64 v_this) -> i64 {
+    return jm_size_0(AdvertisementCampaigns__uget_advertisementsVector(v_this));
+}
+fn AdvertisementCampaigns__m_isEnabled_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn AdvertisementCampaigns__m_search_1__pO(i64 v_this, i64 p_advertisementSearchInterface) -> i64 {
+    l_advertisementSearchInterface: i64 = p_advertisementSearchInterface;
+    return 0;
+}
+

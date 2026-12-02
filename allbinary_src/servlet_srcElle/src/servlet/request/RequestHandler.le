@@ -1,0 +1,132 @@
+// jpackage servlet.request
+// jclass RequestHandler extends HttpServlet
+// jfield RequestHandler logUtil
+let RequestHandler__sinit: i64 = 0;
+fn RequestHandler__clinit() -> i64 {
+    if RequestHandler__sinit != 0 {
+        return 0;
+    }
+    RequestHandler__sinit = 1;
+    HttpServlet__clinit();
+    return 0;
+}
+fn RequestHandler__initFields(i64 v_this) -> i64 {
+    RequestHandler__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestHandler__init_0(i64 v_this) -> i64 {
+    HttpServlet__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RequestHandler__initFields(v_this);
+}
+fn RequestHandler__new_0() -> i64 {
+    RequestHandler__clinit();
+    v_this: i64 = jnew(jcid_RequestHandler, jsize_RequestHandler);
+    RequestHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RequestHandler__m_init_1__pO(i64 v_this, i64 p_config) -> i64 {
+    l_config: i64 = p_config;
+    HttpServlet__m_init_1__hO(v_this, l_config);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestHandler__m_destroy_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn RequestHandler__m_processRequest_2__pOO(i64 v_this, i64 p_request, i64 p_response) -> i64 {
+    l_request: i64 = p_request;
+    l_response: i64 = p_response;
+    while true {
+        jm_setContentType_1__hS(l_response, jr_str(jr_lit("text/html")));
+        if jexc != 0 {
+            break;
+        }
+        l_out: i64 = jm_getWriter_0(l_response);
+        if jexc != 0 {
+            break;
+        }
+        l_workflowInterface: i64 = RequestWorkFlowFactory__s_getInstance_4__hOOUU(l_request, l_response, jm_getServletConfig_0(v_this), jm_getServletContext_0(v_this));
+        if jexc != 0 {
+            break;
+        }
+        if jt(l_workflowInterface != 0) {
+            jm_print_1__hU(l_out, jm_process_0(l_workflowInterface));
+            if jexc != 0 {
+                break;
+            }
+        }
+        jm_flush_0(l_out);
+        if jexc != 0 {
+            break;
+        }
+        jm_close_0(l_out);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_LicensingException) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RequestHandler__uget_logUtil(v_this), jr_str(jr_lit("Servlet LicensingException")), v_this, jr_str(jr_lit("processRequest()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(v_this)))));
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e_d1: i64 = jexc;
+        jexc = 0;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RequestHandler__uget_logUtil(v_this), jr_str(jr_lit("Servlet Exception")), v_this, jr_str(jr_lit("processRequest()")), l_e_d1);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+        jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(v_this)))));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestHandler__m_doGet_2__pOO(i64 v_this, i64 p_request, i64 p_response) -> i64 {
+    l_request: i64 = p_request;
+    l_response: i64 = p_response;
+    jm_processRequest_2__hOO(v_this, l_request, l_response);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestHandler__m_doPost_2__pOO(i64 v_this, i64 p_request, i64 p_response) -> i64 {
+    l_request: i64 = p_request;
+    l_response: i64 = p_response;
+    jm_processRequest_2__hOO(v_this, l_request, l_response);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RequestHandler__m_getServletInfo_0(i64 v_this) -> i64 {
+    return jr_str(jr_lit("WorkFlow Request Handler"));
+}
+

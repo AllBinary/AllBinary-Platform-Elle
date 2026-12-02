@@ -1,0 +1,70 @@
+// jpackage org.allbinary.game.terrain
+// jclass TerrainEventCircularStaticPool extends Object
+// jfield TerrainEventCircularStaticPool EVENT_POOL
+let TerrainEventCircularStaticPool__sinit: i64 = 0;
+let TerrainEventCircularStaticPool__sv_instance: i64 = 0;
+fn TerrainEventCircularStaticPool__sget_instance() -> i64 {
+    TerrainEventCircularStaticPool__clinit();
+    return TerrainEventCircularStaticPool__sv_instance;
+}
+fn TerrainEventCircularStaticPool__sset_instance(i64 v_v) -> i64 {
+    TerrainEventCircularStaticPool__clinit();
+    TerrainEventCircularStaticPool__sv_instance = v_v;
+    return v_v;
+}
+fn TerrainEventCircularStaticPool__clinit() -> i64 {
+    if TerrainEventCircularStaticPool__sinit != 0 {
+        return 0;
+    }
+    TerrainEventCircularStaticPool__sinit = 1;
+    Object__clinit();
+    TerrainEventCircularStaticPool__sv_instance = TerrainEventCircularStaticPool__new_0();
+    return 0;
+}
+fn TerrainEventCircularStaticPool__initFields(i64 v_this) -> i64 {
+    TerrainEventCircularStaticPool__uset_EVENT_POOL(v_this, AllBinaryEventCircularPool__new_1(20));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TerrainEventCircularStaticPool__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TerrainEventCircularStaticPool__initFields(v_this);
+}
+fn TerrainEventCircularStaticPool__new_0() -> i64 {
+    TerrainEventCircularStaticPool__clinit();
+    v_this: i64 = jnew(jcid_TerrainEventCircularStaticPool, jsize_TerrainEventCircularStaticPool);
+    TerrainEventCircularStaticPool__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TerrainEventCircularStaticPool__s_getInstance_0() -> i64 {
+    TerrainEventCircularStaticPool__clinit();
+    return TerrainEventCircularStaticPool__sget_instance();
+}
+fn TerrainEventCircularStaticPool__m_init_0(i64 v_this) -> i64 {
+    jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(v_this), TerrainEventFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TerrainEventCircularStaticPool__m_getNext_1__pO(i64 v_this, i64 p_basicTerrainInfo) -> i64 {
+    l_basicTerrainInfo: i64 = p_basicTerrainInfo;
+    l_trackingEvent: i64 = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_trackingEvent;
+}
+

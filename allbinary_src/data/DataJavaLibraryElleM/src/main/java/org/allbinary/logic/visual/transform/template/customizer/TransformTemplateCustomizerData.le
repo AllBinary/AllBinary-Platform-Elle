@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.visual.transform.template.customizer
+// jclass TransformTemplateCustomizerData extends Object
+let TransformTemplateCustomizerData__sinit: i64 = 0;
+let TransformTemplateCustomizerData__sv_NAME: i64 = 0;
+fn TransformTemplateCustomizerData__sget_NAME() -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    return TransformTemplateCustomizerData__sv_NAME;
+}
+fn TransformTemplateCustomizerData__sset_NAME(i64 v_v) -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    TransformTemplateCustomizerData__sv_NAME = v_v;
+    return v_v;
+}
+fn TransformTemplateCustomizerData__clinit() -> i64 {
+    if TransformTemplateCustomizerData__sinit != 0 {
+        return 0;
+    }
+    TransformTemplateCustomizerData__sinit = 1;
+    Object__clinit();
+    TransformTemplateCustomizerData__sv_NAME = jr_str(jr_lit("TEMPLATE_CUSTOMIZER_NAME"));
+    return 0;
+}
+fn TransformTemplateCustomizerData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TransformTemplateCustomizerData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TransformTemplateCustomizerData__initFields(v_this);
+    return 0;
+}
+fn TransformTemplateCustomizerData__new_0() -> i64 {
+    TransformTemplateCustomizerData__clinit();
+    v_this: i64 = jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData);
+    TransformTemplateCustomizerData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

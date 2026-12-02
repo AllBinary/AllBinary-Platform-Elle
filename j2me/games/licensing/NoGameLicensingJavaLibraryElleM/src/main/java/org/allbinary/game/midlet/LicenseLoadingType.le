@@ -1,0 +1,33 @@
+// jpackage org.allbinary.game.midlet
+// jclass LicenseLoadingType extends Object
+let LicenseLoadingType__sinit: i64 = 0;
+fn LicenseLoadingType__clinit() -> i64 {
+    if LicenseLoadingType__sinit != 0 {
+        return 0;
+    }
+    LicenseLoadingType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LicenseLoadingType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LicenseLoadingType__init_1(i64 v_this, i64 p_name) -> i64 {
+    l_name: i64 = p_name;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LicenseLoadingType__initFields(v_this);
+    return 0;
+}
+fn LicenseLoadingType__new_1(i64 p_name) -> i64 {
+    LicenseLoadingType__clinit();
+    v_this: i64 = jnew(jcid_LicenseLoadingType, jsize_LicenseLoadingType);
+    LicenseLoadingType__init_1(v_this, p_name);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

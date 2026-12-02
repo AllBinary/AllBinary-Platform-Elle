@@ -1,0 +1,57 @@
+// jpackage org.allbinary.game.layer
+// jclass LinePathRelativeAnimation extends LinePathAnimation
+let LinePathRelativeAnimation__sinit: i64 = 0;
+let LinePathRelativeAnimation__sv_instanceC: i64 = 0;
+fn LinePathRelativeAnimation__sget_instanceC() -> i64 {
+    LinePathRelativeAnimation__clinit();
+    return LinePathRelativeAnimation__sv_instanceC;
+}
+fn LinePathRelativeAnimation__sset_instanceC(i64 v_v) -> i64 {
+    LinePathRelativeAnimation__clinit();
+    LinePathRelativeAnimation__sv_instanceC = v_v;
+    return v_v;
+}
+fn LinePathRelativeAnimation__clinit() -> i64 {
+    if LinePathRelativeAnimation__sinit != 0 {
+        return 0;
+    }
+    LinePathRelativeAnimation__sinit = 1;
+    LinePathAnimation__clinit();
+    LinePathRelativeAnimation__sv_instanceC = LinePathRelativeAnimation__new_0();
+    return 0;
+}
+fn LinePathRelativeAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LinePathRelativeAnimation__init_0(i64 v_this) -> i64 {
+    LinePathAnimation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return LinePathRelativeAnimation__initFields(v_this);
+}
+fn LinePathRelativeAnimation__new_0() -> i64 {
+    LinePathRelativeAnimation__clinit();
+    v_this: i64 = jnew(jcid_LinePathRelativeAnimation, jsize_LinePathRelativeAnimation);
+    LinePathRelativeAnimation__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LinePathRelativeAnimation__s_getInstance_0() -> i64 {
+    LinePathRelativeAnimation__clinit();
+    return LinePathRelativeAnimation__sget_instanceC();
+}
+fn LinePathRelativeAnimation__m_paint_4__pOOOO(i64 v_this, i64 p_graphics, i64 p_point, i64 p_nextPoint, i64 p_tiledLayer) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_point: i64 = p_point;
+    l_nextPoint: i64 = p_nextPoint;
+    l_tiledLayer: i64 = p_tiledLayer;
+    jm_drawLine_4__hIIII(l_graphics, ji(jm_getX_0(l_nextPoint) - jm_getXP_0(l_tiledLayer)), ji(jm_getY_0(l_nextPoint) - jm_getYP_0(l_tiledLayer)), ji(jm_getX_0(l_point) - jm_getXP_0(l_tiledLayer)), ji(jm_getY_0(l_point) - jm_getYP_0(l_tiledLayer)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

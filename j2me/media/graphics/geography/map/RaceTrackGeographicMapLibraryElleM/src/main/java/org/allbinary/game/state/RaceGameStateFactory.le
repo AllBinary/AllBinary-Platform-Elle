@@ -1,0 +1,65 @@
+// jpackage org.allbinary.game.state
+// jclass RaceGameStateFactory extends Object
+// jfield RaceGameStateFactory START_GAME_STATE YELLOW_LIGHT_GAME_STATE RED_LIGHT_GAME_STATE
+let RaceGameStateFactory__sinit: i64 = 0;
+let RaceGameStateFactory__sv_instance: i64 = 0;
+fn RaceGameStateFactory__sget_instance() -> i64 {
+    RaceGameStateFactory__clinit();
+    return RaceGameStateFactory__sv_instance;
+}
+fn RaceGameStateFactory__sset_instance(i64 v_v) -> i64 {
+    RaceGameStateFactory__clinit();
+    RaceGameStateFactory__sv_instance = v_v;
+    return v_v;
+}
+fn RaceGameStateFactory__clinit() -> i64 {
+    if RaceGameStateFactory__sinit != 0 {
+        return 0;
+    }
+    RaceGameStateFactory__sinit = 1;
+    Object__clinit();
+    RaceGameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+}
+fn RaceGameStateFactory__initFields(i64 v_this) -> i64 {
+    RaceGameStateFactory__uset_START_GAME_STATE(v_this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit("START_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    RaceGameStateFactory__uset_YELLOW_LIGHT_GAME_STATE(v_this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit("YELLOW_LIGHT_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    RaceGameStateFactory__uset_RED_LIGHT_GAME_STATE(v_this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit("RED_LIGHT_GAME_STATE"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RaceGameStateFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return RaceGameStateFactory__initFields(v_this);
+}
+fn RaceGameStateFactory__new_0() -> i64 {
+    RaceGameStateFactory__clinit();
+    v_this: i64 = jnew(jcid_RaceGameStateFactory, jsize_RaceGameStateFactory);
+    RaceGameStateFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RaceGameStateFactory__s_getInstance_0() -> i64 {
+    RaceGameStateFactory__clinit();
+    if jt(RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) {
+        RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return RaceGameStateFactory__sget_instance();
+}
+

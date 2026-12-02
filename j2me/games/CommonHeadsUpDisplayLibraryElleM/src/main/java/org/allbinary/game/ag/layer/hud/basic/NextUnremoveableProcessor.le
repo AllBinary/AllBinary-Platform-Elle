@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic
+// jclass NextUnremoveableProcessor extends Processor
+// jfield NextUnremoveableProcessor updateMeasurementProcessor
+let NextUnremoveableProcessor__sinit: i64 = 0;
+fn NextUnremoveableProcessor__clinit() -> i64 {
+    if NextUnremoveableProcessor__sinit != 0 {
+        return 0;
+    }
+    NextUnremoveableProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+}
+fn NextUnremoveableProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NextUnremoveableProcessor__init_1(i64 v_this, i64 p_updateMeasurementProcessor) -> i64 {
+    l_updateMeasurementProcessor: i64 = p_updateMeasurementProcessor;
+    Processor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NextUnremoveableProcessor__initFields(v_this);
+    NextUnremoveableProcessor__uset_updateMeasurementProcessor(v_this, l_updateMeasurementProcessor);
+    return 0;
+}
+fn NextUnremoveableProcessor__new_1(i64 p_updateMeasurementProcessor) -> i64 {
+    NextUnremoveableProcessor__clinit();
+    v_this: i64 = jnew(jcid_NextUnremoveableProcessor, jsize_NextUnremoveableProcessor);
+    NextUnremoveableProcessor__init_1(v_this, p_updateMeasurementProcessor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NextUnremoveableProcessor__m_process_0(i64 v_this) -> i64 {
+    jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

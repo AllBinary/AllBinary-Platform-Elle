@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.input
+// jclass ScrollMapGameInputProcessor extends GameInputProcessor
+// jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
+let ScrollMapGameInputProcessor__sinit: i64 = 0;
+fn ScrollMapGameInputProcessor__clinit() -> i64 {
+    if ScrollMapGameInputProcessor__sinit != 0 {
+        return 0;
+    }
+    ScrollMapGameInputProcessor__sinit = 1;
+    GameInputProcessor__clinit();
+    return 0;
+}
+fn ScrollMapGameInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ScrollMapGameInputProcessor__init_1(i64 v_this, i64 p_scrollMapPlayerGameInput) -> i64 {
+    l_scrollMapPlayerGameInput: i64 = p_scrollMapPlayerGameInput;
+    GameInputProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ScrollMapGameInputProcessor__initFields(v_this);
+    ScrollMapGameInputProcessor__uset_scrollMapPlayerGameInput(v_this, l_scrollMapPlayerGameInput);
+    return 0;
+}
+fn ScrollMapGameInputProcessor__new_1(i64 p_scrollMapPlayerGameInput) -> i64 {
+    ScrollMapGameInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_ScrollMapGameInputProcessor, jsize_ScrollMapGameInputProcessor);
+    ScrollMapGameInputProcessor__init_1(v_this, p_scrollMapPlayerGameInput);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

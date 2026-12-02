@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user.commerce.money.payment.transaction
+// jclass PaymentTransactionData extends Object
+let PaymentTransactionData__sinit: i64 = 0;
+let PaymentTransactionData__sv_NAME: i64 = 0;
+fn PaymentTransactionData__sget_NAME() -> i64 {
+    PaymentTransactionData__clinit();
+    return PaymentTransactionData__sv_NAME;
+}
+fn PaymentTransactionData__sset_NAME(i64 v_v) -> i64 {
+    PaymentTransactionData__clinit();
+    PaymentTransactionData__sv_NAME = v_v;
+    return v_v;
+}
+fn PaymentTransactionData__clinit() -> i64 {
+    if PaymentTransactionData__sinit != 0 {
+        return 0;
+    }
+    PaymentTransactionData__sinit = 1;
+    Object__clinit();
+    PaymentTransactionData__sv_NAME = jr_str(jr_lit("PAYMENTTRANSACTION_NAME"));
+    return 0;
+}
+fn PaymentTransactionData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentTransactionData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentTransactionData__initFields(v_this);
+    return 0;
+}
+fn PaymentTransactionData__new_0() -> i64 {
+    PaymentTransactionData__clinit();
+    v_this: i64 = jnew(jcid_PaymentTransactionData, jsize_PaymentTransactionData);
+    PaymentTransactionData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

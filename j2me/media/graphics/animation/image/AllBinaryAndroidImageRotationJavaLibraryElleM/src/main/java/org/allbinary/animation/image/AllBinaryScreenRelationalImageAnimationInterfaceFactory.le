@@ -1,0 +1,58 @@
+// jpackage org.allbinary.animation.image
+// jclass AllBinaryScreenRelationalImageAnimationInterfaceFactory extends BaseImageAnimationFactory
+// jfield AllBinaryScreenRelationalImageAnimationInterfaceFactory lastImage
+let AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit: i64 = 0;
+fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit() -> i64 {
+    if AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+}
+fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields(i64 v_this) -> i64 {
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(v_this, NullImage__sget_NULL_IMAGE());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2(i64 v_this, i64 p_image, i64 p_animationBehaviorFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_animationBehaviorFactory: i64 = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(v_this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields(v_this);
+    if jt(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(v_this) != NullImage__sget_NULL_IMAGE()) {
+        l_androidImageInterface: i64 = AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(v_this);
+        jm_recycle_0(jm_getBitmap_0(l_androidImageInterface));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_scale: i64 = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image);
+    if jexc != 0 {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(v_this, jm_createImage_5__hUUDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(v_this), l_scale, l_scale, 0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__new_2(i64 p_image, i64 p_animationBehaviorFactory) -> i64 {
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_AllBinaryScreenRelationalImageAnimationInterfaceFactory, jsize_AllBinaryScreenRelationalImageAnimationInterfaceFactory);
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2(v_this, p_image, p_animationBehaviorFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AllBinaryScreenRelationalImageAnimationInterfaceFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId) -> i64 {
+    l_instanceId: i64 = p_instanceId;
+    return ImageAnimation__new_2(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(v_this), jm_getOrCreateInstance_0(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_animationBehaviorFactory(v_this)));
+}
+

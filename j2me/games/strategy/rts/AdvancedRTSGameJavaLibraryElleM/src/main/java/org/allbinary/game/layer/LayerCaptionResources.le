@@ -1,0 +1,52 @@
+// jpackage org.allbinary.game.layer
+// jclass LayerCaptionResources extends Object
+// jfield LayerCaptionResources RESOURCE
+let LayerCaptionResources__sinit: i64 = 0;
+let LayerCaptionResources__sv_instance: i64 = 0;
+fn LayerCaptionResources__sget_instance() -> i64 {
+    LayerCaptionResources__clinit();
+    return LayerCaptionResources__sv_instance;
+}
+fn LayerCaptionResources__sset_instance(i64 v_v) -> i64 {
+    LayerCaptionResources__clinit();
+    LayerCaptionResources__sv_instance = v_v;
+    return v_v;
+}
+fn LayerCaptionResources__clinit() -> i64 {
+    if LayerCaptionResources__sinit != 0 {
+        return 0;
+    }
+    LayerCaptionResources__sinit = 1;
+    Object__clinit();
+    LayerCaptionResources__sv_instance = LayerCaptionResources__new_0();
+    return 0;
+}
+fn LayerCaptionResources__initFields(i64 v_this) -> i64 {
+    LayerCaptionResources__uset_RESOURCE(v_this, jr_str(jr_lit("/unit_message_bubbled_box.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LayerCaptionResources__s_getInstance_0() -> i64 {
+    LayerCaptionResources__clinit();
+    return LayerCaptionResources__sget_instance();
+}
+fn LayerCaptionResources__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LayerCaptionResources__initFields(v_this);
+    return 0;
+}
+fn LayerCaptionResources__new_0() -> i64 {
+    LayerCaptionResources__clinit();
+    v_this: i64 = jnew(jcid_LayerCaptionResources, jsize_LayerCaptionResources);
+    LayerCaptionResources__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

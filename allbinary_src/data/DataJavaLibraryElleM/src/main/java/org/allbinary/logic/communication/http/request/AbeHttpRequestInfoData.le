@@ -1,0 +1,72 @@
+// jpackage org.allbinary.logic.communication.http.request
+// jclass AbeHttpRequestInfoData extends Object
+// jfield AbeHttpRequestInfoData HTTP_USER_AGENT REMOTE_ADDRESS REMOTE_HOST REMOTE_HOST_BY_ADDRESS REMOTE_PORT REQUEST_FILE_PATH
+let AbeHttpRequestInfoData__sinit: i64 = 0;
+let AbeHttpRequestInfoData__sv_instance: i64 = 0;
+fn AbeHttpRequestInfoData__sget_instance() -> i64 {
+    AbeHttpRequestInfoData__clinit();
+    return AbeHttpRequestInfoData__sv_instance;
+}
+fn AbeHttpRequestInfoData__sset_instance(i64 v_v) -> i64 {
+    AbeHttpRequestInfoData__clinit();
+    AbeHttpRequestInfoData__sv_instance = v_v;
+    return v_v;
+}
+fn AbeHttpRequestInfoData__clinit() -> i64 {
+    if AbeHttpRequestInfoData__sinit != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__sinit = 1;
+    Object__clinit();
+    AbeHttpRequestInfoData__sv_instance = AbeHttpRequestInfoData__new_0();
+    return 0;
+}
+fn AbeHttpRequestInfoData__initFields(i64 v_this) -> i64 {
+    AbeHttpRequestInfoData__uset_HTTP_USER_AGENT(v_this, jr_str(jr_lit("HTTP_USER_AGENT")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_ADDRESS(v_this, jr_str(jr_lit("REMOTE_ADDRESS")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_HOST(v_this, jr_str(jr_lit("REMOTE_HOST")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_HOST_BY_ADDRESS(v_this, jr_str(jr_lit("REMOTE_HOST_BY_ADDRESS")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__uset_REMOTE_PORT(v_this, jr_str(jr_lit("REMOTE_PORT")));
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__uset_REQUEST_FILE_PATH(v_this, jr_str(jr_lit("REQUEST_FILE_PATH")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbeHttpRequestInfoData__s_getInstance_0() -> i64 {
+    AbeHttpRequestInfoData__clinit();
+    return AbeHttpRequestInfoData__sget_instance();
+}
+fn AbeHttpRequestInfoData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbeHttpRequestInfoData__initFields(v_this);
+    return 0;
+}
+fn AbeHttpRequestInfoData__new_0() -> i64 {
+    AbeHttpRequestInfoData__clinit();
+    v_this: i64 = jnew(jcid_AbeHttpRequestInfoData, jsize_AbeHttpRequestInfoData);
+    AbeHttpRequestInfoData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

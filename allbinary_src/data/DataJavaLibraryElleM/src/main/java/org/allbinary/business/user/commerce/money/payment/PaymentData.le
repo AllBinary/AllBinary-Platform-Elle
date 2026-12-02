@@ -1,0 +1,284 @@
+// jpackage org.allbinary.business.user.commerce.money.payment
+// jclass PaymentData extends Object
+let PaymentData__sinit: i64 = 0;
+let PaymentData__sv_MIN: i64 = 0;
+fn PaymentData__sget_MIN() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_MIN;
+}
+fn PaymentData__sset_MIN(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_MIN = v_v;
+    return v_v;
+}
+let PaymentData__sv_MAX: i64 = 0;
+fn PaymentData__sget_MAX() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_MAX;
+}
+fn PaymentData__sset_MAX(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_MAX = v_v;
+    return v_v;
+}
+let PaymentData__sv_ADDNEW: i64 = 0;
+fn PaymentData__sget_ADDNEW() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_ADDNEW;
+}
+fn PaymentData__sset_ADDNEW(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_ADDNEW = v_v;
+    return v_v;
+}
+let PaymentData__sv_VIEW: i64 = 0;
+fn PaymentData__sget_VIEW() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_VIEW;
+}
+fn PaymentData__sset_VIEW(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_VIEW = v_v;
+    return v_v;
+}
+let PaymentData__sv_SELECT: i64 = 0;
+fn PaymentData__sget_SELECT() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_SELECT;
+}
+fn PaymentData__sset_SELECT(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_SELECT = v_v;
+    return v_v;
+}
+let PaymentData__sv_CHANGE: i64 = 0;
+fn PaymentData__sget_CHANGE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_CHANGE;
+}
+fn PaymentData__sset_CHANGE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_CHANGE = v_v;
+    return v_v;
+}
+let PaymentData__sv_PAYMENT: i64 = 0;
+fn PaymentData__sget_PAYMENT() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_PAYMENT;
+}
+fn PaymentData__sset_PAYMENT(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_PAYMENT = v_v;
+    return v_v;
+}
+let PaymentData__sv_METHOD: i64 = 0;
+fn PaymentData__sget_METHOD() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_METHOD;
+}
+fn PaymentData__sset_METHOD(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_METHOD = v_v;
+    return v_v;
+}
+let PaymentData__sv_ID: i64 = 0;
+fn PaymentData__sget_ID() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_ID;
+}
+fn PaymentData__sset_ID(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_ID = v_v;
+    return v_v;
+}
+let PaymentData__sv_NUMBER: i64 = 0;
+fn PaymentData__sget_NUMBER() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_NUMBER;
+}
+fn PaymentData__sset_NUMBER(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_NUMBER = v_v;
+    return v_v;
+}
+let PaymentData__sv_NAME: i64 = 0;
+fn PaymentData__sget_NAME() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_NAME;
+}
+fn PaymentData__sset_NAME(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_NAME = v_v;
+    return v_v;
+}
+let PaymentData__sv_TYPE: i64 = 0;
+fn PaymentData__sget_TYPE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_TYPE;
+}
+fn PaymentData__sset_TYPE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_TYPE = v_v;
+    return v_v;
+}
+let PaymentData__sv_EXPIRATION: i64 = 0;
+fn PaymentData__sget_EXPIRATION() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_EXPIRATION;
+}
+fn PaymentData__sset_EXPIRATION(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_EXPIRATION = v_v;
+    return v_v;
+}
+let PaymentData__sv_TENDERTYPE: i64 = 0;
+fn PaymentData__sget_TENDERTYPE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_TENDERTYPE;
+}
+fn PaymentData__sset_TENDERTYPE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_TENDERTYPE = v_v;
+    return v_v;
+}
+let PaymentData__sv_TRANSACTIONTYPE: i64 = 0;
+fn PaymentData__sget_TRANSACTIONTYPE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_TRANSACTIONTYPE;
+}
+fn PaymentData__sset_TRANSACTIONTYPE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_TRANSACTIONTYPE = v_v;
+    return v_v;
+}
+let PaymentData__sv_ABA: i64 = 0;
+fn PaymentData__sget_ABA() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_ABA;
+}
+fn PaymentData__sset_ABA(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_ABA = v_v;
+    return v_v;
+}
+let PaymentData__sv_ACCOUNT: i64 = 0;
+fn PaymentData__sget_ACCOUNT() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_ACCOUNT;
+}
+fn PaymentData__sset_ACCOUNT(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_ACCOUNT = v_v;
+    return v_v;
+}
+let PaymentData__sv_ACCOUNTTYPE: i64 = 0;
+fn PaymentData__sget_ACCOUNTTYPE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_ACCOUNTTYPE;
+}
+fn PaymentData__sset_ACCOUNTTYPE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_ACCOUNTTYPE = v_v;
+    return v_v;
+}
+let PaymentData__sv_AUTHORIZATIONCODE: i64 = 0;
+fn PaymentData__sget_AUTHORIZATIONCODE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_AUTHORIZATIONCODE;
+}
+fn PaymentData__sset_AUTHORIZATIONCODE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_AUTHORIZATIONCODE = v_v;
+    return v_v;
+}
+let PaymentData__sv_CHECKNUMBER: i64 = 0;
+fn PaymentData__sget_CHECKNUMBER() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_CHECKNUMBER;
+}
+fn PaymentData__sset_CHECKNUMBER(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_CHECKNUMBER = v_v;
+    return v_v;
+}
+let PaymentData__sv_CHECKTYPE: i64 = 0;
+fn PaymentData__sget_CHECKTYPE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_CHECKTYPE;
+}
+fn PaymentData__sset_CHECKTYPE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_CHECKTYPE = v_v;
+    return v_v;
+}
+let PaymentData__sv_DRIVERSLICENSE: i64 = 0;
+fn PaymentData__sget_DRIVERSLICENSE() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_DRIVERSLICENSE;
+}
+fn PaymentData__sset_DRIVERSLICENSE(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_DRIVERSLICENSE = v_v;
+    return v_v;
+}
+let PaymentData__sv_MAGNETICINKCHECKREADER: i64 = 0;
+fn PaymentData__sget_MAGNETICINKCHECKREADER() -> i64 {
+    PaymentData__clinit();
+    return PaymentData__sv_MAGNETICINKCHECKREADER;
+}
+fn PaymentData__sset_MAGNETICINKCHECKREADER(i64 v_v) -> i64 {
+    PaymentData__clinit();
+    PaymentData__sv_MAGNETICINKCHECKREADER = v_v;
+    return v_v;
+}
+fn PaymentData__clinit() -> i64 {
+    if PaymentData__sinit != 0 {
+        return 0;
+    }
+    PaymentData__sinit = 1;
+    Object__clinit();
+    PaymentData__sv_MIN = 4;
+    PaymentData__sv_MAX = 19;
+    PaymentData__sv_ADDNEW = jr_str(jr_lit("Add New Payment"));
+    PaymentData__sv_VIEW = jr_str(jr_lit("View Payment"));
+    PaymentData__sv_SELECT = jr_str(jr_lit("Select Payment"));
+    PaymentData__sv_CHANGE = jr_str(jr_lit("Change Payment"));
+    PaymentData__sv_PAYMENT = jr_str(jr_lit("PAYMENT"));
+    PaymentData__sv_METHOD = jr_str(jr_lit("PAYMENT_METHOD"));
+    PaymentData__sv_ID = jr_str(jr_lit("PAYMENT_ID"));
+    PaymentData__sv_NUMBER = jr_str(jr_lit("PAYMENT_NUMBER"));
+    PaymentData__sv_NAME = jr_str(jr_lit("PAYMENT_NAME"));
+    PaymentData__sv_TYPE = jr_str(jr_lit("PAYMENT_TYPE"));
+    PaymentData__sv_EXPIRATION = jr_str(jr_lit("PAYMENT_EXPIRATION"));
+    PaymentData__sv_TENDERTYPE = jr_str(jr_lit("PAYMENT_TENDERTYPE"));
+    PaymentData__sv_TRANSACTIONTYPE = jr_str(jr_lit("PAYMENT_TRANSACTIONTYPE"));
+    PaymentData__sv_ABA = jr_str(jr_lit("PAYMENT_ABA"));
+    PaymentData__sv_ACCOUNT = jr_str(jr_lit("PAYMENT_ACCOUNT"));
+    PaymentData__sv_ACCOUNTTYPE = jr_str(jr_lit("PAYMENT_ACCOUNTTYPE"));
+    PaymentData__sv_AUTHORIZATIONCODE = jr_str(jr_lit("PAYMENT_AUTHORIZATIONCODE"));
+    PaymentData__sv_CHECKNUMBER = jr_str(jr_lit("PAYMENT_CHECKNUMBER"));
+    PaymentData__sv_CHECKTYPE = jr_str(jr_lit("PAYMENT_CHECKTYPE"));
+    PaymentData__sv_DRIVERSLICENSE = jr_str(jr_lit("PAYMENT_DRIVERSLICENSE"));
+    PaymentData__sv_MAGNETICINKCHECKREADER = jr_str(jr_lit("PAYMENT_MAGNETICINKCHECKREADER"));
+    return 0;
+}
+fn PaymentData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PaymentData__initFields(v_this);
+}
+fn PaymentData__new_0() -> i64 {
+    PaymentData__clinit();
+    v_this: i64 = jnew(jcid_PaymentData, jsize_PaymentData);
+    PaymentData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

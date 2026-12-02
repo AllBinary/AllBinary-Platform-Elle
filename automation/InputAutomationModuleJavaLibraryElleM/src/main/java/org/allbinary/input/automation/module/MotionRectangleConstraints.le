@@ -1,0 +1,102 @@
+// jpackage org.allbinary.input.automation.module
+// jclass MotionRectangleConstraints extends Object implements MotionRectangleConstraintsInterface
+// jfield MotionRectangleConstraints minDimension maxDimension maxMotionRectangles minArea
+let MotionRectangleConstraints__sinit: i64 = 0;
+fn MotionRectangleConstraints__clinit() -> i64 {
+    if MotionRectangleConstraints__sinit != 0 {
+        return 0;
+    }
+    MotionRectangleConstraints__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn MotionRectangleConstraints__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn MotionRectangleConstraints__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MotionRectangleConstraints__initFields(v_this);
+    return 0;
+}
+fn MotionRectangleConstraints__new_0() -> i64 {
+    MotionRectangleConstraints__clinit();
+    v_this: i64 = jnew(jcid_MotionRectangleConstraints, jsize_MotionRectangleConstraints);
+    MotionRectangleConstraints__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MotionRectangleConstraints__m_getMinDimension_0(i64 v_this) -> i64 {
+    return MotionRectangleConstraints__uget_minDimension(v_this);
+}
+fn MotionRectangleConstraints__m_getMaxDimension_0(i64 v_this) -> i64 {
+    return MotionRectangleConstraints__uget_maxDimension(v_this);
+}
+fn MotionRectangleConstraints__m_isTooSmall_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    if jt(jt(jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(v_this))) || jt(jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(v_this)))) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn MotionRectangleConstraints__m_isAreaTooSmall_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    if jt(ji(jgetf_width(l_rectangle) * jgetf_height(l_rectangle)) < jm_getMinArea_0(v_this)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn MotionRectangleConstraints__m_isTooBig_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    if jt(jt(jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(v_this))) || jt(jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(v_this)))) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn MotionRectangleConstraints__m_isValid_3__pOOO(i64 v_this, i64 p_frame, i64 p_bufferedImage, i64 p_rectangle) -> i64 {
+    l_frame: i64 = p_frame;
+    l_bufferedImage: i64 = p_bufferedImage;
+    l_rectangle: i64 = p_rectangle;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MotionRectangleConstraints__m_setMinDimension_1__pO(i64 v_this, i64 p_minDimension) -> i64 {
+    l_minDimension: i64 = p_minDimension;
+    MotionRectangleConstraints__uset_minDimension(v_this, l_minDimension);
+    return 0;
+}
+fn MotionRectangleConstraints__m_setMaxDimension_1__pO(i64 v_this, i64 p_maxDimension) -> i64 {
+    l_maxDimension: i64 = p_maxDimension;
+    MotionRectangleConstraints__uset_maxDimension(v_this, l_maxDimension);
+    return 0;
+}
+fn MotionRectangleConstraints__m_getMaxMotionRectangles_0(i64 v_this) -> i64 {
+    return MotionRectangleConstraints__uget_maxMotionRectangles(v_this);
+}
+fn MotionRectangleConstraints__m_setMaxMotionRectangles_1__pI(i64 v_this, i64 p_maxMotionRectangles) -> i64 {
+    l_maxMotionRectangles: i64 = p_maxMotionRectangles;
+    MotionRectangleConstraints__uset_maxMotionRectangles(v_this, l_maxMotionRectangles);
+    return 0;
+}
+fn MotionRectangleConstraints__m_getMinArea_0(i64 v_this) -> i64 {
+    return MotionRectangleConstraints__uget_minArea(v_this);
+}
+fn MotionRectangleConstraints__m_setMinArea_1__pI(i64 v_this, i64 p_minArea) -> i64 {
+    l_minArea: i64 = p_minArea;
+    MotionRectangleConstraints__uset_minArea(v_this, l_minArea);
+    return 0;
+}
+

@@ -1,0 +1,47 @@
+// jpackage org.allbinary.input.media.image.capture
+// jclass ProcessingFrameIndexFactory extends Object
+let ProcessingFrameIndexFactory__sinit: i64 = 0;
+let ProcessingFrameIndexFactory__sv_currentFrame: i64 = 0;
+fn ProcessingFrameIndexFactory__sget_currentFrame() -> i64 {
+    ProcessingFrameIndexFactory__clinit();
+    return ProcessingFrameIndexFactory__sv_currentFrame;
+}
+fn ProcessingFrameIndexFactory__sset_currentFrame(i64 v_v) -> i64 {
+    ProcessingFrameIndexFactory__clinit();
+    ProcessingFrameIndexFactory__sv_currentFrame = v_v;
+    return v_v;
+}
+fn ProcessingFrameIndexFactory__clinit() -> i64 {
+    if ProcessingFrameIndexFactory__sinit != 0 {
+        return 0;
+    }
+    ProcessingFrameIndexFactory__sinit = 1;
+    Object__clinit();
+    ProcessingFrameIndexFactory__sv_currentFrame = 0;
+    return 0;
+}
+fn ProcessingFrameIndexFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ProcessingFrameIndexFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ProcessingFrameIndexFactory__initFields(v_this);
+    return 0;
+}
+fn ProcessingFrameIndexFactory__new_0() -> i64 {
+    ProcessingFrameIndexFactory__clinit();
+    v_this: i64 = jnew(jcid_ProcessingFrameIndexFactory, jsize_ProcessingFrameIndexFactory);
+    ProcessingFrameIndexFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ProcessingFrameIndexFactory__s_next_0() -> i64 {
+    ProcessingFrameIndexFactory__clinit();
+    return jlsub(ProcessingFrameIndexFactory__sset_currentFrame(jladd(ProcessingFrameIndexFactory__sget_currentFrame(), 1)), 1);
+}
+

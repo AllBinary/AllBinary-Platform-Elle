@@ -1,0 +1,65 @@
+// jpackage org.allbinary.logic.visual.transform.info.objectConfig
+// jclass TransformInfoObjectConfigAndManipulatorFactoryBase extends Object implements TransformInfoObjectConfigAndManipulatorFactoryInterface
+// jfield TransformInfoObjectConfigAndManipulatorFactoryBase commonStrings
+let TransformInfoObjectConfigAndManipulatorFactoryBase__sinit: i64 = 0;
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__clinit() -> i64 {
+    if TransformInfoObjectConfigAndManipulatorFactoryBase__sinit != 0 {
+        return 0;
+    }
+    TransformInfoObjectConfigAndManipulatorFactoryBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__initFields(i64 v_this) -> i64 {
+    TransformInfoObjectConfigAndManipulatorFactoryBase__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return TransformInfoObjectConfigAndManipulatorFactoryBase__initFields(v_this);
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__new_0() -> i64 {
+    TransformInfoObjectConfigAndManipulatorFactoryBase__clinit();
+    v_this: i64 = jnew(jcid_TransformInfoObjectConfigAndManipulatorFactoryBase, jsize_TransformInfoObjectConfigAndManipulatorFactoryBase);
+    TransformInfoObjectConfigAndManipulatorFactoryBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(i64 v_this, i64 p_abeClientInformation, i64 p_transformInfoInterface, i64 p_objectConfigFileAbPath) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_objectConfigFileAbPath: i64 = p_objectConfigFileAbPath;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p_transformInfoInterface) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(i64 v_this, i64 p_abeClientInformation, i64 p_transformInfoInterface, i64 p_document) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_transformInfoInterface: i64 = p_transformInfoInterface;
+    l_document: i64 = p_document;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

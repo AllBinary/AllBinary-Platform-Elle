@@ -1,0 +1,143 @@
+// jpackage org.allbinary.game.input.event
+// jclass GameKeyEventHandler extends Object
+// jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+let GameKeyEventHandler__sinit: i64 = 0;
+let GameKeyEventHandler__sv_instance: i64 = 0;
+fn GameKeyEventHandler__sget_instance() -> i64 {
+    GameKeyEventHandler__clinit();
+    return GameKeyEventHandler__sv_instance;
+}
+fn GameKeyEventHandler__sset_instance(i64 v_v) -> i64 {
+    GameKeyEventHandler__clinit();
+    GameKeyEventHandler__sv_instance = v_v;
+    return v_v;
+}
+fn GameKeyEventHandler__clinit() -> i64 {
+    if GameKeyEventHandler__sinit != 0 {
+        return 0;
+    }
+    GameKeyEventHandler__sinit = 1;
+    Object__clinit();
+    GameKeyEventHandler__sv_instance = GameKeyEventHandler__new_0();
+    return 0;
+}
+fn GameKeyEventHandler__initFields(i64 v_this) -> i64 {
+    GameKeyEventHandler__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyEventHandler__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyEventHandler__uset_pressGameKeyEventHandler(v_this, PressGameKeyEventHandler__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyEventHandler__uset_upGameKeyEventHandler(v_this, UpGameKeyEventHandler__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    GameKeyEventHandler__uset_downGameKeyEventHandler(v_this, DownGameKeyEventHandler__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyEventHandler__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameKeyEventHandler__initFields(v_this);
+}
+fn GameKeyEventHandler__new_0() -> i64 {
+    GameKeyEventHandler__clinit();
+    v_this: i64 = jnew(jcid_GameKeyEventHandler, jsize_GameKeyEventHandler);
+    GameKeyEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameKeyEventHandler__s_getInstance_0() -> i64 {
+    GameKeyEventHandler__clinit();
+    return GameKeyEventHandler__sget_instance();
+}
+fn GameKeyEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
+    jm_removeAllListeners_0(GameKeyEventHandler__uget_pressGameKeyEventHandler(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeAllListeners_0(GameKeyEventHandler__uget_upGameKeyEventHandler(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeAllListeners_0(GameKeyEventHandler__uget_downGameKeyEventHandler(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyEventHandler__m_addListenerForPlayer_2__pOI(i64 v_this, i64 p_eventListenerInterface, i64 p_playerInputId) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    l_playerInputId: i64 = p_playerInputId;
+    jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(v_this), jm_toString_0(l_eventListenerInterface), v_this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_upGameKeyEventHandler(v_this), l_playerInputId), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(GameKeyEventHandler__uget_downGameKeyEventHandler(v_this), l_playerInputId), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyEventHandler__m_addListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(v_this), jm_toString_0(l_eventListenerInterface), v_this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(v_this), jm_toString_0(l_eventListenerInterface), v_this, jgetf_REMOVE_LISTENER(GameKeyEventHandler__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_pressGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_upGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeListenerSingleThreaded_1__hO(GameKeyEventHandler__uget_downGameKeyEventHandler(v_this), l_eventListenerInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

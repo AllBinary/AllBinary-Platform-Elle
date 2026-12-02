@@ -1,0 +1,66 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass CacheType extends Object
+// jfield CacheType vendor type
+let CacheType__sinit: i64 = 0;
+fn CacheType__clinit() -> i64 {
+    if CacheType__sinit != 0 {
+        return 0;
+    }
+    CacheType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CacheType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CacheType__init_2(i64 v_this, i64 p_vendor, i64 p_type) -> i64 {
+    l_vendor: i64 = p_vendor;
+    l_type: i64 = p_type;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CacheType__initFields(v_this);
+    CacheType__uset_vendor(v_this, l_vendor);
+    CacheType__uset_type(v_this, l_type);
+    return 0;
+}
+fn CacheType__new_2(i64 p_vendor, i64 p_type) -> i64 {
+    CacheType__clinit();
+    v_this: i64 = jnew(jcid_CacheType, jsize_CacheType);
+    CacheType__init_2(v_this, p_vendor, p_type);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CacheType__m_getVendor_0(i64 v_this) -> i64 {
+    return CacheType__uget_vendor(v_this);
+}
+fn CacheType__m_getType_0(i64 v_this) -> i64 {
+    return CacheType__uget_type(v_this);
+}
+fn CacheType__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("CacheType: Vendor: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" Type: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

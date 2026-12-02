@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass NullDisplayable extends Canvas
+let NullDisplayable__sinit: i64 = 0;
+let NullDisplayable__sv_SINGLETON: i64 = 0;
+fn NullDisplayable__sget_SINGLETON() -> i64 {
+    NullDisplayable__clinit();
+    return NullDisplayable__sv_SINGLETON;
+}
+fn NullDisplayable__sset_SINGLETON(i64 v_v) -> i64 {
+    NullDisplayable__clinit();
+    NullDisplayable__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NullDisplayable__clinit() -> i64 {
+    if NullDisplayable__sinit != 0 {
+        return 0;
+    }
+    NullDisplayable__sinit = 1;
+    Canvas__clinit();
+    NullDisplayable__sv_SINGLETON = NullDisplayable__new_0();
+    return 0;
+}
+fn NullDisplayable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullDisplayable__s_getInstance_0() -> i64 {
+    NullDisplayable__clinit();
+    return NullDisplayable__sget_SINGLETON();
+}
+fn NullDisplayable__init_0(i64 v_this) -> i64 {
+    Canvas__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NullDisplayable__initFields(v_this);
+    return 0;
+}
+fn NullDisplayable__new_0() -> i64 {
+    NullDisplayable__clinit();
+    v_this: i64 = jnew(jcid_NullDisplayable, jsize_NullDisplayable);
+    NullDisplayable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullDisplayable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

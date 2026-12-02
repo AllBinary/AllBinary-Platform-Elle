@@ -1,0 +1,67 @@
+// jpackage org.allbinary.input.gyro
+// jclass SensorGameUpdateProcessor extends Object
+// jfield SensorGameUpdateProcessor inputSensor
+let SensorGameUpdateProcessor__sinit: i64 = 0;
+fn SensorGameUpdateProcessor__clinit() -> i64 {
+    if SensorGameUpdateProcessor__sinit != 0 {
+        return 0;
+    }
+    SensorGameUpdateProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn SensorGameUpdateProcessor__initFields(i64 v_this) -> i64 {
+    SensorGameUpdateProcessor__uset_inputSensor(v_this, NoAllBinarySensor__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn SensorGameUpdateProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return SensorGameUpdateProcessor__initFields(v_this);
+}
+fn SensorGameUpdateProcessor__new_0() -> i64 {
+    SensorGameUpdateProcessor__clinit();
+    v_this: i64 = jnew(jcid_SensorGameUpdateProcessor, jsize_SensorGameUpdateProcessor);
+    SensorGameUpdateProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SensorGameUpdateProcessor__m_setInputSensor_1__pO(i64 v_this, i64 p_inputSensor) -> i64 {
+    l_inputSensor: i64 = p_inputSensor;
+    SensorGameUpdateProcessor__uset_inputSensor(v_this, l_inputSensor);
+    return 0;
+}
+fn SensorGameUpdateProcessor__m_getInputSensor_0(i64 v_this) -> i64 {
+    return SensorGameUpdateProcessor__uget_inputSensor(v_this);
+}
+fn SensorGameUpdateProcessor__m_process_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    return 0;
+}
+fn SensorGameUpdateProcessor__m_sendNotifications_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    return 0;
+}
+fn SensorGameUpdateProcessor__m_isAnySensor_0(i64 v_this) -> i64 {
+    if jt(SensorGameUpdateProcessor__uget_inputSensor(v_this) == NoAllBinarySensor__s_getInstance_0()) {
+        return 0;
+    } else {
+        return 1;
+    }
+    return 0;
+}
+fn SensorGameUpdateProcessor__m_setNoSensors_0(i64 v_this) -> i64 {
+    jm_setInputSensor_1__hU(v_this, NoAllBinarySensor__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,447 @@
+// jpackage org.allbinary.business.user.commerce.money.payment
+// jclass Payment extends Object implements PaymentInterface DomNodeInterface
+// jfield Payment name expiration encryption number id type tenderType transactionType aba account accountType authorizationCode checkNumber checkType driversLicense magneticInkCheckReader isDefault
+let Payment__sinit: i64 = 0;
+fn Payment__clinit() -> i64 {
+    if Payment__sinit != 0 {
+        return 0;
+    }
+    Payment__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Payment__initFields(i64 v_this) -> i64 {
+    Payment__uset_isDefault(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Payment__init_1(i64 v_this, i64 p_payment) -> i64 {
+    l_payment: i64 = p_payment;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__initFields(v_this);
+    Payment__uset_name(v_this, jm_get_1__hS(l_payment, PaymentData__sget_NAME()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_type(v_this, jm_get_1__hS(l_payment, PaymentData__sget_TYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_expiration(v_this, jm_get_1__hS(l_payment, PaymentData__sget_EXPIRATION()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_encryption(v_this, jm_get_1__hS(l_payment, jgetf_ENCRYPTION(EntryData__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_number(v_this, jm_decrypt_1__hO(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(v_this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_id(v_this, jm_get_1__hS(l_payment, PaymentData__sget_ID()));
+    if jexc != 0 {
+        return 0;
+    }
+    l_def: i64 = jm_get_1__hS(l_payment, jgetf_DEFAULT(EntryData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(l_def != 0) && jt(jm_compareTo_1__hS(l_def, jgetf_DEFAULT(EntryData__s_getInstance_0())) == 0)) {
+        Payment__uset_isDefault(v_this, 1);
+    } else {
+        Payment__uset_isDefault(v_this, 0);
+    }
+    Payment__uset_tenderType(v_this, jm_get_1__hS(l_payment, PaymentData__sget_TENDERTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_transactionType(v_this, jm_get_1__hS(l_payment, PaymentData__sget_TRANSACTIONTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_aba(v_this, jm_get_1__hS(l_payment, PaymentData__sget_ABA()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_account(v_this, jm_get_1__hS(l_payment, PaymentData__sget_ACCOUNT()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_accountType(v_this, jm_get_1__hS(l_payment, PaymentData__sget_ACCOUNTTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_authorizationCode(v_this, jm_get_1__hS(l_payment, PaymentData__sget_AUTHORIZATIONCODE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_checkNumber(v_this, jm_get_1__hS(l_payment, PaymentData__sget_CHECKNUMBER()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_checkType(v_this, jm_get_1__hS(l_payment, PaymentData__sget_CHECKTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_driversLicense(v_this, jm_get_1__hS(l_payment, PaymentData__sget_DRIVERSLICENSE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_magneticInkCheckReader(v_this, jm_get_1__hS(l_payment, PaymentData__sget_MAGNETICINKCHECKREADER()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Payment__new_1(i64 p_payment) -> i64 {
+    Payment__clinit();
+    v_this: i64 = jnew(jcid_Payment, jsize_Payment);
+    Payment__init_1(v_this, p_payment);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Payment__init_b_1(i64 v_this, i64 p_request) -> i64 {
+    l_request: i64 = p_request;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__initFields(v_this);
+    Payment__uset_name(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_NAME()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_type(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_TYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_expiration(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_EXPIRATION()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_number(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_NUMBER()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_tenderType(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_TENDERTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_transactionType(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_TRANSACTIONTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_aba(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_ABA()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_account(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_ACCOUNT()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_accountType(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_ACCOUNTTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_authorizationCode(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_AUTHORIZATIONCODE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_checkNumber(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_CHECKNUMBER()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_checkType(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_CHECKTYPE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_driversLicense(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_DRIVERSLICENSE()));
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__uset_magneticInkCheckReader(v_this, jm_getParameter_1__hS(l_request, PaymentData__sget_MAGNETICINKCHECKREADER()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn Payment__new_b_1(i64 p_request) -> i64 {
+    Payment__clinit();
+    v_this: i64 = jnew(jcid_Payment, jsize_Payment);
+    Payment__init_b_1(v_this, p_request);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Payment__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Payment__initFields(v_this);
+    return 0;
+}
+fn Payment__new_0() -> i64 {
+    Payment__clinit();
+    v_this: i64 = jnew(jcid_Payment, jsize_Payment);
+    Payment__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Payment__m_isValid_0(i64 v_this) -> i64 {
+    l_stringUtil: i64 = StringUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_aFalse: i64 = 0;
+    if jt(jt(Payment__uget_name(v_this) == 0) || jt(jm_compareTo_1__hS(Payment__uget_name(v_this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)) {
+        return l_aFalse;
+    }
+    if jt(jt(Payment__uget_type(v_this) == 0) || jt(jm_compareTo_1__hS(Payment__uget_type(v_this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)) {
+        return l_aFalse;
+    }
+    if jt(jt(Payment__uget_expiration(v_this) == 0) || jt(jm_compareTo_1__hS(Payment__uget_expiration(v_this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)) {
+        return l_aFalse;
+    }
+    if jt(jt(Payment__uget_number(v_this) == 0) || jt(jm_compareTo_1__hS(Payment__uget_number(v_this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)) {
+        return l_aFalse;
+    }
+    if jt(jm_length_0(Payment__uget_number(v_this)) > CreditCardType__sget_MAXLEN()) {
+        return l_aFalse;
+    }
+    return 1;
+}
+fn Payment__m_setTenderType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_tenderType(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setTransactionType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_transactionType(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setAuthorizationCode_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_authorizationCode(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setCheckType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_checkType(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setCheckNumber_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_checkNumber(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setDriversLicense_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_driversLicense(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setMagneticInkCheckReader_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_magneticInkCheckReader(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setAba_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_aba(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setAccountType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_accountType(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setName_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_name(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setType_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_type(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setExpiration_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_expiration(v_this, l_value);
+    return 0;
+}
+fn Payment__m_setNumber_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    Payment__uset_number(v_this, l_value);
+    return 0;
+}
+fn Payment__m_getId_0(i64 v_this) -> i64 {
+    return Payment__uget_id(v_this);
+}
+fn Payment__m_getName_0(i64 v_this) -> i64 {
+    return Payment__uget_name(v_this);
+}
+fn Payment__m_getType_0(i64 v_this) -> i64 {
+    return Payment__uget_type(v_this);
+}
+fn Payment__m_getExpiration_0(i64 v_this) -> i64 {
+    return Payment__uget_expiration(v_this);
+}
+fn Payment__m_getEncryption_0(i64 v_this) -> i64 {
+    return Payment__uget_encryption(v_this);
+}
+fn Payment__m_getNumber_0(i64 v_this) -> i64 {
+    return Payment__uget_number(v_this);
+}
+fn Payment__m_getTenderType_0(i64 v_this) -> i64 {
+    return Payment__uget_tenderType(v_this);
+}
+fn Payment__m_getTransactionType_0(i64 v_this) -> i64 {
+    return Payment__uget_transactionType(v_this);
+}
+fn Payment__m_getAba_0(i64 v_this) -> i64 {
+    return Payment__uget_aba(v_this);
+}
+fn Payment__m_getAccount_0(i64 v_this) -> i64 {
+    return Payment__uget_account(v_this);
+}
+fn Payment__m_getAccountType_0(i64 v_this) -> i64 {
+    return Payment__uget_accountType(v_this);
+}
+fn Payment__m_getAuthorizationCode_0(i64 v_this) -> i64 {
+    return Payment__uget_authorizationCode(v_this);
+}
+fn Payment__m_getCheckNumber_0(i64 v_this) -> i64 {
+    return Payment__uget_checkNumber(v_this);
+}
+fn Payment__m_getCheckType_0(i64 v_this) -> i64 {
+    return Payment__uget_checkType(v_this);
+}
+fn Payment__m_getDriversLicense_0(i64 v_this) -> i64 {
+    return Payment__uget_driversLicense(v_this);
+}
+fn Payment__m_getMagneticInkCheckReader_0(i64 v_this) -> i64 {
+    return Payment__uget_magneticInkCheckReader(v_this);
+}
+fn Payment__m_getLastFour_0(i64 v_this) -> i64 {
+    if jt(jt(jm_length_0(Payment__uget_number(v_this)) > PaymentData__sget_MIN()) && jt(jm_length_0(Payment__uget_number(v_this)) <= PaymentData__sget_MAX())) {
+        return jm_substring_1__hI(Payment__uget_number(v_this), ji(jm_length_0(Payment__uget_number(v_this)) - 4));
+    } else {
+        return jr_str(jr_lit("Invalid #"));
+    }
+    return 0;
+}
+fn Payment__m_isDefault_0(i64 v_this) -> i64 {
+    return Payment__uget_isDefault(v_this);
+}
+fn Payment__m_toHashMap_0(i64 v_this) -> i64 {
+    l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_NAME(), Payment__uget_name(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_TYPE(), Payment__uget_type(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_EXPIRATION(), Payment__uget_expiration(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSO(l_hashMap, PaymentData__sget_NUMBER(), jm_getLastFour_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_TENDERTYPE(), Payment__uget_tenderType(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_TRANSACTIONTYPE(), Payment__uget_transactionType(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_ABA(), Payment__uget_aba(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_ACCOUNT(), Payment__uget_account(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_ACCOUNTTYPE(), Payment__uget_accountType(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_AUTHORIZATIONCODE(), Payment__uget_authorizationCode(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_CHECKNUMBER(), Payment__uget_checkNumber(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_DRIVERSLICENSE(), Payment__uget_driversLicense(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, PaymentData__sget_MAGNETICINKCHECKREADER(), Payment__uget_magneticInkCheckReader(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(Payment__uget_isDefault(v_this)) {
+        jm_put_2__hSS(l_hashMap, jgetf_DEFAULT(EntryData__s_getInstance_0()), jgetf_DEFAULT(EntryData__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+    } else {
+        jm_put_2__hSS(l_hashMap, jgetf_DEFAULT(EntryData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return l_hashMap;
+}
+fn Payment__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_hashMap: i64 = jm_toHashMap_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    l_node: i64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_node;
+}
+fn Payment__m_toXmlDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn Payment__m_view_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn Payment__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn Payment__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn Payment__m_validationInfo_0(i64 v_this) -> i64 {
+    return 0;
+}
+

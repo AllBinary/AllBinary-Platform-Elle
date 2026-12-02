@@ -1,0 +1,51 @@
+// jpackage org.allbinary.business.time.created
+// jclass TimeCreated extends Time
+let TimeCreated__sinit: i64 = 0;
+fn TimeCreated__clinit() -> i64 {
+    if TimeCreated__sinit != 0 {
+        return 0;
+    }
+    TimeCreated__sinit = 1;
+    Time__clinit();
+    return 0;
+}
+fn TimeCreated__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TimeCreated__init_1(i64 v_this, i64 p_time) -> i64 {
+    l_time: i64 = p_time;
+    Time__init_1(v_this, Long__s_parseLong_1__hS(l_time));
+    if jexc != 0 {
+        return 0;
+    }
+    TimeCreated__initFields(v_this);
+    return 0;
+}
+fn TimeCreated__new_1(i64 p_time) -> i64 {
+    TimeCreated__clinit();
+    v_this: i64 = jnew(jcid_TimeCreated, jsize_TimeCreated);
+    TimeCreated__init_1(v_this, p_time);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TimeCreated__init_b_1(i64 v_this, i64 p_time) -> i64 {
+    l_time: i64 = p_time;
+    Time__init_1(v_this, l_time);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeCreated__initFields(v_this);
+    return 0;
+}
+fn TimeCreated__new_b_1(i64 p_time) -> i64 {
+    TimeCreated__clinit();
+    v_this: i64 = jnew(jcid_TimeCreated, jsize_TimeCreated);
+    TimeCreated__init_b_1(v_this, p_time);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

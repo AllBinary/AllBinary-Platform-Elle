@@ -1,0 +1,69 @@
+// jpackage org.allbinary.business.advertisement
+// jclass GameAdStateFactory extends Object implements GameAdStateFactoryInterface
+// jfield GameAdStateFactory gameAdStateArray gameAdState
+let GameAdStateFactory__sinit: i64 = 0;
+let GameAdStateFactory__sv_instance: i64 = 0;
+fn GameAdStateFactory__sget_instance() -> i64 {
+    GameAdStateFactory__clinit();
+    return GameAdStateFactory__sv_instance;
+}
+fn GameAdStateFactory__sset_instance(i64 v_v) -> i64 {
+    GameAdStateFactory__clinit();
+    GameAdStateFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GameAdStateFactory__clinit() -> i64 {
+    if GameAdStateFactory__sinit != 0 {
+        return 0;
+    }
+    GameAdStateFactory__sinit = 1;
+    Object__clinit();
+    GameAdStateFactory__sv_instance = GameAdStateFactory__new_0();
+    return 0;
+}
+fn GameAdStateFactory__initFields(i64 v_this) -> i64 {
+    GameAdStateFactory__uset_gameAdStateArray(v_this, jr_arrayOfStack(jk_bp0(GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()))));
+    if jexc != 0 {
+        return 0;
+    }
+    GameAdStateFactory__uset_gameAdState(v_this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(v_this), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameAdStateFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameAdStateFactory__initFields(v_this);
+}
+fn GameAdStateFactory__new_0() -> i64 {
+    GameAdStateFactory__clinit();
+    v_this: i64 = jnew(jcid_GameAdStateFactory, jsize_GameAdStateFactory);
+    GameAdStateFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameAdStateFactory__s_getInstance_0() -> i64 {
+    GameAdStateFactory__clinit();
+    return GameAdStateFactory__sget_instance();
+}
+fn GameAdStateFactory__m_getCurrentInstance_0(i64 v_this) -> i64 {
+    return GameAdStateFactory__uget_gameAdState(v_this);
+}
+fn GameAdStateFactory__m_getInstanceForApp_1__pO(i64 v_this, i64 p_softwareInformation) -> i64 {
+    l_softwareInformation: i64 = p_softwareInformation;
+    GameAdStateFactory__uset_gameAdState(v_this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(v_this), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    return jr_aget(GameAdStateFactory__uget_gameAdStateArray(v_this), 0);
+}
+fn GameAdStateFactory__m_isEnabled_0(i64 v_this) -> i64 {
+    return 0;
+}
+

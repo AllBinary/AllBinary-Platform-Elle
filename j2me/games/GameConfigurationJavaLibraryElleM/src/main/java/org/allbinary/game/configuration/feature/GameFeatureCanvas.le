@@ -1,0 +1,36 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass GameFeatureCanvas extends Canvas
+let GameFeatureCanvas__sinit: i64 = 0;
+fn GameFeatureCanvas__clinit() -> i64 {
+    if GameFeatureCanvas__sinit != 0 {
+        return 0;
+    }
+    GameFeatureCanvas__sinit = 1;
+    Canvas__clinit();
+    return 0;
+}
+fn GameFeatureCanvas__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameFeatureCanvas__init_0(i64 v_this) -> i64 {
+    Canvas__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GameFeatureCanvas__initFields(v_this);
+    return 0;
+}
+fn GameFeatureCanvas__new_0() -> i64 {
+    GameFeatureCanvas__clinit();
+    v_this: i64 = jnew(jcid_GameFeatureCanvas, jsize_GameFeatureCanvas);
+    GameFeatureCanvas__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameFeatureCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+

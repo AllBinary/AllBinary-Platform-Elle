@@ -1,0 +1,50 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLFeatureUtil extends Object
+let OpenGLFeatureUtil__sinit: i64 = 0;
+let OpenGLFeatureUtil__sv_instance: i64 = 0;
+fn OpenGLFeatureUtil__sget_instance() -> i64 {
+    OpenGLFeatureUtil__clinit();
+    return OpenGLFeatureUtil__sv_instance;
+}
+fn OpenGLFeatureUtil__sset_instance(i64 v_v) -> i64 {
+    OpenGLFeatureUtil__clinit();
+    OpenGLFeatureUtil__sv_instance = v_v;
+    return v_v;
+}
+fn OpenGLFeatureUtil__clinit() -> i64 {
+    if OpenGLFeatureUtil__sinit != 0 {
+        return 0;
+    }
+    OpenGLFeatureUtil__sinit = 1;
+    Object__clinit();
+    OpenGLFeatureUtil__sv_instance = OpenGLFeatureUtil__new_0();
+    return 0;
+}
+fn OpenGLFeatureUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn OpenGLFeatureUtil__s_getInstance_0() -> i64 {
+    OpenGLFeatureUtil__clinit();
+    return OpenGLFeatureUtil__sget_instance();
+}
+fn OpenGLFeatureUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLFeatureUtil__initFields(v_this);
+    return 0;
+}
+fn OpenGLFeatureUtil__new_0() -> i64 {
+    OpenGLFeatureUtil__clinit();
+    v_this: i64 = jnew(jcid_OpenGLFeatureUtil, jsize_OpenGLFeatureUtil);
+    OpenGLFeatureUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLFeatureUtil__m_isAnyThreed_0(i64 v_this) -> i64 {
+    return 0;
+}
+

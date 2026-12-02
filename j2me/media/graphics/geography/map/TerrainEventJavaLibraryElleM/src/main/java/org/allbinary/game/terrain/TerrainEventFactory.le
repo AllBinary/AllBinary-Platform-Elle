@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.terrain
+// jclass TerrainEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+let TerrainEventFactory__sinit: i64 = 0;
+fn TerrainEventFactory__clinit() -> i64 {
+    if TerrainEventFactory__sinit != 0 {
+        return 0;
+    }
+    TerrainEventFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TerrainEventFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TerrainEventFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TerrainEventFactory__initFields(v_this);
+    return 0;
+}
+fn TerrainEventFactory__new_0() -> i64 {
+    TerrainEventFactory__clinit();
+    v_this: i64 = jnew(jcid_TerrainEventFactory, jsize_TerrainEventFactory);
+    TerrainEventFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TerrainEventFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+}
+

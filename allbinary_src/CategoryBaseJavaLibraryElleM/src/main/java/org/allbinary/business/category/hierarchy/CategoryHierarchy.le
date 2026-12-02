@@ -1,0 +1,136 @@
+// jpackage org.allbinary.business.category.hierarchy
+// jclass CategoryHierarchy extends Object implements CategoryHierarchyInterface
+// jfield CategoryHierarchy rootCategoryInterface parentCategoryInterface level
+let CategoryHierarchy__sinit: i64 = 0;
+fn CategoryHierarchy__clinit() -> i64 {
+    if CategoryHierarchy__sinit != 0 {
+        return 0;
+    }
+    CategoryHierarchy__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn CategoryHierarchy__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CategoryHierarchy__init_2(i64 v_this, i64 p_rootCategoryInterface, i64 p_parentCategoryInterface) -> i64 {
+    l_rootCategoryInterface: i64 = p_rootCategoryInterface;
+    l_parentCategoryInterface: i64 = p_parentCategoryInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryHierarchy__initFields(v_this);
+    CategoryHierarchy__uset_level(v_this, 0);
+    jm_setRoot_1__hO(v_this, l_rootCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setParent_1__hO(v_this, l_parentCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CategoryHierarchy__new_2(i64 p_rootCategoryInterface, i64 p_parentCategoryInterface) -> i64 {
+    CategoryHierarchy__clinit();
+    v_this: i64 = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
+    CategoryHierarchy__init_2(v_this, p_rootCategoryInterface, p_parentCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryHierarchy__init_3(i64 v_this, i64 p_rootCategoryInterface, i64 p_parentCategoryInterface, i64 p_level) -> i64 {
+    l_rootCategoryInterface: i64 = p_rootCategoryInterface;
+    l_parentCategoryInterface: i64 = p_parentCategoryInterface;
+    l_level: i64 = p_level;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryHierarchy__initFields(v_this);
+    CategoryHierarchy__uset_level(v_this, l_level);
+    jm_setRoot_1__hO(v_this, l_rootCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setParent_1__hO(v_this, l_parentCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CategoryHierarchy__new_3(i64 p_rootCategoryInterface, i64 p_parentCategoryInterface, i64 p_level) -> i64 {
+    CategoryHierarchy__clinit();
+    v_this: i64 = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
+    CategoryHierarchy__init_3(v_this, p_rootCategoryInterface, p_parentCategoryInterface, p_level);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryHierarchy__init_b_3(i64 v_this, i64 p_rootCategoryInterface, i64 p_parentCategoryInterface, i64 p_categoryPropertiesHashMap) -> i64 {
+    l_rootCategoryInterface: i64 = p_rootCategoryInterface;
+    l_parentCategoryInterface: i64 = p_parentCategoryInterface;
+    l_categoryPropertiesHashMap: i64 = p_categoryPropertiesHashMap;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryHierarchy__initFields(v_this);
+    l_levelString: i64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    CategoryHierarchy__uset_level(v_this, jm_intValue_0(Integer__s_valueOfString_1(l_levelString)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setRoot_1__hO(v_this, l_rootCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setParent_1__hO(v_this, l_parentCategoryInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CategoryHierarchy__new_b_3(i64 p_rootCategoryInterface, i64 p_parentCategoryInterface, i64 p_categoryPropertiesHashMap) -> i64 {
+    CategoryHierarchy__clinit();
+    v_this: i64 = jnew(jcid_CategoryHierarchy, jsize_CategoryHierarchy);
+    CategoryHierarchy__init_b_3(v_this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesHashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CategoryHierarchy__m_getLevel_0(i64 v_this) -> i64 {
+    return CategoryHierarchy__uget_level(v_this);
+}
+fn CategoryHierarchy__m_getLevelString_0(i64 v_this) -> i64 {
+    return jr_strOfLong(CategoryHierarchy__uget_level(v_this));
+}
+fn CategoryHierarchy__m_setLevel_1__pI(i64 v_this, i64 p_level) -> i64 {
+    l_level: i64 = p_level;
+    CategoryHierarchy__uset_level(v_this, l_level);
+    return 0;
+}
+fn CategoryHierarchy__m_setParent_1__pO(i64 v_this, i64 p_categoryInterface) -> i64 {
+    l_categoryInterface: i64 = p_categoryInterface;
+    CategoryHierarchy__uset_parentCategoryInterface(v_this, l_categoryInterface);
+    return 0;
+}
+fn CategoryHierarchy__m_setRoot_1__pO(i64 v_this, i64 p_categoryInterface) -> i64 {
+    l_categoryInterface: i64 = p_categoryInterface;
+    CategoryHierarchy__uset_rootCategoryInterface(v_this, l_categoryInterface);
+    return 0;
+}
+fn CategoryHierarchy__m_getRoot_0(i64 v_this) -> i64 {
+    return CategoryHierarchy__uget_rootCategoryInterface(v_this);
+}
+fn CategoryHierarchy__m_getParent_0(i64 v_this) -> i64 {
+    return CategoryHierarchy__uget_parentCategoryInterface(v_this);
+}
+

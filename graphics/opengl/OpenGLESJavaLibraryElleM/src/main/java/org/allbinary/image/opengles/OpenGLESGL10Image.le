@@ -1,0 +1,521 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESGL10Image extends OpenGLESImage
+// jfield OpenGLESGL10Image textureVertexFloatBuffer realOpenGLESImageDraw openGLESImageDraw
+let OpenGLESGL10Image__sinit: i64 = 0;
+fn OpenGLESGL10Image__clinit() -> i64 {
+    if OpenGLESGL10Image__sinit != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image__sinit = 1;
+    OpenGLESImage__clinit();
+    return 0;
+}
+fn OpenGLESGL10Image__initFields(i64 v_this) -> i64 {
+    OpenGLESGL10Image__uset_textureVertexFloatBuffer(v_this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(16) * 2)), ByteOrder__s_nativeOrder_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image__uset_realOpenGLESImageDraw(v_this, OpenGLESGL10Image_1__new_1(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image__uset_openGLESImageDraw(v_this, OpenGLESImageDraw__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image__init_3(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+    l_image: i64 = p_image;
+    l_bitmapFactory: i64 = p_bitmapFactory;
+    l_textureFactory: i64 = p_textureFactory;
+    OpenGLESImage__init_3(v_this, l_image, l_bitmapFactory, l_textureFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image__initFields(v_this);
+    jm_initVertices_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image__new_3(i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+    OpenGLESGL10Image__clinit();
+    v_this: i64 = jnew(jcid_OpenGLESGL10Image, jsize_OpenGLESGL10Image);
+    OpenGLESGL10Image__init_3(v_this, p_image, p_bitmapFactory, p_textureFactory);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESGL10Image__m_initVertices_0(i64 v_this) -> i64 {
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hD(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this), jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_rewind_0(OpenGLESGL10Image__uget_textureVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
+    l_gl: i64 = p_gl;
+    l_gl10: i64 = l_gl;
+    if jt(OpenGLESImage__m_initTexture_1__hO(v_this, l_gl10)) {
+        jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(v_this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, v_this, 0, 1);
+        if jexc != 0 {
+            return 0;
+        }
+        jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D());
+        if jexc != 0 {
+            return 0;
+        }
+        OpenGLESGL10Image__uset_openGLESImageDraw(v_this, OpenGLESGL10Image__uget_realOpenGLESImageDraw(v_this));
+        jm_logError_2__hOO(OpenGLLogUtil__s_getInstance_0(), l_gl10, v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(i64 v_this, i64 p_gl, i64 p_viewHeight, i64 p_x_src, i64 p_y_src, i64 p_width, i64 p_height, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_viewHeight: i64 = p_viewHeight;
+    l_x_src: i64 = p_x_src;
+    l_y_src: i64 = p_y_src;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image__m_draw_4__pOIII(i64 v_this, i64 p_gl, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_x, l_y, l_z);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+// jclass OpenGLESGL10Image_1 extends OpenGLESImageDraw
+// jfield OpenGLESGL10Image_1 jouter glUtil displayInfoSingleton textureVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer openGLESImageProperties
+// jouter OpenGLESGL10Image_1 OpenGLESGL10Image
+fn OpenGLESGL10Image_1__clinit() -> i64 {
+    return 0;
+}
+fn OpenGLESGL10Image_1__initFields(i64 v_this) -> i64 {
+    OpenGLESGL10Image_1__uset_glUtil(v_this, GLUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_displayInfoSingleton(v_this, DisplayInfoSingleton__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_textureVertexFloatBuffer(v_this, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_regionTextureRectangleFloatArray(v_this, jr_newArray(8));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(v_this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(16) * 2)), ByteOrder__s_nativeOrder_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(v_this, jr_arrayOfStack(jk_bp0(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0)))));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(v_this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(ji(16) * 3)), ByteOrder__s_nativeOrder_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__uset_openGLESImageProperties(v_this, OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image_1__new_1(i64 p_jouter) -> i64 {
+    v_this: i64 = jnew(jcid_OpenGLESGL10Image_1, jsize_OpenGLESGL10Image_1);
+    OpenGLESGL10Image_1__uset_jouter(v_this, p_jouter);
+    OpenGLESImageDraw__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    OpenGLESGL10Image_1__initFields(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(i64 v_this, i64 p_gl, i64 p_viewHeight, i64 p_x_src, i64 p_y_src, i64 p_width, i64 p_height, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_viewHeight: i64 = p_viewHeight;
+    l_x_src: i64 = p_x_src;
+    l_y_src: i64 = p_y_src;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    l_imageWidth: i64 = jm_getWidth_0(OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_imageHeight: i64 = jm_getHeight_0(OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7, jd2f(jl2d(l_viewHeight)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 1, ji(jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7) - l_height));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 3, l_width);
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 4, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 9, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 3));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 10, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 0, jidiv(l_x_src, l_imageWidth));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 1, jidiv(ji(l_y_src + l_height), l_imageHeight));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 2, jidiv(ji(l_x_src + l_width), l_imageWidth));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 3, jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 4, jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 0));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 5, jidiv(l_y_src, l_imageHeight));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 6, jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 2));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 7, jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 5));
+    if jexc != 0 {
+        return 0;
+    }
+    l_u_center: i64 = jd2f(jd(jf(jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 0), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 2))) / jf(jd(jk_dbits(4611686018427387904)))));
+    if jexc != 0 {
+        return 0;
+    }
+    l_v_center: i64 = jd2f(jd(jf(jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 5), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 1))) / jf(jd(jk_dbits(4611686018427387904)))));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), jd2f(jl2d(ji(0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this))))), l_u_center, l_v_center);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glPushMatrix_0(l_gl);
+    if jexc != 0 {
+        return 0;
+    }
+    l_imageProcessor: i64 = OpenGLESGL10Image_1__uget_imageProcessor(v_this);
+    jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(v_this), l_gl, OpenGLESGL10Image_1__uget_jouter(v_this), jd2f(jl2d(l_x)), jd2f(jl2d(ji(0 - l_y))));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(v_this), l_gl, OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hU(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hU(OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(v_this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glTexCoordPointer_4__hIIIU(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glPopMatrix_0(l_gl);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn OpenGLESGL10Image_1__m_draw_4__pOIII(i64 v_this, i64 p_gl, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+    l_gl: i64 = p_gl;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_z: i64 = p_z;
+    l_width: i64 = jm_getWidth_0(OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_height: i64 = jm_getHeight_0(OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7, jd2f(jl2d(jm_getLastHeight_0(OpenGLESGL10Image_1__uget_displayInfoSingleton(v_this)))));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 1, ji(jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7) - l_height));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 3, jd2f(jl2d(l_width)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 4, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 1));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 9, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 3));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 10, jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this), 7));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 0, jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 1, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 2, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 3, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 4, jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 5, jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 6, jd(jk_dbits(4607182418800017408)));
+    if jexc != 0 {
+        return 0;
+    }
+    jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), 7, jd(jk_dbits(0)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glPushMatrix_0(l_gl);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(v_this), l_gl, OpenGLESGL10Image_1__uget_jouter(v_this), jd2f(jl2d(l_x)), jd2f(jl2d(ji(0 - l_y))));
+    if jexc != 0 {
+        return 0;
+    }
+    l_imageProcessor: i64 = OpenGLESGL10Image_1__uget_imageProcessor(v_this);
+    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(v_this), l_gl, OpenGLESGL10Image_1__uget_jouter(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hU(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this), jd2f(jl2d(ji(0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this))))), jd(jk_dbits(4602678819172646912)), jd(jk_dbits(4602678819172646912)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_1__hU(OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(v_this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(v_this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(v_this), 0);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glTexCoordPointer_4__hIIIO(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_glPopMatrix_0(l_gl);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

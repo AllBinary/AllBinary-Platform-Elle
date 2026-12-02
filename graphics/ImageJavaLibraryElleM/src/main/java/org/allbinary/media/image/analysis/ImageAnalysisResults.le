@@ -1,0 +1,65 @@
+// jpackage org.allbinary.media.image.analysis
+// jclass ImageAnalysisResults extends Object
+// jfield ImageAnalysisResults imageColorRangeResults imageColorResults averageAmbientLevel
+let ImageAnalysisResults__sinit: i64 = 0;
+fn ImageAnalysisResults__clinit() -> i64 {
+    if ImageAnalysisResults__sinit != 0 {
+        return 0;
+    }
+    ImageAnalysisResults__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ImageAnalysisResults__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageAnalysisResults__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageAnalysisResults__initFields(v_this);
+    ImageAnalysisResults__uset_imageColorRangeResults(v_this, ImageColorRangeResults__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ImageAnalysisResults__uset_imageColorResults(v_this, ImageColorResults__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageAnalysisResults__new_0() -> i64 {
+    ImageAnalysisResults__clinit();
+    v_this: i64 = jnew(jcid_ImageAnalysisResults, jsize_ImageAnalysisResults);
+    ImageAnalysisResults__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageAnalysisResults__m_getImageColorRangeResults_0(i64 v_this) -> i64 {
+    return ImageAnalysisResults__uget_imageColorRangeResults(v_this);
+}
+fn ImageAnalysisResults__m_setImageColorRangeResults_1__pO(i64 v_this, i64 p_imageColorRangeResults) -> i64 {
+    l_imageColorRangeResults: i64 = p_imageColorRangeResults;
+    ImageAnalysisResults__uset_imageColorRangeResults(v_this, l_imageColorRangeResults);
+    return 0;
+}
+fn ImageAnalysisResults__m_getAverageAmbientLevel_0(i64 v_this) -> i64 {
+    return ImageAnalysisResults__uget_averageAmbientLevel(v_this);
+}
+fn ImageAnalysisResults__m_setAverageAmbientLevel_1__pD(i64 v_this, i64 p_averageAmbientLevel) -> i64 {
+    l_averageAmbientLevel: i64 = p_averageAmbientLevel;
+    ImageAnalysisResults__uset_averageAmbientLevel(v_this, l_averageAmbientLevel);
+    return 0;
+}
+fn ImageAnalysisResults__m_getImageColorResults_0(i64 v_this) -> i64 {
+    return ImageAnalysisResults__uget_imageColorResults(v_this);
+}
+fn ImageAnalysisResults__m_setImageColorResults_1__pO(i64 v_this, i64 p_imageColorResults) -> i64 {
+    l_imageColorResults: i64 = p_imageColorResults;
+    ImageAnalysisResults__uset_imageColorResults(v_this, l_imageColorResults);
+    return 0;
+}
+

@@ -1,0 +1,116 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass DirectoryDataModel extends Object implements DomNodeInterface TransformInterface
+// jfield DirectoryDataModel fileBasicArrayList transformDocumentInterface NO_TYPE
+let DirectoryDataModel__sinit: i64 = 0;
+fn DirectoryDataModel__clinit() -> i64 {
+    if DirectoryDataModel__sinit != 0 {
+        return 0;
+    }
+    DirectoryDataModel__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn DirectoryDataModel__initFields(i64 v_this) -> i64 {
+    DirectoryDataModel__uset_NO_TYPE(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DirectoryDataModel__init_1(i64 v_this, i64 p_file) -> i64 {
+    l_file: i64 = p_file;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    DirectoryDataModel__initFields(v_this);
+    DirectoryDataModel__uset_fileBasicArrayList(v_this, jm_search_1__hO(Directory__s_getInstance_0(), l_file));
+    if jexc != 0 {
+        return 0;
+    }
+    DirectoryDataModel__uset_transformDocumentInterface(v_this, TransformDocumentFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DirectoryDataModel__new_1(i64 p_file) -> i64 {
+    DirectoryDataModel__clinit();
+    v_this: i64 = jnew(jcid_DirectoryDataModel, jsize_DirectoryDataModel);
+    DirectoryDataModel__init_1(v_this, p_file);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DirectoryDataModel__m_getTypeId_0(i64 v_this) -> i64 {
+    return DirectoryDataModel__uget_NO_TYPE(v_this);
+}
+fn DirectoryDataModel__m_getTransformInfoInterface_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn DirectoryDataModel__m_setTransformDocumentInterface_1__pO(i64 v_this, i64 p_transformDocumentInterface) -> i64 {
+    l_transformDocumentInterface: i64 = p_transformDocumentInterface;
+    DirectoryDataModel__uset_transformDocumentInterface(v_this, l_transformDocumentInterface);
+    return 0;
+}
+fn DirectoryDataModel__m_getTransformDocumentInterface_0(i64 v_this) -> i64 {
+    return DirectoryDataModel__uget_transformDocumentInterface(v_this);
+}
+fn DirectoryDataModel__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    l_dirNode: i64 = jm_createElement_1__hS(l_document, jr_str(jr_lit("dir")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(DirectoryDataModel__uget_fileBasicArrayList(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_nextFile: i64 = 0;
+    l_fileNode: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69687: i64 = 1;
+        while true {
+            if v_jfirst_N69687 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69687 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_nextFile = jm_get_1__hI(DirectoryDataModel__uget_fileBasicArrayList(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_fileNode = jm_toXmlNode_1__hO(FileDomDataModel__new_1(l_nextFile), l_document);
+            if jexc != 0 {
+                break;
+            }
+            jm_appendChild_1__hO(l_dirNode, l_fileNode);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return l_dirNode;
+}
+fn DirectoryDataModel__m_toXmlDoc_0(i64 v_this) -> i64 {
+    return jm_getDoc_0(jm_getTransformDocumentInterface_0(v_this));
+}
+fn DirectoryDataModel__m_view_0(i64 v_this) -> i64 {
+    l_node: i64 = jm_toXmlNode_1__hU(v_this, jm_getDoc_0(jm_getTransformDocumentInterface_0(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(v_this)), l_node);
+    if jexc != 0 {
+        return 0;
+    }
+    return XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(jm_getTransformDocumentInterface_0(v_this)));
+}
+

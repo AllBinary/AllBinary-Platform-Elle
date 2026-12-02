@@ -1,0 +1,109 @@
+// jpackage org.allbinary.data
+// jclass CamelCaseUtil extends Object
+// jfield CamelCaseUtil commonSeps
+let CamelCaseUtil__sinit: i64 = 0;
+let CamelCaseUtil__sv_instance: i64 = 0;
+fn CamelCaseUtil__sget_instance() -> i64 {
+    CamelCaseUtil__clinit();
+    return CamelCaseUtil__sv_instance;
+}
+fn CamelCaseUtil__sset_instance(i64 v_v) -> i64 {
+    CamelCaseUtil__clinit();
+    CamelCaseUtil__sv_instance = v_v;
+    return v_v;
+}
+fn CamelCaseUtil__clinit() -> i64 {
+    if CamelCaseUtil__sinit != 0 {
+        return 0;
+    }
+    CamelCaseUtil__sinit = 1;
+    Object__clinit();
+    CamelCaseUtil__sv_instance = CamelCaseUtil__new_0();
+    return 0;
+}
+fn CamelCaseUtil__initFields(i64 v_this) -> i64 {
+    CamelCaseUtil__uset_commonSeps(v_this, CommonSeps__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CamelCaseUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CamelCaseUtil__initFields(v_this);
+}
+fn CamelCaseUtil__new_0() -> i64 {
+    CamelCaseUtil__clinit();
+    v_this: i64 = jnew(jcid_CamelCaseUtil, jsize_CamelCaseUtil);
+    CamelCaseUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CamelCaseUtil__s_getInstance_0() -> i64 {
+    CamelCaseUtil__clinit();
+    return CamelCaseUtil__sget_instance();
+}
+fn CamelCaseUtil__m_getAsCamelCase_2__pSO(i64 v_this, i64 p_string, i64 p_stringBuilder) -> i64 {
+    l_string: i64 = p_string;
+    l_stringBuilder: i64 = p_stringBuilder;
+    l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+    if jexc != 0 {
+        return 0;
+    }
+    l_list: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_tokenizer: i64 = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    l_word: i64 = 0;
+    {
+        l_i: i64 = 0;
+        v_jfirst_N68086: i64 = 1;
+        while true {
+            if v_jfirst_N68086 == 0 {
+                l_i = ji(l_i + 1);
+            }
+            v_jfirst_N68086 = 0;
+            if jt(l_i < l_size) == 0 {
+                break;
+            }
+            l_word = jm_get_1__hI(l_list, l_i);
+            if jexc != 0 {
+                break;
+            }
+            l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuilder, l_word);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuilder);
+}
+

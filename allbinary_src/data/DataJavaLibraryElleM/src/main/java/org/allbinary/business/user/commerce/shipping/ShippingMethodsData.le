@@ -1,0 +1,130 @@
+// jpackage org.allbinary.business.user.commerce.shipping
+// jclass ShippingMethodsData extends Object
+let ShippingMethodsData__sinit: i64 = 0;
+let ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES: i64 = 0;
+fn ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES;
+}
+fn ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY: i64 = 0;
+fn ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY;
+}
+fn ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_SHIPPINGMETHODS: i64 = 0;
+fn ShippingMethodsData__sget_SHIPPINGMETHODS() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGMETHODS;
+}
+fn ShippingMethodsData__sset_SHIPPINGMETHODS(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODS = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_NAME: i64 = 0;
+fn ShippingMethodsData__sget_NAME() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_NAME;
+}
+fn ShippingMethodsData__sset_NAME(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_NAME = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_SHIPPINGCOST: i64 = 0;
+fn ShippingMethodsData__sget_SHIPPINGCOST() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SHIPPINGCOST;
+}
+fn ShippingMethodsData__sset_SHIPPINGCOST(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SHIPPINGCOST = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_TAXRATE: i64 = 0;
+fn ShippingMethodsData__sget_TAXRATE() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TAXRATE;
+}
+fn ShippingMethodsData__sset_TAXRATE(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TAXRATE = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_SUBTOTAL: i64 = 0;
+fn ShippingMethodsData__sget_SUBTOTAL() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_SUBTOTAL;
+}
+fn ShippingMethodsData__sset_SUBTOTAL(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_SUBTOTAL = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_TAX: i64 = 0;
+fn ShippingMethodsData__sget_TAX() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TAX;
+}
+fn ShippingMethodsData__sset_TAX(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TAX = v_v;
+    return v_v;
+}
+let ShippingMethodsData__sv_TOTAL: i64 = 0;
+fn ShippingMethodsData__sget_TOTAL() -> i64 {
+    ShippingMethodsData__clinit();
+    return ShippingMethodsData__sv_TOTAL;
+}
+fn ShippingMethodsData__sset_TOTAL(i64 v_v) -> i64 {
+    ShippingMethodsData__clinit();
+    ShippingMethodsData__sv_TOTAL = v_v;
+    return v_v;
+}
+fn ShippingMethodsData__clinit() -> i64 {
+    if ShippingMethodsData__sinit != 0 {
+        return 0;
+    }
+    ShippingMethodsData__sinit = 1;
+    Object__clinit();
+    ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES = jr_str(jr_lit("SHIPPINGMETHODS_ORDERSUMMARIES"));
+    ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY = jr_str(jr_lit("SHIPPINGMETHOD_ORDERSUMMARY"));
+    ShippingMethodsData__sv_SHIPPINGMETHODS = jr_str(jr_lit("SHIPPINGMETHODS"));
+    ShippingMethodsData__sv_NAME = jr_str(jr_lit("SHIPPINGMETHODS_NAME"));
+    ShippingMethodsData__sv_SHIPPINGCOST = jr_str(jr_lit("SHIPPINGMETHOD_SHIPPINGCOST"));
+    ShippingMethodsData__sv_TAXRATE = jr_str(jr_lit("SHIPPINGMETHOD_TAXRATE"));
+    ShippingMethodsData__sv_SUBTOTAL = jr_str(jr_lit("SHIPPINGMETHOD_SUBTOTAL"));
+    ShippingMethodsData__sv_TAX = jr_str(jr_lit("SHIPPINGMETHOD_TAX"));
+    ShippingMethodsData__sv_TOTAL = jr_str(jr_lit("SHIPPINGMETHOD_TOTAL"));
+    return 0;
+}
+fn ShippingMethodsData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShippingMethodsData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ShippingMethodsData__initFields(v_this);
+}
+fn ShippingMethodsData__new_0() -> i64 {
+    ShippingMethodsData__clinit();
+    v_this: i64 = jnew(jcid_ShippingMethodsData, jsize_ShippingMethodsData);
+    ShippingMethodsData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

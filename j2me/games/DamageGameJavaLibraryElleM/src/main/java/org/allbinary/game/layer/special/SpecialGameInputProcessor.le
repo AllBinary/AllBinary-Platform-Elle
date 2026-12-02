@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialGameInputProcessor extends GameInputProcessor
+// jfield SpecialGameInputProcessor collidableDestroyableDamageableLayer
+let SpecialGameInputProcessor__sinit: i64 = 0;
+fn SpecialGameInputProcessor__clinit() -> i64 {
+    if SpecialGameInputProcessor__sinit != 0 {
+        return 0;
+    }
+    SpecialGameInputProcessor__sinit = 1;
+    GameInputProcessor__clinit();
+    return 0;
+}
+fn SpecialGameInputProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SpecialGameInputProcessor__init_1(i64 v_this, i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+    GameInputProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SpecialGameInputProcessor__initFields(v_this);
+    SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(v_this, l_collidableDestroyableDamageableLayer);
+    return 0;
+}
+fn SpecialGameInputProcessor__new_1(i64 p_collidableDestroyableDamageableLayer) -> i64 {
+    SpecialGameInputProcessor__clinit();
+    v_this: i64 = jnew(jcid_SpecialGameInputProcessor, jsize_SpecialGameInputProcessor);
+    SpecialGameInputProcessor__init_1(v_this, p_collidableDestroyableDamageableLayer);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

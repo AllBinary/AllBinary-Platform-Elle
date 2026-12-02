@@ -1,0 +1,178 @@
+// jpackage admin.taghelpers
+// jclass MultipartRequestParamForwardHelper extends Object
+// jfield MultipartRequestParamForwardHelper logUtil pageContext requestMapInterface page command paramVector
+let MultipartRequestParamForwardHelper__sinit: i64 = 0;
+fn MultipartRequestParamForwardHelper__clinit() -> i64 {
+    if MultipartRequestParamForwardHelper__sinit != 0 {
+        return 0;
+    }
+    MultipartRequestParamForwardHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn MultipartRequestParamForwardHelper__initFields(i64 v_this) -> i64 {
+    MultipartRequestParamForwardHelper__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MultipartRequestParamForwardHelper__init_5(i64 v_this, i64 p_parentHelperTag, i64 p_page, i64 p_command, i64 p_paramVector, i64 p_pageContext) -> i64 {
+    l_parentHelperTag: i64 = p_parentHelperTag;
+    l_page: i64 = p_page;
+    l_command: i64 = p_command;
+    l_paramVector: i64 = p_paramVector;
+    l_pageContext: i64 = p_pageContext;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    MultipartRequestParamForwardHelper__initFields(v_this);
+    MultipartRequestParamForwardHelper__uset_pageContext(v_this, l_pageContext);
+    MultipartRequestParamForwardHelper__uset_page(v_this, l_page);
+    MultipartRequestParamForwardHelper__uset_command(v_this, l_command);
+    MultipartRequestParamForwardHelper__uset_paramVector(v_this, l_paramVector);
+    MultipartRequestParamForwardHelper__uset_requestMapInterface(v_this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MultipartRequestParamForwardHelper__new_5(i64 p_parentHelperTag, i64 p_page, i64 p_command, i64 p_paramVector, i64 p_pageContext) -> i64 {
+    MultipartRequestParamForwardHelper__clinit();
+    v_this: i64 = jnew(jcid_MultipartRequestParamForwardHelper, jsize_MultipartRequestParamForwardHelper);
+    MultipartRequestParamForwardHelper__init_5(v_this, p_parentHelperTag, p_page, p_command, p_paramVector, p_pageContext);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn MultipartRequestParamForwardHelper__m_forward_0(i64 v_this) -> i64 {
+    while true {
+        if jt(jm_shouldForward_0(v_this)) {
+            l_params: i64 = jm_getParams_0(v_this);
+            if jexc != 0 {
+                break;
+            }
+            l_stringBuffer: i64 = StringMaker__new_0();
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(v_this));
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_params);
+            if jexc != 0 {
+                break;
+            }
+            jm_forward_1__hS(MultipartRequestParamForwardHelper__uget_pageContext(v_this), jm_toString_0(l_stringBuffer));
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("forward()")), l_e);
+            if jexc != 0 {
+                return 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn MultipartRequestParamForwardHelper__m_getParams_0(i64 v_this) -> i64 {
+    l_commonSeps: i64 = CommonSeps__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_AMP: i64 = jgetf_AMPERSAND(l_commonSeps);
+    l_QUESTION: i64 = jgetf_QUESTION(l_commonSeps);
+    l_EQUALS: i64 = jgetf_EQUALS(l_commonSeps);
+    l_hashMap: i64 = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jm_size_0(MultipartRequestParamForwardHelper__uget_paramVector(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_index: i64 = 0;
+        v_jfirst_N71143: i64 = 1;
+        while true {
+            if v_jfirst_N71143 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N71143 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_key: i64 = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(v_this), l_index);
+            if jexc != 0 {
+                break;
+            }
+            l_value: i64 = jm_get_1__hS(l_hashMap, l_key);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_index != 0) {
+                jm_append_1__hS(l_stringBuffer, l_AMP);
+                if jexc != 0 {
+                    break;
+                }
+            } else {
+                jm_append_1__hS(l_stringBuffer, l_QUESTION);
+                if jexc != 0 {
+                    break;
+                }
+            }
+            jm_append_1__hS(l_stringBuffer, l_key);
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_EQUALS);
+            if jexc != 0 {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_value);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+fn MultipartRequestParamForwardHelper__m_shouldForward_0(i64 v_this) -> i64 {
+    l_hashMap: i64 = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    l_requestCommand: i64 = jm_get_1__hS(l_hashMap, GLOBALS2__sget_ADMINCOMMAND());
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(v_this))) || jt(jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(v_this), l_requestCommand) == 0))) {
+        return 1;
+    }
+    return 0;
+}
+

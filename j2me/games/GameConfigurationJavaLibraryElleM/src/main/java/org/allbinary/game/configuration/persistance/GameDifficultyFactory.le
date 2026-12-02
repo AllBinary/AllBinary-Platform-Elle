@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.configuration.persistance
+// jclass GameDifficultyFactory extends Object
+// jfield GameDifficultyFactory level
+let GameDifficultyFactory__sinit: i64 = 0;
+let GameDifficultyFactory__sv_instance: i64 = 0;
+fn GameDifficultyFactory__sget_instance() -> i64 {
+    GameDifficultyFactory__clinit();
+    return GameDifficultyFactory__sv_instance;
+}
+fn GameDifficultyFactory__sset_instance(i64 v_v) -> i64 {
+    GameDifficultyFactory__clinit();
+    GameDifficultyFactory__sv_instance = v_v;
+    return v_v;
+}
+fn GameDifficultyFactory__clinit() -> i64 {
+    if GameDifficultyFactory__sinit != 0 {
+        return 0;
+    }
+    GameDifficultyFactory__sinit = 1;
+    Object__clinit();
+    GameDifficultyFactory__sv_instance = GameDifficultyFactory__new_0();
+    return 0;
+}
+fn GameDifficultyFactory__initFields(i64 v_this) -> i64 {
+    GameDifficultyFactory__uset_level(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn GameDifficultyFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameDifficultyFactory__initFields(v_this);
+}
+fn GameDifficultyFactory__new_0() -> i64 {
+    GameDifficultyFactory__clinit();
+    v_this: i64 = jnew(jcid_GameDifficultyFactory, jsize_GameDifficultyFactory);
+    GameDifficultyFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameDifficultyFactory__s_getInstance_0() -> i64 {
+    GameDifficultyFactory__clinit();
+    return GameDifficultyFactory__sget_instance();
+}
+fn GameDifficultyFactory__m_setLevel_1__pI(i64 v_this, i64 p_level) -> i64 {
+    l_level: i64 = p_level;
+    GameDifficultyFactory__uset_level(v_this, l_level);
+    return 0;
+}
+fn GameDifficultyFactory__m_getLevel_0(i64 v_this) -> i64 {
+    return GameDifficultyFactory__uget_level(v_this);
+}
+

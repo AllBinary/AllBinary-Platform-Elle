@@ -1,0 +1,62 @@
+// jpackage org.allbinary.game.combat
+// jclass CombatBaseBehavior extends Object
+// jfield CombatBaseBehavior damageableBaseBehavior destroyableBaseBehavior readyForExplosion
+let CombatBaseBehavior__sinit: i64 = 0;
+let CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR: i64 = 0;
+fn CombatBaseBehavior__sget_NULL_COMBAT_BEHAVIOR() -> i64 {
+    CombatBaseBehavior__clinit();
+    return CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR;
+}
+fn CombatBaseBehavior__sset_NULL_COMBAT_BEHAVIOR(i64 v_v) -> i64 {
+    CombatBaseBehavior__clinit();
+    CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = v_v;
+    return v_v;
+}
+fn CombatBaseBehavior__clinit() -> i64 {
+    if CombatBaseBehavior__sinit != 0 {
+        return 0;
+    }
+    CombatBaseBehavior__sinit = 1;
+    Object__clinit();
+    CombatBaseBehavior__sv_NULL_COMBAT_BEHAVIOR = CombatBaseBehavior__new_2(DamageableBaseBehavior__s_getInstance_0(), DestroyableBaseBehavior__s_getInstance_0());
+    return 0;
+}
+fn CombatBaseBehavior__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CombatBaseBehavior__init_2(i64 v_this, i64 p_damageableBaseBehavior, i64 p_destroyableBaseBehavior) -> i64 {
+    l_damageableBaseBehavior: i64 = p_damageableBaseBehavior;
+    l_destroyableBaseBehavior: i64 = p_destroyableBaseBehavior;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CombatBaseBehavior__initFields(v_this);
+    CombatBaseBehavior__uset_damageableBaseBehavior(v_this, l_damageableBaseBehavior);
+    CombatBaseBehavior__uset_destroyableBaseBehavior(v_this, l_destroyableBaseBehavior);
+    return 0;
+}
+fn CombatBaseBehavior__new_2(i64 p_damageableBaseBehavior, i64 p_destroyableBaseBehavior) -> i64 {
+    CombatBaseBehavior__clinit();
+    v_this: i64 = jnew(jcid_CombatBaseBehavior, jsize_CombatBaseBehavior);
+    CombatBaseBehavior__init_2(v_this, p_damageableBaseBehavior, p_destroyableBaseBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CombatBaseBehavior__m_getDamageableBaseBehavior_0(i64 v_this) -> i64 {
+    return CombatBaseBehavior__uget_damageableBaseBehavior(v_this);
+}
+fn CombatBaseBehavior__m_getDestroyableBaseBehavior_0(i64 v_this) -> i64 {
+    return CombatBaseBehavior__uget_destroyableBaseBehavior(v_this);
+}
+fn CombatBaseBehavior__m_isReadyForExplosion_0(i64 v_this) -> i64 {
+    return CombatBaseBehavior__uget_readyForExplosion(v_this);
+}
+fn CombatBaseBehavior__m_setReadyForExplosion_1__pZ(i64 v_this, i64 p_readyForExplosion) -> i64 {
+    l_readyForExplosion: i64 = p_readyForExplosion;
+    CombatBaseBehavior__uset_readyForExplosion(v_this, l_readyForExplosion);
+    return 0;
+}
+

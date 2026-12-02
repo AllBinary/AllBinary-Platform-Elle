@@ -1,0 +1,47 @@
+// jpackage org.allbinary.graphics.paint
+// jclass NullPaintable extends Paintable
+let NullPaintable__sinit: i64 = 0;
+let NullPaintable__sv_SINGLETON: i64 = 0;
+fn NullPaintable__sget_SINGLETON() -> i64 {
+    NullPaintable__clinit();
+    return NullPaintable__sv_SINGLETON;
+}
+fn NullPaintable__sset_SINGLETON(i64 v_v) -> i64 {
+    NullPaintable__clinit();
+    NullPaintable__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NullPaintable__clinit() -> i64 {
+    if NullPaintable__sinit != 0 {
+        return 0;
+    }
+    NullPaintable__sinit = 1;
+    Paintable__clinit();
+    NullPaintable__sv_SINGLETON = NullPaintable__new_0();
+    return 0;
+}
+fn NullPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullPaintable__init_0(i64 v_this) -> i64 {
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NullPaintable__initFields(v_this);
+    return 0;
+}
+fn NullPaintable__new_0() -> i64 {
+    NullPaintable__clinit();
+    v_this: i64 = jnew(jcid_NullPaintable, jsize_NullPaintable);
+    NullPaintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullPaintable__s_getInstance_0() -> i64 {
+    NullPaintable__clinit();
+    return NullPaintable__sget_SINGLETON();
+}
+

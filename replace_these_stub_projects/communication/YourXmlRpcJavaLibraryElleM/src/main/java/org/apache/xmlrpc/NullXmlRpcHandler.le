@@ -1,0 +1,47 @@
+// jpackage org.apache.xmlrpc
+// jclass NullXmlRpcHandler extends Object implements XmlRpcHandler
+let NullXmlRpcHandler__sinit: i64 = 0;
+let NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER: i64 = 0;
+fn NullXmlRpcHandler__sget_NULL_XML_RPC_HANDLER() -> i64 {
+    NullXmlRpcHandler__clinit();
+    return NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER;
+}
+fn NullXmlRpcHandler__sset_NULL_XML_RPC_HANDLER(i64 v_v) -> i64 {
+    NullXmlRpcHandler__clinit();
+    NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = v_v;
+    return v_v;
+}
+fn NullXmlRpcHandler__clinit() -> i64 {
+    if NullXmlRpcHandler__sinit != 0 {
+        return 0;
+    }
+    NullXmlRpcHandler__sinit = 1;
+    Object__clinit();
+    NullXmlRpcHandler__sv_NULL_XML_RPC_HANDLER = NullXmlRpcHandler__new_0();
+    return 0;
+}
+fn NullXmlRpcHandler__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullXmlRpcHandler__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullXmlRpcHandler__initFields(v_this);
+}
+fn NullXmlRpcHandler__new_0() -> i64 {
+    NullXmlRpcHandler__clinit();
+    v_this: i64 = jnew(jcid_NullXmlRpcHandler, jsize_NullXmlRpcHandler);
+    NullXmlRpcHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullXmlRpcHandler__m_execute_2__pSO(i64 v_this, i64 p_method, i64 p_params) -> i64 {
+    l_method: i64 = p_method;
+    l_params: i64 = p_params;
+    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+}
+

@@ -1,0 +1,55 @@
+// jpackage org.allbinary.graphics.form.item
+// jclass ABStringComponent extends Object
+let ABStringComponent__sinit: i64 = 0;
+let ABStringComponent__sv_NULL_STRING_COMPONENT: i64 = 0;
+fn ABStringComponent__sget_NULL_STRING_COMPONENT() -> i64 {
+    ABStringComponent__clinit();
+    return ABStringComponent__sv_NULL_STRING_COMPONENT;
+}
+fn ABStringComponent__sset_NULL_STRING_COMPONENT(i64 v_v) -> i64 {
+    ABStringComponent__clinit();
+    ABStringComponent__sv_NULL_STRING_COMPONENT = v_v;
+    return v_v;
+}
+fn ABStringComponent__clinit() -> i64 {
+    if ABStringComponent__sinit != 0 {
+        return 0;
+    }
+    ABStringComponent__sinit = 1;
+    Object__clinit();
+    ABStringComponent__sv_NULL_STRING_COMPONENT = ABStringComponent__new_2(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    return 0;
+}
+fn ABStringComponent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ABStringComponent__m_getBackgroundBasicColor_0(i64 v_this) -> i64 {
+    return jgetf_WHITE(BasicColorFactory__s_getInstance_0());
+}
+fn ABStringComponent__init_2(i64 v_this, i64 p_backgroundBasicColor, i64 p_foregroundBasicColor) -> i64 {
+    l_backgroundBasicColor: i64 = p_backgroundBasicColor;
+    l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ABStringComponent__initFields(v_this);
+    return 0;
+}
+fn ABStringComponent__new_2(i64 p_backgroundBasicColor, i64 p_foregroundBasicColor) -> i64 {
+    ABStringComponent__clinit();
+    v_this: i64 = jnew(jcid_ABStringComponent, jsize_ABStringComponent);
+    ABStringComponent__init_2(v_this, p_backgroundBasicColor, p_foregroundBasicColor);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ABStringComponent__m_getForegroundBasicColor_0(i64 v_this) -> i64 {
+    return jgetf_WHITE(BasicColorFactory__s_getInstance_0());
+}
+fn ABStringComponent__m_setForegroundBasicColor_1__pO(i64 v_this, i64 p_foregroundBasicColor) -> i64 {
+    l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+    return 0;
+}
+

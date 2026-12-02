@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.j2me.workarea.color
+// jclass ColorChooser extends JPanel
+// jfield ColorChooser jColorChooser1
+let ColorChooser__sinit: i64 = 0;
+fn ColorChooser__clinit() -> i64 {
+    if ColorChooser__sinit != 0 {
+        return 0;
+    }
+    ColorChooser__sinit = 1;
+    JPanel__clinit();
+    return 0;
+}
+fn ColorChooser__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ColorChooser__init_0(i64 v_this) -> i64 {
+    JPanel__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ColorChooser__initFields(v_this);
+    jm_initComponents_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ColorChooser__new_0() -> i64 {
+    ColorChooser__clinit();
+    v_this: i64 = jnew(jcid_ColorChooser, jsize_ColorChooser);
+    ColorChooser__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ColorChooser__m_initComponents_0(i64 v_this) -> i64 {
+    ColorChooser__uset_jColorChooser1(v_this, JColorChooser__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ColorChooser__u_setLayout_1__hO(v_this, BorderLayout__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ColorChooser__u_add_2__hOU(v_this, ColorChooser__uget_jColorChooser1(v_this), BorderLayout__sget_CENTER());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

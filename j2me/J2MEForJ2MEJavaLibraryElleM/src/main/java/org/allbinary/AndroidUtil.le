@@ -1,0 +1,40 @@
+// jpackage org.allbinary
+// jclass AndroidUtil extends Object
+let AndroidUtil__sinit: i64 = 0;
+fn AndroidUtil__clinit() -> i64 {
+    if AndroidUtil__sinit != 0 {
+        return 0;
+    }
+    AndroidUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn AndroidUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AndroidUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AndroidUtil__initFields(v_this);
+    return 0;
+}
+fn AndroidUtil__new_0() -> i64 {
+    AndroidUtil__clinit();
+    v_this: i64 = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
+    AndroidUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AndroidUtil__s_isMemoryRestrictive_0() -> i64 {
+    AndroidUtil__clinit();
+    return 1;
+}
+fn AndroidUtil__s_isAndroid_0() -> i64 {
+    AndroidUtil__clinit();
+    return 0;
+}
+

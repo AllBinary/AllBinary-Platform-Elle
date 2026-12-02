@@ -1,0 +1,109 @@
+// jpackage org.allbinary.game.layer.hud.basic
+// jclass ImageHealthGraphic extends HealthGraphic
+// jfield ImageHealthGraphic image
+let ImageHealthGraphic__sinit: i64 = 0;
+fn ImageHealthGraphic__clinit() -> i64 {
+    if ImageHealthGraphic__sinit != 0 {
+        return 0;
+    }
+    ImageHealthGraphic__sinit = 1;
+    HealthGraphic__clinit();
+    return 0;
+}
+fn ImageHealthGraphic__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageHealthGraphic__init_4(i64 v_this, i64 p_animationInterface, i64 p_healthInterface, i64 p_location, i64 p_direction) -> i64 {
+    l_animationInterface: i64 = p_animationInterface;
+    l_healthInterface: i64 = p_healthInterface;
+    l_location: i64 = p_location;
+    l_direction: i64 = p_direction;
+    HealthGraphic__init_4(v_this, l_animationInterface, l_healthInterface, l_location, l_direction);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageHealthGraphic__initFields(v_this);
+    ImageHealthGraphic__uset_image(v_this, jr_newArray(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(v_this))));
+    if jexc != 0 {
+        return 0;
+    }
+    l_imageCacheFactory: i64 = ImageCacheFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_numOfHealth: i64 = 0;
+        v_jfirst_N71179: i64 = 1;
+        while true {
+            if v_jfirst_N71179 == 0 {
+                l_numOfHealth = ji(l_numOfHealth + 1);
+            }
+            v_jfirst_N71179 = 0;
+            if jt(l_numOfHealth <= ImageHealthGraphic__uget_max(v_this)) == 0 {
+                break;
+            }
+            jr_aset(ImageHealthGraphic__uget_image(v_this), l_numOfHealth, jm_get_3__hOII(l_imageCacheFactory, v_this, ji(l_numOfHealth + ji(10)), 10));
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    {
+        l_numOfHealth_d1: i64 = 0;
+        v_jfirst_N71337: i64 = 1;
+        while true {
+            if v_jfirst_N71337 == 0 {
+                l_numOfHealth_d1 = ji(l_numOfHealth_d1 + 1);
+            }
+            v_jfirst_N71337 = 0;
+            if jt(l_numOfHealth_d1 <= ImageHealthGraphic__uget_max(v_this)) == 0 {
+                break;
+            }
+            {
+                l_index: i64 = 0;
+                v_jfirst_N71345: i64 = 1;
+                while true {
+                    if v_jfirst_N71345 == 0 {
+                        l_index = ji(l_index + 1);
+                    }
+                    v_jfirst_N71345 = 0;
+                    if jt(l_index < l_numOfHealth_d1) == 0 {
+                        break;
+                    }
+                    jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(v_this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(v_this), l_numOfHealth_d1)), ji(l_numOfHealth_d1 * 10), 0);
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageHealthGraphic__new_4(i64 p_animationInterface, i64 p_healthInterface, i64 p_location, i64 p_direction) -> i64 {
+    ImageHealthGraphic__clinit();
+    v_this: i64 = jnew(jcid_ImageHealthGraphic, jsize_ImageHealthGraphic);
+    ImageHealthGraphic__init_4(v_this, p_animationInterface, p_healthInterface, p_location, p_direction);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageHealthGraphic__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(v_this), ImageHealthGraphic__uget_max(v_this)), ImageHealthGraphic__uget_x(v_this), ImageHealthGraphic__uget_y(v_this), Anchor__sget_TOP_LEFT());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

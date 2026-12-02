@@ -1,0 +1,79 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass AbXslHelper extends Object
+let AbXslHelper__sinit: i64 = 0;
+let AbXslHelper__sv_instance: i64 = 0;
+fn AbXslHelper__sget_instance() -> i64 {
+    AbXslHelper__clinit();
+    return AbXslHelper__sv_instance;
+}
+fn AbXslHelper__sset_instance(i64 v_v) -> i64 {
+    AbXslHelper__clinit();
+    AbXslHelper__sv_instance = v_v;
+    return v_v;
+}
+fn AbXslHelper__clinit() -> i64 {
+    if AbXslHelper__sinit != 0 {
+        return 0;
+    }
+    AbXslHelper__sinit = 1;
+    Object__clinit();
+    AbXslHelper__sv_instance = AbXslHelper__new_0();
+    return 0;
+}
+fn AbXslHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AbXslHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AbXslHelper__initFields(v_this);
+}
+fn AbXslHelper__new_0() -> i64 {
+    AbXslHelper__clinit();
+    v_this: i64 = jnew(jcid_AbXslHelper, jsize_AbXslHelper);
+    AbXslHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbXslHelper__s_getInstance_0() -> i64 {
+    AbXslHelper__clinit();
+    return AbXslHelper__sget_instance();
+}
+fn AbXslHelper__m_translate_2__pOO(i64 v_this, i64 p_xslFile, i64 p_xmlFile) -> i64 {
+    l_xslFile: i64 = p_xslFile;
+    l_xmlFile: i64 = p_xmlFile;
+    return jm_translate_2__hSS(v_this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
+}
+fn AbXslHelper__m_translate_2__pOO(i64 v_this, i64 p_xslPath, i64 p_xmlPath) -> i64 {
+    l_xslPath: i64 = p_xslPath;
+    l_xmlPath: i64 = p_xmlPath;
+    return jm_translate_2__hSS(v_this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath));
+}
+fn AbXslHelper__m_translate_2__pSS(i64 v_this, i64 p_xsltFilePath, i64 p_xmlFilePath) -> i64 {
+    l_xsltFilePath: i64 = p_xsltFilePath;
+    l_xmlFilePath: i64 = p_xmlFilePath;
+    while true {
+        l_outputStream: i64 = ByteArrayOutputStream__new_0();
+        if jexc != 0 {
+            break;
+        }
+        return jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)));
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

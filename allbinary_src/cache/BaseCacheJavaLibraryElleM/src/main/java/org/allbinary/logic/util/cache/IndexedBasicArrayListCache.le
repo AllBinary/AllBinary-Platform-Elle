@@ -1,0 +1,124 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
+// jfield IndexedBasicArrayListCache commonStrings size index
+let IndexedBasicArrayListCache__sinit: i64 = 0;
+fn IndexedBasicArrayListCache__clinit() -> i64 {
+    if IndexedBasicArrayListCache__sinit != 0 {
+        return 0;
+    }
+    IndexedBasicArrayListCache__sinit = 1;
+    BaseBasicArrayListCache__clinit();
+    return 0;
+}
+fn IndexedBasicArrayListCache__initFields(i64 v_this) -> i64 {
+    IndexedBasicArrayListCache__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    IndexedBasicArrayListCache__uset_size(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    IndexedBasicArrayListCache__uset_index(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn IndexedBasicArrayListCache__s_createCache_1__pI(i64 p_size) -> i64 {
+    IndexedBasicArrayListCache__clinit();
+    l_size: i64 = p_size;
+    l_indexedBasicArrayListCache: i64 = IndexedBasicArrayListCache__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_1__hI(l_indexedBasicArrayListCache, l_size);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_indexedBasicArrayListCache;
+}
+fn IndexedBasicArrayListCache__init_0(i64 v_this) -> i64 {
+    BaseBasicArrayListCache__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    IndexedBasicArrayListCache__initFields(v_this);
+    return 0;
+}
+fn IndexedBasicArrayListCache__new_0() -> i64 {
+    IndexedBasicArrayListCache__clinit();
+    v_this: i64 = jnew(jcid_IndexedBasicArrayListCache, jsize_IndexedBasicArrayListCache);
+    IndexedBasicArrayListCache__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn IndexedBasicArrayListCache__m_init_1__pI(i64 v_this, i64 p_size) -> i64 {
+    l_size: i64 = p_size;
+    if jt(IndexedBasicArrayListCache__uget_size(v_this) < l_size) {
+        jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(v_this), l_size);
+        if jexc != 0 {
+            return 0;
+        }
+        {
+            l_index: i64 = ji(l_size - 1);
+            v_jfirst_N67157: i64 = 1;
+            while true {
+                if v_jfirst_N67157 == 0 {
+                    l_index = ji(l_index - 1);
+                }
+                v_jfirst_N67157 = 0;
+                if jt(l_index >= IndexedBasicArrayListCache__uget_size(v_this)) == 0 {
+                    break;
+                }
+                jm_addDefault_0(v_this);
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+        if jexc != 0 {
+            return 0;
+        }
+        IndexedBasicArrayListCache__uset_size(v_this, l_size);
+    }
+    return 0;
+}
+fn IndexedBasicArrayListCache__m_getAt_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(v_this)), l_index);
+}
+fn IndexedBasicArrayListCache__m_addDefault_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn IndexedBasicArrayListCache__m_addObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+    l_anyType: i64 = p_anyType;
+    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(v_this), l_anyType);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn IndexedBasicArrayListCache__m_add_1__pO(i64 v_this, i64 p_cacheableInterface) -> i64 {
+    l_cacheableInterface: i64 = p_cacheableInterface;
+    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(v_this), l_cacheableInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn IndexedBasicArrayListCache__m_addArray_1__pA(i64 v_this, i64 p_cacheableInterfaces) -> i64 {
+    l_cacheableInterfaces: i64 = p_cacheableInterfaces;
+    jthrow(Exception__new_1(jr_str(jr_lit("No Imple"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn IndexedBasicArrayListCache__m_clear_0(i64 v_this) -> i64 {
+    IndexedBasicArrayListCache__uset_index(v_this, 0);
+    return 0;
+}
+

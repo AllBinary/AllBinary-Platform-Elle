@@ -1,0 +1,46 @@
+// jpackage org.allbinary.business.context.modules.storefront.statistics.advertisements
+// jclass StoreFrontAdvertisementsStatistics extends Object implements StoreFrontAdvertisementsStatisticsInterface
+let StoreFrontAdvertisementsStatistics__sinit: i64 = 0;
+fn StoreFrontAdvertisementsStatistics__clinit() -> i64 {
+    if StoreFrontAdvertisementsStatistics__sinit != 0 {
+        return 0;
+    }
+    StoreFrontAdvertisementsStatistics__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn StoreFrontAdvertisementsStatistics__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn StoreFrontAdvertisementsStatistics__init_1(i64 v_this, i64 p_storeFrontInterface) -> i64 {
+    l_storeFrontInterface: i64 = p_storeFrontInterface;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StoreFrontAdvertisementsStatistics__initFields(v_this);
+    return 0;
+}
+fn StoreFrontAdvertisementsStatistics__new_1(i64 p_storeFrontInterface) -> i64 {
+    StoreFrontAdvertisementsStatistics__clinit();
+    v_this: i64 = jnew(jcid_StoreFrontAdvertisementsStatistics, jsize_StoreFrontAdvertisementsStatistics);
+    StoreFrontAdvertisementsStatistics__init_1(v_this, p_storeFrontInterface);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn StoreFrontAdvertisementsStatistics__m_toHashMap_0(i64 v_this) -> i64 {
+    l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return l_hashMap;
+}
+fn StoreFrontAdvertisementsStatistics__m_toVector_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn StoreFrontAdvertisementsStatistics__m_getKey_0(i64 v_this) -> i64 {
+    return 0;
+}
+

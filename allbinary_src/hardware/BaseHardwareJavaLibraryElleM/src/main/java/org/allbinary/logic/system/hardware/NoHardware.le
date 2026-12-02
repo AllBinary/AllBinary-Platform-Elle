@@ -1,0 +1,61 @@
+// jpackage org.allbinary.logic.system.hardware
+// jclass NoHardware extends Object implements HardwareInterface
+let NoHardware__sinit: i64 = 0;
+let NoHardware__sv_instance: i64 = 0;
+fn NoHardware__sget_instance() -> i64 {
+    NoHardware__clinit();
+    return NoHardware__sv_instance;
+}
+fn NoHardware__sset_instance(i64 v_v) -> i64 {
+    NoHardware__clinit();
+    NoHardware__sv_instance = v_v;
+    return v_v;
+}
+fn NoHardware__clinit() -> i64 {
+    if NoHardware__sinit != 0 {
+        return 0;
+    }
+    NoHardware__sinit = 1;
+    Object__clinit();
+    NoHardware__sv_instance = NoHardware__new_0();
+    return 0;
+}
+fn NoHardware__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoHardware__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NoHardware__initFields(v_this);
+}
+fn NoHardware__new_0() -> i64 {
+    NoHardware__clinit();
+    v_this: i64 = jnew(jcid_NoHardware, jsize_NoHardware);
+    NoHardware__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoHardware__s_getInstance_0() -> i64 {
+    NoHardware__clinit();
+    return NoHardware__sget_instance();
+}
+fn NoHardware__m_getComponent_1__pI(i64 v_this, i64 p_index) -> i64 {
+    l_index: i64 = p_index;
+    return NoHardwareComponent__s_getInstance_0();
+}
+fn NoHardware__m_toString_0(i64 v_this) -> i64 {
+    return jr_str(jr_lit("No Hardware"));
+}
+fn NoHardware__m_compareTo_1__pO(i64 v_this, i64 p_hardwareInterface) -> i64 {
+    l_hardwareInterface: i64 = p_hardwareInterface;
+    return 1;
+}
+fn NoHardware__m_difference_1__pO(i64 v_this, i64 p_hardwareInterface) -> i64 {
+    l_hardwareInterface: i64 = p_hardwareInterface;
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+}
+

@@ -1,0 +1,78 @@
+// jpackage org.allbinary.media.image.cache
+// jclass BufferedImageFrameCacheable extends Object implements CacheableInterface
+// jfield BufferedImageFrameCacheable frame bufferedImage
+let BufferedImageFrameCacheable__sinit: i64 = 0;
+fn BufferedImageFrameCacheable__clinit() -> i64 {
+    if BufferedImageFrameCacheable__sinit != 0 {
+        return 0;
+    }
+    BufferedImageFrameCacheable__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BufferedImageFrameCacheable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BufferedImageFrameCacheable__init_2(i64 v_this, i64 p_bufferedImage, i64 p_frame) -> i64 {
+    l_bufferedImage: i64 = p_bufferedImage;
+    l_frame: i64 = p_frame;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BufferedImageFrameCacheable__initFields(v_this);
+    BufferedImageFrameCacheable__uset_frame(v_this, l_frame);
+    jm_setBufferedImage_1__hO(v_this, l_bufferedImage);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn BufferedImageFrameCacheable__new_2(i64 p_bufferedImage, i64 p_frame) -> i64 {
+    BufferedImageFrameCacheable__clinit();
+    v_this: i64 = jnew(jcid_BufferedImageFrameCacheable, jsize_BufferedImageFrameCacheable);
+    BufferedImageFrameCacheable__init_2(v_this, p_bufferedImage, p_frame);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BufferedImageFrameCacheable__m_getKey_0(i64 v_this) -> i64 {
+    return BufferedImageFrameCacheable__uget_frame(v_this);
+}
+fn BufferedImageFrameCacheable__m_getBufferedImage_0(i64 v_this) -> i64 {
+    return BufferedImageFrameCacheable__uget_bufferedImage(v_this);
+}
+fn BufferedImageFrameCacheable__m_setBufferedImage_1__pO(i64 v_this, i64 p_bufferedImage) -> i64 {
+    l_bufferedImage: i64 = p_bufferedImage;
+    BufferedImageFrameCacheable__uset_bufferedImage(v_this, l_bufferedImage);
+    return 0;
+}
+fn BufferedImageFrameCacheable__m_getFrame_0(i64 v_this) -> i64 {
+    return BufferedImageFrameCacheable__uget_frame(v_this);
+}
+fn BufferedImageFrameCacheable__m_setFrame_1__pO(i64 v_this, i64 p_frame) -> i64 {
+    l_frame: i64 = p_frame;
+    BufferedImageFrameCacheable__uset_frame(v_this, l_frame);
+    return 0;
+}
+fn BufferedImageFrameCacheable__m_toString_0(i64 v_this) -> i64 {
+    l_stringBuffer: i64 = StringMaker__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(" Frame: ")));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+}
+

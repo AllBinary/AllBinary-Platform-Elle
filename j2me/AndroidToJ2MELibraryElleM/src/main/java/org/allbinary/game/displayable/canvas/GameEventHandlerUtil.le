@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass GameEventHandlerUtil extends Object
+let GameEventHandlerUtil__sinit: i64 = 0;
+fn GameEventHandlerUtil__clinit() -> i64 {
+    if GameEventHandlerUtil__sinit != 0 {
+        return 0;
+    }
+    GameEventHandlerUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GameEventHandlerUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameEventHandlerUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return GameEventHandlerUtil__initFields(v_this);
+}
+fn GameEventHandlerUtil__new_0() -> i64 {
+    GameEventHandlerUtil__clinit();
+    v_this: i64 = jnew(jcid_GameEventHandlerUtil, jsize_GameEventHandlerUtil);
+    GameEventHandlerUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GameEventHandlerUtil__s_removeAllListeners_0() -> i64 {
+    GameEventHandlerUtil__clinit();
+    jm_removeAllListeners_0(BasicMotionGesturesHandler__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_removeAllListeners_0(GameKeyEventHandler__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListener_0(GameInputMotionEventProcessorFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

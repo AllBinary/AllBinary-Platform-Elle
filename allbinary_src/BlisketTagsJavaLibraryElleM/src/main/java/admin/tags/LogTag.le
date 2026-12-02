@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass LogTag extends TableTag
+let LogTag__sinit: i64 = 0;
+fn LogTag__clinit() -> i64 {
+    if LogTag__sinit != 0 {
+        return 0;
+    }
+    LogTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn LogTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LogTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, LogHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, LogHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogTag__new_0() -> i64 {
+    LogTag__clinit();
+    v_this: i64 = jnew(jcid_LogTag, jsize_LogTag);
+    LogTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

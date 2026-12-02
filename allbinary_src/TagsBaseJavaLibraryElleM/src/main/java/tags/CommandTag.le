@@ -1,0 +1,45 @@
+// jpackage tags
+// jclass CommandTag extends CustomTagSupport
+// jfield CommandTag tagStrings command
+let CommandTag__sinit: i64 = 0;
+fn CommandTag__clinit() -> i64 {
+    if CommandTag__sinit != 0 {
+        return 0;
+    }
+    CommandTag__sinit = 1;
+    CustomTagSupport__clinit();
+    return 0;
+}
+fn CommandTag__initFields(i64 v_this) -> i64 {
+    CommandTag__uset_tagStrings(v_this, TagStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn CommandTag__init_0(i64 v_this) -> i64 {
+    CustomTagSupport__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CommandTag__initFields(v_this);
+    return 0;
+}
+fn CommandTag__new_0() -> i64 {
+    CommandTag__clinit();
+    v_this: i64 = jnew(jcid_CommandTag, jsize_CommandTag);
+    CommandTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn CommandTag__m_setCommand_1__pS(i64 v_this, i64 p_command) -> i64 {
+    l_command: i64 = p_command;
+    CommandTag__uset_command(v_this, l_command);
+    return 0;
+}
+fn CommandTag__m_getCommand_0(i64 v_this) -> i64 {
+    return CommandTag__uget_command(v_this);
+}
+

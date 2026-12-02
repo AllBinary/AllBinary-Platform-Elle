@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.input
+// jclass SelectRTSLayerVisitorFactory extends Object implements SelectRTSLayerVisitorFactoryInterface
+let SelectRTSLayerVisitorFactory__sinit: i64 = 0;
+let SelectRTSLayerVisitorFactory__sv_instance: i64 = 0;
+fn SelectRTSLayerVisitorFactory__sget_instance() -> i64 {
+    SelectRTSLayerVisitorFactory__clinit();
+    return SelectRTSLayerVisitorFactory__sv_instance;
+}
+fn SelectRTSLayerVisitorFactory__sset_instance(i64 v_v) -> i64 {
+    SelectRTSLayerVisitorFactory__clinit();
+    SelectRTSLayerVisitorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn SelectRTSLayerVisitorFactory__clinit() -> i64 {
+    if SelectRTSLayerVisitorFactory__sinit != 0 {
+        return 0;
+    }
+    SelectRTSLayerVisitorFactory__sinit = 1;
+    Object__clinit();
+    SelectRTSLayerVisitorFactory__sv_instance = SelectRTSLayerVisitorFactory__new_0();
+    return 0;
+}
+fn SelectRTSLayerVisitorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn SelectRTSLayerVisitorFactory__s_getInstance_0() -> i64 {
+    SelectRTSLayerVisitorFactory__clinit();
+    return SelectRTSLayerVisitorFactory__sget_instance();
+}
+fn SelectRTSLayerVisitorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    SelectRTSLayerVisitorFactory__initFields(v_this);
+    return 0;
+}
+fn SelectRTSLayerVisitorFactory__new_0() -> i64 {
+    SelectRTSLayerVisitorFactory__clinit();
+    v_this: i64 = jnew(jcid_SelectRTSLayerVisitorFactory, jsize_SelectRTSLayerVisitorFactory);
+    SelectRTSLayerVisitorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn SelectRTSLayerVisitorFactory__m_create_1__pO(i64 v_this, i64 p_selectedRTSLayersPlayerGameInput) -> i64 {
+    l_selectedRTSLayersPlayerGameInput: i64 = p_selectedRTSLayersPlayerGameInput;
+    return SelectRTSLayerVisitor__new_0();
+}
+

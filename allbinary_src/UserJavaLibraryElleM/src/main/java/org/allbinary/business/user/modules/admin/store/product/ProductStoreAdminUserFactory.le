@@ -1,0 +1,39 @@
+// jpackage org.allbinary.business.user.modules.admin.store.product
+// jclass ProductStoreAdminUserFactory extends Object implements UserFactoryInterface
+let ProductStoreAdminUserFactory__sinit: i64 = 0;
+fn ProductStoreAdminUserFactory__clinit() -> i64 {
+    if ProductStoreAdminUserFactory__sinit != 0 {
+        return 0;
+    }
+    ProductStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ProductStoreAdminUserFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ProductStoreAdminUserFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ProductStoreAdminUserFactory__initFields(v_this);
+    return 0;
+}
+fn ProductStoreAdminUserFactory__new_0() -> i64 {
+    ProductStoreAdminUserFactory__clinit();
+    v_this: i64 = jnew(jcid_ProductStoreAdminUserFactory, jsize_ProductStoreAdminUserFactory);
+    ProductStoreAdminUserFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ProductStoreAdminUserFactory__m_getInstance_0(i64 v_this) -> i64 {
+    return ProductStoreAdminUser__new_0();
+}
+fn ProductStoreAdminUserFactory__m_getInstance_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    return ProductStoreAdminUser__new_1(l_hashMap);
+}
+

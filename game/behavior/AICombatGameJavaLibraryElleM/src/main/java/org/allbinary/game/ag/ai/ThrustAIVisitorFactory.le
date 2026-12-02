@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.ag.ai
+// jclass ThrustAIVisitorFactory extends Object
+let ThrustAIVisitorFactory__sinit: i64 = 0;
+let ThrustAIVisitorFactory__sv_instance: i64 = 0;
+fn ThrustAIVisitorFactory__sget_instance() -> i64 {
+    ThrustAIVisitorFactory__clinit();
+    return ThrustAIVisitorFactory__sv_instance;
+}
+fn ThrustAIVisitorFactory__sset_instance(i64 v_v) -> i64 {
+    ThrustAIVisitorFactory__clinit();
+    ThrustAIVisitorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ThrustAIVisitorFactory__clinit() -> i64 {
+    if ThrustAIVisitorFactory__sinit != 0 {
+        return 0;
+    }
+    ThrustAIVisitorFactory__sinit = 1;
+    Object__clinit();
+    ThrustAIVisitorFactory__sv_instance = ThrustAIVisitor__new_0();
+    return 0;
+}
+fn ThrustAIVisitorFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ThrustAIVisitorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ThrustAIVisitorFactory__initFields(v_this);
+}
+fn ThrustAIVisitorFactory__new_0() -> i64 {
+    ThrustAIVisitorFactory__clinit();
+    v_this: i64 = jnew(jcid_ThrustAIVisitorFactory, jsize_ThrustAIVisitorFactory);
+    ThrustAIVisitorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ThrustAIVisitorFactory__s_getInstance_0() -> i64 {
+    ThrustAIVisitorFactory__clinit();
+    return ThrustAIVisitorFactory__sget_instance();
+}
+

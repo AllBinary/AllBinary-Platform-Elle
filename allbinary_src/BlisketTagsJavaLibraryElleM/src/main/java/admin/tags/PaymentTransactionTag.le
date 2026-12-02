@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass PaymentTransactionTag extends TableTag
+let PaymentTransactionTag__sinit: i64 = 0;
+fn PaymentTransactionTag__clinit() -> i64 {
+    if PaymentTransactionTag__sinit != 0 {
+        return 0;
+    }
+    PaymentTransactionTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+}
+fn PaymentTransactionTag__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentTransactionTag__init_0(i64 v_this) -> i64 {
+    TableTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentTransactionTag__initFields(v_this);
+    jm_setTagHelperFactory_1__hO(v_this, PaymentTransactionHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(v_this, PaymentTransactionHelperFactory__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PaymentTransactionTag__new_0() -> i64 {
+    PaymentTransactionTag__clinit();
+    v_this: i64 = jnew(jcid_PaymentTransactionTag, jsize_PaymentTransactionTag);
+    PaymentTransactionTag__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

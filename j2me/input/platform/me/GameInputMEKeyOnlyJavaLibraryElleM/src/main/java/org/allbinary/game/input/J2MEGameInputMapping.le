@@ -1,0 +1,71 @@
+// jpackage org.allbinary.game.input
+// jclass J2MEGameInputMapping extends PersistentInputMapping
+let J2MEGameInputMapping__sinit: i64 = 0;
+fn J2MEGameInputMapping__clinit() -> i64 {
+    if J2MEGameInputMapping__sinit != 0 {
+        return 0;
+    }
+    J2MEGameInputMapping__sinit = 1;
+    PersistentInputMapping__clinit();
+    return 0;
+}
+fn J2MEGameInputMapping__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn J2MEGameInputMapping__init_0(i64 v_this) -> i64 {
+    PersistentInputMapping__init_1(v_this, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    J2MEGameInputMapping__initFields(v_this);
+    return 0;
+}
+fn J2MEGameInputMapping__new_0() -> i64 {
+    J2MEGameInputMapping__clinit();
+    v_this: i64 = jnew(jcid_J2MEGameInputMapping, jsize_J2MEGameInputMapping);
+    J2MEGameInputMapping__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn J2MEGameInputMapping__m_init_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(v_this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(v_this)), v_this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_init_0(J2MEKeyFactory__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    PersistentInputMapping__m_init_1__hO(v_this, l_abeClientInformation);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(jt(jm_getTotalMapped_0(v_this) == 0) || jt(jm_isDefaultNew_0(v_this))) {
+        jm_addMapping_1__hU(jm_getInputMapping_0(v_this), jm_getDefault_0(v_this));
+        if jexc != 0 {
+            return 0;
+        }
+        jm_save_1__hO(v_this, l_abeClientInformation);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn J2MEGameInputMapping__m_isDelete_1__pO(i64 v_this, i64 p_input) -> i64 {
+    l_input: i64 = p_input;
+    if jt(l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0())) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+fn J2MEGameInputMapping__m_isSystemInput_1__pO(i64 v_this, i64 p_input) -> i64 {
+    l_input: i64 = p_input;
+    return 0;
+}
+

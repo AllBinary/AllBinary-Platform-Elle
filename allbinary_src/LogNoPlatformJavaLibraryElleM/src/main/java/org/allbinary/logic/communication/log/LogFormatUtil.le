@@ -1,0 +1,76 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass LogFormatUtil extends Object
+let LogFormatUtil__sinit: i64 = 0;
+let LogFormatUtil__sv_instance: i64 = 0;
+fn LogFormatUtil__sget_instance() -> i64 {
+    LogFormatUtil__clinit();
+    return LogFormatUtil__sv_instance;
+}
+fn LogFormatUtil__sset_instance(i64 v_v) -> i64 {
+    LogFormatUtil__clinit();
+    LogFormatUtil__sv_instance = v_v;
+    return v_v;
+}
+fn LogFormatUtil__clinit() -> i64 {
+    if LogFormatUtil__sinit != 0 {
+        return 0;
+    }
+    LogFormatUtil__sinit = 1;
+    Object__clinit();
+    LogFormatUtil__sv_instance = LogFormatUtil__new_0();
+    return 0;
+}
+fn LogFormatUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LogFormatUtil__s_getInstance_0() -> i64 {
+    LogFormatUtil__clinit();
+    return LogFormatUtil__sget_instance();
+}
+fn LogFormatUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LogFormatUtil__initFields(v_this);
+    return 0;
+}
+fn LogFormatUtil__new_0() -> i64 {
+    LogFormatUtil__clinit();
+    v_this: i64 = jnew(jcid_LogFormatUtil, jsize_LogFormatUtil);
+    LogFormatUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LogFormatUtil__m_get_4__pSSSO(i64 v_this, i64 p_className, i64 p_functionName, i64 p_specialMessage, i64 p_exception) -> i64 {
+    l_className: i64 = p_className;
+    l_functionName: i64 = p_functionName;
+    l_specialMessage: i64 = p_specialMessage;
+    l_exception: i64 = p_exception;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogFormatUtil__m_getS_3__pSSS(i64 v_this, i64 p_className, i64 p_functionName, i64 p_specialMessage) -> i64 {
+    l_className: i64 = p_className;
+    l_functionName: i64 = p_functionName;
+    l_specialMessage: i64 = p_specialMessage;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn LogFormatUtil__m_getO_1__pO(i64 v_this, i64 p_exception) -> i64 {
+    l_exception: i64 = p_exception;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

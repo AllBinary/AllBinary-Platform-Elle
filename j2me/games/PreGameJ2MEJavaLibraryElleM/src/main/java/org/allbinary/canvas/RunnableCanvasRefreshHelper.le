@@ -1,0 +1,42 @@
+// jpackage org.allbinary.canvas
+// jclass RunnableCanvasRefreshHelper extends Processor
+// jfield RunnableCanvasRefreshHelper runnableCanvas
+let RunnableCanvasRefreshHelper__sinit: i64 = 0;
+fn RunnableCanvasRefreshHelper__clinit() -> i64 {
+    if RunnableCanvasRefreshHelper__sinit != 0 {
+        return 0;
+    }
+    RunnableCanvasRefreshHelper__sinit = 1;
+    Processor__clinit();
+    return 0;
+}
+fn RunnableCanvasRefreshHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn RunnableCanvasRefreshHelper__init_1(i64 v_this, i64 p_runnableCanvas) -> i64 {
+    l_runnableCanvas: i64 = p_runnableCanvas;
+    Processor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RunnableCanvasRefreshHelper__initFields(v_this);
+    RunnableCanvasRefreshHelper__uset_runnableCanvas(v_this, l_runnableCanvas);
+    return 0;
+}
+fn RunnableCanvasRefreshHelper__new_1(i64 p_runnableCanvas) -> i64 {
+    RunnableCanvasRefreshHelper__clinit();
+    v_this: i64 = jnew(jcid_RunnableCanvasRefreshHelper, jsize_RunnableCanvasRefreshHelper);
+    RunnableCanvasRefreshHelper__init_1(v_this, p_runnableCanvas);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RunnableCanvasRefreshHelper__m_process_0(i64 v_this) -> i64 {
+    jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

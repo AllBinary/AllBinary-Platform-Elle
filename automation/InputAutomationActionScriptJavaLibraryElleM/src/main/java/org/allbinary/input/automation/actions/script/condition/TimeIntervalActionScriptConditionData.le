@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass TimeIntervalActionScriptConditionData extends Object
+let TimeIntervalActionScriptConditionData__sinit: i64 = 0;
+let TimeIntervalActionScriptConditionData__sv_NAME: i64 = 0;
+fn TimeIntervalActionScriptConditionData__sget_NAME() -> i64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    return TimeIntervalActionScriptConditionData__sv_NAME;
+}
+fn TimeIntervalActionScriptConditionData__sset_NAME(i64 v_v) -> i64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    TimeIntervalActionScriptConditionData__sv_NAME = v_v;
+    return v_v;
+}
+let TimeIntervalActionScriptConditionData__sv_TIME: i64 = 0;
+fn TimeIntervalActionScriptConditionData__sget_TIME() -> i64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    return TimeIntervalActionScriptConditionData__sv_TIME;
+}
+fn TimeIntervalActionScriptConditionData__sset_TIME(i64 v_v) -> i64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    TimeIntervalActionScriptConditionData__sv_TIME = v_v;
+    return v_v;
+}
+fn TimeIntervalActionScriptConditionData__clinit() -> i64 {
+    if TimeIntervalActionScriptConditionData__sinit != 0 {
+        return 0;
+    }
+    TimeIntervalActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    TimeIntervalActionScriptConditionData__sv_NAME = jr_str(jr_lit("TIME_INTERVAL_ACTION_CONDITION_NAME"));
+    TimeIntervalActionScriptConditionData__sv_TIME = jr_str(jr_lit("TIME_INTERVAL_ACTION_CONDITION_TIME"));
+    return 0;
+}
+fn TimeIntervalActionScriptConditionData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TimeIntervalActionScriptConditionData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TimeIntervalActionScriptConditionData__initFields(v_this);
+    return 0;
+}
+fn TimeIntervalActionScriptConditionData__new_0() -> i64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    v_this: i64 = jnew(jcid_TimeIntervalActionScriptConditionData, jsize_TimeIntervalActionScriptConditionData);
+    TimeIntervalActionScriptConditionData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

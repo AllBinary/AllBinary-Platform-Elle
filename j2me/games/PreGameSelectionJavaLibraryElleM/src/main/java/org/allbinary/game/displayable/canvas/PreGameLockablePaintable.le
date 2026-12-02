@@ -1,0 +1,56 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass PreGameLockablePaintable extends LockablePaintable
+// jfield PreGameLockablePaintable halfWidth paintableForm
+let PreGameLockablePaintable__sinit: i64 = 0;
+fn PreGameLockablePaintable__clinit() -> i64 {
+    if PreGameLockablePaintable__sinit != 0 {
+        return 0;
+    }
+    PreGameLockablePaintable__sinit = 1;
+    LockablePaintable__clinit();
+    return 0;
+}
+fn PreGameLockablePaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PreGameLockablePaintable__init_2(i64 v_this, i64 p_paintableForm, i64 p_lockedIndex) -> i64 {
+    l_paintableForm: i64 = p_paintableForm;
+    l_lockedIndex: i64 = p_lockedIndex;
+    LockablePaintable__init_1(v_this, l_lockedIndex);
+    if jexc != 0 {
+        return 0;
+    }
+    PreGameLockablePaintable__initFields(v_this);
+    PreGameLockablePaintable__uset_paintableForm(v_this, l_paintableForm);
+    PreGameLockablePaintable__uset_halfWidth(v_this, jidiv(jm_getWidth_0(jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PreGameLockablePaintable__new_2(i64 p_paintableForm, i64 p_lockedIndex) -> i64 {
+    PreGameLockablePaintable__clinit();
+    v_this: i64 = jnew(jcid_PreGameLockablePaintable, jsize_PreGameLockablePaintable);
+    PreGameLockablePaintable__init_2(v_this, p_paintableForm, p_lockedIndex);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PreGameLockablePaintable__m_paint_4__pOIII(i64 v_this, i64 p_graphics, i64 p_currentIndex, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_currentIndex: i64 = p_currentIndex;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    if jt(jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jm_getSelectedIndex_0(jm_getPaintableForm_0(v_this)) >= jm_getLockedIndex_0(v_this))) {
+        jm_paintXY_3__hOII(jm_getAnimation_0(v_this), l_graphics, ji(jm_getDx_0(jm_getPaintableForm_0(v_this)) - PreGameLockablePaintable__uget_halfWidth(v_this)), ji(jm_getDy_0(jm_getPaintableForm_0(v_this)) + 34));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+fn PreGameLockablePaintable__m_getPaintableForm_0(i64 v_this) -> i64 {
+    return PreGameLockablePaintable__uget_paintableForm(v_this);
+}
+

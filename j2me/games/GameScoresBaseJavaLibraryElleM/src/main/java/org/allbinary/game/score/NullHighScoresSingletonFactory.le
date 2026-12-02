@@ -1,0 +1,46 @@
+// jpackage org.allbinary.game.score
+// jclass NullHighScoresSingletonFactory extends Object
+let NullHighScoresSingletonFactory__sinit: i64 = 0;
+let NullHighScoresSingletonFactory__sv_SINGLETON: i64 = 0;
+fn NullHighScoresSingletonFactory__sget_SINGLETON() -> i64 {
+    NullHighScoresSingletonFactory__clinit();
+    return NullHighScoresSingletonFactory__sv_SINGLETON;
+}
+fn NullHighScoresSingletonFactory__sset_SINGLETON(i64 v_v) -> i64 {
+    NullHighScoresSingletonFactory__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NullHighScoresSingletonFactory__clinit() -> i64 {
+    if NullHighScoresSingletonFactory__sinit != 0 {
+        return 0;
+    }
+    NullHighScoresSingletonFactory__sinit = 1;
+    Object__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit("High Scores Not Loaded")), jgetf_PERIODS(CommonStrings__s_getInstance_0()));
+    return 0;
+}
+fn NullHighScoresSingletonFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullHighScoresSingletonFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullHighScoresSingletonFactory__initFields(v_this);
+}
+fn NullHighScoresSingletonFactory__new_0() -> i64 {
+    NullHighScoresSingletonFactory__clinit();
+    v_this: i64 = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory);
+    NullHighScoresSingletonFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullHighScoresSingletonFactory__s_getInstance_0() -> i64 {
+    NullHighScoresSingletonFactory__clinit();
+    return NullHighScoresSingletonFactory__sget_SINGLETON();
+}
+

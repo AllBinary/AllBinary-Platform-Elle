@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.ag.layer.pickup.points
+// jclass PointsLayer extends AllBinaryLayer
+// jfield PointsLayer points
+let PointsLayer__sinit: i64 = 0;
+fn PointsLayer__clinit() -> i64 {
+    if PointsLayer__sinit != 0 {
+        return 0;
+    }
+    PointsLayer__sinit = 1;
+    AllBinaryLayer__clinit();
+    return 0;
+}
+fn PointsLayer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PointsLayer__init_1(i64 v_this, i64 p_points) -> i64 {
+    l_points: i64 = p_points;
+    AllBinaryLayer__init_3(v_this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+    if jexc != 0 {
+        return 0;
+    }
+    PointsLayer__initFields(v_this);
+    PointsLayer__uset_points(v_this, l_points);
+    return 0;
+}
+fn PointsLayer__new_1(i64 p_points) -> i64 {
+    PointsLayer__clinit();
+    v_this: i64 = jnew(jcid_PointsLayer, jsize_PointsLayer);
+    PointsLayer__init_1(v_this, p_points);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PointsLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    return 0;
+}
+fn PointsLayer__m_visit_1__pO(i64 v_this, i64 p_scoreableInterface) -> i64 {
+    l_scoreableInterface: i64 = p_scoreableInterface;
+    jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

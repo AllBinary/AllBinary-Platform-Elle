@@ -1,0 +1,47 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonStrafeLeftResource extends TouchButtonResource
+let TouchButtonStrafeLeftResource__sinit: i64 = 0;
+let TouchButtonStrafeLeftResource__sv_instance: i64 = 0;
+fn TouchButtonStrafeLeftResource__sget_instance() -> i64 {
+    TouchButtonStrafeLeftResource__clinit();
+    return TouchButtonStrafeLeftResource__sv_instance;
+}
+fn TouchButtonStrafeLeftResource__sset_instance(i64 v_v) -> i64 {
+    TouchButtonStrafeLeftResource__clinit();
+    TouchButtonStrafeLeftResource__sv_instance = v_v;
+    return v_v;
+}
+fn TouchButtonStrafeLeftResource__clinit() -> i64 {
+    if TouchButtonStrafeLeftResource__sinit != 0 {
+        return 0;
+    }
+    TouchButtonStrafeLeftResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonStrafeLeftResource__sv_instance = TouchButtonStrafeLeftResource__new_0();
+    return 0;
+}
+fn TouchButtonStrafeLeftResource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonStrafeLeftResource__s_getInstance_0() -> i64 {
+    TouchButtonStrafeLeftResource__clinit();
+    return TouchButtonStrafeLeftResource__sget_instance();
+}
+fn TouchButtonStrafeLeftResource__init_0(i64 v_this) -> i64 {
+    TouchButtonResource__init_2(v_this, jr_str(jr_lit("/touch_button_strafe_left_arrow_64_by_64.png")), jr_str(jr_lit("/touch_button_strafe_left_arrow_hint_64_by_64.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonStrafeLeftResource__initFields(v_this);
+    return 0;
+}
+fn TouchButtonStrafeLeftResource__new_0() -> i64 {
+    TouchButtonStrafeLeftResource__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonStrafeLeftResource, jsize_TouchButtonStrafeLeftResource);
+    TouchButtonStrafeLeftResource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

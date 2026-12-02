@@ -1,0 +1,54 @@
+// jpackage org.allbinary.android
+// jclass AndroidInfoFactory extends Object
+// jfield AndroidInfoFactory version
+let AndroidInfoFactory__sinit: i64 = 0;
+let AndroidInfoFactory__sv_instance: i64 = 0;
+fn AndroidInfoFactory__sget_instance() -> i64 {
+    AndroidInfoFactory__clinit();
+    return AndroidInfoFactory__sv_instance;
+}
+fn AndroidInfoFactory__sset_instance(i64 v_v) -> i64 {
+    AndroidInfoFactory__clinit();
+    AndroidInfoFactory__sv_instance = v_v;
+    return v_v;
+}
+fn AndroidInfoFactory__clinit() -> i64 {
+    if AndroidInfoFactory__sinit != 0 {
+        return 0;
+    }
+    AndroidInfoFactory__sinit = 1;
+    Object__clinit();
+    AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0();
+    return 0;
+}
+fn AndroidInfoFactory__initFields(i64 v_this) -> i64 {
+    AndroidInfoFactory__uset_version(v_this, Integer__s_parseInt_1__hU(jgetf_SDK(Build__sget_VERSION())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AndroidInfoFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AndroidInfoFactory__initFields(v_this);
+}
+fn AndroidInfoFactory__new_0() -> i64 {
+    AndroidInfoFactory__clinit();
+    v_this: i64 = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory);
+    AndroidInfoFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AndroidInfoFactory__s_getInstance_0() -> i64 {
+    AndroidInfoFactory__clinit();
+    return AndroidInfoFactory__sget_instance();
+}
+fn AndroidInfoFactory__m_getVersion_0(i64 v_this) -> i64 {
+    return AndroidInfoFactory__uget_version(v_this);
+}
+

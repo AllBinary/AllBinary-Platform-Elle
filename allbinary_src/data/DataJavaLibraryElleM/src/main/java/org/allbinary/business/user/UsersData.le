@@ -1,0 +1,43 @@
+// jpackage org.allbinary.business.user
+// jclass UsersData extends Object
+let UsersData__sinit: i64 = 0;
+let UsersData__sv_NAME: i64 = 0;
+fn UsersData__sget_NAME() -> i64 {
+    UsersData__clinit();
+    return UsersData__sv_NAME;
+}
+fn UsersData__sset_NAME(i64 v_v) -> i64 {
+    UsersData__clinit();
+    UsersData__sv_NAME = v_v;
+    return v_v;
+}
+fn UsersData__clinit() -> i64 {
+    if UsersData__sinit != 0 {
+        return 0;
+    }
+    UsersData__sinit = 1;
+    Object__clinit();
+    UsersData__sv_NAME = jr_str(jr_lit("USERS_NAME"));
+    return 0;
+}
+fn UsersData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UsersData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    UsersData__initFields(v_this);
+    return 0;
+}
+fn UsersData__new_0() -> i64 {
+    UsersData__clinit();
+    v_this: i64 = jnew(jcid_UsersData, jsize_UsersData);
+    UsersData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

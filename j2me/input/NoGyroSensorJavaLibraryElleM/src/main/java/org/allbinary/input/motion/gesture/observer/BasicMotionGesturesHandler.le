@@ -1,0 +1,57 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass BasicMotionGesturesHandler extends BasicEventHandler
+let BasicMotionGesturesHandler__sinit: i64 = 0;
+let BasicMotionGesturesHandler__sv_SINGLETON: i64 = 0;
+fn BasicMotionGesturesHandler__sget_SINGLETON() -> i64 {
+    BasicMotionGesturesHandler__clinit();
+    return BasicMotionGesturesHandler__sv_SINGLETON;
+}
+fn BasicMotionGesturesHandler__sset_SINGLETON(i64 v_v) -> i64 {
+    BasicMotionGesturesHandler__clinit();
+    BasicMotionGesturesHandler__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn BasicMotionGesturesHandler__clinit() -> i64 {
+    if BasicMotionGesturesHandler__sinit != 0 {
+        return 0;
+    }
+    BasicMotionGesturesHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    BasicMotionGesturesHandler__sv_SINGLETON = BasicMotionGesturesHandler__new_0();
+    return 0;
+}
+fn BasicMotionGesturesHandler__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BasicMotionGesturesHandler__s_getInstance_0() -> i64 {
+    BasicMotionGesturesHandler__clinit();
+    return BasicMotionGesturesHandler__sget_SINGLETON();
+}
+fn BasicMotionGesturesHandler__init_0(i64 v_this) -> i64 {
+    BasicEventHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    BasicMotionGesturesHandler__initFields(v_this);
+    return 0;
+}
+fn BasicMotionGesturesHandler__new_0() -> i64 {
+    BasicMotionGesturesHandler__clinit();
+    v_this: i64 = jnew(jcid_BasicMotionGesturesHandler, jsize_BasicMotionGesturesHandler);
+    BasicMotionGesturesHandler__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BasicMotionGesturesHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+    l_eventObject: i64 = p_eventObject;
+    l_eventListenerInterface: i64 = p_eventListenerInterface;
+    l_baseMotionGestureEventListener: i64 = l_eventListenerInterface;
+    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

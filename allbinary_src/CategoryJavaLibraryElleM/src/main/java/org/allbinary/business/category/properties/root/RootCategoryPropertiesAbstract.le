@@ -1,0 +1,142 @@
+// jpackage org.allbinary.business.category.properties.root
+// jclass RootCategoryPropertiesAbstract extends Object implements RootCategoryPropertiesInterface
+// jfield RootCategoryPropertiesAbstract category fileName
+let RootCategoryPropertiesAbstract__sinit: i64 = 0;
+fn RootCategoryPropertiesAbstract__clinit() -> i64 {
+    if RootCategoryPropertiesAbstract__sinit != 0 {
+        return 0;
+    }
+    RootCategoryPropertiesAbstract__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__initFields(i64 v_this) -> i64 {
+    RootCategoryPropertiesAbstract__uset_category(v_this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    RootCategoryPropertiesAbstract__uset_fileName(v_this, jr_concat(jr_concat(RootCategoryPropertiesAbstract__uget_category(v_this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    RootCategoryPropertiesAbstract__initFields(v_this);
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__new_0() -> i64 {
+    RootCategoryPropertiesAbstract__clinit();
+    v_this: i64 = jnew(jcid_RootCategoryPropertiesAbstract, jsize_RootCategoryPropertiesAbstract);
+    RootCategoryPropertiesAbstract__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn RootCategoryPropertiesAbstract__m_getKey_0(i64 v_this) -> i64 {
+    return jm_getValue_0(v_this);
+}
+fn RootCategoryPropertiesAbstract__m_getValue_0(i64 v_this) -> i64 {
+    return RootCategoryPropertiesAbstract__uget_category(v_this);
+}
+fn RootCategoryPropertiesAbstract__m_setValue_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    jthrow(Exception__new_1(jr_str(jr_lit("No Value Allowed"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pS(i64 v_this, i64 p_value) -> i64 {
+    l_value: i64 = p_value;
+    jthrow(Exception__new_1(jr_str(jr_lit("No Value Allowed"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_getRootFilePath_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jr_str(jr_lit("No Value Allowed"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_isRealRoot_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jr_str(jr_lit("No A Real Root"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_isRoot_0(i64 v_this) -> i64 {
+    jthrow(Exception__new_1(jr_str(jr_lit("Root but not implemented"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(i64 v_this, i64 p_categoryHierarchyInterface) -> i64 {
+    l_categoryHierarchyInterface: i64 = p_categoryHierarchyInterface;
+    jthrow(Exception__new_1(jr_str(jr_lit("Not Root"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_getPath_1__pO(i64 v_this, i64 p_categoryHierarchyInterface) -> i64 {
+    l_categoryHierarchyInterface: i64 = p_categoryHierarchyInterface;
+    return AbPath__s_createAbPath_0();
+}
+fn RootCategoryPropertiesAbstract__m_getFileName_0(i64 v_this) -> i64 {
+    return RootCategoryPropertiesAbstract__uget_fileName(v_this);
+}
+fn RootCategoryPropertiesAbstract__m_isValid_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn RootCategoryPropertiesAbstract__m_toHashMap_0(i64 v_this) -> i64 {
+    l_categoryHashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    jm_put_2__hSS(l_categoryHashMap, jgetf_NAME(CategoryData__s_getInstance_0()), RootCategoryPropertiesAbstract__uget_category(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_categoryHashMap;
+}
+fn RootCategoryPropertiesAbstract__m_toVector_0(i64 v_this) -> i64 {
+    l_categoryVector: i64 = BasicArrayListD__new_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_add_1__hS(l_categoryVector, RootCategoryPropertiesAbstract__uget_category(v_this));
+    if jexc != 0 {
+        return 0;
+    }
+    return l_categoryVector;
+}
+fn RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(i64 v_this, i64 p_document) -> i64 {
+    l_document: i64 = p_document;
+    return 0;
+}
+fn RootCategoryPropertiesAbstract__m_validationInfo_0(i64 v_this) -> i64 {
+    return 0;
+}
+

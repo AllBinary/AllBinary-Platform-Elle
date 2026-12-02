@@ -1,0 +1,59 @@
+// jpackage org.allbinary.graphics
+// jclass ItemColorFactory extends Object
+// jfield ItemColorFactory INVERT_PAINT PAINT TEXT_FIELD_NO_FOCUS
+let ItemColorFactory__sinit: i64 = 0;
+let ItemColorFactory__sv_instance: i64 = 0;
+fn ItemColorFactory__sget_instance() -> i64 {
+    ItemColorFactory__clinit();
+    return ItemColorFactory__sv_instance;
+}
+fn ItemColorFactory__sset_instance(i64 v_v) -> i64 {
+    ItemColorFactory__clinit();
+    ItemColorFactory__sv_instance = v_v;
+    return v_v;
+}
+fn ItemColorFactory__clinit() -> i64 {
+    if ItemColorFactory__sinit != 0 {
+        return 0;
+    }
+    ItemColorFactory__sinit = 1;
+    Object__clinit();
+    ItemColorFactory__sv_instance = ItemColorFactory__new_0();
+    return 0;
+}
+fn ItemColorFactory__initFields(i64 v_this) -> i64 {
+    ItemColorFactory__uset_INVERT_PAINT(v_this, ji(004278190080));
+    if jexc != 0 {
+        return 0;
+    }
+    ItemColorFactory__uset_PAINT(v_this, ji(004292900632));
+    if jexc != 0 {
+        return 0;
+    }
+    ItemColorFactory__uset_TEXT_FIELD_NO_FOCUS(v_this, 8355711);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ItemColorFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ItemColorFactory__initFields(v_this);
+}
+fn ItemColorFactory__new_0() -> i64 {
+    ItemColorFactory__clinit();
+    v_this: i64 = jnew(jcid_ItemColorFactory, jsize_ItemColorFactory);
+    ItemColorFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ItemColorFactory__s_getInstance_0() -> i64 {
+    ItemColorFactory__clinit();
+    return ItemColorFactory__sget_instance();
+}
+

@@ -1,0 +1,89 @@
+// jpackage org.allbinary.logic.system.security
+// jclass AbKeys extends Object
+// jfield AbKeys logUtil
+let AbKeys__sinit: i64 = 0;
+let AbKeys__sv_instance: i64 = 0;
+fn AbKeys__sget_instance() -> i64 {
+    AbKeys__clinit();
+    return AbKeys__sv_instance;
+}
+fn AbKeys__sset_instance(i64 v_v) -> i64 {
+    AbKeys__clinit();
+    AbKeys__sv_instance = v_v;
+    return v_v;
+}
+fn AbKeys__clinit() -> i64 {
+    if AbKeys__sinit != 0 {
+        return 0;
+    }
+    AbKeys__sinit = 1;
+    Object__clinit();
+    AbKeys__sv_instance = AbKeys__new_0();
+    return 0;
+}
+fn AbKeys__initFields(i64 v_this) -> i64 {
+    AbKeys__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbKeys__s_getInstance_0() -> i64 {
+    AbKeys__clinit();
+    return AbKeys__sget_instance();
+}
+fn AbKeys__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AbKeys__initFields(v_this);
+    return 0;
+}
+fn AbKeys__new_0() -> i64 {
+    AbKeys__clinit();
+    v_this: i64 = jnew(jcid_AbKeys, jsize_AbKeys);
+    AbKeys__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbKeys__m_getKey_2__pOS(i64 v_this, i64 p_abeClientInformation, i64 p_keyName) -> i64 {
+    l_abeClientInformation: i64 = p_abeClientInformation;
+    l_keyName: i64 = p_keyName;
+    while true {
+        jm_putF_3__hSOS(AbKeys__uget_logUtil(v_this), jr_concat(jr_str(jr_lit("Getting Key: ")), l_keyName), v_this, jr_str(jr_lit("getKey")));
+        if jexc != 0 {
+            break;
+        }
+        if jt(jt(jt(jt(jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("DirectX 8"))) == 0) || jt(jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("DirectX"))) == 0)) || jt(jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("Low Level"))) == 0)) || jt(jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("System Drivers"))) == 0)) {
+            return jr_str(jr_lit("Temp For Input Library"));
+        }
+        return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);
+    }
+    if jexc != 0 && jr_catch(jcid_LicensingException) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    } else if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e_d1: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AbKeys__uget_logUtil(v_this), jr_str(jr_lit("Licensing Failure")), v_this, jr_str(jr_lit("getKey()")), l_e_d1);
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(LicensingException__new_1(jr_str(jr_lit("Unknown License Failure"))));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

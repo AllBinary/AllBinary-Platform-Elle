@@ -1,0 +1,59 @@
+// jpackage org.allbinary.time
+// jclass NoTimeDelayHelper extends TimeDelayHelper
+let NoTimeDelayHelper__sinit: i64 = 0;
+let NoTimeDelayHelper__sv_SINGLETON: i64 = 0;
+fn NoTimeDelayHelper__sget_SINGLETON() -> i64 {
+    NoTimeDelayHelper__clinit();
+    return NoTimeDelayHelper__sv_SINGLETON;
+}
+fn NoTimeDelayHelper__sset_SINGLETON(i64 v_v) -> i64 {
+    NoTimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = v_v;
+    return v_v;
+}
+fn NoTimeDelayHelper__clinit() -> i64 {
+    if NoTimeDelayHelper__sinit != 0 {
+        return 0;
+    }
+    NoTimeDelayHelper__sinit = 1;
+    TimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0();
+    return 0;
+}
+fn NoTimeDelayHelper__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoTimeDelayHelper__init_0(i64 v_this) -> i64 {
+    TimeDelayHelper__init_1(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    NoTimeDelayHelper__initFields(v_this);
+    return 0;
+}
+fn NoTimeDelayHelper__new_0() -> i64 {
+    NoTimeDelayHelper__clinit();
+    v_this: i64 = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
+    NoTimeDelayHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoTimeDelayHelper__m_isTimeTNT_0(i64 v_this) -> i64 {
+    return 1;
+}
+fn NoTimeDelayHelper__m_isTimeSinceTNT_1__pI(i64 v_this, i64 p_delay) -> i64 {
+    l_delay: i64 = p_delay;
+    return 1;
+}
+fn NoTimeDelayHelper__m_isTime_1__pL(i64 v_this, i64 p_currentTime) -> i64 {
+    l_currentTime: i64 = p_currentTime;
+    return 1;
+}
+fn NoTimeDelayHelper__m_isTimeSince_2__pIL(i64 v_this, i64 p_delay, i64 p_currentTime) -> i64 {
+    l_delay: i64 = p_delay;
+    l_currentTime: i64 = p_currentTime;
+    return 1;
+}
+

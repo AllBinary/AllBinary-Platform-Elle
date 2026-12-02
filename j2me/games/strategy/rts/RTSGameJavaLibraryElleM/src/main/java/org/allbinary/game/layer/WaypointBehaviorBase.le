@@ -1,0 +1,191 @@
+// jpackage org.allbinary.game.layer
+// jclass WaypointBehaviorBase extends Object implements TickableInterface
+// jfield WaypointBehaviorBase ownedWaypointList waypointOverridesAttacking waypoint steeringVisitorList
+let WaypointBehaviorBase__sinit: i64 = 0;
+fn WaypointBehaviorBase__clinit() -> i64 {
+    if WaypointBehaviorBase__sinit != 0 {
+        return 0;
+    }
+    WaypointBehaviorBase__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn WaypointBehaviorBase__initFields(i64 v_this) -> i64 {
+    WaypointBehaviorBase__uset_waypointOverridesAttacking(v_this, 1);
+    if jexc != 0 {
+        return 0;
+    }
+    WaypointBehaviorBase__uset_waypoint(v_this, WaypointBase__sget_NULL_WAYPOINT_BASE());
+    if jexc != 0 {
+        return 0;
+    }
+    WaypointBehaviorBase__uset_steeringVisitorList(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WaypointBehaviorBase__initFields(v_this);
+    WaypointBehaviorBase__uset_ownedWaypointList(v_this, BasicArrayListS__new_1(1));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__new_0() -> i64 {
+    WaypointBehaviorBase__clinit();
+    v_this: i64 = jnew(jcid_WaypointBehaviorBase, jsize_WaypointBehaviorBase);
+    WaypointBehaviorBase__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WaypointBehaviorBase__m_getName_0(i64 v_this) -> i64 {
+    return jr_classNameOf(v_this);
+}
+fn WaypointBehaviorBase__m_isRunning_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn WaypointBehaviorBase__m_processTick_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+    l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+    return 0;
+}
+fn WaypointBehaviorBase__m_getOwnedWaypointList_0(i64 v_this) -> i64 {
+    return WaypointBehaviorBase__uget_ownedWaypointList(v_this);
+}
+fn WaypointBehaviorBase__m_getWaypoint_0(i64 v_this) -> i64 {
+    return WaypointBehaviorBase__uget_waypoint(v_this);
+}
+fn WaypointBehaviorBase__m_setWaypoint_1__pO(i64 v_this, i64 p_waypoint) -> i64 {
+    l_waypoint: i64 = p_waypoint;
+    WaypointBehaviorBase__uset_waypoint(v_this, l_waypoint);
+    return 0;
+}
+fn WaypointBehaviorBase__m_getSteeringVisitorList_0(i64 v_this) -> i64 {
+    return WaypointBehaviorBase__uget_steeringVisitorList(v_this);
+}
+fn WaypointBehaviorBase__m_getMovementLogicAsString_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_isInSensorRange_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_targetDistance) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_targetDistance: i64 = p_targetDistance;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_getCurrentTargetLayerInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_getCurrentTargetingStateString_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_isTrackingWaypoint_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_getCurrentPathGeographicMapCellPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_getCurrentGeographicMapCellHistory_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_isWaypointOverridesAttacking_0(i64 v_this) -> i64 {
+    return WaypointBehaviorBase__uget_waypointOverridesAttacking(v_this);
+}
+fn WaypointBehaviorBase__m_getNextUnvisitedPathGeographicMapCellPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_needToMove_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_setWaypointPathsList_1__pO(i64 v_this, i64 p_waypointPathsList) -> i64 {
+    l_waypointPathsList: i64 = p_waypointPathsList;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_getWaypointPathsList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_setTarget_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_anotherTargetDistance) -> i64 {
+    l_layerInterface: i64 = p_layerInterface;
+    l_anotherTargetDistance: i64 = p_anotherTargetDistance;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_clearTarget_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WaypointBehaviorBase__m_updatePathOnTargetMove_1__pS(i64 v_this, i64 p_reason) -> i64 {
+    l_reason: i64 = p_reason;
+    return 0;
+}
+

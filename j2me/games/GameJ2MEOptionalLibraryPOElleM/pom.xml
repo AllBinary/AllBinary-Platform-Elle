@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMElle</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMElle</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryElleM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryElleM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryElleM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryElleM</module>
+                <module>../../games/GameScoresLocalLibraryElleM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryElleM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryElleM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryElleM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryElleM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryElleM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryElleM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryElleM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryElleM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryElleM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workelle/j2me/media/graphics/FormJMEJavaLibraryElleM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workelle/j2me/media/graphics/FormJSEJavaLibraryElleM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElleM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElleM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElleM</module>-->
+
+        <!--
+                <module>../../../../workelle/j2me/ScreenCaptureAndroidJavaLibraryElleM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.form
+// jclass FormPaintable extends Paintable
+// jfield FormPaintable form
+let FormPaintable__sinit: i64 = 0;
+fn FormPaintable__clinit() -> i64 {
+    if FormPaintable__sinit != 0 {
+        return 0;
+    }
+    FormPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+}
+fn FormPaintable__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FormPaintable__init_1(i64 v_this, i64 p_form) -> i64 {
+    l_form: i64 = p_form;
+    Paintable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FormPaintable__initFields(v_this);
+    FormPaintable__uset_form(v_this, l_form);
+    return 0;
+}
+fn FormPaintable__new_1(i64 p_form) -> i64 {
+    FormPaintable__clinit();
+    v_this: i64 = jnew(jcid_FormPaintable, jsize_FormPaintable);
+    FormPaintable__init_1(v_this, p_form);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FormPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+    l_graphics: i64 = p_graphics;
+    jm_paint_1__hO(FormPaintable__uget_form(v_this), l_graphics);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn FormPaintable__m_getForm_0(i64 v_this) -> i64 {
+    return FormPaintable__uget_form(v_this);
+}
+

@@ -1,0 +1,36 @@
+// jpackage org.allbinary.bounds.event
+// jclass BoundsChangeEvent extends AllBinaryEventObject
+let BoundsChangeEvent__sinit: i64 = 0;
+fn BoundsChangeEvent__clinit() -> i64 {
+    if BoundsChangeEvent__sinit != 0 {
+        return 0;
+    }
+    BoundsChangeEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+}
+fn BoundsChangeEvent__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BoundsChangeEvent__init_1(i64 v_this, i64 p_rectangle) -> i64 {
+    l_rectangle: i64 = p_rectangle;
+    AllBinaryEventObject__init_1(v_this, l_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    BoundsChangeEvent__initFields(v_this);
+    return 0;
+}
+fn BoundsChangeEvent__new_1(i64 p_rectangle) -> i64 {
+    BoundsChangeEvent__clinit();
+    v_this: i64 = jnew(jcid_BoundsChangeEvent, jsize_BoundsChangeEvent);
+    BoundsChangeEvent__init_1(v_this, p_rectangle);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BoundsChangeEvent__m_getRectangle_0(i64 v_this) -> i64 {
+    return jm_getSource_0(v_this);
+}
+

@@ -1,0 +1,97 @@
+// jpackage org.allbinary.business.user.commerce.inventory.item.permission
+// jclass PermissionItemData extends Object
+let PermissionItemData__sinit: i64 = 0;
+let PermissionItemData__sv_WHO: i64 = 0;
+fn PermissionItemData__sget_WHO() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHO;
+}
+fn PermissionItemData__sset_WHO(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHO = v_v;
+    return v_v;
+}
+let PermissionItemData__sv_WHAT: i64 = 0;
+fn PermissionItemData__sget_WHAT() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHAT;
+}
+fn PermissionItemData__sset_WHAT(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHAT = v_v;
+    return v_v;
+}
+let PermissionItemData__sv_TYPE: i64 = 0;
+fn PermissionItemData__sget_TYPE() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_TYPE;
+}
+fn PermissionItemData__sset_TYPE(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_TYPE = v_v;
+    return v_v;
+}
+let PermissionItemData__sv_START_TIME: i64 = 0;
+fn PermissionItemData__sget_START_TIME() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_START_TIME;
+}
+fn PermissionItemData__sset_START_TIME(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_START_TIME = v_v;
+    return v_v;
+}
+let PermissionItemData__sv_END_TIME: i64 = 0;
+fn PermissionItemData__sget_END_TIME() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_END_TIME;
+}
+fn PermissionItemData__sset_END_TIME(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_END_TIME = v_v;
+    return v_v;
+}
+let PermissionItemData__sv_REMOTE_ADDR: i64 = 0;
+fn PermissionItemData__sget_REMOTE_ADDR() -> i64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_REMOTE_ADDR;
+}
+fn PermissionItemData__sset_REMOTE_ADDR(i64 v_v) -> i64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_REMOTE_ADDR = v_v;
+    return v_v;
+}
+fn PermissionItemData__clinit() -> i64 {
+    if PermissionItemData__sinit != 0 {
+        return 0;
+    }
+    PermissionItemData__sinit = 1;
+    Object__clinit();
+    PermissionItemData__sv_WHO = jr_str(jr_lit("PERMISSIONSITEM_WHO"));
+    PermissionItemData__sv_WHAT = jr_str(jr_lit("PERMISSIONSITEM_WHAT"));
+    PermissionItemData__sv_TYPE = jr_str(jr_lit("PERMISSIONSITEM_TYPE"));
+    PermissionItemData__sv_START_TIME = jr_str(jr_lit("PERMISSIONSITEM_START_TIME"));
+    PermissionItemData__sv_END_TIME = jr_str(jr_lit("PERMISSIONSITEM_END_TIME"));
+    PermissionItemData__sv_REMOTE_ADDR = jr_str(jr_lit("PERMISSIONSITEM_REMOTE_ADDR"));
+    return 0;
+}
+fn PermissionItemData__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PermissionItemData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PermissionItemData__initFields(v_this);
+}
+fn PermissionItemData__new_0() -> i64 {
+    PermissionItemData__clinit();
+    v_this: i64 = jnew(jcid_PermissionItemData, jsize_PermissionItemData);
+    PermissionItemData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

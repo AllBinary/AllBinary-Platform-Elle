@@ -1,0 +1,114 @@
+// jpackage javax.microedition.lcdui
+// jclass PlatformImage extends Object
+let PlatformImage__sinit: i64 = 0;
+fn PlatformImage__clinit() -> i64 {
+    if PlatformImage__sinit != 0 {
+        return 0;
+    }
+    PlatformImage__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn PlatformImage__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PlatformImage__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return PlatformImage__initFields(v_this);
+}
+fn PlatformImage__new_0() -> i64 {
+    PlatformImage__clinit();
+    v_this: i64 = jnew(jcid_PlatformImage, jsize_PlatformImage);
+    PlatformImage__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PlatformImage__m_getImage_1__pO(i64 v_this, i64 p_graphicsSurface2) -> i64 {
+    l_graphicsSurface2: i64 = p_graphicsSurface2;
+    return NullImage__sget_NULL_IMAGE();
+}
+fn PlatformImage__m_getSurfaceWidth_2__pOI(i64 v_this, i64 p_graphicsSurface2, i64 p_width) -> i64 {
+    l_graphicsSurface2: i64 = p_graphicsSurface2;
+    l_width: i64 = p_width;
+    return l_width;
+}
+fn PlatformImage__m_getSurfaceHeight_2__pOI(i64 v_this, i64 p_graphicsSurface2, i64 p_height) -> i64 {
+    l_graphicsSurface2: i64 = p_graphicsSurface2;
+    l_height: i64 = p_height;
+    return l_height;
+}
+fn PlatformImage__m_getWidth_2__pOI(i64 v_this, i64 p_image, i64 p_width) -> i64 {
+    l_image: i64 = p_image;
+    l_width: i64 = p_width;
+    return l_width;
+}
+fn PlatformImage__m_getHeight_2__pOI(i64 v_this, i64 p_image, i64 p_height) -> i64 {
+    l_image: i64 = p_image;
+    l_height: i64 = p_height;
+    return l_height;
+}
+fn PlatformImage__m_getGraphics_4__pOIIO(i64 v_this, i64 p_graphicsSurface, i64 p_width, i64 p_height, i64 p_image) -> i64 {
+    l_graphicsSurface: i64 = p_graphicsSurface;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_image: i64 = p_image;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PlatformImage__m_drawImage_6__pOIIIOO(i64 v_this, i64 p_image, i64 p_x, i64 p_y, i64 p_anchor, i64 p_g2, i64 p_g) -> i64 {
+    l_image: i64 = p_image;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_anchor: i64 = p_anchor;
+    l_g2: i64 = p_g2;
+    l_g: i64 = p_g;
+    return 0;
+}
+fn PlatformImage__m_drawRegion_10__pOIIIIIIIIO(i64 v_this, i64 p_image, i64 p_x_src, i64 p_y_src, i64 p_width, i64 p_height, i64 p_transform, i64 p_x_dst, i64 p_y_dst, i64 p_anchor, i64 p_g) -> i64 {
+    l_image: i64 = p_image;
+    l_x_src: i64 = p_x_src;
+    l_y_src: i64 = p_y_src;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_transform: i64 = p_transform;
+    l_x_dst: i64 = p_x_dst;
+    l_y_dst: i64 = p_y_dst;
+    l_anchor: i64 = p_anchor;
+    l_g: i64 = p_g;
+    return 0;
+}
+fn PlatformImage__m_getRGB_8__pAIIIIIIO(i64 v_this, i64 p_argb, i64 p_offset, i64 p_scanlength, i64 p_x, i64 p_y, i64 p_width, i64 p_height, i64 p_image) -> i64 {
+    l_argb: i64 = p_argb;
+    l_offset: i64 = p_offset;
+    l_scanlength: i64 = p_scanlength;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_image: i64 = p_image;
+    return 0;
+}
+fn PlatformImage__m_setRGB_8__pAIIIIIIO(i64 v_this, i64 p_argb, i64 p_offset, i64 p_scanlength, i64 p_x, i64 p_y, i64 p_width, i64 p_height, i64 p_image) -> i64 {
+    l_argb: i64 = p_argb;
+    l_offset: i64 = p_offset;
+    l_scanlength: i64 = p_scanlength;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_width: i64 = p_width;
+    l_height: i64 = p_height;
+    l_image: i64 = p_image;
+    return 0;
+}
+fn PlatformImage__m_getData_1__pO(i64 v_this, i64 p_image) -> i64 {
+    l_image: i64 = p_image;
+    return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0());
+}
+

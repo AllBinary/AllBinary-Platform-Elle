@@ -1,0 +1,42 @@
+// jpackage org.allbinary.graphics
+// jclass Anchor extends Object
+let Anchor__sinit: i64 = 0;
+let Anchor__sv_TOP_LEFT: i64 = 0;
+fn Anchor__sget_TOP_LEFT() -> i64 {
+    Anchor__clinit();
+    return Anchor__sv_TOP_LEFT;
+}
+fn Anchor__sset_TOP_LEFT(i64 v_v) -> i64 {
+    Anchor__clinit();
+    Anchor__sv_TOP_LEFT = v_v;
+    return v_v;
+}
+fn Anchor__clinit() -> i64 {
+    if Anchor__sinit != 0 {
+        return 0;
+    }
+    Anchor__sinit = 1;
+    Object__clinit();
+    Anchor__sv_TOP_LEFT = Graphics__sget_TOP() & Graphics__sget_LEFT();
+    return 0;
+}
+fn Anchor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Anchor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return Anchor__initFields(v_this);
+}
+fn Anchor__new_0() -> i64 {
+    Anchor__clinit();
+    v_this: i64 = jnew(jcid_Anchor, jsize_Anchor);
+    Anchor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

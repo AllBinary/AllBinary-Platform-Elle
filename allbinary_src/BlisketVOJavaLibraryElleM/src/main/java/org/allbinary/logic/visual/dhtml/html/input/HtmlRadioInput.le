@@ -1,0 +1,48 @@
+// jpackage org.allbinary.logic.visual.dhtml.html.input
+// jclass HtmlRadioInput extends HtmlValueInput
+// jfield HtmlRadioInput CHECKED
+let HtmlRadioInput__sinit: i64 = 0;
+fn HtmlRadioInput__clinit() -> i64 {
+    if HtmlRadioInput__sinit != 0 {
+        return 0;
+    }
+    HtmlRadioInput__sinit = 1;
+    HtmlValueInput__clinit();
+    return 0;
+}
+fn HtmlRadioInput__initFields(i64 v_this) -> i64 {
+    HtmlRadioInput__uset_CHECKED(v_this, jr_str(jr_lit("checked")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn HtmlRadioInput__init_4(i64 v_this, i64 p_before, i64 p_name, i64 p_value, i64 p_after) -> i64 {
+    l_before: i64 = p_before;
+    l_name: i64 = p_name;
+    l_value: i64 = p_value;
+    l_after: i64 = p_after;
+    HtmlValueInput__init_5(v_this, l_before, jgetf_RADIO(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after);
+    if jexc != 0 {
+        return 0;
+    }
+    HtmlRadioInput__initFields(v_this);
+    return 0;
+}
+fn HtmlRadioInput__new_4(i64 p_before, i64 p_name, i64 p_value, i64 p_after) -> i64 {
+    HtmlRadioInput__clinit();
+    v_this: i64 = jnew(jcid_HtmlRadioInput, jsize_HtmlRadioInput);
+    HtmlRadioInput__init_4(v_this, p_before, p_name, p_value, p_after);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn HtmlRadioInput__m_setSelected_0(i64 v_this) -> i64 {
+    HtmlValueInput__m_addAttribute_2__hSS(v_this, HtmlRadioInput__uget_CHECKED(v_this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

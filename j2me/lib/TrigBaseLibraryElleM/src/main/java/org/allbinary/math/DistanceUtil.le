@@ -1,0 +1,60 @@
+// jpackage org.allbinary.math
+// jclass DistanceUtil extends Object
+// jfield DistanceUtil mathUtil
+let DistanceUtil__sinit: i64 = 0;
+let DistanceUtil__sv_instance: i64 = 0;
+fn DistanceUtil__sget_instance() -> i64 {
+    DistanceUtil__clinit();
+    return DistanceUtil__sv_instance;
+}
+fn DistanceUtil__sset_instance(i64 v_v) -> i64 {
+    DistanceUtil__clinit();
+    DistanceUtil__sv_instance = v_v;
+    return v_v;
+}
+fn DistanceUtil__clinit() -> i64 {
+    if DistanceUtil__sinit != 0 {
+        return 0;
+    }
+    DistanceUtil__sinit = 1;
+    Object__clinit();
+    DistanceUtil__sv_instance = DistanceUtil__new_0();
+    return 0;
+}
+fn DistanceUtil__initFields(i64 v_this) -> i64 {
+    DistanceUtil__uset_mathUtil(v_this, MathUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn DistanceUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return DistanceUtil__initFields(v_this);
+}
+fn DistanceUtil__new_0() -> i64 {
+    DistanceUtil__clinit();
+    v_this: i64 = jnew(jcid_DistanceUtil, jsize_DistanceUtil);
+    DistanceUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn DistanceUtil__s_getInstance_0() -> i64 {
+    DistanceUtil__clinit();
+    return DistanceUtil__sget_instance();
+}
+fn DistanceUtil__m_getDistance_4__pIIII(i64 v_this, i64 p_x1, i64 p_y1, i64 p_x2, i64 p_y2) -> i64 {
+    l_x1: i64 = p_x1;
+    l_y1: i64 = p_y1;
+    l_x2: i64 = p_x2;
+    l_y2: i64 = p_y2;
+    l_dx: i64 = ji(l_x1 - l_x2);
+    l_dy: i64 = ji(l_y1 - l_y2);
+    return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(v_this), ji(ji(l_dx * l_dx) + ji(l_dy * l_dy)));
+}
+

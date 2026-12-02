@@ -1,0 +1,87 @@
+// jpackage org.allbinary.graphics.displayable.screen
+// jclass WebCommandProcessor extends Object
+// jfield WebCommandProcessor logUtil aboutCommandProcessor list
+let WebCommandProcessor__sinit: i64 = 0;
+let WebCommandProcessor__sv_instance: i64 = 0;
+fn WebCommandProcessor__sget_instance() -> i64 {
+    WebCommandProcessor__clinit();
+    return WebCommandProcessor__sv_instance;
+}
+fn WebCommandProcessor__sset_instance(i64 v_v) -> i64 {
+    WebCommandProcessor__clinit();
+    WebCommandProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn WebCommandProcessor__clinit() -> i64 {
+    if WebCommandProcessor__sinit != 0 {
+        return 0;
+    }
+    WebCommandProcessor__sinit = 1;
+    Object__clinit();
+    WebCommandProcessor__sv_instance = WebCommandProcessor__new_0();
+    return 0;
+}
+fn WebCommandProcessor__initFields(i64 v_this) -> i64 {
+    WebCommandProcessor__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WebCommandProcessor__uset_aboutCommandProcessor(v_this, AboutCommandProcessor__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    WebCommandProcessor__uset_list(v_this, BasicArrayListD__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WebCommandProcessor__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return WebCommandProcessor__initFields(v_this);
+}
+fn WebCommandProcessor__new_0() -> i64 {
+    WebCommandProcessor__clinit();
+    v_this: i64 = jnew(jcid_WebCommandProcessor, jsize_WebCommandProcessor);
+    WebCommandProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WebCommandProcessor__s_getInstance_0() -> i64 {
+    WebCommandProcessor__clinit();
+    return WebCommandProcessor__sget_instance();
+}
+fn WebCommandProcessor__m_process_3__pOOO(i64 v_this, i64 p_midletCommandListener, i64 p_command, i64 p_canvas) -> i64 {
+    l_midletCommandListener: i64 = p_midletCommandListener;
+    l_command: i64 = p_command;
+    l_canvas: i64 = p_canvas;
+    while true {
+        PlayN__s_openURL_1__hO(jm_removeAt_1__hI(WebCommandProcessor__uget_list(v_this), 0));
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_PROCESS(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

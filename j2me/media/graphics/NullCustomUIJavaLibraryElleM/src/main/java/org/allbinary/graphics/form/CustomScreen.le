@@ -1,0 +1,31 @@
+// jpackage org.allbinary.graphics.form
+// jclass CustomScreen extends CustomDisplayable
+let CustomScreen__sinit: i64 = 0;
+fn CustomScreen__clinit() -> i64 {
+    if CustomScreen__sinit != 0 {
+        return 0;
+    }
+    CustomScreen__sinit = 1;
+    CustomDisplayable__clinit();
+    return 0;
+}
+fn CustomScreen__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CustomScreen__init_0(i64 v_this) -> i64 {
+    CustomDisplayable__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return CustomScreen__initFields(v_this);
+}
+fn CustomScreen__new_0() -> i64 {
+    CustomScreen__clinit();
+    v_this: i64 = jnew(jcid_CustomScreen, jsize_CustomScreen);
+    CustomScreen__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

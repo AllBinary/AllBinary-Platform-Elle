@@ -1,0 +1,46 @@
+// jpackage org.allbinary.media.image
+// jclass ImageSwtUtil extends Object
+let ImageSwtUtil__sinit: i64 = 0;
+let ImageSwtUtil__sv_instance: i64 = 0;
+fn ImageSwtUtil__sget_instance() -> i64 {
+    ImageSwtUtil__clinit();
+    return ImageSwtUtil__sv_instance;
+}
+fn ImageSwtUtil__sset_instance(i64 v_v) -> i64 {
+    ImageSwtUtil__clinit();
+    ImageSwtUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageSwtUtil__clinit() -> i64 {
+    if ImageSwtUtil__sinit != 0 {
+        return 0;
+    }
+    ImageSwtUtil__sinit = 1;
+    Object__clinit();
+    ImageSwtUtil__sv_instance = ImageSwtUtil__new_0();
+    return 0;
+}
+fn ImageSwtUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ImageSwtUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ImageSwtUtil__initFields(v_this);
+}
+fn ImageSwtUtil__new_0() -> i64 {
+    ImageSwtUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageSwtUtil, jsize_ImageSwtUtil);
+    ImageSwtUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageSwtUtil__s_getInstance_0() -> i64 {
+    ImageSwtUtil__clinit();
+    return ImageSwtUtil__sget_instance();
+}
+

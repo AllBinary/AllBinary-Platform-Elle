@@ -1,0 +1,78 @@
+// jpackage org.allbinary.math
+// jclass FrameUtil extends Object
+let FrameUtil__sinit: i64 = 0;
+let FrameUtil__sv_instance: i64 = 0;
+fn FrameUtil__sget_instance() -> i64 {
+    FrameUtil__clinit();
+    return FrameUtil__sv_instance;
+}
+fn FrameUtil__sset_instance(i64 v_v) -> i64 {
+    FrameUtil__clinit();
+    FrameUtil__sv_instance = v_v;
+    return v_v;
+}
+fn FrameUtil__clinit() -> i64 {
+    if FrameUtil__sinit != 0 {
+        return 0;
+    }
+    FrameUtil__sinit = 1;
+    Object__clinit();
+    FrameUtil__sv_instance = FrameUtil__new_0();
+    return 0;
+}
+fn FrameUtil__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn FrameUtil__s_getInstance_0() -> i64 {
+    FrameUtil__clinit();
+    return FrameUtil__sget_instance();
+}
+fn FrameUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    FrameUtil__initFields(v_this);
+    return 0;
+}
+fn FrameUtil__new_0() -> i64 {
+    FrameUtil__clinit();
+    v_this: i64 = jnew(jcid_FrameUtil, jsize_FrameUtil);
+    FrameUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn FrameUtil__m_getFrameForAngle_2__pII(i64 v_this, i64 p_angle, i64 p_angleIncrement) -> i64 {
+    l_angle: i64 = p_angle;
+    l_angleIncrement: i64 = p_angleIncrement;
+    return jidiv(jm_adjustAngleToFrameAngle_1__hI(v_this, l_angle), l_angleIncrement);
+}
+fn FrameUtil__m_getFrameAngle_2__pII(i64 v_this, i64 p_frame, i64 p_angleIncrement) -> i64 {
+    l_frame: i64 = p_frame;
+    l_angleIncrement: i64 = p_angleIncrement;
+    l_frameAngle: i64 = ji(ji(l_angleIncrement * l_frame) - 90);
+    return jm_adjustAngleToFrameAngle_1__hI(v_this, l_frameAngle);
+}
+fn FrameUtil__m_adjustAngleToFrameAngle_1__pI(i64 v_this, i64 p_currentAngle) -> i64 {
+    l_currentAngle: i64 = p_currentAngle;
+    l_angleFactory: i64 = AngleFactory__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(l_currentAngle > 359) {
+        l_currentAngle = ji(l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory));
+        while jt(l_currentAngle > 359) {
+            l_currentAngle = ji(l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory));
+        }
+    }
+    if jt(l_currentAngle < 0) {
+        l_currentAngle = ji(l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory));
+        while jt(l_currentAngle < 0) {
+            l_currentAngle = ji(l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory));
+        }
+    }
+    return l_currentAngle;
+}
+

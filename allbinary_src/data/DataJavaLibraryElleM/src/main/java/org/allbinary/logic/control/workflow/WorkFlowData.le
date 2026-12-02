@@ -1,0 +1,64 @@
+// jpackage org.allbinary.logic.control.workflow
+// jclass WorkFlowData extends Object
+// jfield WorkFlowData WORKFLOWS WORKFLOW NAME DATA
+let WorkFlowData__sinit: i64 = 0;
+let WorkFlowData__sv_instance: i64 = 0;
+fn WorkFlowData__sget_instance() -> i64 {
+    WorkFlowData__clinit();
+    return WorkFlowData__sv_instance;
+}
+fn WorkFlowData__sset_instance(i64 v_v) -> i64 {
+    WorkFlowData__clinit();
+    WorkFlowData__sv_instance = v_v;
+    return v_v;
+}
+fn WorkFlowData__clinit() -> i64 {
+    if WorkFlowData__sinit != 0 {
+        return 0;
+    }
+    WorkFlowData__sinit = 1;
+    Object__clinit();
+    WorkFlowData__sv_instance = WorkFlowData__new_0();
+    return 0;
+}
+fn WorkFlowData__initFields(i64 v_this) -> i64 {
+    WorkFlowData__uset_WORKFLOWS(v_this, jr_str(jr_lit("WORKFLOWS")));
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowData__uset_WORKFLOW(v_this, jr_str(jr_lit("WORKFLOW")));
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowData__uset_NAME(v_this, jr_str(jr_lit("WORKFLOW_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowData__uset_DATA(v_this, jr_str(jr_lit("WORKFLOW_DATA")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn WorkFlowData__s_getInstance_0() -> i64 {
+    WorkFlowData__clinit();
+    return WorkFlowData__sget_instance();
+}
+fn WorkFlowData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WorkFlowData__initFields(v_this);
+    return 0;
+}
+fn WorkFlowData__new_0() -> i64 {
+    WorkFlowData__clinit();
+    v_this: i64 = jnew(jcid_WorkFlowData, jsize_WorkFlowData);
+    WorkFlowData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

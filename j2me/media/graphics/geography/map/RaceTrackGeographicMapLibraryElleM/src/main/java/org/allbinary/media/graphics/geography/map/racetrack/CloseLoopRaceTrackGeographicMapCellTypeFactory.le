@@ -1,0 +1,53 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jclass CloseLoopRaceTrackGeographicMapCellTypeFactory extends RaceTrackGeographicMapCellTypeFactory
+let CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit: i64 = 0;
+let CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC: i64 = 0;
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC() -> i64 {
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    return CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC;
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC(i64 v_v) -> i64 {
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v_v;
+    return v_v;
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit() -> i64 {
+    if CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit != 0 {
+        return 0;
+    }
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit = 1;
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0();
+    return 0;
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__s_getInstance_0() -> i64 {
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    return CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC();
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0(i64 v_this) -> i64 {
+    RaceTrackGeographicMapCellTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields(v_this);
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(v_this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(v_this, CloseLoopRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(v_this));
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(v_this, CloseLoopRaceTrackGeographicMapCellTypeFactory__uget_START_LINE_ROAD_CELL_TYPE(v_this));
+    return 0;
+}
+fn CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0() -> i64 {
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit();
+    v_this: i64 = jnew(jcid_CloseLoopRaceTrackGeographicMapCellTypeFactory, jsize_CloseLoopRaceTrackGeographicMapCellTypeFactory);
+    CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

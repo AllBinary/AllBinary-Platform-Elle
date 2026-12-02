@@ -1,0 +1,56 @@
+// jpackage org.allbinary.logic.visual.dhtml.style
+// jclass StyleData extends Object
+// jfield StyleData NAME NAMEMAXLEN
+let StyleData__sinit: i64 = 0;
+let StyleData__sv_instance: i64 = 0;
+fn StyleData__sget_instance() -> i64 {
+    StyleData__clinit();
+    return StyleData__sv_instance;
+}
+fn StyleData__sset_instance(i64 v_v) -> i64 {
+    StyleData__clinit();
+    StyleData__sv_instance = v_v;
+    return v_v;
+}
+fn StyleData__clinit() -> i64 {
+    if StyleData__sinit != 0 {
+        return 0;
+    }
+    StyleData__sinit = 1;
+    Object__clinit();
+    StyleData__sv_instance = StyleData__new_0();
+    return 0;
+}
+fn StyleData__initFields(i64 v_this) -> i64 {
+    StyleData__uset_NAME(v_this, jr_str(jr_lit("STYLE_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    StyleData__uset_NAMEMAXLEN(v_this, 255);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn StyleData__s_getInstance_0() -> i64 {
+    StyleData__clinit();
+    return StyleData__sget_instance();
+}
+fn StyleData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    StyleData__initFields(v_this);
+    return 0;
+}
+fn StyleData__new_0() -> i64 {
+    StyleData__clinit();
+    v_this: i64 = jnew(jcid_StyleData, jsize_StyleData);
+    StyleData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

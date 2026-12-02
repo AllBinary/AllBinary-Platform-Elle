@@ -1,0 +1,42 @@
+// jpackage org.allbinary.media.audio
+// jclass NullAudioFormat extends Object
+let NullAudioFormat__sinit: i64 = 0;
+let NullAudioFormat__sv_NULL_AUDIO_FORMAT: i64 = 0;
+fn NullAudioFormat__sget_NULL_AUDIO_FORMAT() -> i64 {
+    NullAudioFormat__clinit();
+    return NullAudioFormat__sv_NULL_AUDIO_FORMAT;
+}
+fn NullAudioFormat__sset_NULL_AUDIO_FORMAT(i64 v_v) -> i64 {
+    NullAudioFormat__clinit();
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT = v_v;
+    return v_v;
+}
+fn NullAudioFormat__clinit() -> i64 {
+    if NullAudioFormat__sinit != 0 {
+        return 0;
+    }
+    NullAudioFormat__sinit = 1;
+    Object__clinit();
+    NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(jk_dbits(0)), 0, 0, 0, jd(jk_dbits(0)), 0);
+    return 0;
+}
+fn NullAudioFormat__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullAudioFormat__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullAudioFormat__initFields(v_this);
+}
+fn NullAudioFormat__new_0() -> i64 {
+    NullAudioFormat__clinit();
+    v_this: i64 = jnew(jcid_NullAudioFormat, jsize_NullAudioFormat);
+    NullAudioFormat__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

@@ -1,0 +1,56 @@
+// jpackage org.allbinary.business.advertisement
+// jclass AdvertisementData extends Object
+// jfield AdvertisementData NAME DESCRIPTION
+let AdvertisementData__sinit: i64 = 0;
+let AdvertisementData__sv_instance: i64 = 0;
+fn AdvertisementData__sget_instance() -> i64 {
+    AdvertisementData__clinit();
+    return AdvertisementData__sv_instance;
+}
+fn AdvertisementData__sset_instance(i64 v_v) -> i64 {
+    AdvertisementData__clinit();
+    AdvertisementData__sv_instance = v_v;
+    return v_v;
+}
+fn AdvertisementData__clinit() -> i64 {
+    if AdvertisementData__sinit != 0 {
+        return 0;
+    }
+    AdvertisementData__sinit = 1;
+    Object__clinit();
+    AdvertisementData__sv_instance = AdvertisementData__new_0();
+    return 0;
+}
+fn AdvertisementData__initFields(i64 v_this) -> i64 {
+    AdvertisementData__uset_NAME(v_this, jr_str(jr_lit("ADVERTISEMENT_NAME")));
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementData__uset_DESCRIPTION(v_this, jr_str(jr_lit("ADVERTISEMENT_DESCRIPTION")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdvertisementData__s_getInstance_0() -> i64 {
+    AdvertisementData__clinit();
+    return AdvertisementData__sget_instance();
+}
+fn AdvertisementData__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    AdvertisementData__initFields(v_this);
+    return 0;
+}
+fn AdvertisementData__new_0() -> i64 {
+    AdvertisementData__clinit();
+    v_this: i64 = jnew(jcid_AdvertisementData, jsize_AdvertisementData);
+    AdvertisementData__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

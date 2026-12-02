@@ -1,0 +1,33 @@
+// jpackage org.allbinary.business.user.commerce.money.payment
+// jclass PaymentException extends Exception
+let PaymentException__sinit: i64 = 0;
+fn PaymentException__clinit() -> i64 {
+    if PaymentException__sinit != 0 {
+        return 0;
+    }
+    PaymentException__sinit = 1;
+    Exception__clinit();
+    return 0;
+}
+fn PaymentException__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn PaymentException__init_1(i64 v_this, i64 p_error) -> i64 {
+    l_error: i64 = p_error;
+    Exception__init_1(v_this, l_error);
+    if jexc != 0 {
+        return 0;
+    }
+    PaymentException__initFields(v_this);
+    return 0;
+}
+fn PaymentException__new_1(i64 p_error) -> i64 {
+    PaymentException__clinit();
+    v_this: i64 = jnew(jcid_PaymentException, jsize_PaymentException);
+    PaymentException__init_1(v_this, p_error);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

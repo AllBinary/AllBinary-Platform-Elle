@@ -1,0 +1,38 @@
+// jpackage org.allbinary.input.automation.module.generic
+// jclass GenericInputAutomationAction extends Object implements InputAutomationActionInterface
+let GenericInputAutomationAction__sinit: i64 = 0;
+fn GenericInputAutomationAction__clinit() -> i64 {
+    if GenericInputAutomationAction__sinit != 0 {
+        return 0;
+    }
+    GenericInputAutomationAction__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn GenericInputAutomationAction__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericInputAutomationAction__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    GenericInputAutomationAction__initFields(v_this);
+    return 0;
+}
+fn GenericInputAutomationAction__new_0() -> i64 {
+    GenericInputAutomationAction__clinit();
+    v_this: i64 = jnew(jcid_GenericInputAutomationAction, jsize_GenericInputAutomationAction);
+    GenericInputAutomationAction__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn GenericInputAutomationAction__m_test_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn GenericInputAutomationAction__m_getInputRobotInterfaceArray_0(i64 v_this) -> i64 {
+    return 0;
+}
+

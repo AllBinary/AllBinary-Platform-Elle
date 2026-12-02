@@ -1,0 +1,101 @@
+// jpackage org.allbinary.logic.system.security.crypt.jcehelper
+// jclass KeySpecFactory extends Object
+// jfield KeySpecFactory DES DESEDE BLOWFISH
+let KeySpecFactory__sinit: i64 = 0;
+let KeySpecFactory__sv_instance: i64 = 0;
+fn KeySpecFactory__sget_instance() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sv_instance;
+}
+fn KeySpecFactory__sset_instance(i64 v_v) -> i64 {
+    KeySpecFactory__clinit();
+    KeySpecFactory__sv_instance = v_v;
+    return v_v;
+}
+fn KeySpecFactory__clinit() -> i64 {
+    if KeySpecFactory__sinit != 0 {
+        return 0;
+    }
+    KeySpecFactory__sinit = 1;
+    Object__clinit();
+    KeySpecFactory__sv_instance = KeySpecFactory__new_0();
+    return 0;
+}
+fn KeySpecFactory__initFields(i64 v_this) -> i64 {
+    KeySpecFactory__uset_DES(v_this, jr_str(jr_lit("DES")));
+    if jexc != 0 {
+        return 0;
+    }
+    KeySpecFactory__uset_DESEDE(v_this, jr_str(jr_lit("DESede")));
+    if jexc != 0 {
+        return 0;
+    }
+    KeySpecFactory__uset_BLOWFISH(v_this, jr_str(jr_lit("Blowfish")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn KeySpecFactory__s_getInstance_0() -> i64 {
+    KeySpecFactory__clinit();
+    return KeySpecFactory__sget_instance();
+}
+fn KeySpecFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    KeySpecFactory__initFields(v_this);
+    return 0;
+}
+fn KeySpecFactory__new_0() -> i64 {
+    KeySpecFactory__clinit();
+    v_this: i64 = jnew(jcid_KeySpecFactory, jsize_KeySpecFactory);
+    KeySpecFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn KeySpecFactory__m_getInstance_2__pSA(i64 v_this, i64 p_algorithm, i64 p_keyData) -> i64 {
+    l_algorithm: i64 = p_algorithm;
+    l_keyData: i64 = p_keyData;
+    while true {
+        l_tsUtil: i64 = TsUtil__s_getInstance_0();
+        if jexc != 0 {
+            break;
+        }
+        if jt(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(v_this)) == 0) {
+            return DESKeySpec__new_1(l_keyData);
+        } else if jt(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(v_this)) == 0) {
+            return DESedeKeySpec__new_1(l_keyData);
+        } else {
+            jthrow(RuntimeException__new_0());
+            if jexc != 0 {
+                break;
+            }
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), v_this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(RuntimeException__new_0());
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

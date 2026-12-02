@@ -1,0 +1,293 @@
+// jpackage org.allbinary.game.layer
+// jclass NullPathFindingLayer extends Object implements PathFindingLayerInterface
+let NullPathFindingLayer__sinit: i64 = 0;
+let NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER: i64 = 0;
+fn NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER() -> i64 {
+    NullPathFindingLayer__clinit();
+    return NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER;
+}
+fn NullPathFindingLayer__sset_NULL_PATH_FINDING_LAYER(i64 v_v) -> i64 {
+    NullPathFindingLayer__clinit();
+    NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = v_v;
+    return v_v;
+}
+fn NullPathFindingLayer__clinit() -> i64 {
+    if NullPathFindingLayer__sinit != 0 {
+        return 0;
+    }
+    NullPathFindingLayer__sinit = 1;
+    Object__clinit();
+    NullPathFindingLayer__sv_NULL_PATH_FINDING_LAYER = NullPathFindingLayer__new_0();
+    return 0;
+}
+fn NullPathFindingLayer__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NullPathFindingLayer__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return NullPathFindingLayer__initFields(v_this);
+}
+fn NullPathFindingLayer__new_0() -> i64 {
+    NullPathFindingLayer__clinit();
+    v_this: i64 = jnew(jcid_NullPathFindingLayer, jsize_NullPathFindingLayer);
+    NullPathFindingLayer__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NullPathFindingLayer__m_getName_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getEndGeographicMapCellPositionList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_shouldHandleStartSameAsEnd_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getGeographicMapCellPositionArea_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getHudPaintable_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_handleCost_1__pO(i64 v_this, i64 p_ownerLayer) -> i64 {
+    l_ownerLayer: i64 = p_ownerLayer;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getParentLayer_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getRTSLayer2LogHelper_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_setTarget_1__pO(i64 v_this, i64 p_targetGameLayer) -> i64 {
+    l_targetGameLayer: i64 = p_targetGameLayer;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_init_2__pOO(i64 v_this, i64 p_geographicMapCellHistory, i64 p_geographicMapCellPositionBasicArrayList) -> i64 {
+    l_geographicMapCellHistory: i64 = p_geographicMapCellHistory;
+    l_geographicMapCellPositionBasicArrayList: i64 = p_geographicMapCellPositionBasicArrayList;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(i64 v_this, i64 p_pathsList) -> i64 {
+    l_pathsList: i64 = p_pathsList;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_teleportTo_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
+    l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_setLoad_1__pI(i64 v_this, i64 p_resource) -> i64 {
+    l_resource: i64 = p_resource;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getSurroundingGeographicMapCellPositionList_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_isSelected_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_shouldAddWaypointFromBuilding_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_isShowMoreCaptionStates_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_trackTo_1__pS(i64 v_this, i64 p_reason) -> i64 {
+    l_reason: i64 = p_reason;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_trackToDXY_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_buildingChase_2__pOO(i64 v_this, i64 p_allbinaryLayer, i64 p_cellPosition) -> i64 {
+    l_allbinaryLayer: i64 = p_allbinaryLayer;
+    l_cellPosition: i64 = p_cellPosition;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getTrackingEvent_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_allStop_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_isWaypointListEmptyOrOnlyTargets_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getCurrentGeographicMapCellPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getTopLeftGeographicMapCellPosition_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getCaptionAnimationHelper_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getWaypointBehavior_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getWaypointLogHelper_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getWaypoint2LogHelper_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getWaypointRunnableLogHelper_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getGroupInterface_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_isDestroyed_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn NullPathFindingLayer__m_getSourceId_0(i64 v_this) -> i64 {
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

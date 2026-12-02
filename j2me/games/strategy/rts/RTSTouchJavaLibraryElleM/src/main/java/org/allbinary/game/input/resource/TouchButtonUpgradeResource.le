@@ -1,0 +1,47 @@
+// jpackage org.allbinary.game.input.resource
+// jclass TouchButtonUpgradeResource extends TouchButtonResource
+let TouchButtonUpgradeResource__sinit: i64 = 0;
+let TouchButtonUpgradeResource__sv_instance: i64 = 0;
+fn TouchButtonUpgradeResource__sget_instance() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    return TouchButtonUpgradeResource__sv_instance;
+}
+fn TouchButtonUpgradeResource__sset_instance(i64 v_v) -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = v_v;
+    return v_v;
+}
+fn TouchButtonUpgradeResource__clinit() -> i64 {
+    if TouchButtonUpgradeResource__sinit != 0 {
+        return 0;
+    }
+    TouchButtonUpgradeResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonUpgradeResource__sv_instance = TouchButtonUpgradeResource__new_0();
+    return 0;
+}
+fn TouchButtonUpgradeResource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn TouchButtonUpgradeResource__s_getInstance_0() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    return TouchButtonUpgradeResource__sget_instance();
+}
+fn TouchButtonUpgradeResource__init_0(i64 v_this) -> i64 {
+    TouchButtonResource__init_2(v_this, jr_str(jr_lit("/touch_button_upgrade_64_by_64.png")), jr_str(jr_lit("/touch_button_upgrade_hint_64_by_64.png")));
+    if jexc != 0 {
+        return 0;
+    }
+    TouchButtonUpgradeResource__initFields(v_this);
+    return 0;
+}
+fn TouchButtonUpgradeResource__new_0() -> i64 {
+    TouchButtonUpgradeResource__clinit();
+    v_this: i64 = jnew(jcid_TouchButtonUpgradeResource, jsize_TouchButtonUpgradeResource);
+    TouchButtonUpgradeResource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

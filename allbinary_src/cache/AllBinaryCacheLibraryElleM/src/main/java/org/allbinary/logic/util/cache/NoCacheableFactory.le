@@ -1,0 +1,40 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
+let NoCacheableFactory__sinit: i64 = 0;
+fn NoCacheableFactory__clinit() -> i64 {
+    if NoCacheableFactory__sinit != 0 {
+        return 0;
+    }
+    NoCacheableFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn NoCacheableFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn NoCacheableFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    NoCacheableFactory__initFields(v_this);
+    return 0;
+}
+fn NoCacheableFactory__new_0() -> i64 {
+    NoCacheableFactory__clinit();
+    v_this: i64 = jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory);
+    NoCacheableFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn NoCacheableFactory__m_getInstance_1__pO(i64 v_this, i64 p_key) -> i64 {
+    l_key: i64 = p_key;
+    jthrow(Exception__new_1(jr_str(jr_lit("This Factory Does Not"))));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

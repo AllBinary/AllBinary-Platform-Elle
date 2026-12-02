@@ -1,0 +1,49 @@
+// jpackage org.allbinary.input.media.image
+// jclass InputImageIOInterfaceFactory extends Object
+let InputImageIOInterfaceFactory__sinit: i64 = 0;
+fn InputImageIOInterfaceFactory__clinit() -> i64 {
+    if InputImageIOInterfaceFactory__sinit != 0 {
+        return 0;
+    }
+    InputImageIOInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn InputImageIOInterfaceFactory__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn InputImageIOInterfaceFactory__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    InputImageIOInterfaceFactory__initFields(v_this);
+    return 0;
+}
+fn InputImageIOInterfaceFactory__new_0() -> i64 {
+    InputImageIOInterfaceFactory__clinit();
+    v_this: i64 = jnew(jcid_InputImageIOInterfaceFactory, jsize_InputImageIOInterfaceFactory);
+    InputImageIOInterfaceFactory__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn InputImageIOInterfaceFactory__s_getInstance_1__pO(i64 p_imageType) -> i64 {
+    InputImageIOInterfaceFactory__clinit();
+    l_imageType: i64 = p_imageType;
+    if jt(l_imageType == InputImageType__sget_CAPTURE()) {
+        return CapturedImageInputOutput__new_0();
+    } else if jt(l_imageType == InputImageType__sget_COMPARISON()) {
+        return ComparisonImageInputOutput__new_0();
+    } else if jt(l_imageType == InputImageType__sget_MOTION()) {
+        return MotionRectanglesImageInputOutput__new_0();
+    } else {
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("No ImageIOInterface for: ")), jm_toString_0(l_imageType))));
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    return 0;
+}
+

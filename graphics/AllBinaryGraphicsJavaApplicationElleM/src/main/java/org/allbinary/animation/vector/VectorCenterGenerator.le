@@ -1,0 +1,303 @@
+// jpackage org.allbinary.animation.vector
+// jclass VectorCenterGenerator extends Object
+// jfield VectorCenterGenerator logUtil commonStrings minX minY maxX maxY dx dy width height
+let VectorCenterGenerator__sinit: i64 = 0;
+fn VectorCenterGenerator__clinit() -> i64 {
+    if VectorCenterGenerator__sinit != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn VectorCenterGenerator__initFields(i64 v_this) -> i64 {
+    VectorCenterGenerator__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_commonStrings(v_this, CommonStrings__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_minX(v_this, Integer__sget_MAX_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_minY(v_this, Integer__sget_MAX_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_maxX(v_this, Integer__sget_MIN_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_maxY(v_this, Integer__sget_MIN_VALUE());
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_dx(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_dy(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VectorCenterGenerator__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__initFields(v_this);
+    return 0;
+}
+fn VectorCenterGenerator__new_0() -> i64 {
+    VectorCenterGenerator__clinit();
+    v_this: i64 = jnew(jcid_VectorCenterGenerator, jsize_VectorCenterGenerator);
+    VectorCenterGenerator__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn VectorCenterGenerator__m_calculate_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_graphicItemArray);
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69946: i64 = 1;
+        while true {
+            if v_jfirst_N69946 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69946 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
+            if jexc != 0 {
+                break;
+            }
+            if jt(jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()) {
+                jm_getInstance_1__hU(v_this, jm_getPoints_0(jm_getPointsInterface_0(l_item)));
+                if jexc != 0 {
+                    break;
+                }
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(v_this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("minX: ")), jr_strOfLong(VectorCenterGenerator__uget_minX(v_this))), jr_str(jr_lit(" minY: "))), jr_strOfLong(VectorCenterGenerator__uget_minY(v_this))), jr_str(jr_lit(" maxX: "))), jr_strOfLong(VectorCenterGenerator__uget_maxX(v_this))), jr_str(jr_lit(" maxY: "))), jr_strOfLong(VectorCenterGenerator__uget_maxY(v_this))), v_this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setWidth_1__hI(v_this, ji(VectorCenterGenerator__uget_maxX(v_this) - VectorCenterGenerator__uget_minX(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_setHeight_1__hI(v_this, ji(VectorCenterGenerator__uget_maxY(v_this) - VectorCenterGenerator__uget_minY(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_max: i64 = jm_getWidth_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    if jt(VectorCenterGenerator__u_getHeight_0(v_this) > l_max) {
+        l_max = jm_getHeight_0(v_this);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    l_middle: i64 = jidiv(l_max, 2);
+    l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_s: i64 = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_WIDTH_LABEL(l_commonLabels)), VectorCenterGenerator__u_getWidth_0(v_this)), jgetf_HEIGHT_LABEL(l_commonLabels)), VectorCenterGenerator__u_getHeight_0(v_this)), jr_str(jr_lit(" max: "))), l_max), jr_str(jr_lit(" middle: "))), l_middle));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(v_this), l_s, v_this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_currentMiddleX: i64 = ji(VectorCenterGenerator__uget_minX(v_this) + jidiv(jm_getWidth_0(v_this), 2));
+    if jexc != 0 {
+        return 0;
+    }
+    l_currentMiddleY: i64 = ji(VectorCenterGenerator__uget_minY(v_this) + jidiv(jm_getHeight_0(v_this), 2));
+    if jexc != 0 {
+        return 0;
+    }
+    VectorCenterGenerator__uset_dx(v_this, ji(l_middle - l_currentMiddleX));
+    VectorCenterGenerator__uset_dy(v_this, ji(l_middle - l_currentMiddleY));
+    return 0;
+}
+fn VectorCenterGenerator__m_transform_1__pO(i64 v_this, i64 p_hashMap) -> i64 {
+    l_hashMap: i64 = p_hashMap;
+    jm_calculate_1__hO(v_this, l_hashMap);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(" dx: "))), VectorCenterGenerator__uget_dx(v_this)), jr_str(jr_lit(" dy: "))), VectorCenterGenerator__uget_dy(v_this))), v_this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    l_graphicItemArray: i64 = jm_toArray_0(jm_keySet_0(l_hashMap));
+    if jexc != 0 {
+        return 0;
+    }
+    l_size: i64 = jr_alen(l_graphicItemArray);
+    {
+        l_index: i64 = 0;
+        v_jfirst_N71412: i64 = 1;
+        while true {
+            if v_jfirst_N71412 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N71412 = 0;
+            if jt(l_index < l_size) == 0 {
+                break;
+            }
+            l_item: i64 = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index));
+            if jexc != 0 {
+                break;
+            }
+            l_list: i64 = VectorCenterGenerator__s_translate_3__hUII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(v_this), VectorCenterGenerator__uget_dy(v_this));
+            if jexc != 0 {
+                break;
+            }
+            l_newPoints: i64 = Points__new_0();
+            if jexc != 0 {
+                break;
+            }
+            jm_addPoints_1__hO(l_newPoints, l_list);
+            if jexc != 0 {
+                break;
+            }
+            jm_setPointsInterface_1__hO(l_item, l_newPoints);
+            if jexc != 0 {
+                break;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VectorCenterGenerator__m_getInstance_1__pO(i64 v_this, i64 p_pointVector) -> i64 {
+    l_pointVector: i64 = p_pointVector;
+    while true {
+        l_size: i64 = jm_size_0(l_pointVector);
+        if jexc != 0 {
+            break;
+        }
+        {
+            l_index: i64 = 0;
+            v_jfirst_N71861: i64 = 1;
+            while true {
+                if v_jfirst_N71861 == 0 {
+                    l_index = ji(l_index + 1);
+                }
+                v_jfirst_N71861 = 0;
+                if jt(l_index < l_size) == 0 {
+                    break;
+                }
+                l_point: i64 = jm_get_1__hI(l_pointVector, l_index);
+                if jexc != 0 {
+                    break;
+                }
+                if jt(jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(v_this)) {
+                    VectorCenterGenerator__uset_minX(v_this, jm_getX_0(l_point));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+                if jt(jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(v_this)) {
+                    VectorCenterGenerator__uset_maxX(v_this, jm_getX_0(l_point));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+                if jt(jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(v_this)) {
+                    VectorCenterGenerator__uset_minY(v_this, jm_getY_0(l_point));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+                if jt(jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(v_this)) {
+                    VectorCenterGenerator__uset_maxY(v_this, jm_getY_0(l_point));
+                    if jexc != 0 {
+                        break;
+                    }
+                }
+            }
+        }
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(VectorCenterGenerator__uget_logUtil(v_this), jgetf_EXCEPTION(VectorCenterGenerator__uget_commonStrings(v_this)), v_this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(v_this)), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+        jthrow(l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn VectorCenterGenerator__s_translate_3__pOII(i64 p_list, i64 p_x, i64 p_y) -> i64 {
+    VectorCenterGenerator__clinit();
+    l_list: i64 = p_list;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_list);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_createMatrix_0(l_graphicsPipe);
+    if jexc != 0 {
+        return 0;
+    }
+    jm_translate_2__hII(l_graphicsPipe, l_x, l_y);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getMatrix_0(l_graphicsPipe);
+}
+fn VectorCenterGenerator__m_getWidth_0(i64 v_this) -> i64 {
+    return VectorCenterGenerator__uget_width(v_this);
+}
+fn VectorCenterGenerator__m_setWidth_1__pI(i64 v_this, i64 p_width) -> i64 {
+    l_width: i64 = p_width;
+    VectorCenterGenerator__uset_width(v_this, l_width);
+    return 0;
+}
+fn VectorCenterGenerator__m_getHeight_0(i64 v_this) -> i64 {
+    return VectorCenterGenerator__uget_height(v_this);
+}
+fn VectorCenterGenerator__m_setHeight_1__pI(i64 v_this, i64 p_height) -> i64 {
+    l_height: i64 = p_height;
+    VectorCenterGenerator__uset_height(v_this, l_height);
+    return 0;
+}
+

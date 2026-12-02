@@ -1,0 +1,43 @@
+// jpackage org.allbinary.game.layer
+// jclass LayerPlacementType extends Object
+// jfield LayerPlacementType type
+let LayerPlacementType__sinit: i64 = 0;
+fn LayerPlacementType__clinit() -> i64 {
+    if LayerPlacementType__sinit != 0 {
+        return 0;
+    }
+    LayerPlacementType__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn LayerPlacementType__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn LayerPlacementType__init_1(i64 v_this, i64 p_type) -> i64 {
+    l_type: i64 = p_type;
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    LayerPlacementType__initFields(v_this);
+    LayerPlacementType__uset_type(v_this, l_type);
+    return 0;
+}
+fn LayerPlacementType__new_1(i64 p_type) -> i64 {
+    LayerPlacementType__clinit();
+    v_this: i64 = jnew(jcid_LayerPlacementType, jsize_LayerPlacementType);
+    LayerPlacementType__init_1(v_this, p_type);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn LayerPlacementType__m_getType_0(i64 v_this) -> i64 {
+    return LayerPlacementType__uget_type(v_this);
+}
+fn LayerPlacementType__m_setType_1__pI(i64 v_this, i64 p_type) -> i64 {
+    l_type: i64 = p_type;
+    LayerPlacementType__uset_type(v_this, l_type);
+    return 0;
+}
+

@@ -1,0 +1,50 @@
+// jpackage org.allbinary.business.init.db
+// jclass UserDbInitInfo extends DbInitInfo
+let UserDbInitInfo__sinit: i64 = 0;
+fn UserDbInitInfo__clinit() -> i64 {
+    if UserDbInitInfo__sinit != 0 {
+        return 0;
+    }
+    UserDbInitInfo__sinit = 1;
+    DbInitInfo__clinit();
+    return 0;
+}
+fn UserDbInitInfo__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn UserDbInitInfo__init_0(i64 v_this) -> i64 {
+    DbInitInfo__init_2(v_this, 0, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    UserDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn UserDbInitInfo__new_0() -> i64 {
+    UserDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
+    UserDbInitInfo__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn UserDbInitInfo__init_1(i64 v_this, i64 p_read) -> i64 {
+    l_read: i64 = p_read;
+    DbInitInfo__init_2(v_this, 0, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    UserDbInitInfo__initFields(v_this);
+    return 0;
+}
+fn UserDbInitInfo__new_1(i64 p_read) -> i64 {
+    UserDbInitInfo__clinit();
+    v_this: i64 = jnew(jcid_UserDbInitInfo, jsize_UserDbInitInfo);
+    UserDbInitInfo__init_1(v_this, p_read);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

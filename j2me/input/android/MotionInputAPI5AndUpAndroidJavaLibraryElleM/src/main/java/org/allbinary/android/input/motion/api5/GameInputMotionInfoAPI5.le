@@ -1,0 +1,47 @@
+// jpackage org.allbinary.android.input.motion.api5
+// jclass GameInputMotionInfoAPI5 extends GameInputMotionInfo
+let GameInputMotionInfoAPI5__sinit: i64 = 0;
+let GameInputMotionInfoAPI5__sv_instance: i64 = 0;
+fn GameInputMotionInfoAPI5__sget_instance() -> i64 {
+    GameInputMotionInfoAPI5__clinit();
+    return GameInputMotionInfoAPI5__sv_instance;
+}
+fn GameInputMotionInfoAPI5__sset_instance(i64 v_v) -> i64 {
+    GameInputMotionInfoAPI5__clinit();
+    GameInputMotionInfoAPI5__sv_instance = v_v;
+    return v_v;
+}
+fn GameInputMotionInfoAPI5__clinit() -> i64 {
+    if GameInputMotionInfoAPI5__sinit != 0 {
+        return 0;
+    }
+    GameInputMotionInfoAPI5__sinit = 1;
+    GameInputMotionInfo__clinit();
+    GameInputMotionInfoAPI5__sv_instance = GameInputMotionInfoAPI5__new_0();
+    return 0;
+}
+fn GameInputMotionInfoAPI5__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn GameInputMotionInfoAPI5__s_getInstance_0() -> i64 {
+    GameInputMotionInfoAPI5__clinit();
+    return GameInputMotionInfoAPI5__sget_instance();
+}
+fn GameInputMotionInfoAPI5__init_0(i64 v_this) -> i64 {
+    GameInputMotionInfo__init_2(v_this, Integer__sget_MAX_VALUE(), 10);
+    if jexc != 0 {
+        return 0;
+    }
+    GameInputMotionInfoAPI5__initFields(v_this);
+    return 0;
+}
+fn GameInputMotionInfoAPI5__new_0() -> i64 {
+    GameInputMotionInfoAPI5__clinit();
+    v_this: i64 = jnew(jcid_GameInputMotionInfoAPI5, jsize_GameInputMotionInfoAPI5);
+    GameInputMotionInfoAPI5__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+

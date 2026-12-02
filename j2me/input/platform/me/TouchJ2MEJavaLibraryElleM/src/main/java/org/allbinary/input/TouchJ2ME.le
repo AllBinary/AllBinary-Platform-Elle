@@ -1,0 +1,134 @@
+// jpackage org.allbinary.input
+// jclass TouchJ2ME extends Object
+// jfield TouchJ2ME logUtil DEVICE_ID motionRecognizer
+let TouchJ2ME__sinit: i64 = 0;
+fn TouchJ2ME__clinit() -> i64 {
+    if TouchJ2ME__sinit != 0 {
+        return 0;
+    }
+    TouchJ2ME__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn TouchJ2ME__initFields(i64 v_this) -> i64 {
+    TouchJ2ME__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    TouchJ2ME__uset_DEVICE_ID(v_this, 0);
+    if jexc != 0 {
+        return 0;
+    }
+    TouchJ2ME__uset_motionRecognizer(v_this, AllMotionRecognizer__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchJ2ME__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    TouchJ2ME__initFields(v_this);
+    l_motionGesturesHandler: i64 = jm_getMotionGesturesHandler_0(jm_getMotionGestureRecognizer_0(TouchJ2ME__uget_motionRecognizer(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchJ2ME__new_0() -> i64 {
+    TouchJ2ME__clinit();
+    v_this: i64 = jnew(jcid_TouchJ2ME, jsize_TouchJ2ME);
+    TouchJ2ME__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn TouchJ2ME__m_pointerDragged_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    while true {
+        jm_processDraggedMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(v_this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(v_this), 0);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("pointerDragged")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchJ2ME__m_pointerPressed_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    while true {
+        jm_processStartMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(v_this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(v_this), 0);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("pointerPressed")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn TouchJ2ME__m_pointerReleased_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    while true {
+        jm_processEndMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(v_this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(v_this), 0);
+        if jexc != 0 {
+            break;
+        }
+        break;
+    }
+    if jexc != 0 && jr_catch(jcid_Exception) {
+        l_e: i64 = jexc;
+        jexc = 0;
+        l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+        if jexc != 0 {
+            return 0;
+        }
+        jm_put_4__hSOSU(TouchJ2ME__uget_logUtil(v_this), jgetf_EXCEPTION(l_commonStrings), v_this, jr_str(jr_lit("pointerReleased")), l_e);
+        if jexc != 0 {
+            return 0;
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

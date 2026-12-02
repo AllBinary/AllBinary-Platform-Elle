@@ -1,0 +1,60 @@
+// jpackage org.allbinary.animation.image
+// jclass AdjustedImageBaseRotationAnimation extends ImageBaseRotationAnimation
+// jfield AdjustedImageBaseRotationAnimation dx dy
+let AdjustedImageBaseRotationAnimation__sinit: i64 = 0;
+fn AdjustedImageBaseRotationAnimation__clinit() -> i64 {
+    if AdjustedImageBaseRotationAnimation__sinit != 0 {
+        return 0;
+    }
+    AdjustedImageBaseRotationAnimation__sinit = 1;
+    ImageBaseRotationAnimation__clinit();
+    return 0;
+}
+fn AdjustedImageBaseRotationAnimation__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn AdjustedImageBaseRotationAnimation__init_6(i64 v_this, i64 p_image, i64 p_angleInfo, i64 p_totalAngle, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    l_image: i64 = p_image;
+    l_angleInfo: i64 = p_angleInfo;
+    l_totalAngle: i64 = p_totalAngle;
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    l_animationBehavior: i64 = p_animationBehavior;
+    ImageBaseRotationAnimation__init_4(v_this, l_image, l_angleInfo, l_totalAngle, l_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    AdjustedImageBaseRotationAnimation__initFields(v_this);
+    jm_init_2__hII(v_this, l_dx, l_dy);
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AdjustedImageBaseRotationAnimation__new_6(i64 p_image, i64 p_angleInfo, i64 p_totalAngle, i64 p_dx, i64 p_dy, i64 p_animationBehavior) -> i64 {
+    AdjustedImageBaseRotationAnimation__clinit();
+    v_this: i64 = jnew(jcid_AdjustedImageBaseRotationAnimation, jsize_AdjustedImageBaseRotationAnimation);
+    AdjustedImageBaseRotationAnimation__init_6(v_this, p_image, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AdjustedImageBaseRotationAnimation__m_init_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
+    l_dx: i64 = p_dx;
+    l_dy: i64 = p_dy;
+    AdjustedImageBaseRotationAnimation__uset_dx(v_this, l_dx);
+    AdjustedImageBaseRotationAnimation__uset_dy(v_this, l_dy);
+    return 0;
+}
+fn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+    l_graphics: i64 = p_graphics;
+    l_x: i64 = p_x;
+    l_y: i64 = p_y;
+    ImageBaseRotationAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustedImageBaseRotationAnimation__uget_dx(v_this)), ji(l_y + AdjustedImageBaseRotationAnimation__uget_dy(v_this)));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

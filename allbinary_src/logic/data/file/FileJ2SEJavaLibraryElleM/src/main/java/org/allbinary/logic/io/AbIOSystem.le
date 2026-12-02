@@ -1,0 +1,63 @@
+// jpackage org.allbinary.logic.io
+// jclass AbIOSystem extends Object
+// jfield AbIOSystem type
+let AbIOSystem__sinit: i64 = 0;
+let AbIOSystem__sv_instance: i64 = 0;
+fn AbIOSystem__sget_instance() -> i64 {
+    AbIOSystem__clinit();
+    return AbIOSystem__sv_instance;
+}
+fn AbIOSystem__sset_instance(i64 v_v) -> i64 {
+    AbIOSystem__clinit();
+    AbIOSystem__sv_instance = v_v;
+    return v_v;
+}
+fn AbIOSystem__clinit() -> i64 {
+    if AbIOSystem__sinit != 0 {
+        return 0;
+    }
+    AbIOSystem__sinit = 1;
+    Object__clinit();
+    AbIOSystem__sv_instance = AbIOSystem__new_0();
+    return 0;
+}
+fn AbIOSystem__initFields(i64 v_this) -> i64 {
+    AbIOSystem__uset_type(v_this, jr_str(jr_lit("java.io")));
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn AbIOSystem__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return AbIOSystem__initFields(v_this);
+}
+fn AbIOSystem__new_0() -> i64 {
+    AbIOSystem__clinit();
+    v_this: i64 = jnew(jcid_AbIOSystem, jsize_AbIOSystem);
+    AbIOSystem__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn AbIOSystem__s_getInstance_0() -> i64 {
+    AbIOSystem__clinit();
+    return AbIOSystem__sget_instance();
+}
+fn AbIOSystem__m_getType_0(i64 v_this) -> i64 {
+    return AbIOSystem__uget_type(v_this);
+}
+fn AbIOSystem__m_isType_1__pS(i64 v_this, i64 p_type) -> i64 {
+    l_type: i64 = p_type;
+    if jt(jm_compareTo_1__hS(AbIOSystem__uget_type(v_this), l_type) == 0) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+}
+

@@ -1,0 +1,47 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeAnimationListener extends Object
+let ShakeAnimationListener__sinit: i64 = 0;
+fn ShakeAnimationListener__clinit() -> i64 {
+    if ShakeAnimationListener__sinit != 0 {
+        return 0;
+    }
+    ShakeAnimationListener__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn ShakeAnimationListener__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShakeAnimationListener__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return ShakeAnimationListener__initFields(v_this);
+}
+fn ShakeAnimationListener__new_0() -> i64 {
+    ShakeAnimationListener__clinit();
+    v_this: i64 = jnew(jcid_ShakeAnimationListener, jsize_ShakeAnimationListener);
+    ShakeAnimationListener__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ShakeAnimationListener__m_onSmallShakeEvent_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShakeAnimationListener__m_onMediumShakeEvent_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShakeAnimationListener__m_onLargeShakeEvent_0(i64 v_this) -> i64 {
+    return 0;
+}
+fn ShakeAnimationListener__m_onShakeEvent_1__pO(i64 v_this, i64 p_shakeEvent) -> i64 {
+    l_shakeEvent: i64 = p_shakeEvent;
+    return 0;
+}
+fn ShakeAnimationListener__m_getType_0(i64 v_this) -> i64 {
+    return 0;
+}
+

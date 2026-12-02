@@ -1,0 +1,60 @@
+// jpackage org.allbinary.game.input.form
+// jclass PrimaryWaypointHelper extends Object
+// jfield PrimaryWaypointHelper waypointLayer
+let PrimaryWaypointHelper__sinit: i64 = 0;
+let PrimaryWaypointHelper__sv_instance: i64 = 0;
+fn PrimaryWaypointHelper__sget_instance() -> i64 {
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sv_instance;
+}
+fn PrimaryWaypointHelper__sset_instance(i64 v_v) -> i64 {
+    PrimaryWaypointHelper__clinit();
+    PrimaryWaypointHelper__sv_instance = v_v;
+    return v_v;
+}
+fn PrimaryWaypointHelper__clinit() -> i64 {
+    if PrimaryWaypointHelper__sinit != 0 {
+        return 0;
+    }
+    PrimaryWaypointHelper__sinit = 1;
+    Object__clinit();
+    PrimaryWaypointHelper__sv_instance = PrimaryWaypointHelper__new_0();
+    return 0;
+}
+fn PrimaryWaypointHelper__initFields(i64 v_this) -> i64 {
+    PrimaryWaypointHelper__uset_waypointLayer(v_this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn PrimaryWaypointHelper__s_getInstance_0() -> i64 {
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sget_instance();
+}
+fn PrimaryWaypointHelper__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    PrimaryWaypointHelper__initFields(v_this);
+    return 0;
+}
+fn PrimaryWaypointHelper__new_0() -> i64 {
+    PrimaryWaypointHelper__clinit();
+    v_this: i64 = jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper);
+    PrimaryWaypointHelper__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn PrimaryWaypointHelper__m_getWaypointLayer_0(i64 v_this) -> i64 {
+    return PrimaryWaypointHelper__uget_waypointLayer(v_this);
+}
+fn PrimaryWaypointHelper__m_setWaypointLayer_1__pO(i64 v_this, i64 p_waypointLayer) -> i64 {
+    l_waypointLayer: i64 = p_waypointLayer;
+    PrimaryWaypointHelper__uset_waypointLayer(v_this, l_waypointLayer);
+    return 0;
+}
+

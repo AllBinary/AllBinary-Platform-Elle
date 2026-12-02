@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass WithNormalAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+let WithNormalAttributePointerOpenGLProcessor__sinit: i64 = 0;
+let WithNormalAttributePointerOpenGLProcessor__sv_instance: i64 = 0;
+fn WithNormalAttributePointerOpenGLProcessor__sget_instance() -> i64 {
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    return WithNormalAttributePointerOpenGLProcessor__sv_instance;
+}
+fn WithNormalAttributePointerOpenGLProcessor__sset_instance(i64 v_v) -> i64 {
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    WithNormalAttributePointerOpenGLProcessor__sv_instance = v_v;
+    return v_v;
+}
+fn WithNormalAttributePointerOpenGLProcessor__clinit() -> i64 {
+    if WithNormalAttributePointerOpenGLProcessor__sinit != 0 {
+        return 0;
+    }
+    WithNormalAttributePointerOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    WithNormalAttributePointerOpenGLProcessor__sv_instance = WithNormalAttributePointerOpenGLProcessor__new_0();
+    return 0;
+}
+fn WithNormalAttributePointerOpenGLProcessor__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn WithNormalAttributePointerOpenGLProcessor__s_getInstance_0() -> i64 {
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    return WithNormalAttributePointerOpenGLProcessor__sget_instance();
+}
+fn WithNormalAttributePointerOpenGLProcessor__init_0(i64 v_this) -> i64 {
+    ObjectThreedOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    WithNormalAttributePointerOpenGLProcessor__initFields(v_this);
+    return 0;
+}
+fn WithNormalAttributePointerOpenGLProcessor__new_0() -> i64 {
+    WithNormalAttributePointerOpenGLProcessor__clinit();
+    v_this: i64 = jnew(jcid_WithNormalAttributePointerOpenGLProcessor, jsize_WithNormalAttributePointerOpenGLProcessor);
+    WithNormalAttributePointerOpenGLProcessor__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_aObject3d) -> i64 {
+    l_gl: i64 = p_gl;
+    l_aObject3d: i64 = p_aObject3d;
+    jthrow(RuntimeException__new_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+

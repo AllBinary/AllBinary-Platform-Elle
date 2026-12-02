@@ -1,0 +1,134 @@
+// jpackage org.allbinary.media.image
+// jclass ImageUnifierUtil extends Object
+// jfield ImageUnifierUtil logUtil imageUtil
+let ImageUnifierUtil__sinit: i64 = 0;
+let ImageUnifierUtil__sv_instance: i64 = 0;
+fn ImageUnifierUtil__sget_instance() -> i64 {
+    ImageUnifierUtil__clinit();
+    return ImageUnifierUtil__sv_instance;
+}
+fn ImageUnifierUtil__sset_instance(i64 v_v) -> i64 {
+    ImageUnifierUtil__clinit();
+    ImageUnifierUtil__sv_instance = v_v;
+    return v_v;
+}
+fn ImageUnifierUtil__clinit() -> i64 {
+    if ImageUnifierUtil__sinit != 0 {
+        return 0;
+    }
+    ImageUnifierUtil__sinit = 1;
+    Object__clinit();
+    ImageUnifierUtil__sv_instance = ImageUnifierUtil__new_0();
+    return 0;
+}
+fn ImageUnifierUtil__initFields(i64 v_this) -> i64 {
+    ImageUnifierUtil__uset_logUtil(v_this, LogUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    ImageUnifierUtil__uset_imageUtil(v_this, ImageUtil__s_getInstance_0());
+    if jexc != 0 {
+        return 0;
+    }
+    return 0;
+}
+fn ImageUnifierUtil__s_getInstance_0() -> i64 {
+    ImageUnifierUtil__clinit();
+    return ImageUnifierUtil__sget_instance();
+}
+fn ImageUnifierUtil__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    ImageUnifierUtil__initFields(v_this);
+    return 0;
+}
+fn ImageUnifierUtil__new_0() -> i64 {
+    ImageUnifierUtil__clinit();
+    v_this: i64 = jnew(jcid_ImageUnifierUtil, jsize_ImageUnifierUtil);
+    ImageUnifierUtil__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn ImageUnifierUtil__m_getDefaultConfiguration_0(i64 v_this) -> i64 {
+    l_ge: i64 = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
+    if jexc != 0 {
+        return 0;
+    }
+    l_gd: i64 = jm_getDefaultScreenDevice_0(l_ge);
+    if jexc != 0 {
+        return 0;
+    }
+    return jm_getDefaultConfiguration_0(l_gd);
+}
+fn ImageUnifierUtil__m_getImage_2__pAO(i64 v_this, i64 p_bufferedImageArray, i64 p_imageUnifierProperties) -> i64 {
+    l_bufferedImageArray: i64 = p_bufferedImageArray;
+    l_imageUnifierProperties: i64 = p_imageUnifierProperties;
+    l_newBufferedImage: i64 = jm_create_2__hII(ImageUnifierUtil__uget_imageUtil(v_this), jm_getWidth_0(l_imageUnifierProperties), jm_getHeight_0(l_imageUnifierProperties));
+    if jexc != 0 {
+        return 0;
+    }
+    l_commonLabels: i64 = CommonLabels__s_getInstance_0();
+    if jexc != 0 {
+        return 0;
+    }
+    jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(v_this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("Setting Image - ")), jgetf_WIDTH_LABEL(l_commonLabels)), jr_strOf(jm_getWidth_0(l_newBufferedImage))), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOf(jm_getHeight_0(l_newBufferedImage))), v_this, jr_str(jr_lit("getImage")));
+    if jexc != 0 {
+        return 0;
+    }
+    l_g: i64 = jm_createGraphics_0(l_newBufferedImage);
+    if jexc != 0 {
+        return 0;
+    }
+    l_columnIndex: i64 = 0;
+    l_rowIndex: i64 = 0;
+    {
+        l_index: i64 = 0;
+        v_jfirst_N69965: i64 = 1;
+        while true {
+            if v_jfirst_N69965 == 0 {
+                l_index = ji(l_index + 1);
+            }
+            v_jfirst_N69965 = 0;
+            if jt(l_index < jr_alen(l_bufferedImageArray)) == 0 {
+                break;
+            }
+            l_x: i64 = ji(jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))) * jr_postinc(&l_columnIndex));
+            if jexc != 0 {
+                break;
+            }
+            l_y: i64 = ji(jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))) * l_rowIndex);
+            if jexc != 0 {
+                break;
+            }
+            jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(v_this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("Adding Image: ")), jr_strOfLong(l_index)), jr_str(jr_lit(" x: "))), jr_strOfLong(l_x)), jr_str(jr_lit(" y: "))), jr_strOfLong(l_y)), v_this, jr_str(jr_lit("getImage")));
+            if jexc != 0 {
+                break;
+            }
+            jm_drawImage_6__hOIIIIN(l_g, jr_aget(l_bufferedImageArray, l_index), l_x, l_y, jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), 0);
+            if jexc != 0 {
+                break;
+            }
+            l_totalColumnsMinusOne: i64 = ji(jm_intValue_0(jm_getColumns_0(l_imageUnifierProperties)) - 1);
+            if jexc != 0 {
+                break;
+            }
+            if jt(l_columnIndex > l_totalColumnsMinusOne) {
+                l_rowIndex = ji(l_rowIndex + 1);
+                l_columnIndex = 0;
+            }
+        }
+    }
+    if jexc != 0 {
+        return 0;
+    }
+    jm_dispose_0(l_g);
+    if jexc != 0 {
+        return 0;
+    }
+    return l_newBufferedImage;
+}
+

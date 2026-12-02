@@ -1,0 +1,45 @@
+// jpackage org.allbinary.physics.movement
+// jclass Movement extends Object implements MovementInterface
+let Movement__sinit: i64 = 0;
+fn Movement__clinit() -> i64 {
+    if Movement__sinit != 0 {
+        return 0;
+    }
+    Movement__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn Movement__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn Movement__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    Movement__initFields(v_this);
+    return 0;
+}
+fn Movement__new_0() -> i64 {
+    Movement__clinit();
+    v_this: i64 = jnew(jcid_Movement, jsize_Movement);
+    Movement__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn Movement__m_init_3__pOII(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+    l_speedBasicDecimal: i64 = p_speedBasicDecimal;
+    l_angle: i64 = p_angle;
+    l_otherAngle: i64 = p_otherAngle;
+    return 0;
+}
+fn Movement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
+    l_layer: i64 = p_layer;
+    return 0;
+}
+fn Movement__m_stop_0(i64 v_this) -> i64 {
+    return 0;
+}
+
