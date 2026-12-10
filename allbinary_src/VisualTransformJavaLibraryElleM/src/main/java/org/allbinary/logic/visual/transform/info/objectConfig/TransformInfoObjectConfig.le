@@ -594,7 +594,7 @@ fn TransformInfoObjectConfig__m_getInputOutputTypeName_0(i64 v_this) -> i64 {
     return DomNodeHelper__s_getTextNodeValue_1__hO(l_node);
 }
 fn TransformInfoObjectConfig__m_getInputOutputTypeFile_0(i64 v_this) -> i64 {
-    l_node: i64 = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(v_this)));
+    l_node: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(v_this)));
     if jexc != 0 {
         return 0;
     }

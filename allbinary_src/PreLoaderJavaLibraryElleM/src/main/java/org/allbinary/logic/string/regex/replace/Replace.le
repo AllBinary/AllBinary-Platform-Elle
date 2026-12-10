@@ -127,12 +127,12 @@ fn Replace__m_upTo_2__pSI(i64 v_this, i64 p_replace, i64 p_total) -> i64 {
     l_size: i64 = jr_alen(l_keyArray);
     {
         l_index2: i64 = 0;
-        v_jfirst_N70836: i64 = 1;
+        v_jfirst_N70822: i64 = 1;
         while true {
-            if v_jfirst_N70836 == 0 {
+            if v_jfirst_N70822 == 0 {
                 l_index2 = ji(l_index2 + 1);
             }
-            v_jfirst_N70836 = 0;
+            v_jfirst_N70822 = 0;
             if jt(l_index2 < l_size) == 0 {
                 break;
             }
@@ -277,12 +277,12 @@ fn Replace__m_line_1__pS(i64 v_this, i64 p_replace) -> i64 {
     l_size: i64 = jr_alen(l_keyArray);
     {
         l_index2: i64 = 0;
-        v_jfirst_N72844: i64 = 1;
+        v_jfirst_N72830: i64 = 1;
         while true {
-            if v_jfirst_N72844 == 0 {
+            if v_jfirst_N72830 == 0 {
                 l_index2 = ji(l_index2 + 1);
             }
-            v_jfirst_N72844 = 0;
+            v_jfirst_N72830 = 0;
             if jt(l_index2 < l_size) == 0 {
                 break;
             }

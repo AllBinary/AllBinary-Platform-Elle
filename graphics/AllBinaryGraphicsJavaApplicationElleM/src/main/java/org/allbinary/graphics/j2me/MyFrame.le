@@ -1035,12 +1035,12 @@ fn MyFrame__m_onFiles_1__pA(i64 v_this, i64 p_files) -> i64 {
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N92153: i64 = 1;
+            v_jfirst_N92139: i64 = 1;
             while true {
-                if v_jfirst_N92153 == 0 {
+                if v_jfirst_N92139 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N92153 = 0;
+                v_jfirst_N92139 = 0;
                 if jt(l_index < jr_alen(l_files)) == 0 {
                     break;
                 }
@@ -1231,12 +1231,12 @@ fn MyFrame__m_updateSelectedWorkArea_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N94496: i64 = 1;
+        v_jfirst_N94482: i64 = 1;
         while true {
-            if v_jfirst_N94496 == 0 {
+            if v_jfirst_N94482 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N94496 = 0;
+            v_jfirst_N94482 = 0;
             if jt(l_index < l_numberOfTabs) == 0 {
                 break;
             }

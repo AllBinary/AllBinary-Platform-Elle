@@ -149,12 +149,12 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS(i64 v_this, i64 p_svgAsJson) -> i64 {
         l_size: i64 = jr_alen(l_objectArray);
         {
             l_index: i64 = 0;
-            v_jfirst_N70533: i64 = 1;
+            v_jfirst_N70519: i64 = 1;
             while true {
-                if v_jfirst_N70533 == 0 {
+                if v_jfirst_N70519 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N70533 = 0;
+                v_jfirst_N70519 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -214,12 +214,12 @@ fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(i64 v_this, i64 p_pointVector, i64
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N71428: i64 = 1;
+            v_jfirst_N71414: i64 = 1;
             while true {
-                if v_jfirst_N71428 == 0 {
+                if v_jfirst_N71414 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N71428 = 0;
+                v_jfirst_N71414 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -300,12 +300,12 @@ fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO(i64 v_this, i64 p_pointVector, i64 
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N72520: i64 = 1;
+        v_jfirst_N72506: i64 = 1;
         while true {
-            if v_jfirst_N72520 == 0 {
+            if v_jfirst_N72506 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N72520 = 0;
+            v_jfirst_N72506 = 0;
             if jt(l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(v_this)) == 0 {
                 break;
             }
@@ -476,12 +476,12 @@ fn SVGAsJSONSimpleLoader__m_toPoints_1__pO(i64 v_this, i64 p_pointVector) -> i64
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N75150: i64 = 1;
+        v_jfirst_N75136: i64 = 1;
         while true {
-            if v_jfirst_N75150 == 0 {
+            if v_jfirst_N75136 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75150 = 0;
+            v_jfirst_N75136 = 0;
             if jt(l_index < jm_size_0(l_pointVector)) == 0 {
                 break;
             }
@@ -515,12 +515,12 @@ fn SVGAsJSONSimpleLoader__s_main_1__pA(i64 p_args) -> i64 {
     l_size: i64 = jr_alen(l_points);
     {
         l_index: i64 = 0;
-        v_jfirst_N75709: i64 = 1;
+        v_jfirst_N75695: i64 = 1;
         while true {
-            if v_jfirst_N75709 == 0 {
+            if v_jfirst_N75695 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75709 = 0;
+            v_jfirst_N75695 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -530,12 +530,12 @@ fn SVGAsJSONSimpleLoader__s_main_1__pA(i64 p_args) -> i64 {
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N75775: i64 = 1;
+                v_jfirst_N75761: i64 = 1;
                 while true {
-                    if v_jfirst_N75775 == 0 {
+                    if v_jfirst_N75761 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N75775 = 0;
+                    v_jfirst_N75761 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }

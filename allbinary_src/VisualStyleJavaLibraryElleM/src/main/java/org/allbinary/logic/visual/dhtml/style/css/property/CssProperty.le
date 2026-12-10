@@ -61,7 +61,7 @@ fn CssProperty__init_b_1(i64 v_this, i64 p_node) -> i64 {
             return 0;
         }
     }
-    l_propertyValuesNode: i64 = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    l_propertyValuesNode: i64 = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
     if jexc != 0 {
         return 0;
     }

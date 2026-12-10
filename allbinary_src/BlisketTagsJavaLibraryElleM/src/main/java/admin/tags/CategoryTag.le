@@ -143,7 +143,7 @@ fn CategoryTag__m_doStartTag_0(i64 v_this) -> i64 {
                 if jexc != 0 {
                     break;
                 }
-                if jt(jm_compareTo_1__hU(jm_getCommand_0(v_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0) {
+                if jt(jm_compareTo_1__hS(jm_getCommand_0(v_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0) {
                     l_output: i64 = jm_viewCategory_0(v_this);
                     if jexc != 0 {
                         break;
@@ -154,7 +154,7 @@ fn CategoryTag__m_doStartTag_0(i64 v_this) -> i64 {
                             break;
                         }
                     }
-                } else if jt(jm_compareTo_1__hU(jm_getCommand_0(v_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0) {
+                } else if jt(jm_compareTo_1__hS(jm_getCommand_0(v_this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0) {
                     l_output_d1: i64 = jm_viewCategories_0(v_this);
                     if jexc != 0 {
                         break;

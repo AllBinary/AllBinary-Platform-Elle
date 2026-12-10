@@ -55,10 +55,10 @@ fn TimeTypeTest__s_millisForHourLocal_1__pI(i64 p_hour) -> i64 {
 }
 fn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(i64 v_this) -> i64 {
     {
-        v_jiterable_N67060: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(1) && jk_bp(2) && jk_bp(3) && jk_bp(4) && jk_bp(5));
-        v_jiterator_N67060: i64 = jm_iterator_0(v_jiterable_N67060);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N67060) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N67060);
+        v_jiterable_N67050: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(1) && jk_bp(2) && jk_bp(3) && jk_bp(4) && jk_bp(5));
+        v_jiterator_N67050: i64 = jm_iterator_0(v_jiterable_N67050);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N67050) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N67050);
             l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 {
                 break;
@@ -76,10 +76,10 @@ fn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(i64 v_this) -> i6
 }
 fn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(i64 v_this) -> i64 {
     {
-        v_jiterable_N67282: i64 = jr_arrayOfStack(jk_bp0(19) && jk_bp(20) && jk_bp(21) && jk_bp(22) && jk_bp(23));
-        v_jiterator_N67282: i64 = jm_iterator_0(v_jiterable_N67282);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N67282) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N67282);
+        v_jiterable_N67272: i64 = jr_arrayOfStack(jk_bp0(19) && jk_bp(20) && jk_bp(21) && jk_bp(22) && jk_bp(23));
+        v_jiterator_N67272: i64 = jm_iterator_0(v_jiterable_N67272);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N67272) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N67272);
             l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 {
                 break;
@@ -97,10 +97,10 @@ fn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(i64 v_this) -
 }
 fn TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(i64 v_this) -> i64 {
     {
-        v_jiterable_N67500: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(18));
-        v_jiterator_N67500: i64 = jm_iterator_0(v_jiterable_N67500);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N67500) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N67500);
+        v_jiterable_N67490: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(18));
+        v_jiterator_N67490: i64 = jm_iterator_0(v_jiterable_N67490);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N67490) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N67490);
             l_util: i64 = TestableTimeTypeUtil__new_1(l_h);
             if jexc != 0 {
                 break;
@@ -141,10 +141,10 @@ fn TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(i64 v_this) 
         return 0;
     }
     {
-        v_jiterable_N67988: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(6) && jk_bp(12) && jk_bp(18) && jk_bp(23));
-        v_jiterator_N67988: i64 = jm_iterator_0(v_jiterable_N67988);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N67988) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N67988);
+        v_jiterable_N67978: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(6) && jk_bp(12) && jk_bp(18) && jk_bp(23));
+        v_jiterator_N67978: i64 = jm_iterator_0(v_jiterable_N67978);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N67978) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N67978);
             l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 {
                 break;
@@ -166,10 +166,10 @@ fn TimeTypeTest__m_isNight_long_expected_ranges_0(i64 v_this) -> i64 {
         return 0;
     }
     {
-        v_jiterable_N68264: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(1) && jk_bp(2) && jk_bp(3) && jk_bp(4) && jk_bp(5) && jk_bp(19) && jk_bp(20) && jk_bp(21) && jk_bp(22) && jk_bp(23));
-        v_jiterator_N68264: i64 = jm_iterator_0(v_jiterable_N68264);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N68264) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N68264);
+        v_jiterable_N68254: i64 = jr_arrayOfStack(jk_bp0(0) && jk_bp(1) && jk_bp(2) && jk_bp(3) && jk_bp(4) && jk_bp(5) && jk_bp(19) && jk_bp(20) && jk_bp(21) && jk_bp(22) && jk_bp(23));
+        v_jiterator_N68254: i64 = jm_iterator_0(v_jiterable_N68254);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N68254) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N68254);
             l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 {
                 break;
@@ -184,10 +184,10 @@ fn TimeTypeTest__m_isNight_long_expected_ranges_0(i64 v_this) -> i64 {
         return 0;
     }
     {
-        v_jiterable_N68480: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(7) && jk_bp(12) && jk_bp(18));
-        v_jiterator_N68480: i64 = jm_iterator_0(v_jiterable_N68480);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N68480) != 0 {
-            l_h_d1: i64 = jm_next_0(v_jiterator_N68480);
+        v_jiterable_N68470: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(7) && jk_bp(12) && jk_bp(18));
+        v_jiterator_N68470: i64 = jm_iterator_0(v_jiterable_N68470);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N68470) != 0 {
+            l_h_d1: i64 = jm_next_0(v_jiterator_N68470);
             l_millis_d1: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h_d1);
             if jexc != 0 {
                 break;
@@ -232,10 +232,10 @@ fn TimeTypeTest__m_boundaries_day_for_long_based_api_0(i64 v_this) -> i64 {
         return 0;
     }
     {
-        v_jiterable_N69052: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(18));
-        v_jiterator_N69052: i64 = jm_iterator_0(v_jiterable_N69052);
-        while jexc == 0 && jm_hasNext_0(v_jiterator_N69052) != 0 {
-            l_h: i64 = jm_next_0(v_jiterator_N69052);
+        v_jiterable_N69042: i64 = jr_arrayOfStack(jk_bp0(6) && jk_bp(18));
+        v_jiterator_N69042: i64 = jm_iterator_0(v_jiterable_N69042);
+        while jexc == 0 && jm_hasNext_0(v_jiterator_N69042) != 0 {
+            l_h: i64 = jm_next_0(v_jiterator_N69042);
             l_millis: i64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if jexc != 0 {
                 break;

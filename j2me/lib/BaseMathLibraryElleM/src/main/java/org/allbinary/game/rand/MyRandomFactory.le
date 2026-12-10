@@ -96,12 +96,12 @@ fn MyRandomFactory__m_shuffleTotal_2__pAI(i64 v_this, i64 p_intArray, i64 p_shuf
     l_value: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N68052: i64 = 1;
+        v_jfirst_N68038: i64 = 1;
         while true {
-            if v_jfirst_N68052 == 0 {
+            if v_jfirst_N68038 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68052 = 0;
+            v_jfirst_N68038 = 0;
             if jt(l_index < l_shuffleTotal) == 0 {
                 break;
             }
@@ -152,12 +152,12 @@ fn MyRandomFactory__m_shuffle2Total_3__pAAI(i64 v_this, i64 p_intArray, i64 p_in
     l_value2: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N68697: i64 = 1;
+        v_jfirst_N68683: i64 = 1;
         while true {
-            if v_jfirst_N68697 == 0 {
+            if v_jfirst_N68683 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68697 = 0;
+            v_jfirst_N68683 = 0;
             if jt(l_index < l_shuffleTotal) == 0 {
                 break;
             }
@@ -218,12 +218,12 @@ fn MyRandomFactory__s_main_1__pA(i64 p_args) -> i64 {
     l_size2: i64 = 100;
     {
         l_index: i64 = 0;
-        v_jfirst_N69384: i64 = 1;
+        v_jfirst_N69370: i64 = 1;
         while true {
-            if v_jfirst_N69384 == 0 {
+            if v_jfirst_N69370 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69384 = 0;
+            v_jfirst_N69370 = 0;
             if jt(l_index < l_size2) == 0 {
                 break;
             }
@@ -255,12 +255,12 @@ fn MyRandomFactory__s_main_1__pA(i64 p_args) -> i64 {
     l_size: i64 = jr_alen(l_intArray);
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N69775: i64 = 1;
+        v_jfirst_N69761: i64 = 1;
         while true {
-            if v_jfirst_N69775 == 0 {
+            if v_jfirst_N69761 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N69775 = 0;
+            v_jfirst_N69761 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }
@@ -283,12 +283,12 @@ fn MyRandomFactory__s_main_1__pA(i64 p_args) -> i64 {
     }
     {
         l_index_d2: i64 = 0;
-        v_jfirst_N69962: i64 = 1;
+        v_jfirst_N69948: i64 = 1;
         while true {
-            if v_jfirst_N69962 == 0 {
+            if v_jfirst_N69948 == 0 {
                 l_index_d2 = ji(l_index_d2 + 1);
             }
-            v_jfirst_N69962 = 0;
+            v_jfirst_N69948 = 0;
             if jt(l_index_d2 < l_size) == 0 {
                 break;
             }
@@ -311,12 +311,12 @@ fn MyRandomFactory__s_main_1__pA(i64 p_args) -> i64 {
     }
     {
         l_index_d3: i64 = 0;
-        v_jfirst_N70196: i64 = 1;
+        v_jfirst_N70182: i64 = 1;
         while true {
-            if v_jfirst_N70196 == 0 {
+            if v_jfirst_N70182 == 0 {
                 l_index_d3 = ji(l_index_d3 + 1);
             }
-            v_jfirst_N70196 = 0;
+            v_jfirst_N70182 = 0;
             if jt(l_index_d3 < l_size) == 0 {
                 break;
             }
@@ -336,24 +336,24 @@ fn MyRandomFactory__s_main_1__pA(i64 p_args) -> i64 {
     l_found: i64 = 0;
     {
         l_index_d4: i64 = 0;
-        v_jfirst_N70414: i64 = 1;
+        v_jfirst_N70400: i64 = 1;
         while true {
-            if v_jfirst_N70414 == 0 {
+            if v_jfirst_N70400 == 0 {
                 l_index_d4 = ji(l_index_d4 + 1);
             }
-            v_jfirst_N70414 = 0;
+            v_jfirst_N70400 = 0;
             if jt(l_index_d4 < l_size) == 0 {
                 break;
             }
             l_found = 0;
             {
                 l_index2: i64 = 0;
-                v_jfirst_N70443: i64 = 1;
+                v_jfirst_N70429: i64 = 1;
                 while true {
-                    if v_jfirst_N70443 == 0 {
+                    if v_jfirst_N70429 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N70443 = 0;
+                    v_jfirst_N70429 = 0;
                     if jt(l_index2 < l_size) == 0 {
                         break;
                     }

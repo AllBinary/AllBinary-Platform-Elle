@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Elle files the Elle converter generated (Kit's build-cygwin.sh structure). The files are the Goose converter's
+# Own converter and runtime (2026-12): the Elle files now come from the Elle converter's own XSL (converter/elle),
+# not from the Goose output translated as said below, and the runtime class files in workelle J2SEForElleLibraryElleM are
+# Elle source (the Goose route that first made them is retired: planned_language_build/elle/retired_goose_route).
+# Checks the Elle files the Elle converter generated (Kit's build-cygwin.sh structure). The files were once the Goose converter's
 # output translated to Elle, so a project is one program like Goose: the runtime (allbinary_elle.c, allbinary_java.le and
 # the class files), the Elle of the dependencies (META-INF/elle/src of their jars) and this project are one tree
 # (ElleProgramGenerator reads the folders in that order, a later file replacing an earlier one of the same path, as a cp -R
@@ -13,7 +16,10 @@
 # - gcc compiles the C part (allbinary_elle.c), ellec (acquitelol/elle, built in WSL Ubuntu with Rust nightly, QBE backend)
 #   compiles the program (an undefined variable or function, a wrong argument count, a syntax error fail; QBE checks its
 #   IR) and links it with the C object and libm (an undefined function fails),
-# - the program runs: every static initializer (an exception nothing caught or a runtime error fails).
+# - the program runs: every static initializer (an exception nothing caught or a runtime error fails). Tier 3 (-clinits):
+#   every static initializer of the program runs in class order; one that leaves a Java exception is reported ("Elle static
+#   initializer X left exception E") and reset, and the final "Elle static initializers run: N (K left an exception)" line
+#   is required (ellec.log); a gcc/ellec error, a runtime error or a nonzero exit (System.exit) fails.
 # gcc, ellec and the program run in WSL (wsl.exe -d Ubuntu-26.04, elle_wsl_check.sh); the generator runs here (Windows
 # Java).
 # This project's sources are written to <output>/src.
@@ -86,7 +92,9 @@ if [ -d "$dependency_dir/modules" ]; then
             my ($file) = @_;
             open(my $in, "<", $file) or return 0;
             my $count = 0;
-            while (my $line = <$in>) { $count++ if $line =~ /^function /; }
+            # Elle functions are "fn name(" (Tier 3 2026-12-09: this counted Kit\x27s "function " lines, so every count was 0
+            # and the first module won instead of the superset, unlike Kit)
+            while (my $line = <$in>) { $count++ if $line =~ /^fn /; }
             close($in);
             return $count;
         }
@@ -111,7 +119,7 @@ if [ -d "$dependency_dir/modules" ]; then
 fi
 folders+=("$(cygpath -m "$source_dir")")
 
-generated="$(java "$generator" "-program=$(cygpath -m "$object_dir/jprogram.le")" -clinits "${folders[@]}")" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.le")" -clinits "${folders[@]}")" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^Elle program: same name interface'
 cp "$runtime_dir/allbinary_elle.c" "$object_dir/allbinary_elle.c"
 # The classes the program has, so an optional dependency adder adds only classes no file defines

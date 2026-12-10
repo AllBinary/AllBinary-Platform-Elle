@@ -81,12 +81,12 @@ fn PrintLicenseInitInfo__m_printInitInfo_0(i64 v_this) -> i64 {
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N68511: i64 = 1;
+            v_jfirst_N68497: i64 = 1;
             while true {
-                if v_jfirst_N68511 == 0 {
+                if v_jfirst_N68497 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N68511 = 0;
+                v_jfirst_N68497 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

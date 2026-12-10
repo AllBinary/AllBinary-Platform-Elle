@@ -56,12 +56,12 @@ fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(i64 v_this, i64 p_svgPath, i64
     }
     {
         l_i: i64 = 0;
-        v_jfirst_N66171: i64 = 1;
+        v_jfirst_N66157: i64 = 1;
         while true {
-            if v_jfirst_N66171 == 0 {
+            if v_jfirst_N66157 == 0 {
                 l_i = ji(l_i + 1);
             }
-            v_jfirst_N66171 = 0;
+            v_jfirst_N66157 = 0;
             if jt(l_i < jr_alen(l_pixelBuffer)) == 0 {
                 break;
             }
@@ -107,12 +107,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(i64 v_this, i64 p_polyX, i64 p_p
     l_maxY: i64 = 0;
     {
         l_i: i64 = 0;
-        v_jfirst_N66781: i64 = 1;
+        v_jfirst_N66767: i64 = 1;
         while true {
-            if v_jfirst_N66781 == 0 {
+            if v_jfirst_N66767 == 0 {
                 l_i = ji(l_i + 1);
             }
-            v_jfirst_N66781 = 0;
+            v_jfirst_N66767 = 0;
             if jt(l_i < l_numPoints) == 0 {
                 break;
             }
@@ -153,24 +153,24 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(i64 v_this, i64 p_polyX, i64 p_p
     }
     {
         l_scanY: i64 = l_minY;
-        v_jfirst_N67299: i64 = 1;
+        v_jfirst_N67285: i64 = 1;
         while true {
-            if v_jfirst_N67299 == 0 {
+            if v_jfirst_N67285 == 0 {
                 l_scanY = ji(l_scanY + 1);
             }
-            v_jfirst_N67299 = 0;
+            v_jfirst_N67285 = 0;
             if jt(l_scanY <= l_maxY) == 0 {
                 break;
             }
             l_intersectCount: i64 = 0;
             {
                 l_i_d1: i64 = 0;
-                v_jfirst_N67334: i64 = 1;
+                v_jfirst_N67320: i64 = 1;
                 while true {
-                    if v_jfirst_N67334 == 0 {
+                    if v_jfirst_N67320 == 0 {
                         l_i_d1 = ji(l_i_d1 + 1);
                     }
-                    v_jfirst_N67334 = 0;
+                    v_jfirst_N67320 = 0;
                     if jt(l_i_d1 < l_numPoints) == 0 {
                         break;
                     }
@@ -201,23 +201,23 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(i64 v_this, i64 p_polyX, i64 p_p
             }
             {
                 l_i_d2: i64 = 0;
-                v_jfirst_N67936: i64 = 1;
+                v_jfirst_N67922: i64 = 1;
                 while true {
-                    if v_jfirst_N67936 == 0 {
+                    if v_jfirst_N67922 == 0 {
                         l_i_d2 = ji(l_i_d2 + 1);
                     }
-                    v_jfirst_N67936 = 0;
+                    v_jfirst_N67922 = 0;
                     if jt(l_i_d2 < ji(l_intersectCount - 1)) == 0 {
                         break;
                     }
                     {
                         l_j: i64 = ji(l_i_d2 + 1);
-                        v_jfirst_N67944: i64 = 1;
+                        v_jfirst_N67930: i64 = 1;
                         while true {
-                            if v_jfirst_N67944 == 0 {
+                            if v_jfirst_N67930 == 0 {
                                 l_j = ji(l_j + 1);
                             }
-                            v_jfirst_N67944 = 0;
+                            v_jfirst_N67930 = 0;
                             if jt(l_j < l_intersectCount) == 0 {
                                 break;
                             }
@@ -247,12 +247,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(i64 v_this, i64 p_polyX, i64 p_p
             }
             {
                 l_i_d3: i64 = 0;
-                v_jfirst_N68295: i64 = 1;
+                v_jfirst_N68281: i64 = 1;
                 while true {
-                    if v_jfirst_N68295 == 0 {
+                    if v_jfirst_N68281 == 0 {
                         l_i_d3 = ji(l_i_d3 + 2);
                     }
-                    v_jfirst_N68295 = 0;
+                    v_jfirst_N68281 = 0;
                     if jt(l_i_d3 < l_intersectCount) == 0 {
                         break;
                     }
@@ -276,12 +276,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(i64 v_this, i64 p_polyX, i64 p_p
                     l_rowOffset: i64 = ji(l_scanY * l_width);
                     {
                         l_pixelX: i64 = l_startX;
-                        v_jfirst_N68580: i64 = 1;
+                        v_jfirst_N68566: i64 = 1;
                         while true {
-                            if v_jfirst_N68580 == 0 {
+                            if v_jfirst_N68566 == 0 {
                                 l_pixelX = ji(l_pixelX + 1);
                             }
-                            v_jfirst_N68580 = 0;
+                            v_jfirst_N68566 = 0;
                             if jt(l_pixelX <= l_endX) == 0 {
                                 break;
                             }

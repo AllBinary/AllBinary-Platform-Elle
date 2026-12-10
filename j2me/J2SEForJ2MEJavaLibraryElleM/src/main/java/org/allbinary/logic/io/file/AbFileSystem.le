@@ -116,14 +116,14 @@ fn AbFileSystem__m_readAsString_2__pSA(i64 v_this, i64 p_fileName, i64 p_bytes) 
         }
     }
     {
-        v_jsave_N70595: i64 = jexc;
+        v_jsave_N70581: i64 = jexc;
         jexc = 0;
         jm_close_1__hO(v_this, l_closeable);
         if jexc != 0 {
             return 0;
         }
         if jexc == 0 {
-            jexc = v_jsave_N70595;
+            jexc = v_jsave_N70581;
         }
     }
     if jexc != 0 {

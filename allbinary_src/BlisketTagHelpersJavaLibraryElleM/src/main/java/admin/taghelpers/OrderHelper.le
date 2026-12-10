@@ -31,7 +31,7 @@ fn OrderHelper__init_2(i64 v_this, i64 p_propertiesHashMap, i64 p_pageContext) -
     if jexc != 0 {
         return 0;
     }
-    l_storeName: i64 = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    l_storeName: i64 = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
     if jexc != 0 {
         return 0;
     }

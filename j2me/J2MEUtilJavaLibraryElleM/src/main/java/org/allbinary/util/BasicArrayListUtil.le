@@ -79,12 +79,12 @@ fn BasicArrayListUtil__m_reverse_1__pO(i64 v_this, i64 p_list) -> i64 {
     l_secondSwapIndex: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N68128: i64 = 1;
+        v_jfirst_N68114: i64 = 1;
         while true {
-            if v_jfirst_N68128 == 0 {
+            if v_jfirst_N68114 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68128 = 0;
+            v_jfirst_N68114 = 0;
             if jt(l_index <= l_size) == 0 {
                 break;
             }
@@ -129,12 +129,12 @@ fn BasicArrayListUtil__m_log_1__pO(i64 v_this, i64 p_list) -> i64 {
     }
     {
         l_index: i64 = ji(l_size - 1);
-        v_jfirst_N68654: i64 = 1;
+        v_jfirst_N68640: i64 = 1;
         while true {
-            if v_jfirst_N68654 == 0 {
+            if v_jfirst_N68640 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N68654 = 0;
+            v_jfirst_N68640 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

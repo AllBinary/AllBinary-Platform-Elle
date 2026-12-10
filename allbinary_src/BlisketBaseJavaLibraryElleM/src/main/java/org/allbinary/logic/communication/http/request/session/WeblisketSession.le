@@ -43,7 +43,7 @@ fn WeblisketSession__init_b_2(i64 v_this, i64 p_hashMap, i64 p_httpServletReques
         return 0;
     }
     if jt(jm_getStoreName_0(v_this) == 0) {
-        jm_setStoreName_1__hO(v_this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+        jm_setStoreName_1__hO(v_this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
         if jexc != 0 {
             return 0;
         }
@@ -119,7 +119,7 @@ fn WeblisketSession__m_setTimeout_1__pS(i64 v_this, i64 p_value) -> i64 {
 }
 fn WeblisketSession__m_setStoreName_1__pS(i64 v_this, i64 p_value) -> i64 {
     l_value: i64 = p_value;
-    jm_setAttribute_2__hUS(WeblisketSession__uget_session(v_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
+    jm_setAttribute_2__hSS(WeblisketSession__uget_session(v_this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
     if jexc != 0 {
         return 0;
     }
@@ -147,7 +147,7 @@ fn WeblisketSession__m_getTimeout_0(i64 v_this) -> i64 {
     return jm_getAttribute_1__hU(WeblisketSession__uget_session(v_this), WeblisketSessionData__sget_TIMEOUT());
 }
 fn WeblisketSession__m_getStoreName_0(i64 v_this) -> i64 {
-    return jm_getAttribute_1__hU(WeblisketSession__uget_session(v_this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    return jm_getAttribute_1__hS(WeblisketSession__uget_session(v_this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
 }
 fn WeblisketSession__m_getRole_0(i64 v_this) -> i64 {
     l_userRole: i64 = jm_getAttribute_1__hS(WeblisketSession__uget_session(v_this), jm_toString_0(UserRoleData__sget_NAME()));

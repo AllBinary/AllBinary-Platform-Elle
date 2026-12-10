@@ -35,7 +35,7 @@ fn BasicWorkFlow__init_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    l_workFlowNode: i64 = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(v_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+    l_workFlowNode: i64 = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(v_this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
     if jexc != 0 {
         return 0;
     }
@@ -209,7 +209,7 @@ fn BasicWorkFlow__m_toXmlNode_1__pO(i64 v_this, i64 p_document) -> i64 {
         if jexc != 0 {
             break;
         }
-        l_node: i64 = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+        l_node: i64 = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
         if jexc != 0 {
             break;
         }

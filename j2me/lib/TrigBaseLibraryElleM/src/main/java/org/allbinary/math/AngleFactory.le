@@ -77,12 +77,12 @@ fn AngleFactory__init_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = 1;
-        v_jfirst_N68543: i64 = 1;
+        v_jfirst_N68529: i64 = 1;
         while true {
-            if v_jfirst_N68543 == 0 {
+            if v_jfirst_N68529 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68543 = 0;
+            v_jfirst_N68529 = 0;
             if jt(l_index < 90) == 0 {
                 break;
             }
@@ -105,12 +105,12 @@ fn AngleFactory__init_0(i64 v_this) -> i64 {
     }
     {
         l_index_d1: i64 = 91;
-        v_jfirst_N68778: i64 = 1;
+        v_jfirst_N68764: i64 = 1;
         while true {
-            if v_jfirst_N68778 == 0 {
+            if v_jfirst_N68764 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N68778 = 0;
+            v_jfirst_N68764 = 0;
             if jt(l_index_d1 < 180) == 0 {
                 break;
             }
@@ -133,12 +133,12 @@ fn AngleFactory__init_0(i64 v_this) -> i64 {
     }
     {
         l_index_d2: i64 = 181;
-        v_jfirst_N69013: i64 = 1;
+        v_jfirst_N68999: i64 = 1;
         while true {
-            if v_jfirst_N69013 == 0 {
+            if v_jfirst_N68999 == 0 {
                 l_index_d2 = ji(l_index_d2 + 1);
             }
-            v_jfirst_N69013 = 0;
+            v_jfirst_N68999 = 0;
             if jt(l_index_d2 < 270) == 0 {
                 break;
             }
@@ -161,12 +161,12 @@ fn AngleFactory__init_0(i64 v_this) -> i64 {
     }
     {
         l_index_d3: i64 = 271;
-        v_jfirst_N69248: i64 = 1;
+        v_jfirst_N69234: i64 = 1;
         while true {
-            if v_jfirst_N69248 == 0 {
+            if v_jfirst_N69234 == 0 {
                 l_index_d3 = ji(l_index_d3 + 1);
             }
-            v_jfirst_N69248 = 0;
+            v_jfirst_N69234 = 0;
             if jt(l_index_d3 < l_total) == 0 {
                 break;
             }
@@ -231,12 +231,12 @@ fn AngleFactory__s_main_1__pA(i64 p_args) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N70164: i64 = 1;
+        v_jfirst_N70150: i64 = 1;
         while true {
-            if v_jfirst_N70164 == 0 {
+            if v_jfirst_N70150 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70164 = 0;
+            v_jfirst_N70150 = 0;
             if jt(l_index < 360) == 0 {
                 break;
             }
