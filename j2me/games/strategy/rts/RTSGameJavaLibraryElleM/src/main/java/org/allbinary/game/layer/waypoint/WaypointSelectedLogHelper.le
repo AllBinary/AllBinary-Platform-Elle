@@ -142,7 +142,7 @@ fn WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO(i64 v_this, 
     if jexc != 0 {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_list));
     if jexc != 0 {
         return 0;
     }
@@ -225,7 +225,7 @@ fn WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO(i64 v_this, i64 p_a
     if jexc != 0 {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_list));
     if jexc != 0 {
         return 0;
     }
@@ -266,7 +266,7 @@ fn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(i64
     if jexc != 0 {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_pathsList));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_pathsList));
     if jexc != 0 {
         return 0;
     }
@@ -306,7 +306,7 @@ fn WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(
     l_existingCurrentPathGeographicMapCellPosition: i64 = p_existingCurrentPathGeographicMapCellPosition;
     l_currentPathGeographicMapCellPosition: i64 = p_currentPathGeographicMapCellPosition;
     if jt(l_existingCurrentPathGeographicMapCellPosition == 0) {
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit(" currentPathGeographicMapCellPosition: "))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_currentPathGeographicMapCellPosition))), v_this, jr_str(jr_lit("setCurrentPathGeographicMapCellPosition")));
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit(" currentPathGeographicMapCellPosition: "))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_currentPathGeographicMapCellPosition))), v_this, jr_str(jr_lit("setCurrentPathGeographicMapCellPosition")));
         if jexc != 0 {
             return 0;
         }
@@ -318,7 +318,7 @@ fn WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3_
     l_existingNextUnvisitedPathGeographicMapCellPosition: i64 = p_existingNextUnvisitedPathGeographicMapCellPosition;
     l_nextUnvisitedPathGeographicMapCellPosition: i64 = p_nextUnvisitedPathGeographicMapCellPosition;
     if jt(l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition) {
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit(" nextUnvisitedPathGeographicMapCellPosition: "))), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_nextUnvisitedPathGeographicMapCellPosition))), v_this, jr_str(jr_lit("setNextUnvisitedPathGeographicMapCellPosition")));
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jr_lit(" nextUnvisitedPathGeographicMapCellPosition: "))), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(v_this), l_nextUnvisitedPathGeographicMapCellPosition))), v_this, jr_str(jr_lit("setNextUnvisitedPathGeographicMapCellPosition")));
         if jexc != 0 {
             return 0;
         }

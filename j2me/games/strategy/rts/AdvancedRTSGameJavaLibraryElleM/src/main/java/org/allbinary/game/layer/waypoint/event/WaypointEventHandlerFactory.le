@@ -17,7 +17,7 @@ fn WaypointEventHandlerFactory__clinit() -> i64 {
     }
     WaypointEventHandlerFactory__sinit = 1;
     Object__clinit();
-    WaypointEventHandlerFactory__sv_eventHandlerArray = jr_arrayOfStack(jk_bp0(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()) && jk_bp(WaypointEventHandler__new_0()));
+    WaypointEventHandlerFactory__sv_eventHandlerArray = jr_arrayOfStack(jk_bp0(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()) + jk_bp(WaypointEventHandler__new_0()));
     return 0;
 }
 fn WaypointEventHandlerFactory__initFields(i64 v_this) -> i64 {
@@ -52,12 +52,12 @@ fn WaypointEventHandlerFactory__s_removeAll_0() -> i64 {
     WaypointEventHandlerFactory__clinit();
     {
         l_index: i64 = ji(jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1);
-        v_jfirst_N67895: i64 = 1;
+        v_jfirst_N69105: i64 = 1;
         while true {
-            if v_jfirst_N67895 == 0 {
+            if v_jfirst_N69105 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67895 = 0;
+            v_jfirst_N69105 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

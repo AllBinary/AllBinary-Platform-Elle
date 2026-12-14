@@ -58,7 +58,7 @@ fn KeyValueDrawCharArray__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) 
 fn KeyValueDrawCharArray__m_paint_2__pOI(i64 v_this, i64 p_graphics, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_y: i64 = p_y;
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

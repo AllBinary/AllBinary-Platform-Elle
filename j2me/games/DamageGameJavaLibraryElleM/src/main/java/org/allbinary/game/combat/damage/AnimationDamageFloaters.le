@@ -30,12 +30,12 @@ fn AnimationDamageFloaters__init_4(i64 v_this, i64 p_layerInterface, i64 p_anima
     AnimationDamageFloaters__uset_animationInterfaceArray(v_this, l_animationInterfaceArray);
     {
         l_index: i64 = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(v_this)) - 1);
-        v_jfirst_N71420: i64 = 1;
+        v_jfirst_N71435: i64 = 1;
         while true {
-            if v_jfirst_N71420 == 0 {
+            if v_jfirst_N71435 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N71420 = 0;
+            v_jfirst_N71435 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -99,12 +99,12 @@ fn AnimationDamageFloaters__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N72148: i64 = 1;
+            v_jfirst_N72163: i64 = 1;
             while true {
-                if v_jfirst_N72148 == 0 {
+                if v_jfirst_N72163 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N72148 = 0;
+                v_jfirst_N72163 = 0;
                 if jt(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(v_this))) == 0 {
                     break;
                 }
@@ -117,7 +117,7 @@ fn AnimationDamageFloaters__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
                     if jexc != 0 {
                         break;
                     }
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(v_this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(v_this)));
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(v_this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(v_this)));
                     if jexc != 0 {
                         break;
                     }

@@ -52,7 +52,7 @@ fn GameInputMappingInstructionsCanvas__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    GameInputMappingInstructionsCanvas__uset_instructions(v_this, jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Add Input Mapping:"))) && jk_bp(jr_str(jr_lit("1. Select the desired action by generating a currently defined input for a given action."))) && jk_bp(jr_str(jr_lit("(Example: Press the ~00271~0027 key to select the Fire action)"))) && jk_bp(jr_str(jr_lit("2. Make the newly desired input for the selected action."))) && jk_bp(jr_str(jr_lit("(Example: Press ~0027f~0027 to add it to the selected action)"))) && jk_bp(jr_str(jr_lit("Note: If the input is already mapped to another action then it will not be added. You"))) && jk_bp(jr_str(jr_lit("will need to deleted from the other action before adding it to another."))) && jk_bp(jr_str(jr_lit("Warning: Not all keys map for a given platform and show as Unknown."))) && jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) && jk_bp(jr_str(jr_lit("Remove Input Mapping:"))) && jk_bp(jr_str(jr_lit("1. Select the desired action by generating a currently defined input for a given action."))) && jk_bp(jr_str(jr_lit("(Example: Press the key ~00271~0027 to select the Fire action)"))) && jk_bp(jr_str(jr_lit("2. Select a mapped input for the selected action."))) && jk_bp(jr_str(jr_lit("(Example: Press the key ~00271~0027 to select the ~00271~0027 key input for the selected Fire action)"))) && jk_bp(jr_str(jr_lit("3. Press the Delete Key.")))));
+    GameInputMappingInstructionsCanvas__uset_instructions(v_this, jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Add Input Mapping:"))) + jk_bp(jr_str(jr_lit("1. Select the desired action by generating a currently defined input for a given action."))) + jk_bp(jr_str(jr_lit("(Example: Press the ~00271~0027 key to select the Fire action)"))) + jk_bp(jr_str(jr_lit("2. Make the newly desired input for the selected action."))) + jk_bp(jr_str(jr_lit("(Example: Press ~0027f~0027 to add it to the selected action)"))) + jk_bp(jr_str(jr_lit("Note: If the input is already mapped to another action then it will not be added. You"))) + jk_bp(jr_str(jr_lit("will need to deleted from the other action before adding it to another."))) + jk_bp(jr_str(jr_lit("Warning: Not all keys map for a given platform and show as Unknown."))) + jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) + jk_bp(jr_str(jr_lit("Remove Input Mapping:"))) + jk_bp(jr_str(jr_lit("1. Select the desired action by generating a currently defined input for a given action."))) + jk_bp(jr_str(jr_lit("(Example: Press the key ~00271~0027 to select the Fire action)"))) + jk_bp(jr_str(jr_lit("2. Select a mapped input for the selected action."))) + jk_bp(jr_str(jr_lit("(Example: Press the key ~00271~0027 to select the ~00271~0027 key input for the selected Fire action)"))) + jk_bp(jr_str(jr_lit("3. Press the Delete Key.")))));
     if jexc != 0 {
         return 0;
     }
@@ -99,7 +99,7 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cm
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -107,11 +107,11 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cm
 }
 fn GameInputMappingInstructionsCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -135,7 +135,7 @@ fn GameInputMappingInstructionsCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics)
     if jexc != 0 {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(v_this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(v_this, l_graphics);
     if jexc != 0 {
         return 0;
     }

@@ -55,12 +55,12 @@ fn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(i64 v_this, i64 p_allbinar
     l_weaponLayer: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N73847: i64 = 1;
+        v_jfirst_N73862: i64 = 1;
         while true {
-            if v_jfirst_N73847 == 0 {
+            if v_jfirst_N73862 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73847 = 0;
+            v_jfirst_N73862 = 0;
             if jt(l_index < ArcedMultiBeamWeaponPart__uget_total(v_this)) == 0 {
                 break;
             }

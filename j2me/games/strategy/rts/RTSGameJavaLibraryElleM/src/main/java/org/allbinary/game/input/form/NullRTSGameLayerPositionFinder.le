@@ -46,7 +46,7 @@ fn NullRTSGameLayerPositionFinder__new_0() -> i64 {
 }
 fn NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(i64 v_this, i64 p_geographicMapCellPosition) -> i64 {
     l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-    l_layerInterface: i64 = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    l_layerInterface: i64 = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     if jexc != 0 {
         return 0;
     }

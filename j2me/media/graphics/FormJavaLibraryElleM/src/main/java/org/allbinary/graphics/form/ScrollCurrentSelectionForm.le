@@ -62,7 +62,7 @@ fn ScrollCurrentSelectionForm__new_8(i64 p_title, i64 p_items, i64 p_formPaintab
 fn ScrollCurrentSelectionForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
     l_rectangle: i64 = p_rectangle;
     l_formType: i64 = p_formType;
-    ScrollSelectionForm__m_init_2__hOO(v_this, l_rectangle, l_formType);
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(v_this, l_rectangle, l_formType);
     if jexc != 0 {
         return 0;
     }
@@ -132,12 +132,12 @@ fn ScrollCurrentSelectionForm__m_processHorizontalForm_0(i64 v_this) -> i64 {
     l_item: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N75084: i64 = 1;
+        v_jfirst_N75104: i64 = 1;
         while true {
-            if v_jfirst_N75084 == 0 {
+            if v_jfirst_N75104 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75084 = 0;
+            v_jfirst_N75104 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -179,12 +179,12 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0(i64 v_this) -> i64 {
     l_item2: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N75641: i64 = 1;
+        v_jfirst_N75661: i64 = 1;
         while true {
-            if v_jfirst_N75641 == 0 {
+            if v_jfirst_N75661 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75641 = 0;
+            v_jfirst_N75661 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -232,7 +232,7 @@ fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(i64 v_this, i64
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
-    return jm_getDiffX_1__hO(v_this, l_item);
+    return jm_getDiffX_1__hO__xABCustomItem(v_this, l_item);
 }
 fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
@@ -246,7 +246,7 @@ fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(i64 v_this, i64 p_ind
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
-    return ji(jm_getDiffX_1__hO(v_this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(v_this));
+    return ji(jm_getDiffX_1__hO__xABCustomItem(v_this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(v_this));
 }
 fn ScrollCurrentSelectionForm__m_getDiffX_1__pO(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
@@ -285,12 +285,12 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 
         l_item: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N77097: i64 = 1;
+            v_jfirst_N77117: i64 = 1;
             while true {
-                if v_jfirst_N77097 == 0 {
+                if v_jfirst_N77117 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N77097 = 0;
+                v_jfirst_N77117 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -298,25 +298,25 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 
                 if jexc != 0 {
                     break;
                 }
-                l_diffX: i64 = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(v_this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(v_this), ScrollCurrentSelectionForm__uget_dy(v_this));
+                l_diffX: i64 = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(v_this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(v_this), ScrollCurrentSelectionForm__uget_dy(v_this));
                 if jexc != 0 {
                     break;
                 }
                 if jt(l_index == jm_getSelectedIndex_0(v_this)) {
-                    l_delta = jm_paintItem_5__hOIOII(v_this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY);
+                    l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(v_this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY);
                     if jexc != 0 {
                         break;
                     }
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(v_this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY);
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(v_this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY);
                     if jexc != 0 {
                         break;
                     }
                 } else {
-                    l_delta = jm_paintUnselectedItem_5__hOIOII(v_this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY);
+                    l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(v_this, l_graphics, l_index, l_item, ji(l_deltaX + l_diffX), l_deltaY);
                     if jexc != 0 {
                         break;
                     }
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(v_this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY);
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(v_this), l_graphics, l_index, ji(l_deltaX + l_diffX), l_deltaY);
                     if jexc != 0 {
                         break;
                     }

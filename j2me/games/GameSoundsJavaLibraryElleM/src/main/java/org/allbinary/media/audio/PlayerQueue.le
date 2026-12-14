@@ -54,8 +54,8 @@ fn PlayerQueue__new_1(i64 p_max) -> i64 {
 fn PlayerQueue__m_add_1__pO(i64 v_this, i64 p_sound) -> i64 {
     l_sound: i64 = p_sound;
     while true {
-        if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(v_this), l_sound))) {
-            jm_add_1__hO(PlayerQueue__uget_list(v_this), l_sound);
+        if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(v_this), l_sound))) {
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(v_this), l_sound);
             if jexc != 0 {
                 break;
             }

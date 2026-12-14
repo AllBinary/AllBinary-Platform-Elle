@@ -59,12 +59,12 @@ fn MultiKeyPressesAI__m_update_0(i64 v_this) -> i64 {
     if jt(jm_isOn_0(v_this)) {
         {
             l_index: i64 = 0;
-            v_jfirst_N71785: i64 = 1;
+            v_jfirst_N71843: i64 = 1;
             while true {
-                if v_jfirst_N71785 == 0 {
+                if v_jfirst_N71843 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N71785 = 0;
+                v_jfirst_N71843 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -86,12 +86,12 @@ fn MultiKeyPressesAI__m_update_0(i64 v_this) -> i64 {
     } else {
         {
             l_index_d1: i64 = 0;
-            v_jfirst_N71564: i64 = 1;
+            v_jfirst_N71622: i64 = 1;
             while true {
-                if v_jfirst_N71564 == 0 {
+                if v_jfirst_N71622 == 0 {
                     l_index_d1 = ji(l_index_d1 + 1);
                 }
-                v_jfirst_N71564 = 0;
+                v_jfirst_N71622 = 0;
                 if jt(l_index_d1 < l_size) == 0 {
                     break;
                 }

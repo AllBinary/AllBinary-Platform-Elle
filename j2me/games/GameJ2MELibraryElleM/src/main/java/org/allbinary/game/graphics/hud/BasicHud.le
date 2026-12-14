@@ -75,7 +75,7 @@ fn BasicHud__init_4(i64 v_this, i64 p_location, i64 p_direction, i64 p_bufferZon
     if jexc != 0 {
         return 0;
     }
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -257,7 +257,7 @@ fn BasicHud__m_paintSSO_4__pOSSI(i64 v_this, i64 p_graphics, i64 p_string, i64 p
     l_string: i64 = p_string;
     l_string2: i64 = p_string2;
     l_offset: i64 = p_offset;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -281,7 +281,7 @@ fn BasicHud__m_paintSSOO_5__pOSSII(i64 v_this, i64 p_graphics, i64 p_string, i64
     l_string2: i64 = p_string2;
     l_offset: i64 = p_offset;
     l_offset2: i64 = p_offset2;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -309,7 +309,7 @@ fn BasicHud__m_paintDXY_9__pOAIIAIIII(i64 v_this, i64 p_graphics, i64 p_charArra
     l_len2: i64 = p_len2;
     l_xOffset: i64 = p_xOffset;
     l_xOffset2: i64 = p_xOffset2;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -340,7 +340,7 @@ fn BasicHud__m_paintDX_8__pOAIIAIII(i64 v_this, i64 p_graphics, i64 p_charArray,
     l_offset2: i64 = p_offset2;
     l_len2: i64 = p_len2;
     l_xOffset: i64 = p_xOffset;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -367,7 +367,7 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII(i64 v_this, i64 p_graphics, i64 p_c
     l_charArray: i64 = p_charArray;
     l_offset: i64 = p_offset;
     l_len: i64 = p_len;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -388,7 +388,7 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII(i64 v_this, i64 p_graphics, i64 p_c
 fn BasicHud__m_paintString_2__pOS(i64 v_this, i64 p_graphics, i64 p_string) -> i64 {
     l_graphics: i64 = p_graphics;
     l_string: i64 = p_string;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

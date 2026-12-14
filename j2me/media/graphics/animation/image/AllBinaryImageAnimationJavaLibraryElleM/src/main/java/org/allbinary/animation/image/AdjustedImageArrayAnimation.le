@@ -55,7 +55,7 @@ fn AdjustedImageArrayAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i6
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
-    ImageArrayAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustedImageArrayAnimation__uget_dx(v_this)), ji(l_y + AdjustedImageArrayAnimation__uget_dy(v_this)));
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(v_this, l_graphics, ji(l_x + AdjustedImageArrayAnimation__uget_dx(v_this)), ji(l_y + AdjustedImageArrayAnimation__uget_dy(v_this)));
     if jexc != 0 {
         return 0;
     }

@@ -68,7 +68,7 @@ fn DropLayerFactory__m_getRandomInstance_0(i64 v_this) -> i64 {
 }
 fn DropLayerFactory__m_add_1__pO(i64 v_this, i64 p_layerInterfaceFactoryInterface) -> i64 {
     l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(DropLayerFactory__uget_list(v_this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(v_this), l_layerInterfaceFactoryInterface);
     if jexc != 0 {
         return 0;
     }

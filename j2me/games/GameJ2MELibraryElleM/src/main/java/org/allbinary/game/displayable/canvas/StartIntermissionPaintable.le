@@ -69,7 +69,7 @@ fn StartIntermissionPaintable__init_4(i64 v_this, i64 p_gameCanvas, i64 p_string
     if jexc != 0 {
         return 0;
     }
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -111,7 +111,7 @@ fn StartIntermissionPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graph
 }
 fn StartIntermissionPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -134,12 +134,12 @@ fn StartIntermissionPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 
     l_beginWidth: i64 = 0;
     {
         l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(v_this)) - 1);
-        v_jfirst_N83722: i64 = 1;
+        v_jfirst_N83800: i64 = 1;
         while true {
-            if v_jfirst_N83722 == 0 {
+            if v_jfirst_N83800 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N83722 = 0;
+            v_jfirst_N83800 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -163,7 +163,7 @@ fn StartIntermissionPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 
         return 0;
     }
     StartIntermissionPaintable__uset_hasChanged(v_this, 0);
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(v_this), l_existingFont, l_graphics);
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(v_this), l_existingFont, l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -180,12 +180,12 @@ fn StartIntermissionPaintable__m_update_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(v_this)) - 1);
-        v_jfirst_N84468: i64 = 1;
+        v_jfirst_N84546: i64 = 1;
         while true {
-            if v_jfirst_N84468 == 0 {
+            if v_jfirst_N84546 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N84468 = 0;
+            v_jfirst_N84546 = 0;
             if jt(l_index >= 1) == 0 {
                 break;
             }

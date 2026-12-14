@@ -28,7 +28,7 @@ fn DestroyedEvent__init_1(i64 v_this, i64 p_combatGameCanvas) -> i64 {
         return 0;
     }
     DestroyedEvent__initFields(v_this);
-    jm_setAllBinaryGameCanvas_1__hO(v_this, l_combatGameCanvas);
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(v_this, l_combatGameCanvas);
     if jexc != 0 {
         return 0;
     }

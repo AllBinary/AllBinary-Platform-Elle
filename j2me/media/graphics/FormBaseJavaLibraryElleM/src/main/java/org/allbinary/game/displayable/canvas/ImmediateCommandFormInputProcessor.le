@@ -42,7 +42,7 @@ fn ImmediateCommandFormInputProcessor__new_4(i64 p_gameKeyEventList, i64 p_playe
 fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
         if jexc != 0 {
             break;
         }
@@ -74,7 +74,7 @@ fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i
 fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
         if jexc != 0 {
             break;
         }
@@ -106,7 +106,7 @@ fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i6
 fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
         if jexc != 0 {
             break;
         }
@@ -138,7 +138,7 @@ fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 
 fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(i64 v_this, i64 p_motionGestureEvent) -> i64 {
     l_motionGestureEvent: i64 = p_motionGestureEvent;
     while true {
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(v_this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(v_this, l_motionGestureEvent);
         if jexc != 0 {
             break;
         }

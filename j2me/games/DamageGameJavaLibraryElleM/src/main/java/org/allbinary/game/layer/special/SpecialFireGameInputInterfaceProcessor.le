@@ -33,7 +33,7 @@ fn SpecialFireGameInputInterfaceProcessor__new_1(i64 p_collidableDestroyableDama
 fn SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
-    jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(v_this), l_allbinaryLayerManager, l_gameKeyEvent);
+    jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(v_this), l_allbinaryLayerManager, l_gameKeyEvent);
     if jexc != 0 {
         return 0;
     }

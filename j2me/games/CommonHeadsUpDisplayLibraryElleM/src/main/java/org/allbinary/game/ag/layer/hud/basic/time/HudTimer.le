@@ -23,7 +23,7 @@ fn HudTimer__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    HudTimer__uset_MAX(v_this, jr_arrayOfStack(jk_bp0(76) && jk_bp(79) && jk_bp(76)));
+    HudTimer__uset_MAX(v_this, jr_arrayOfStack(jk_bp0(76) + jk_bp(79) + jk_bp(76)));
     if jexc != 0 {
         return 0;
     }

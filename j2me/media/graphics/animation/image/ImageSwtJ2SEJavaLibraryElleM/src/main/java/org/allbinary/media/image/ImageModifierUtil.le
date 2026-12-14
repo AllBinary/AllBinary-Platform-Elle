@@ -101,23 +101,23 @@ fn ImageModifierUtil__m_setColor_4__pOOIO(i64 v_this, i64 p_unusedOriginalImage,
         l_index3: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N74799: i64 = 1;
+            v_jfirst_N75051: i64 = 1;
             while true {
-                if v_jfirst_N74799 == 0 {
+                if v_jfirst_N75051 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N74799 = 0;
+                v_jfirst_N75051 = 0;
                 if jt(l_index < l_width) == 0 {
                     break;
                 }
                 {
                     l_index2: i64 = 0;
-                    v_jfirst_N74807: i64 = 1;
+                    v_jfirst_N75059: i64 = 1;
                     while true {
-                        if v_jfirst_N74807 == 0 {
+                        if v_jfirst_N75059 == 0 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        v_jfirst_N74807 = 0;
+                        v_jfirst_N75059 = 0;
                         if jt(l_index2 < l_height) == 0 {
                             break;
                         }
@@ -168,7 +168,7 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO(i64 v_this, i64 p_unusedOriginalIma
     l_basicColor: i64 = p_basicColor;
     if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(v_this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if jt(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) {
-            l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if jexc != 0 {
                 return 0;
             }
@@ -220,12 +220,12 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO(i64 v_this, i64 p_unusedOriginalIma
         l_size: i64 = jr_alen(jgetf_data(l_imageData));
         {
             l_index: i64 = 0;
-            v_jfirst_N76794: i64 = 1;
+            v_jfirst_N77046: i64 = 1;
             while true {
-                if v_jfirst_N76794 == 0 {
+                if v_jfirst_N77046 == 0 {
                     l_index = ji(l_index + 4);
                 }
-                v_jfirst_N76794 = 0;
+                v_jfirst_N77046 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -271,7 +271,7 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII(i64 v_this, i64 p_unusedOriginalImage,
     l_alphaInt: i64 = p_alphaInt;
     if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(v_this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if jt(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) {
-            l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if jexc != 0 {
                 return 0;
             }
@@ -283,7 +283,7 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII(i64 v_this, i64 p_unusedOriginalImage,
             return 0;
         }
     }
-    jm_setAlphaSWT_2__hOI(v_this, l_image, l_alphaInt);
+    jm_setAlphaSWT_2__hOI__xImage_int(v_this, l_image, l_alphaInt);
     if jexc != 0 {
         return 0;
     }
@@ -324,12 +324,12 @@ fn ImageModifierUtil__m_getImageArray_1__pA(i64 v_this, i64 p_originalImageArray
         l_originalImage: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N78557: i64 = 1;
+            v_jfirst_N78809: i64 = 1;
             while true {
-                if v_jfirst_N78557 == 0 {
+                if v_jfirst_N78809 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N78557 = 0;
+                v_jfirst_N78809 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -337,7 +337,7 @@ fn ImageModifierUtil__m_getImageArray_1__pA(i64 v_this, i64 p_originalImageArray
                 if jexc != 0 {
                     break;
                 }
-                l_image: i64 = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(v_this), l_originalImage);
+                l_image: i64 = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(v_this), l_originalImage);
                 if jexc != 0 {
                     break;
                 }

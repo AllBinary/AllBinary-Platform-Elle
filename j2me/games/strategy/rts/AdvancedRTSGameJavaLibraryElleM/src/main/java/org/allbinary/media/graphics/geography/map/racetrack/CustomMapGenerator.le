@@ -69,23 +69,23 @@ fn CustomMapGenerator__m_copyMapIntoCustomMap_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(l_mapArray) - 1);
-        v_jfirst_N77438: i64 = 1;
+        v_jfirst_N77453: i64 = 1;
         while true {
-            if v_jfirst_N77438 == 0 {
+            if v_jfirst_N77453 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N77438 = 0;
+            v_jfirst_N77453 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
             {
                 l_index2: i64 = l_startIndex2;
-                v_jfirst_N77446: i64 = 1;
+                v_jfirst_N77461: i64 = 1;
                 while true {
-                    if v_jfirst_N77446 == 0 {
+                    if v_jfirst_N77461 == 0 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    v_jfirst_N77446 = 0;
+                    v_jfirst_N77461 = 0;
                     if jt(l_index2 >= 0) == 0 {
                         break;
                     }
@@ -121,8 +121,8 @@ fn CustomMapGenerator__m_getCustomType_3__pIII(i64 v_this, i64 p_column, i64 p_r
     if jexc != 0 {
         return 0;
     }
-    if jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(v_this), l_cellPosition)) {
-        l_layer: i64 = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(v_this), l_cellPosition);
+    if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(v_this), l_cellPosition)) {
+        l_layer: i64 = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(v_this), l_cellPosition);
         if jexc != 0 {
             return 0;
         }

@@ -35,7 +35,7 @@ fn LoadGameForm__init_4(i64 v_this, i64 p_commandListener, i64 p_title, i64 p_ba
     if jexc != 0 {
         return 0;
     }
-    jm_initCommands_1__hO(v_this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(v_this, l_commandListener);
     if jexc != 0 {
         return 0;
     }
@@ -72,7 +72,7 @@ fn LoadGameForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -88,7 +88,7 @@ fn LoadGameForm__m_update_0(i64 v_this) -> i64 {
         return 0;
     }
     if jt(jm_size_0(l_list) > 0) {
-        jm_add_3__hOSI(v_this, l_list, jr_str(jr_lit("Select A Saved Game")), Choice__sget_EXCLUSIVE());
+        jm_add_3__hOSI__xBasicArrayList_String_int(v_this, l_list, jr_str(jr_lit("Select A Saved Game")), Choice__sget_EXCLUSIVE());
         if jexc != 0 {
             return 0;
         }
@@ -110,7 +110,7 @@ fn LoadGameForm__m_add_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option)
     l_list: i64 = p_list;
     l_name: i64 = p_name;
     l_option: i64 = p_option;
-    l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(v_this, l_list, l_name, l_option);
+    l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(v_this, l_list, l_name, l_option);
     if jexc != 0 {
         return 0;
     }
@@ -142,12 +142,12 @@ fn LoadGameForm__m_getChoiceGroup_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i6
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N80747: i64 = 1;
+        v_jfirst_N81226: i64 = 1;
         while true {
-            if v_jfirst_N80747 == 0 {
+            if v_jfirst_N81226 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N80747 = 0;
+            v_jfirst_N81226 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

@@ -113,7 +113,7 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(i64 v_this, i64 p_width
         if jexc != 0 {
             break;
         }
-        l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(v_this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        l_newPoints: i64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(v_this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
         if jexc != 0 {
             break;
         }
@@ -154,7 +154,7 @@ fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO(i64 v_this, i64 p_width, i
     if jexc != 0 {
         return 0;
     }
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+    jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle);
     if jexc != 0 {
         return 0;
     }

@@ -33,7 +33,7 @@ fn MotionEventCircularPool__init_1(i64 v_this, i64 p_id) -> i64 {
         return 0;
     }
     MotionEventCircularPool__initFields(v_this);
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(v_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(v_this), l_id));
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(v_this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(v_this), l_id));
     if jexc != 0 {
         return 0;
     }

@@ -63,7 +63,7 @@
         <module>../../../../workelle/j2me/media/graphics/FormJSEJavaLibraryElleM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElleM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElleM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElleM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElleM</module>-->
 

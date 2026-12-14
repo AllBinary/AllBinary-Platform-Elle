@@ -43,7 +43,7 @@ fn FillAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
     if jt(jt(jm_getBasicColorP_0(v_this) == 0) || jt(jm_intValue_0(jm_getBasicColorP_0(v_this)) != jm_intValue_0(l_basicColor))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -61,7 +61,7 @@ fn FillAnimation__m_changeBasicColor_1__pO(i64 v_this, i64 p_basicColor) -> i64 
     if jt(jt(jm_getChangeBasicColor_0(v_this) == 0) || jt(jm_intValue_0(jm_getChangeBasicColor_0(v_this)) != jm_intValue_0(l_basicColor))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(v_this, l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

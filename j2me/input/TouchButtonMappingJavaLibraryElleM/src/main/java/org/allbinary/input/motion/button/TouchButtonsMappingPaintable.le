@@ -99,23 +99,23 @@ fn TouchButtonsMappingPaintable__m_createPaintableTable_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = ji(l_totalColumns - 1);
-        v_jfirst_N70377: i64 = 1;
+        v_jfirst_N70404: i64 = 1;
         while true {
-            if v_jfirst_N70377 == 0 {
+            if v_jfirst_N70404 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N70377 = 0;
+            v_jfirst_N70404 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
             {
                 l_rowIndex: i64 = ji(l_totalRows - 1);
-                v_jfirst_N70385: i64 = 1;
+                v_jfirst_N70412: i64 = 1;
                 while true {
-                    if v_jfirst_N70385 == 0 {
+                    if v_jfirst_N70412 == 0 {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    v_jfirst_N70385 = 0;
+                    v_jfirst_N70412 = 0;
                     if jt(l_rowIndex >= 0) == 0 {
                         break;
                     }
@@ -147,27 +147,27 @@ fn TouchButtonsMappingPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i6
     }
     {
         l_index: i64 = ji(l_totalColumns - 1);
-        v_jfirst_N70882: i64 = 1;
+        v_jfirst_N70909: i64 = 1;
         while true {
-            if v_jfirst_N70882 == 0 {
+            if v_jfirst_N70909 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N70882 = 0;
+            v_jfirst_N70909 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
             {
                 l_rowIndex: i64 = ji(l_totalRows - 1);
-                v_jfirst_N70890: i64 = 1;
+                v_jfirst_N70917: i64 = 1;
                 while true {
-                    if v_jfirst_N70890 == 0 {
+                    if v_jfirst_N70917 == 0 {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    v_jfirst_N70890 = 0;
+                    v_jfirst_N70917 = 0;
                     if jt(l_rowIndex >= 0) == 0 {
                         break;
                     }
-                    jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(v_this), l_index), l_rowIndex), l_graphics);
+                    jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(v_this), l_index), l_rowIndex), l_graphics);
                     if jexc != 0 {
                         break;
                     }

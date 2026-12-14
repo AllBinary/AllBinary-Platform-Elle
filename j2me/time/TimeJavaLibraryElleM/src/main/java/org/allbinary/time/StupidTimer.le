@@ -62,12 +62,12 @@ fn StupidTimer__m_visit_2__pOO(i64 v_this, i64 p_visitorInterface, i64 p_timeDel
     l_timeDelayHelper: i64 = p_timeDelayHelper;
     l_tookTooLong: i64 = 0;
     l_WAITING_FOR: i64 = jr_str(jr_lit("Waiting for: "));
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), v_this, jgetf_VISIT(StupidTimer__uget_commonStrings(v_this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), v_this, jgetf_VISIT(StupidTimer__uget_commonStrings(v_this)));
     if jexc != 0 {
         return 0;
     }
     l_index: i64 = 0;
-    while jt(jm_visitBool_1__hO(v_this, l_visitorInterface)) {
+    while jt(jm_visitBool_1__hO__xVisitor(v_this, l_visitorInterface)) {
         if jt(jirem(l_index, 10) == 0) {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), v_this, jgetf_VISIT(StupidTimer__uget_commonStrings(v_this)));
             if jexc != 0 {
@@ -90,7 +90,7 @@ fn StupidTimer__m_visit_2__pOO(i64 v_this, i64 p_visitorInterface, i64 p_timeDel
         return 0;
     }
     if jt(l_tookTooLong) {
-        jm_put_4__hSOSO(StupidTimer__uget_logUtil(v_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(v_this)), v_this, jgetf_VISIT(StupidTimer__uget_commonStrings(v_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Took Too Long: "))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(v_this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(v_this)), v_this, jgetf_VISIT(StupidTimer__uget_commonStrings(v_this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Took Too Long: "))), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface)))));
         if jexc != 0 {
             return 0;
         }

@@ -39,7 +39,7 @@ fn PCGameInputMapping__m_init_1__pO(i64 v_this, i64 p_abeClientInformation) -> i
     if jexc != 0 {
         return 0;
     }
-    PersistentInputMapping__m_init_1__hO(v_this, l_abeClientInformation);
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(v_this, l_abeClientInformation);
     if jexc != 0 {
         return 0;
     }
@@ -48,7 +48,7 @@ fn PCGameInputMapping__m_init_1__pO(i64 v_this, i64 p_abeClientInformation) -> i
         if jexc != 0 {
             return 0;
         }
-        jm_save_1__hO(v_this, l_abeClientInformation);
+        jm_save_1__hO__xAbeClientInformationInterface(v_this, l_abeClientInformation);
         if jexc != 0 {
             return 0;
         }

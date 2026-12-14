@@ -67,7 +67,7 @@ fn ThreadObjectUtil__m_waitObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
 fn ThreadObjectUtil__m_waitObjectFor_2__pOL(i64 v_this, i64 p_anyType, i64 p_delay) -> i64 {
     l_anyType: i64 = p_anyType;
     l_delay: i64 = p_delay;
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
     if jexc != 0 {
         return 0;
     }

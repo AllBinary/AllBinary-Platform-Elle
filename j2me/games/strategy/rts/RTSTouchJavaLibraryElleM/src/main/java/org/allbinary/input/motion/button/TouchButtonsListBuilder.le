@@ -68,7 +68,7 @@ fn TouchButtonsListBuilder__m_addList_1__pO(i64 v_this, i64 p_list) -> i64 {
 }
 fn TouchButtonsListBuilder__m_add_1__pO(i64 v_this, i64 p_baseTouchInput) -> i64 {
     l_baseTouchInput: i64 = p_baseTouchInput;
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(v_this), l_baseTouchInput);
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(v_this), l_baseTouchInput);
     if jexc != 0 {
         return 0;
     }

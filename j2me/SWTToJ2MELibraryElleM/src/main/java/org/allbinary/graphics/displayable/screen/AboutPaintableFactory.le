@@ -38,11 +38,11 @@ fn AboutPaintableFactory__init_0(i64 v_this) -> i64 {
         return 0;
     }
     AboutPaintableFactory__initFields(v_this);
-    l_INFO: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Built with the"))) && jk_bp(jr_str(jr_lit("AllBinary Platform"))) && jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) && jk_bp(jr_str(jr_lit("Comments or Questions:"))) && jk_bp(jr_str(jr_lit("support@allbinary.com"))));
+    l_INFO: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Built with the"))) + jk_bp(jr_str(jr_lit("AllBinary Platform"))) + jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) + jk_bp(jr_str(jr_lit("Comments or Questions:"))) + jk_bp(jr_str(jr_lit("support@allbinary.com"))));
     if jexc != 0 {
         return 0;
     }
-    l_DEVELOPERS: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Developed By:"))) && jk_bp(jr_str(jr_lit("Travis Berthelot"))));
+    l_DEVELOPERS: i64 = jr_arrayOfStack(jk_bp0(jr_str(jr_lit("Developed By:"))) + jk_bp(jr_str(jr_lit("Travis Berthelot"))));
     AboutPaintableFactory__uset_paintableArray(v_this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
     if jexc != 0 {
         return 0;

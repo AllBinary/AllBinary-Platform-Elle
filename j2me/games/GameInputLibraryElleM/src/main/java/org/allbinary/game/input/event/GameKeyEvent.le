@@ -70,7 +70,7 @@ fn GameKeyEvent__new_6(i64 p_anyType, i64 p_sourceId, i64 p_originalKey, i64 p_g
 }
 fn GameKeyEvent__m_init_1__pO(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
-    jm_setSource_1__hO(v_this, l_anyType);
+    jm_setSource_1__hO__xAny(v_this, l_anyType);
     if jexc != 0 {
         return 0;
     }

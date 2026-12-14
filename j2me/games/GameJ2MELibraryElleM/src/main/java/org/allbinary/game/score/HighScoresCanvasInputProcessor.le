@@ -40,7 +40,7 @@ fn HighScoresCanvasInputProcessor__m_close_0(i64 v_this) -> i64 {
 }
 fn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
         return 0;
     }
@@ -52,7 +52,7 @@ fn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p
 }
 fn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
         return 0;
     }
@@ -64,7 +64,7 @@ fn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_
 }
 fn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(v_this, l_gameKeyEvent);
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
         return 0;
     }

@@ -36,11 +36,11 @@ fn MainGameDemoStatePaintable__new_2(i64 p_ownershipPaintableInterface, i64 p_me
 }
 fn MainGameDemoStatePaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

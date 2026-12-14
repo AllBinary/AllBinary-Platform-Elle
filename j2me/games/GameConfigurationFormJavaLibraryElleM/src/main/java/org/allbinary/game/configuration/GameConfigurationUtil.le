@@ -71,7 +71,7 @@ fn GameConfigurationUtil__s_getInstance_0() -> i64 {
 fn GameConfigurationUtil__m_change_2__pOO(i64 v_this, i64 p_gameOptionsForm, i64 p_gauge) -> i64 {
     l_gameOptionsForm: i64 = p_gameOptionsForm;
     l_gauge: i64 = p_gauge;
-    jm_update_1__hO(v_this, l_gauge);
+    jm_update_1__hO__xGameConfigurationGauge(v_this, l_gauge);
     if jexc != 0 {
         return 0;
     }
@@ -83,7 +83,7 @@ fn GameConfigurationUtil__m_change_2__pOO(i64 v_this, i64 p_gameOptionsForm, i64
     if jexc != 0 {
         return 0;
     }
-    jm_updateChallange_2__hOO(v_this, l_gameOptionsForm, l_gameConfiguration);
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(v_this, l_gameOptionsForm, l_gameConfiguration);
     if jexc != 0 {
         return 0;
     }
@@ -139,7 +139,7 @@ fn GameConfigurationUtil__m_update_1__pO(i64 v_this, i64 p_gauge) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setValue_1__hO(l_gameConfiguration, l_value);
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value);
     if jexc != 0 {
         return 0;
     }
@@ -227,12 +227,12 @@ fn GameConfigurationUtil__m_updateChallange_2__pOO(i64 v_this, i64 p_gameOptions
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N79827: i64 = 1;
+            v_jfirst_N81035: i64 = 1;
             while true {
-                if v_jfirst_N79827 == 0 {
+                if v_jfirst_N81035 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N79827 = 0;
+                v_jfirst_N81035 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

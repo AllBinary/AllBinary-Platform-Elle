@@ -33,7 +33,7 @@ fn MultitouchReleaseHelper__new_1(i64 p_touchButtonRecognizer) -> i64 {
 fn MultitouchReleaseHelper__m_release_2__pOI(i64 v_this, i64 p_touchButtonInput, i64 p_deviceId) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     l_deviceId: i64 = p_deviceId;
-    l_cancelTouchButtonInput: i64 = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
+    l_cancelTouchButtonInput: i64 = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
     if jexc != 0 {
         return 0;
     }
@@ -59,11 +59,11 @@ fn MultitouchReleaseHelper__m_release_2__pOI(i64 v_this, i64 p_touchButtonInput,
                 if jexc != 0 {
                     break;
                 }
-                jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_gameKeyEvent);
                 if jexc != 0 {
                     break;
                 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_deviceId), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(v_this)), l_deviceId), l_gameKeyEvent);
                 if jexc != 0 {
                     break;
                 }

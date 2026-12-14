@@ -28,7 +28,7 @@ fn HighScoreCommandsFactory__s_getInstance_0() -> i64 {
     return HighScoreCommandsFactory__sget_instance();
 }
 fn HighScoreCommandsFactory__init_0(i64 v_this) -> i64 {
-    HighScoreCommandsBaseFactory__init_1(v_this, jr_arrayOfStack(jk_bp0(jgetf_PERSONAL(HighScoreCommands__s_getInstance_0())) && jk_bp(jgetf_WORLD(HighScoreCommands__s_getInstance_0()))));
+    HighScoreCommandsBaseFactory__init_1(v_this, jr_arrayOfStack(jk_bp0(jgetf_PERSONAL(HighScoreCommands__s_getInstance_0())) + jk_bp(jgetf_WORLD(HighScoreCommands__s_getInstance_0()))));
     if jexc != 0 {
         return 0;
     }

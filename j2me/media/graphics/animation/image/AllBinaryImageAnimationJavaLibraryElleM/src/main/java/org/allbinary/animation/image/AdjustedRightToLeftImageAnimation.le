@@ -49,7 +49,7 @@ fn AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphi
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
-    RightToLeftImageAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(v_this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(v_this)));
+    RightToLeftImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(v_this, l_graphics, ji(l_x + AdjustedRightToLeftImageAnimation__uget_dx(v_this)), ji(l_y + AdjustedRightToLeftImageAnimation__uget_dy(v_this)));
     if jexc != 0 {
         return 0;
     }

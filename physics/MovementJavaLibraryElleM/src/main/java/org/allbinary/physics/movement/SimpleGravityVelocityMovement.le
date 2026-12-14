@@ -41,7 +41,7 @@ fn SimpleGravityVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i6
     if jexc != 0 {
         return 0;
     }
-    BasicConstantVelocityMovement__m_process_1__hO(v_this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(v_this, l_layer);
     if jexc != 0 {
         return 0;
     }

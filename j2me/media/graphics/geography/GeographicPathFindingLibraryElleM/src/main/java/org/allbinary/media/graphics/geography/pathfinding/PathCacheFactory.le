@@ -59,7 +59,7 @@ fn PathCacheFactory__m_getSize_0(i64 v_this) -> i64 {
 fn PathCacheFactory__m_add_2__pOO(i64 v_this, i64 p_pathId, i64 p_list) -> i64 {
     l_pathId: i64 = p_pathId;
     l_list: i64 = p_list;
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(v_this), l_pathId, l_list);
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(v_this), l_pathId, l_list);
     if jexc != 0 {
         return 0;
     }
@@ -67,7 +67,7 @@ fn PathCacheFactory__m_add_2__pOO(i64 v_this, i64 p_pathId, i64 p_list) -> i64 {
 }
 fn PathCacheFactory__m_remove_1__pO(i64 v_this, i64 p_pathId) -> i64 {
     l_pathId: i64 = p_pathId;
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(v_this), l_pathId);
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(v_this), l_pathId);
     if jexc != 0 {
         return 0;
     }
@@ -88,7 +88,7 @@ fn PathCacheFactory__m_removeAll_0(i64 v_this) -> i64 {
 }
 fn PathCacheFactory__m_getOrCreate_1__pO(i64 v_this, i64 p_pathIdInteger) -> i64 {
     l_pathIdInteger: i64 = p_pathIdInteger;
-    l_listCanBeNull: i64 = jm_get_1__hO(PathCacheFactory__uget_hashtable(v_this), l_pathIdInteger);
+    l_listCanBeNull: i64 = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(v_this), l_pathIdInteger);
     if jexc != 0 {
         return 0;
     }

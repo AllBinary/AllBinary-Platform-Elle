@@ -54,7 +54,7 @@ fn PositionWidget__m_set_1__pI(i64 v_this, i64 p_position) -> i64 {
 }
 fn PositionWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    BasicHud__m_paintString_2__hOS(v_this, l_graphics, PositionWidget__uget_positionString(v_this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(v_this, l_graphics, PositionWidget__uget_positionString(v_this));
     if jexc != 0 {
         return 0;
     }

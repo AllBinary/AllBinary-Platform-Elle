@@ -87,11 +87,11 @@ fn RotationAnimation__m_setFrame_1__pI(i64 v_this, i64 p_index) -> i64 {
 }
 fn RotationAnimation__m_setFrameByDirection_1__pO(i64 v_this, i64 p_direction) -> i64 {
     l_direction: i64 = p_direction;
-    l_angle: i64 = jm_getFrameAngle_1__hO(RotationAnimation__uget_directionUtil(v_this), l_direction);
+    l_angle: i64 = jm_getFrameAngle_1__hO__xDirection(RotationAnimation__uget_directionUtil(v_this), l_direction);
     if jexc != 0 {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(v_this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(v_this, l_angle);
     if jexc != 0 {
         return 0;
     }
@@ -99,7 +99,7 @@ fn RotationAnimation__m_setFrameByDirection_1__pO(i64 v_this, i64 p_direction) -
 }
 fn RotationAnimation__m_setFrameToAngle_1__pO(i64 v_this, i64 p_angle) -> i64 {
     l_angle: i64 = p_angle;
-    jm_adjustFrameToAngle_1__hO(v_this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(v_this, l_angle);
     if jexc != 0 {
         return 0;
     }

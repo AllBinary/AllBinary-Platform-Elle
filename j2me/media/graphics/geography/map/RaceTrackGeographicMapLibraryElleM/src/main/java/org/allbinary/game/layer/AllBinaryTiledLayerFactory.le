@@ -32,7 +32,7 @@ fn AllBinaryTiledLayerFactory__m_getInstance_2__pOO(i64 v_this, i64 p_raceTrackI
     l_raceTrackInfo: i64 = p_raceTrackInfo;
     l_raceTrackData: i64 = p_raceTrackData;
     l_allbinaryTiledLayer: i64 = 0;
-    l_tiledLayer: i64 = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    l_tiledLayer: i64 = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
     if jexc != 0 {
         return 0;
     }
@@ -52,7 +52,7 @@ fn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(i64 v_this, i64 p_raceTra
     if jexc != 0 {
         return 0;
     }
-    l_tiledLayer: i64 = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    l_tiledLayer: i64 = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
     if jexc != 0 {
         return 0;
     }

@@ -62,7 +62,7 @@ fn PathFindingInfo__m_getPathFinder_0(i64 v_this) -> i64 {
 }
 fn PathFindingInfo__m_addStartPathFindingNode_1__pO(i64 v_this, i64 p_startPathFindingNode) -> i64 {
     l_startPathFindingNode: i64 = p_startPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(v_this), l_startPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(v_this), l_startPathFindingNode);
     if jexc != 0 {
         return 0;
     }
@@ -70,7 +70,7 @@ fn PathFindingInfo__m_addStartPathFindingNode_1__pO(i64 v_this, i64 p_startPathF
 }
 fn PathFindingInfo__m_addEndPathFindingNode_1__pO(i64 v_this, i64 p_endPathFindingNode) -> i64 {
     l_endPathFindingNode: i64 = p_endPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(v_this), l_endPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(v_this), l_endPathFindingNode);
     if jexc != 0 {
         return 0;
     }

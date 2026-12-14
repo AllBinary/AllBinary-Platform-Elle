@@ -20,12 +20,12 @@ fn CapitalEventHandlerFactory__clinit() -> i64 {
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
     {
         l_index: i64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-        v_jfirst_N67645: i64 = 1;
+        v_jfirst_N68855: i64 = 1;
         while true {
-            if v_jfirst_N67645 == 0 {
+            if v_jfirst_N68855 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67645 = 0;
+            v_jfirst_N68855 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -72,12 +72,12 @@ fn CapitalEventHandlerFactory__s_removeAll_0() -> i64 {
     CapitalEventHandlerFactory__clinit();
     {
         l_index: i64 = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-        v_jfirst_N67944: i64 = 1;
+        v_jfirst_N69154: i64 = 1;
         while true {
-            if v_jfirst_N67944 == 0 {
+            if v_jfirst_N69154 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67944 = 0;
+            v_jfirst_N69154 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

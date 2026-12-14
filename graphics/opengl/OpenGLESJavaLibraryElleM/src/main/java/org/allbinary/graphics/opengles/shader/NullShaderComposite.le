@@ -17,7 +17,7 @@ fn NullShaderComposite__clinit() -> i64 {
     }
     NullShaderComposite__sinit = 1;
     ShaderComposite__clinit();
-    NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOfStack(jk_bp0(Shader__new_0()) && jk_bp(Shader__new_0())), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
+    NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), jr_arrayOfStack(jk_bp0(Shader__new_0()) + jk_bp(Shader__new_0())), CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
     return 0;
 }
 fn NullShaderComposite__initFields(i64 v_this) -> i64 {

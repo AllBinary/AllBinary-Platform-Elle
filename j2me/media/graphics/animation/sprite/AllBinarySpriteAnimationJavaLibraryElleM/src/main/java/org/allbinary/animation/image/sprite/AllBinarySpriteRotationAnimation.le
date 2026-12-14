@@ -60,11 +60,11 @@ fn AllBinarySpriteRotationAnimation__m_previousRotation_0(i64 v_this) -> i64 {
 }
 fn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(i64 v_this, i64 p_direction) -> i64 {
     l_direction: i64 = p_direction;
-    l_angle: i64 = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(v_this), l_direction);
+    l_angle: i64 = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(v_this), l_direction);
     if jexc != 0 {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(v_this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(v_this, l_angle);
     if jexc != 0 {
         return 0;
     }
@@ -72,7 +72,7 @@ fn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(i64 v_this, i64
 }
 fn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(i64 v_this, i64 p_angle) -> i64 {
     l_angle: i64 = p_angle;
-    jm_adjustFrameToAngle_1__hO(v_this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(v_this, l_angle);
     if jexc != 0 {
         return 0;
     }

@@ -24,7 +24,7 @@ fn RectangleFilledAnimation__init_3(i64 v_this, i64 p_width, i64 p_height, i64 p
     RectangleFilledAnimation__initFields(v_this);
     RectangleFilledAnimation__uset_widthP(v_this, l_width);
     RectangleFilledAnimation__uset_heightP(v_this, l_height);
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -71,7 +71,7 @@ fn RectangleFilledAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
 }
 fn RectangleFilledAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

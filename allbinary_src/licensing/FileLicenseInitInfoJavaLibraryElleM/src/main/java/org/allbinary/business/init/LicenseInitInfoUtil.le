@@ -109,12 +109,12 @@ fn LicenseInitInfoUtil__m_write_1__pO(i64 v_this, i64 p_initData) -> i64 {
         l_licenseServerCrypted: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N71528: i64 = 1;
+            v_jfirst_N71648: i64 = 1;
             while true {
-                if v_jfirst_N71528 == 0 {
+                if v_jfirst_N71648 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N71528 = 0;
+                v_jfirst_N71648 = 0;
                 if jt(l_index < l_numberOfLicenseServers) == 0 {
                     break;
                 }
@@ -211,12 +211,12 @@ fn LicenseInitInfoUtil__m_readAgain_1__pI(i64 v_this, i64 p_initializeCounter) -
             l_licenseServerDecoded: i64 = 0;
             {
                 l_index: i64 = 0;
-                v_jfirst_N72911: i64 = 1;
+                v_jfirst_N73031: i64 = 1;
                 while true {
-                    if v_jfirst_N72911 == 0 {
+                    if v_jfirst_N73031 == 0 {
                         l_index = ji(l_index + 1);
                     }
-                    v_jfirst_N72911 = 0;
+                    v_jfirst_N73031 = 0;
                     if jt(l_index < l_numberOfLicenseServers) == 0 {
                         break;
                     }

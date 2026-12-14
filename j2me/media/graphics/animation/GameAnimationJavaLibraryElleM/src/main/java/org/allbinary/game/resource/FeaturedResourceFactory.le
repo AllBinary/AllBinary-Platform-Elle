@@ -207,11 +207,11 @@ fn FeaturedResourceFactory__m_clear_0(i64 v_this) -> i64 {
 }
 fn FeaturedResourceFactory__m_add_1__pO(i64 v_this, i64 p_featureInterface) -> i64 {
     l_featureInterface: i64 = p_featureInterface;
-    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))), v_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(v_this)));
+    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), v_this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(v_this)));
     if jexc != 0 {
         return 0;
     }
-    jm_add_1__hO(FeaturedResourceFactory__uget_list(v_this), l_featureInterface);
+    jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(v_this), l_featureInterface);
     if jexc != 0 {
         return 0;
     }

@@ -152,7 +152,7 @@ fn NullGameCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }

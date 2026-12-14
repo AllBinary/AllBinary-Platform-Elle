@@ -30,7 +30,7 @@ fn OpenGLESGL11ExtImage__init_3(i64 v_this, i64 p_image, i64 p_bitmapFactory, i6
     if jexc != 0 {
         return 0;
     }
-    OpenGLESGL11ExtImage__uset_rectangle(v_this, jr_arrayOfStack(jk_bp0(0) && jk_bp(jm_getHeight_0(v_this)) && jk_bp(jm_getWidth_0(v_this)) && jk_bp(ji(0 - jm_getHeight_0(v_this)))));
+    OpenGLESGL11ExtImage__uset_rectangle(v_this, jr_arrayOfStack(jk_bp0(0) + jk_bp(jm_getHeight_0(v_this)) + jk_bp(jm_getWidth_0(v_this)) + jk_bp(ji(0 - jm_getHeight_0(v_this)))));
     if jexc != 0 {
         return 0;
     }
@@ -78,7 +78,7 @@ fn OpenGLESGL11ExtImage__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
         return 0;
     }
     l_gl11: i64 = l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(v_this, l_gl11)) {
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL11(v_this, l_gl11)) {
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(v_this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, v_this, 0, 1);
         if jexc != 0 {
             return 0;

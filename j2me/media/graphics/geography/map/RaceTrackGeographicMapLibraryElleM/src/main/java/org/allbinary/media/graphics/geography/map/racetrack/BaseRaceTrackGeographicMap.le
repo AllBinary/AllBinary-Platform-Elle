@@ -127,7 +127,7 @@ fn BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(i64 v_this,
 }
 fn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(i64 v_this, i64 p_cellPosition) -> i64 {
     l_cellPosition: i64 = p_cellPosition;
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(v_this, l_cellPosition);
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(v_this, l_cellPosition);
 }
 fn BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(i64 v_this) -> i64 {
     return BasicGeographicMap__m_getForegroundBasicColor_0(v_this);

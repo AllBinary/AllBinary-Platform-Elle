@@ -61,7 +61,7 @@ fn SystemHardwareFactory__m_getInstance_1__pO(i64 v_this, i64 p_operatingSystemI
     l_operatingSystemInterface: i64 = p_operatingSystemInterface;
     while true {
         if jt(SystemHardwareFactory__uget_hardwareInterface(v_this) == NoHardware__s_getInstance_0()) {
-            SystemHardwareFactory__uset_hardwareInterface(v_this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+            SystemHardwareFactory__uset_hardwareInterface(v_this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
             if jexc != 0 {
                 break;
             }

@@ -18,7 +18,7 @@ fn PtsDamageFloaters__clinit() -> i64 {
     }
     PtsDamageFloaters__sinit = 1;
     DamageFloaters__clinit();
-    PtsDamageFloaters__sv_basicColorArrayIndexer = BasicColorArrayIndexer__new_1(jr_arrayOfStack(jk_bp0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())) && jk_bp(jgetf_RED(BasicColorFactory__s_getInstance_0())) && jk_bp(jgetf_YELLOW(BasicColorFactory__s_getInstance_0())) && jk_bp(jgetf_BLUE(BasicColorFactory__s_getInstance_0()))));
+    PtsDamageFloaters__sv_basicColorArrayIndexer = BasicColorArrayIndexer__new_1(jr_arrayOfStack(jk_bp0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())) + jk_bp(jgetf_RED(BasicColorFactory__s_getInstance_0())) + jk_bp(jgetf_YELLOW(BasicColorFactory__s_getInstance_0())) + jk_bp(jgetf_BLUE(BasicColorFactory__s_getInstance_0()))));
     return 0;
 }
 fn PtsDamageFloaters__initFields(i64 v_this) -> i64 {
@@ -66,12 +66,12 @@ fn PtsDamageFloaters__init_1(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamageString(v_this)) - 1);
-        v_jfirst_N70656: i64 = 1;
+        v_jfirst_N70671: i64 = 1;
         while true {
-            if v_jfirst_N70656 == 0 {
+            if v_jfirst_N70671 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N70656 = 0;
+            v_jfirst_N70671 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -135,12 +135,12 @@ fn PtsDamageFloaters__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(PtsDamageFloaters__uget_lastDamage(v_this)) - 1);
-        v_jfirst_N71316: i64 = 1;
+        v_jfirst_N71331: i64 = 1;
         while true {
-            if v_jfirst_N71316 == 0 {
+            if v_jfirst_N71331 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N71316 = 0;
+            v_jfirst_N71331 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

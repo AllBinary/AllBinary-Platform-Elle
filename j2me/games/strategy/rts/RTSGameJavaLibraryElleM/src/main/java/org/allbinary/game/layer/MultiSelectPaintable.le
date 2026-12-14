@@ -52,7 +52,7 @@ fn MultiSelectPaintable__new_0() -> i64 {
 }
 fn MultiSelectPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(v_this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(v_this, l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -86,12 +86,12 @@ fn MultiSelectPaintable__m_update_1__pO(i64 v_this, i64 p_list) -> i64 {
     }
     {
         l_index: i64 = ji(jm_size_0(l_list) - 1);
-        v_jfirst_N77804: i64 = 1;
+        v_jfirst_N77819: i64 = 1;
         while true {
-            if v_jfirst_N77804 == 0 {
+            if v_jfirst_N77819 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N77804 = 0;
+            v_jfirst_N77819 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -120,12 +120,12 @@ fn MultiSelectPaintable__m_update_1__pO(i64 v_this, i64 p_list) -> i64 {
     }
     {
         l_index_d1: i64 = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(v_this)) - 1);
-        v_jfirst_N78161: i64 = 1;
+        v_jfirst_N78176: i64 = 1;
         while true {
-            if v_jfirst_N78161 == 0 {
+            if v_jfirst_N78176 == 0 {
                 l_index_d1 = ji(l_index_d1 - 1);
             }
-            v_jfirst_N78161 = 0;
+            v_jfirst_N78176 = 0;
             if jt(l_index_d1 >= 0) == 0 {
                 break;
             }

@@ -33,7 +33,7 @@ fn RTSPlayerFireGameInputProcessor__new_1(i64 p_rtsPlayerGameInput) -> i64 {
 fn RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(v_this), l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(v_this), l_gameKeyEvent);
     if jexc != 0 {
         return 0;
     }

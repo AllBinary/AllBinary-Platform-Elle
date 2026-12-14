@@ -50,7 +50,7 @@ fn FileFactory__m_getInstance_1__pS(i64 v_this, i64 p_filePath) -> i64 {
 fn FileFactory__m_getInstance_2__pOS(i64 v_this, i64 p_file, i64 p_childFilePath) -> i64 {
     l_file: i64 = p_file;
     l_childFilePath: i64 = p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
 }
 fn FileFactory__m_isFile_1__pS(i64 v_this, i64 p_path) -> i64 {
     l_path: i64 = p_path;

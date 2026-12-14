@@ -42,7 +42,7 @@ fn LockablePaintable__m_paint_4__pOIII(i64 v_this, i64 p_graphics, i64 p_current
     l_x: i64 = p_x;
     l_y: i64 = p_y;
     if jt(jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(l_currentIndex >= jm_getLockedIndex_0(v_this))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(v_this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(v_this), l_graphics, l_x, l_y);
         if jexc != 0 {
             return 0;
         }

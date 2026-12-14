@@ -46,7 +46,7 @@ fn ResourceLoadingLevelFactory__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    ResourceLoadingLevelFactory__uset_RESOURCE_LOADING_LEVEL_ARRAY(v_this, jr_arrayOfStack(jk_bp0(ResourceLoadingLevelFactory__uget_LOAD_ALL(v_this)) && jk_bp(ResourceLoadingLevelFactory__uget_MAX_LEVEL(v_this)) && jk_bp(ResourceLoadingLevelFactory__uget_LEVEL(v_this)) && jk_bp(ResourceLoadingLevelFactory__uget_LOAD_GAME(v_this)) && jk_bp(ResourceLoadingLevelFactory__uget_LOAD_TOUCH(v_this)) && jk_bp(ResourceLoadingLevelFactory__uget_LOAD_EARLY(v_this))));
+    ResourceLoadingLevelFactory__uset_RESOURCE_LOADING_LEVEL_ARRAY(v_this, jr_arrayOfStack(jk_bp0(ResourceLoadingLevelFactory__uget_LOAD_ALL(v_this)) + jk_bp(ResourceLoadingLevelFactory__uget_MAX_LEVEL(v_this)) + jk_bp(ResourceLoadingLevelFactory__uget_LEVEL(v_this)) + jk_bp(ResourceLoadingLevelFactory__uget_LOAD_GAME(v_this)) + jk_bp(ResourceLoadingLevelFactory__uget_LOAD_TOUCH(v_this)) + jk_bp(ResourceLoadingLevelFactory__uget_LOAD_EARLY(v_this))));
     if jexc != 0 {
         return 0;
     }

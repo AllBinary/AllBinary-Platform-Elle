@@ -94,7 +94,7 @@ fn CommonStrings__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    CommonStrings__uset_DIRECTION_NAME(v_this, jr_arrayOfStack(jk_bp0(CommonStrings__uget_DOWN(v_this)) && jk_bp(CommonStrings__uget_LEFT(v_this)) && jk_bp(CommonStrings__uget_RIGHT(v_this)) && jk_bp(CommonStrings__uget_UP(v_this))));
+    CommonStrings__uset_DIRECTION_NAME(v_this, jr_arrayOfStack(jk_bp0(CommonStrings__uget_DOWN(v_this)) + jk_bp(CommonStrings__uget_LEFT(v_this)) + jk_bp(CommonStrings__uget_RIGHT(v_this)) + jk_bp(CommonStrings__uget_UP(v_this))));
     if jexc != 0 {
         return 0;
     }

@@ -70,7 +70,7 @@ fn GameFeatureChoiceGroups__m_get_0(i64 v_this) -> i64 {
 fn GameFeatureChoiceGroups__m_add_2__pSO(i64 v_this, i64 p_name, i64 p_list) -> i64 {
     l_name: i64 = p_name;
     l_list: i64 = p_list;
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(v_this), l_name, l_list);
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(v_this), l_name, l_list);
     if jexc != 0 {
         return 0;
     }

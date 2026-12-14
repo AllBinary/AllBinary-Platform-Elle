@@ -22,7 +22,7 @@ fn GameScrollMenuPaintable__init_4(i64 v_this, i64 p_mainDemoStatePaintable, i64
         return 0;
     }
     GameScrollMenuPaintable__initFields(v_this);
-    jm_setColor_1__hO(v_this, l_basicColor);
+    jm_setColor_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -67,11 +67,11 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(i64 v_this, i64 p_basicColor) -> i6
     if jexc != 0 {
         return 0;
     }
-    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
     if jexc != 0 {
         return 0;
     }
-    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+    jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -79,12 +79,12 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(i64 v_this, i64 p_basicColor) -> i6
     l_stringComponent: i64 = 0;
     {
         l_index: i64 = ji(jm_size_0(l_scrollSelectionForm) - 1);
-        v_jfirst_N74560: i64 = 1;
+        v_jfirst_N74595: i64 = 1;
         while true {
-            if v_jfirst_N74560 == 0 {
+            if v_jfirst_N74595 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N74560 = 0;
+            v_jfirst_N74595 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -97,7 +97,7 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(i64 v_this, i64 p_basicColor) -> i6
                 break;
             }
             if jt(l_stringComponent != 0) {
-                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+                jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
                 if jexc != 0 {
                     break;
                 }

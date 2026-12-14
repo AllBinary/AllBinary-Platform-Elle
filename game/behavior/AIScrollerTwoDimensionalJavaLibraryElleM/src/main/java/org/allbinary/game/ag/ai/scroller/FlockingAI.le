@@ -61,12 +61,12 @@ fn FlockingAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64
     l_ownerLayerInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N80771: i64 = 1;
+        v_jfirst_N80907: i64 = 1;
         while true {
-            if v_jfirst_N80771 == 0 {
+            if v_jfirst_N80907 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N80771 = 0;
+            v_jfirst_N80907 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -75,7 +75,7 @@ fn FlockingAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64
                 break;
             }
             if jt(jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()) {
-                l_distance: i64 = jm_getXYDistance_1__hO(v_this, l_allBinaryLayer);
+                l_distance: i64 = jm_getXYDistance_1__hO__xAllBinaryLayer(v_this, l_allBinaryLayer);
                 if jexc != 0 {
                     break;
                 }

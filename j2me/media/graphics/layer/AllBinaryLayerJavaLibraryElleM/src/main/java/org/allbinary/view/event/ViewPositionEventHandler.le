@@ -51,8 +51,8 @@ fn ViewPositionEventHandler__new_0() -> i64 {
 }
 fn ViewPositionEventHandler__m_addListener_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
-    if jt(jnot(jm_contains_1__hO(ViewPositionEventHandler__uget_list(v_this), l_layerInterface))) {
-        jm_add_1__hO(ViewPositionEventHandler__uget_list(v_this), l_layerInterface);
+    if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(v_this), l_layerInterface))) {
+        jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(v_this), l_layerInterface);
         if jexc != 0 {
             return 0;
         }
@@ -72,11 +72,11 @@ fn ViewPositionEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
 }
 fn ViewPositionEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    jm_remove_1__hO(ViewPositionEventHandler__uget_list(v_this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(v_this), l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(v_this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(v_this, l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
@@ -86,9 +86,9 @@ fn ViewPositionEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) ->
     l_eventObject: i64 = p_eventObject;
     {
         l_index: i64 = jm_size_0(ViewPositionEventHandler__uget_list(v_this));
-        v_jfirst_N69686: i64 = 1;
+        v_jfirst_N69701: i64 = 1;
         while true {
-            v_jfirst_N69686 = 0;
+            v_jfirst_N69701 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -97,7 +97,7 @@ fn ViewPositionEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) ->
                 if jexc != 0 {
                     break;
                 }
-                jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+                jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject);
                 if jexc != 0 {
                     break;
                 }
@@ -119,7 +119,7 @@ fn ViewPositionEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) ->
     if jexc != 0 {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(v_this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(v_this, l_eventObject);
     if jexc != 0 {
         return 0;
     }
@@ -129,7 +129,7 @@ fn ViewPositionEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_viewPositionEventListenerInterface: i64 = l_eventListenerInterface;
-    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+    jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject);
     if jexc != 0 {
         return 0;
     }

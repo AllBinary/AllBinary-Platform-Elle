@@ -57,8 +57,8 @@ fn EnumerationUtil__m_getAsArray_1__pO(i64 v_this, i64 p_enumeration) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    while jt(jm_hasMoreElements_1__hO(v_this, l_enumeration)) {
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(v_this, l_enumeration));
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(v_this, l_enumeration)) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(v_this, l_enumeration));
         if jexc != 0 {
             break;
         }

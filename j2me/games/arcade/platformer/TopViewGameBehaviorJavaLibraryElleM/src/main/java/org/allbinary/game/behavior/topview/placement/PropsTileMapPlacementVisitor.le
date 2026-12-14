@@ -56,23 +56,23 @@ fn PropsTileMapPlacementVisitor__m_visit_2__pOA(i64 v_this, i64 p_lastMap, i64 p
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N70340: i64 = 1;
+        v_jfirst_N70367: i64 = 1;
         while true {
-            if v_jfirst_N70340 == 0 {
+            if v_jfirst_N70367 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70340 = 0;
+            v_jfirst_N70367 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N70348: i64 = 1;
+                v_jfirst_N70375: i64 = 1;
                 while true {
-                    if v_jfirst_N70348 == 0 {
+                    if v_jfirst_N70375 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N70348 = 0;
+                    v_jfirst_N70375 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }
@@ -183,12 +183,12 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII(i64 v_this, i64 p_mapArray, i
     l_index3: i64 = ji(l_index - 1);
     {
         l_index4: i64 = ji(l_index2 - 1);
-        v_jfirst_N71962: i64 = 1;
+        v_jfirst_N71989: i64 = 1;
         while true {
-            if v_jfirst_N71962 == 0 {
+            if v_jfirst_N71989 == 0 {
                 l_index4 = ji(l_index4 - 1);
             }
-            v_jfirst_N71962 = 0;
+            v_jfirst_N71989 = 0;
             if jt(l_index4 > 0) == 0 {
                 break;
             }
@@ -200,23 +200,23 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII(i64 v_this, i64 p_mapArray, i
                 if jt(jt(l_countX > 10) && jt(l_countY > 10)) {
                     {
                         l_index5: i64 = ji(l_index3 + 1);
-                        v_jfirst_N72182: i64 = 1;
+                        v_jfirst_N72209: i64 = 1;
                         while true {
-                            if v_jfirst_N72182 == 0 {
+                            if v_jfirst_N72209 == 0 {
                                 l_index5 = ji(l_index5 + 1);
                             }
-                            v_jfirst_N72182 = 0;
+                            v_jfirst_N72209 = 0;
                             if jt(l_index5 < ji(l_index - 1)) == 0 {
                                 break;
                             }
                             {
                                 l_index6: i64 = ji(l_index4 + 1);
-                                v_jfirst_N72190: i64 = 1;
+                                v_jfirst_N72217: i64 = 1;
                                 while true {
-                                    if v_jfirst_N72190 == 0 {
+                                    if v_jfirst_N72217 == 0 {
                                         l_index6 = ji(l_index6 + 1);
                                     }
-                                    v_jfirst_N72190 = 0;
+                                    v_jfirst_N72217 = 0;
                                     if jt(l_index6 < ji(l_index2 - 1)) == 0 {
                                         break;
                                     }

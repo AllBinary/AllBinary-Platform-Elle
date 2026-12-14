@@ -118,11 +118,11 @@ fn CaptionIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
-    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_animationInterface(v_this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)));
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_animationInterface(v_this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)));
     if jexc != 0 {
         return 0;
     }
-    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(v_this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)) + CaptionIndexedAnimation__uget_dx(v_this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)) + CaptionIndexedAnimation__uget_dy(v_this)));
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(v_this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)) + CaptionIndexedAnimation__uget_dx(v_this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)) + CaptionIndexedAnimation__uget_dy(v_this)));
     if jexc != 0 {
         return 0;
     }
@@ -133,11 +133,11 @@ fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(i64 v_this, i64 p_graphics
     l_x: i64 = p_x;
     l_y: i64 = p_y;
     l_z: i64 = p_z;
-    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_animationInterface(v_this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)), l_z);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_animationInterface(v_this), l_graphics, ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)), ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)), l_z);
     if jexc != 0 {
         return 0;
     }
-    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(v_this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)) + CaptionIndexedAnimation__uget_dx(v_this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)) + CaptionIndexedAnimation__uget_dy(v_this)), l_z);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(v_this), l_graphics, ji(ji(l_x + CaptionIndexedAnimation__uget_captionDx(v_this)) + CaptionIndexedAnimation__uget_dx(v_this)), ji(ji(l_y + CaptionIndexedAnimation__uget_captionDy(v_this)) + CaptionIndexedAnimation__uget_dy(v_this)), l_z);
     if jexc != 0 {
         return 0;
     }

@@ -104,7 +104,7 @@ fn RawKeyEventHandler__m_addListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
             if jexc != 0 {
                 break;
             }
-            jm_addListener_1__hO(v_this, l_eventListenerInterface);
+            jm_addListener_1__hO__xRawKeyEventListener(v_this, l_eventListenerInterface);
             if jexc != 0 {
                 break;
             }
@@ -117,8 +117,8 @@ fn RawKeyEventHandler__m_addListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
 }
 fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    if jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
+    if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
         if jexc != 0 {
             return 0;
         }
@@ -127,8 +127,8 @@ fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(i64 v_this, i64 p_event
 }
 fn RawKeyEventHandler__m_addListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    if jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
+    if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
         if jexc != 0 {
             return 0;
         }
@@ -137,7 +137,7 @@ fn RawKeyEventHandler__m_addListener_1__pO(i64 v_this, i64 p_eventListenerInterf
 }
 fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
@@ -145,7 +145,7 @@ fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_ev
 }
 fn RawKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
@@ -163,7 +163,7 @@ fn RawKeyEventHandler__m_fireEvent_3__pIIZ(i64 v_this, i64 p_keyCode, i64 p_devi
             if jexc != 0 {
                 break;
             }
-            jm_process_4__hIIZO(v_this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
+            jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(v_this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
             if jexc != 0 {
                 break;
             }

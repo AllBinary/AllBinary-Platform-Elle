@@ -37,7 +37,7 @@ fn ARectangleFilledAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 
     l_graphics: i64 = p_graphics;
     l_unusedX: i64 = p_unusedX;
     l_unusedY: i64 = p_unusedY;
-    RectangleFilledAnimation__m_paintXY_3__hOII(v_this, l_graphics, ARectangleFilledAnimation__uget_x(v_this), ARectangleFilledAnimation__uget_y(v_this));
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(v_this, l_graphics, ARectangleFilledAnimation__uget_x(v_this), ARectangleFilledAnimation__uget_y(v_this));
     if jexc != 0 {
         return 0;
     }

@@ -45,7 +45,7 @@ fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(i64 v_this, i64 p
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(v_this, l_g);
+    jm_paint_1__hO__xGraphics(v_this, l_g);
     if jexc != 0 {
         return 0;
     }

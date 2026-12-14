@@ -119,11 +119,11 @@ fn CommandForm__m_getSourceId_0(i64 v_this) -> i64 {
 }
 fn CommandForm__m_addCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
     l_command: i64 = p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(v_this), l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(v_this), l_command);
     if jexc != 0 {
         return 0;
     }
-    Form__m_addCommand_1__hO(v_this, l_command);
+    Form__m_addCommand_1__hO__xCommand(v_this, l_command);
     if jexc != 0 {
         return 0;
     }
@@ -136,16 +136,16 @@ fn CommandForm__m_removeAllCommands_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N77903: i64 = 1;
+        v_jfirst_N78666: i64 = 1;
         while true {
-            if v_jfirst_N77903 == 0 {
+            if v_jfirst_N78666 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77903 = 0;
+            v_jfirst_N78666 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
-            Form__m_removeCommand_1__hO(v_this, jm_pop_0(CommandForm__uget_commandStack(v_this)));
+            Form__m_removeCommand_1__hO__xCommand(v_this, jm_pop_0(CommandForm__uget_commandStack(v_this)));
             if jexc != 0 {
                 break;
             }

@@ -100,14 +100,14 @@ fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI(i64 v_this, i64 p_originalSwtIma
     l_newSwtImage: i64 = p_newSwtImage;
     l_gc: i64 = p_gc;
     l_totalAngle: i64 = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(v_this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(v_this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
 }
 fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(i64 v_this, i64 p_bufferedImage, i64 p_newSwtImage, i64 p_gc, i64 p_totalAngle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newSwtImage: i64 = p_newSwtImage;
     l_gc: i64 = p_gc;
     l_totalAngle: i64 = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(v_this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(v_this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
 }
 fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(i64 v_this, i64 p_bufferedImage, i64 p_numberOfFrames, i64 p_totalAngle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
@@ -121,17 +121,17 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(i64 v_this, i64 p_bufferedIm
     l_size: i64 = jr_alen(l_bufferedImageArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N76485: i64 = 1;
+        v_jfirst_N76648: i64 = 1;
         while true {
-            if v_jfirst_N76485 == 0 {
+            if v_jfirst_N76648 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76485 = 0;
+            v_jfirst_N76648 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
             l_angle = ji(jidiv(l_totalAngle, l_size) * l_index);
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(v_this, l_bufferedImage, l_angle));
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(v_this, l_bufferedImage, l_angle));
             if jexc != 0 {
                 break;
             }
@@ -183,12 +183,12 @@ fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(i64 v_this, i64 p_bufferedIma
     l_nextBufferedImage: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N77475: i64 = 1;
+        v_jfirst_N77638: i64 = 1;
         while true {
-            if v_jfirst_N77475 == 0 {
+            if v_jfirst_N77638 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77475 = 0;
+            v_jfirst_N77638 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

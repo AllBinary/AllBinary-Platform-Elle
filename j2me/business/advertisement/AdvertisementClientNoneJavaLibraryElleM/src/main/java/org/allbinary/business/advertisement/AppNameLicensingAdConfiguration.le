@@ -13,7 +13,7 @@ fn AppNameLicensingAdConfiguration__initFields(i64 v_this) -> i64 {
     return 0;
 }
 fn AppNameLicensingAdConfiguration__init_0(i64 v_this) -> i64 {
-    AdConfiguration__init_1(v_this, jr_arrayOfStack(jk_bp0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) && jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) && jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
+    AdConfiguration__init_1(v_this, jr_arrayOfStack(jk_bp0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) + jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) + jk_bp(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))));
     if jexc != 0 {
         return 0;
     }

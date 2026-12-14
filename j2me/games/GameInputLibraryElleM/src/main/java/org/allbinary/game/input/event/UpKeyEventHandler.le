@@ -29,7 +29,7 @@ fn UpKeyEventHandler__clinit() -> i64 {
     UpKeyEventHandler__sinit = 1;
     UpKeyEventHandlerBase__clinit();
     UpKeyEventHandler__sv_instance = UpKeyEventHandler__new_0();
-    UpKeyEventHandler__sv_instanceArray = jr_arrayOfStack(jk_bp0(UpKeyEventHandlerBase__new_0()) && jk_bp(UpKeyEventHandlerBase__new_0()) && jk_bp(UpKeyEventHandlerBase__new_0()) && jk_bp(UpKeyEventHandlerBase__new_0()) && jk_bp(UpKeyEventHandlerBase__new_0()) && jk_bp(UpKeyEventHandlerBase__new_0()));
+    UpKeyEventHandler__sv_instanceArray = jr_arrayOfStack(jk_bp0(UpKeyEventHandlerBase__new_0()) + jk_bp(UpKeyEventHandlerBase__new_0()) + jk_bp(UpKeyEventHandlerBase__new_0()) + jk_bp(UpKeyEventHandlerBase__new_0()) + jk_bp(UpKeyEventHandlerBase__new_0()) + jk_bp(UpKeyEventHandlerBase__new_0()));
     return 0;
 }
 fn UpKeyEventHandler__initFields(i64 v_this) -> i64 {
@@ -101,7 +101,7 @@ fn UpKeyEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
 }
 fn UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(v_this, l_eventListenerInterface);
+    UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(v_this, l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
@@ -116,7 +116,7 @@ fn UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eve
             if jt(l_index >= 0) == 0 {
                 break;
             }
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 {
                 break;
             }
@@ -129,7 +129,7 @@ fn UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eve
 }
 fn UpKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
-    UpKeyEventHandlerBase__m_removeListener_1__hO(v_this, l_eventListenerInterface);
+    UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(v_this, l_eventListenerInterface);
     if jexc != 0 {
         return 0;
     }
@@ -144,7 +144,7 @@ fn UpKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInte
             if jt(l_index >= 0) == 0 {
                 break;
             }
-            jm_removeListener_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if jexc != 0 {
                 break;
             }

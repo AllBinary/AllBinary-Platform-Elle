@@ -41,7 +41,7 @@ fn BasicPaintablesCanvas__new_4(i64 p_cmdListener, i64 p_name, i64 p_allBinaryGa
 }
 fn BasicPaintablesCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -51,16 +51,16 @@ fn BasicPaintablesCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(v_this)) - 1);
-        v_jfirst_N78999: i64 = 1;
+        v_jfirst_N79104: i64 = 1;
         while true {
-            if v_jfirst_N78999 == 0 {
+            if v_jfirst_N79104 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N78999 = 0;
+            v_jfirst_N79104 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
-            jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(v_this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(v_this), l_index), l_graphics);
             if jexc != 0 {
                 break;
             }
@@ -69,7 +69,7 @@ fn BasicPaintablesCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(v_this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(v_this, l_graphics);
     if jexc != 0 {
         return 0;
     }

@@ -56,7 +56,7 @@ fn CountedLayerInterfaceFactoryPart__init_2(i64 v_this, i64 p_total, i64 p_count
     if jexc != 0 {
         return 0;
     }
-    jm_init_2__hIO(v_this, l_total, l_countedPickedUpLayerInterfaceFactory);
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(v_this, l_total, l_countedPickedUpLayerInterfaceFactory);
     if jexc != 0 {
         return 0;
     }
@@ -90,7 +90,7 @@ fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(i64 v_this, i64 p
 fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(i64 v_this, i64 p_total, i64 p_countedPickedUpLayerInterfaceFactory) -> i64 {
     l_total: i64 = p_total;
     l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(v_this, l_countedPickedUpLayerInterfaceFactory);
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(v_this, l_countedPickedUpLayerInterfaceFactory);
     if jexc != 0 {
         return 0;
     }
@@ -107,7 +107,7 @@ fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(i64 v_this, i64 p_ha
         if jexc != 0 {
             return 0;
         }
-        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(v_this), l_hashtable, l_x, l_y, l_z);
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(v_this), l_hashtable, l_x, l_y, l_z);
     } else {
         jthrow(Exception__new_1(jr_str(jr_lit("No more left. Could use a listener to automatically remove"))));
         if jexc != 0 {
@@ -131,7 +131,7 @@ fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(i64 v_this, i64 p_total) -
 }
 fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

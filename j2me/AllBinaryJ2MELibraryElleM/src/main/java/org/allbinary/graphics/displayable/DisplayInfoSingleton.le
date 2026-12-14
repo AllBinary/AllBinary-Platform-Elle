@@ -404,7 +404,7 @@ fn DisplayInfoSingleton__m_add_1__pS(i64 v_this, i64 p_reason) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(v_this), jm_toStringAppend_1__hO(v_this, l_stringMaker), v_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(v_this));
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(v_this), jm_toStringAppend_1__hO__xStringMaker(v_this, l_stringMaker), v_this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(v_this));
     if jexc != 0 {
         return 0;
     }
@@ -643,7 +643,7 @@ fn DisplayInfoSingleton__m_toString_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    return jm_toStringAppend_1__hO(v_this, l_stringBuffer);
+    return jm_toStringAppend_1__hO__xStringMaker(v_this, l_stringBuffer);
 }
 fn DisplayInfoSingleton__m_toStringAppend_1__pO(i64 v_this, i64 p_stringBuffer) -> i64 {
     l_stringBuffer: i64 = p_stringBuffer;

@@ -54,7 +54,7 @@ fn MineLayer__m_initXYZ_3__pIII(i64 v_this, i64 p_x, i64 p_y, i64 p_z) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(v_this), v_this);
+    jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(v_this), v_this);
     if jexc != 0 {
         return 0;
     }

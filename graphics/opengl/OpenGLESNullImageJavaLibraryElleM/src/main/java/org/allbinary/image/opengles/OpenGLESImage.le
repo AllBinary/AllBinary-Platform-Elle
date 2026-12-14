@@ -71,7 +71,7 @@ fn OpenGLESImage__init_3(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_tex
         return 0;
     }
     OpenGLESImage__initFields(v_this);
-    OpenGLESImage__uset_openGLBitmap(v_this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+    OpenGLESImage__uset_openGLBitmap(v_this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image));
     if jexc != 0 {
         return 0;
     }

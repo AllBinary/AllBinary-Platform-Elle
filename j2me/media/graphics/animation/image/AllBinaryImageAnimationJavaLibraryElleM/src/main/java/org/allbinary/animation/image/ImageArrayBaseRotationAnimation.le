@@ -172,12 +172,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(i64 v_this) -> i64 {
     l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N75155: i64 = 1;
+        v_jfirst_N75182: i64 = 1;
         while true {
-            if v_jfirst_N75155 == 0 {
+            if v_jfirst_N75182 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75155 = 0;
+            v_jfirst_N75182 = 0;
             if jt(l_index < l_size2) == 0 {
                 break;
             }
@@ -193,12 +193,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(i64 v_this) -> i64 {
     l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N75324: i64 = 1;
+        v_jfirst_N75351: i64 = 1;
         while true {
-            if v_jfirst_N75324 == 0 {
+            if v_jfirst_N75351 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N75324 = 0;
+            v_jfirst_N75351 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }
@@ -225,12 +225,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(i64 v_this) -> i64 {
     l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N75613: i64 = 1;
+        v_jfirst_N75640: i64 = 1;
         while true {
-            if v_jfirst_N75613 == 0 {
+            if v_jfirst_N75640 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75613 = 0;
+            v_jfirst_N75640 = 0;
             if jt(l_index < l_size2) == 0 {
                 break;
             }
@@ -246,12 +246,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(i64 v_this) -> i64 {
     l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N75782: i64 = 1;
+        v_jfirst_N75809: i64 = 1;
         while true {
-            if v_jfirst_N75782 == 0 {
+            if v_jfirst_N75809 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N75782 = 0;
+            v_jfirst_N75809 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }

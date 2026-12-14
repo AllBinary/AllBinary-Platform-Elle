@@ -26,11 +26,11 @@ fn Line__init_2(i64 v_this, i64 p_p1, i64 p_p2) -> i64 {
         return 0;
     }
     Line__uset_p2(v_this, Line__uget_p1(v_this));
-    jm_setP1_1__hO(v_this, l_p1);
+    jm_setP1_1__hO__xGPoint(v_this, l_p1);
     if jexc != 0 {
         return 0;
     }
-    jm_setP2_1__hO(v_this, l_p2);
+    jm_setP2_1__hO__xGPoint(v_this, l_p2);
     if jexc != 0 {
         return 0;
     }

@@ -104,16 +104,16 @@ fn AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(i64 v_this, 
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N74391: i64 = 1;
+        v_jfirst_N74418: i64 = 1;
         while true {
-            if v_jfirst_N74391 == 0 {
+            if v_jfirst_N74418 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N74391 = 0;
+            v_jfirst_N74418 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
-            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(v_this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(v_this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(v_this))));
+            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(v_this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(v_this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(v_this))));
             if jexc != 0 {
                 break;
             }

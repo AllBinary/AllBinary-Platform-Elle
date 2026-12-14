@@ -54,7 +54,7 @@ fn BasicGroupFactory__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(v_this, jr_arrayOfStack(jk_bp0(BasicGroupFactory__uget_ENEMY(v_this)) && jk_bp(BasicGroupFactory__uget_ENEMY_ON_LEVEL(v_this))));
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(v_this, jr_arrayOfStack(jk_bp0(BasicGroupFactory__uget_ENEMY(v_this)) + jk_bp(BasicGroupFactory__uget_ENEMY_ON_LEVEL(v_this))));
     if jexc != 0 {
         return 0;
     }

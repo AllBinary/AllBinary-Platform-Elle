@@ -183,7 +183,7 @@ fn StartCanvas__init_7(i64 v_this, i64 p_abeClientInformation, i64 p_commandList
     }
     StartCanvas__uset_overlayPaintable(v_this, l_overlayPaintable);
     StartCanvas__uset_highScoresFactoryInterface(v_this, l_highScoresFactoryInterface);
-    jm_setDefaultPaintableInterface_1__hO(v_this, l_paintable);
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(v_this, l_paintable);
     if jexc != 0 {
         return 0;
     }
@@ -242,7 +242,7 @@ fn StartCanvas__m_onDisplayChangeEvent_1__pO(i64 v_this, i64 p_displayChangeEven
             if jexc != 0 {
                 break;
             }
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType);
             if jexc != 0 {
                 break;
             }
@@ -272,7 +272,7 @@ fn StartCanvas__m_getCustomCommands_0(i64 v_this) -> i64 {
         return 0;
     }
     if jt(J2MEUtil__s_isHTML_0()) {
-        l_commandArray: i64 = jr_arrayOfStack(jk_bp0(jgetf_START_COMMAND(l_gameCommandsFactory)) && jk_bp(jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())) && jk_bp(GameInputMappingCanvas__sget_DISPLAY()) && jk_bp(jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)));
+        l_commandArray: i64 = jr_arrayOfStack(jk_bp0(jgetf_START_COMMAND(l_gameCommandsFactory)) + jk_bp(jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())) + jk_bp(GameInputMappingCanvas__sget_DISPLAY()) + jk_bp(jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)));
         if jexc != 0 {
             return 0;
         }
@@ -295,7 +295,7 @@ fn StartCanvas__m_getCustomCommands_0(i64 v_this) -> i64 {
             if jexc != 0 {
                 return 0;
             }
-            if jt(jt(jm_size_0(l_list) > 0) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))) {
+            if jt(jt(jm_size_0(l_list) > 0) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))) {
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory));
                 if jexc != 0 {
                     return 0;
@@ -364,16 +364,16 @@ fn StartCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     l_size: i64 = jr_alen(l_commandArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N100178: i64 = 1;
+        v_jfirst_N100746: i64 = 1;
         while true {
-            if v_jfirst_N100178 == 0 {
+            if v_jfirst_N100746 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N100178 = 0;
+            v_jfirst_N100746 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
-            jm_addCommand_1__hO(v_this, jr_aget(l_commandArray, l_index));
+            jm_addCommand_1__hO__xCommand(v_this, jr_aget(l_commandArray, l_index));
             if jexc != 0 {
                 break;
             }
@@ -386,7 +386,7 @@ fn StartCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -512,7 +512,7 @@ fn StartCanvas__m_addGameKeyEvent_2__pIZ(i64 v_this, i64 p_keyCode, i64 p_repeat
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
@@ -550,7 +550,7 @@ fn StartCanvas__m_removeGameKeyEvent_2__pIZ(i64 v_this, i64 p_keyCode, i64 p_rep
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
@@ -640,27 +640,27 @@ fn StartCanvas__m_setHighScoreSubmitted_1__pZ(i64 v_this, i64 p_isNotUsed) -> i6
 }
 fn StartCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_paint_1__hO(StartCanvas__uget_paintableInterface(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(v_this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(v_this), l_graphics, 0, 0);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(StartCanvas__uget_overlayPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(StartCanvas__uget_progressPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
@@ -668,11 +668,11 @@ fn StartCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
 }
 fn StartCanvas__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(v_this), l_graphics);
+    jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(v_this), l_graphics, 0, 0, 0);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(v_this), l_graphics, 0, 0, 0);
     if jexc != 0 {
         return 0;
     }
@@ -700,7 +700,7 @@ fn StartCanvas__m_demoStateChange_0(i64 v_this) -> i64 {
             if jt(l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()) {
                 l_newState = 0;
             } else {
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(v_this), l_highScores);
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(v_this), l_highScores);
                 if jexc != 0 {
                     return 0;
                 }

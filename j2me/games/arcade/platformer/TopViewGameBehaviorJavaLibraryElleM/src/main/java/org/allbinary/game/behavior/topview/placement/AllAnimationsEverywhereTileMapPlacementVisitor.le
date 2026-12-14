@@ -38,23 +38,23 @@ fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(i64 v_this, i6
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N67621: i64 = 1;
+        v_jfirst_N67648: i64 = 1;
         while true {
-            if v_jfirst_N67621 == 0 {
+            if v_jfirst_N67648 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67621 = 0;
+            v_jfirst_N67648 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N67629: i64 = 1;
+                v_jfirst_N67656: i64 = 1;
                 while true {
-                    if v_jfirst_N67629 == 0 {
+                    if v_jfirst_N67656 == 0 {
                         l_index2 = ji(l_index2 + 7);
                     }
-                    v_jfirst_N67629 = 0;
+                    v_jfirst_N67656 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }

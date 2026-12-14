@@ -38,6 +38,6 @@ fn ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(i64 v_this, i64 p_g
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
-    return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(v_this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(v_this), l_graphics, l_index, l_item, l_dx, l_dy);
 }
 

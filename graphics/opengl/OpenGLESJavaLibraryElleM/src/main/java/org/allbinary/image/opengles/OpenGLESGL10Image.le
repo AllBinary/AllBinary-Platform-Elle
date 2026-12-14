@@ -91,7 +91,7 @@ fn OpenGLESGL10Image__m_initVertices_0(i64 v_this) -> i64 {
 fn OpenGLESGL10Image__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
     l_gl: i64 = p_gl;
     l_gl10: i64 = l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(v_this, l_gl10)) {
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(v_this, l_gl10)) {
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(v_this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, v_this, 0, 1);
         if jexc != 0 {
             return 0;
@@ -118,7 +118,7 @@ fn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(i64 v_this, i64 p_gl, i64 p_vie
     l_x: i64 = p_x;
     l_y: i64 = p_y;
     l_z: i64 = p_z;
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
     if jexc != 0 {
         return 0;
     }
@@ -129,7 +129,7 @@ fn OpenGLESGL10Image__m_draw_4__pOIII(i64 v_this, i64 p_gl, i64 p_x, i64 p_y, i6
     l_x: i64 = p_x;
     l_y: i64 = p_y;
     l_z: i64 = p_z;
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_x, l_y, l_z);
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(v_this), l_gl, l_x, l_y, l_z);
     if jexc != 0 {
         return 0;
     }
@@ -162,7 +162,7 @@ fn OpenGLESGL10Image_1__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(v_this, jr_arrayOfStack(jk_bp0(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0))) && jk_bp(jd(jk_dbits(0)))));
+    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(v_this, jr_arrayOfStack(jk_bp0(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0))) + jk_bp(jd(jk_dbits(0)))));
     if jexc != 0 {
         return 0;
     }
@@ -284,11 +284,11 @@ fn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(i64 v_this, i64 p_gl, i64 p_v
     if jexc != 0 {
         return 0;
     }
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
     if jexc != 0 {
         return 0;
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
     if jexc != 0 {
         return 0;
     }
@@ -436,11 +436,11 @@ fn OpenGLESGL10Image_1__m_draw_4__pOIII(i64 v_this, i64 p_gl, i64 p_x, i64 p_y, 
         return 0;
     }
     l_imageProcessor: i64 = OpenGLESGL10Image_1__uget_imageProcessor(v_this);
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
     if jexc != 0 {
         return 0;
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(v_this)));
     if jexc != 0 {
         return 0;
     }

@@ -44,7 +44,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
     if jexc != 0 {
         return 0;
     }
-    l_size: i64 = jm_getSize_1__hO(l_vectorUtil, l_vector);
+    l_size: i64 = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
     if jexc != 0 {
         return 0;
     }
@@ -68,21 +68,21 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
     l_command: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N73682: i64 = 1;
+        v_jfirst_N73899: i64 = 1;
         while true {
-            if v_jfirst_N73682 == 0 {
+            if v_jfirst_N73899 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73682 = 0;
+            v_jfirst_N73899 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
             if jexc != 0 {
                 break;
             }
             if jt(jm_getPriority_0(l_command) < l_priorityLimit) {
-                l_aBoolean: i64 = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(v_this), l_command);
+                l_aBoolean: i64 = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(v_this), l_command);
                 if jexc != 0 {
                     break;
                 }
@@ -91,7 +91,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
                     if jexc != 0 {
                         break;
                     }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(v_this), l_textItem);
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(v_this), l_textItem);
                     if jexc != 0 {
                         break;
                     }
@@ -109,12 +109,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
     l_size2: i64 = jr_alen(l_textItemArray);
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N74217: i64 = 1;
+        v_jfirst_N74434: i64 = 1;
         while true {
-            if v_jfirst_N74217 == 0 {
+            if v_jfirst_N74434 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N74217 = 0;
+            v_jfirst_N74434 = 0;
             if jt(l_index_d1 < l_size2) == 0 {
                 break;
             }

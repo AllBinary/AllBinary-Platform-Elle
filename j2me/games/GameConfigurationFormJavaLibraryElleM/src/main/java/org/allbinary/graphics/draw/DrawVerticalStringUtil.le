@@ -243,7 +243,7 @@ fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(i64 v_this, i64 p_graph
                             l_currentLength = l_linePortion;
                         }
                     }
-                    jm_drawCenterString_6__hOSIIII(v_this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + ji(ji(l_index + jr_postinc(&l_extraLines)) * DrawVerticalStringUtil__uget_charHeight(v_this))));
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(v_this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji(l_y + ji(ji(l_index + jr_postinc(&l_extraLines)) * DrawVerticalStringUtil__uget_charHeight(v_this))));
                     if jexc != 0 {
                         break;
                     }

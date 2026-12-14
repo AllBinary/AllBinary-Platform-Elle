@@ -88,7 +88,7 @@ fn HighScoresHelper2__m_selectHighScores_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setSelectedHighScores_1__hO(v_this, l_highScores);
+    jm_setSelectedHighScores_1__hO__xHighScores(v_this, l_highScores);
     if jexc != 0 {
         return 0;
     }

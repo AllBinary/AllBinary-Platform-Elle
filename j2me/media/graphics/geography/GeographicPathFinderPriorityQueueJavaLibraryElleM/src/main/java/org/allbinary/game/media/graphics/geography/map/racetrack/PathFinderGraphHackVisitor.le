@@ -37,15 +37,15 @@ fn PathFinderGraphHackVisitor__m_visit_3__pOOO(i64 v_this, i64 p_graph, i64 p_st
     l_graph: i64 = p_graph;
     l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
     l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
-    jm_fixStart_2__hOO(v_this, l_graph, l_startPathFindingNodeList);
+    jm_fixStart_2__hOO__xAny_BasicArrayList(v_this, l_graph, l_startPathFindingNodeList);
     if jexc != 0 {
         return 0;
     }
-    jm_fixEnd_2__hOO(v_this, l_graph, l_endPathFindingNodeList);
+    jm_fixEnd_2__hOO__xAny_BasicArrayList(v_this, l_graph, l_endPathFindingNodeList);
     if jexc != 0 {
         return 0;
     }
-    jm_fixOverPassEdges_1__hO(v_this, l_graph);
+    jm_fixOverPassEdges_1__hO__xAny(v_this, l_graph);
     if jexc != 0 {
         return 0;
     }

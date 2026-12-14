@@ -45,7 +45,7 @@ fn PaintableComposite__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
             if jt(l_index >= 0) == 0 {
                 break;
             }
-            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
             if jexc != 0 {
                 break;
             }
@@ -69,7 +69,7 @@ fn PaintableComposite__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
             if jt(l_index >= 0) == 0 {
                 break;
             }
-            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
+            jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(v_this), l_index), l_graphics);
             if jexc != 0 {
                 break;
             }

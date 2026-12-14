@@ -22,19 +22,19 @@ fn PrimitiveLongSingleton__clinit() -> i64 {
     return 0;
 }
 fn PrimitiveLongSingleton__initFields(i64 v_this) -> i64 {
-    PrimitiveLongSingleton__uset_UNK(v_this, jr_arrayOfStack(jk_bp0(85) && jk_bp(110) && jk_bp(107)));
+    PrimitiveLongSingleton__uset_UNK(v_this, jr_arrayOfStack(jk_bp0(85) + jk_bp(110) + jk_bp(107)));
     if jexc != 0 {
         return 0;
     }
-    PrimitiveLongSingleton__uset_NUMBER_ARRAY(v_this, jr_arrayOfStack(jk_bp0(0) && jk_bp(1) && jk_bp(2) && jk_bp(3) && jk_bp(4) && jk_bp(5) && jk_bp(6) && jk_bp(7) && jk_bp(8) && jk_bp(9)));
+    PrimitiveLongSingleton__uset_NUMBER_ARRAY(v_this, jr_arrayOfStack(jk_bp0(0) + jk_bp(1) + jk_bp(2) + jk_bp(3) + jk_bp(4) + jk_bp(5) + jk_bp(6) + jk_bp(7) + jk_bp(8) + jk_bp(9)));
     if jexc != 0 {
         return 0;
     }
-    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAY(v_this, jr_arrayOfStack(jk_bp0(48) && jk_bp(49) && jk_bp(50) && jk_bp(51) && jk_bp(52) && jk_bp(53) && jk_bp(54) && jk_bp(55) && jk_bp(56) && jk_bp(57)));
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAY(v_this, jr_arrayOfStack(jk_bp0(48) + jk_bp(49) + jk_bp(50) + jk_bp(51) + jk_bp(52) + jk_bp(53) + jk_bp(54) + jk_bp(55) + jk_bp(56) + jk_bp(57)));
     if jexc != 0 {
         return 0;
     }
-    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAYS(v_this, jr_arrayOfStack(jk_bp0(jr_arrayOfStack(jk_bp0(48))) && jk_bp(jr_arrayOfStack(jk_bp0(49))) && jk_bp(jr_arrayOfStack(jk_bp0(50))) && jk_bp(jr_arrayOfStack(jk_bp0(51))) && jk_bp(jr_arrayOfStack(jk_bp0(52))) && jk_bp(jr_arrayOfStack(jk_bp0(53))) && jk_bp(jr_arrayOfStack(jk_bp0(54))) && jk_bp(jr_arrayOfStack(jk_bp0(55))) && jk_bp(jr_arrayOfStack(jk_bp0(56))) && jk_bp(jr_arrayOfStack(jk_bp0(57)))));
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAYS(v_this, jr_arrayOfStack(jk_bp0(jr_arrayOfStack(jk_bp0(48))) + jk_bp(jr_arrayOfStack(jk_bp0(49))) + jk_bp(jr_arrayOfStack(jk_bp0(50))) + jk_bp(jr_arrayOfStack(jk_bp0(51))) + jk_bp(jr_arrayOfStack(jk_bp0(52))) + jk_bp(jr_arrayOfStack(jk_bp0(53))) + jk_bp(jr_arrayOfStack(jk_bp0(54))) + jk_bp(jr_arrayOfStack(jk_bp0(55))) + jk_bp(jr_arrayOfStack(jk_bp0(56))) + jk_bp(jr_arrayOfStack(jk_bp0(57)))));
     if jexc != 0 {
         return 0;
     }

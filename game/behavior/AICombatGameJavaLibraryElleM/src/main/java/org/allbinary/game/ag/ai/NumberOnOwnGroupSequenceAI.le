@@ -46,7 +46,7 @@ fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLaye
         return 0;
     }
     if jt(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(v_this)) > l_index) {
-        l_size: i64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
+        l_size: i64 = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
         if jexc != 0 {
             return 0;
         }
@@ -57,7 +57,7 @@ fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLaye
             }
         }
     }
-    SequenceAI__m_processAI_1__hO(v_this, l_allBinaryLayerManager);
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(v_this, l_allBinaryLayerManager);
     if jexc != 0 {
         return 0;
     }

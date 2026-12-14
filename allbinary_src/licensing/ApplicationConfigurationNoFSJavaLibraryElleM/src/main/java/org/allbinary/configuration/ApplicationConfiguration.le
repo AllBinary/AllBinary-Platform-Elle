@@ -118,7 +118,7 @@ fn ApplicationConfiguration__m_update_1__pO(i64 v_this, i64 p_gameFeature) -> i6
         if jexc != 0 {
             return 0;
         }
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if jt(jnot(jm_isFullscreen_0(v_this))) {
                 jm_setFullscreen_1__hZ(v_this, 1);
                 if jexc != 0 {

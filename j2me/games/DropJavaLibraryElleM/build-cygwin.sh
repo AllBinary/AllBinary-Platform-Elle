@@ -16,10 +16,18 @@
 # - gcc compiles the C part (allbinary_elle.c), ellec (acquitelol/elle, built in WSL Ubuntu with Rust nightly, QBE backend)
 #   compiles the program (an undefined variable or function, a wrong argument count, a syntax error fail; QBE checks its
 #   IR) and links it with the C object and libm (an undefined function fails),
-# - the program runs: every static initializer (an exception nothing caught or a runtime error fails). Tier 3 (-clinits):
-#   every static initializer of the program runs in class order; one that leaves a Java exception is reported ("Elle static
-#   initializer X left exception E") and reset, and the final "Elle static initializers run: N (K left an exception)" line
-#   is required (ellec.log); a gcc/ellec error, a runtime error or a nonzero exit (System.exit) fails.
+# - the program runs: every static initializer in class order; one that leaves a Java exception is reported ("Elle static
+#   initializer X left exception E") and reset, the run goes on.
+# - Elle integration s1 (2026-12-14, Kit s1 / Hare s1 / Never s1 / Sunder s1 / ASM / C3 / Teal check standard): the
+#   generator prints "Elle static initializers to run: N" and a key line with a random key per generation; the last two
+#   non-empty lines of the run (CR stripped, copied back by elle_wsl_check.sh) must be exactly that key line and "Elle
+#   static initializers run: N (K left an exception)" with K = the exception reports printed (a fake count line printed by
+#   converted code, a crash, a timeout, a nonzero exit or System.exit in an initializer fails). The generator's exit
+#   status is checked, no retries, no sed/awk.
+# - Elle integration s1 (Kit s1 / Hare s1 large-program precedent): a program over ElleProgramGenerator's split size (8 MB,
+#   ELLE_SPLIT_BYTES / ELLE_PART_BYTES override) is written as the run program (main and what it reaches: compiled, linked
+#   and run as above) + check parts jcheckN.le (every other function with the external fn declarations it needs, ellec -c),
+#   N in jcheck.count; the WSL half compiles every part first, a failing part fails the module.
 # gcc, ellec and the program run in WSL (wsl.exe -d Ubuntu-26.04, elle_wsl_check.sh); the generator runs here (Windows
 # Java).
 # This project's sources are written to <output>/src.
@@ -41,7 +49,8 @@ read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/elle/ElleProgramGenerator.java"
-wsl_check="/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/elle/elle_wsl_check.sh"
+# ELLE_WSL_CHECK: another WSL half (a WSL path; the probes of a new check use it), else the live one
+wsl_check="${ELLE_WSL_CHECK:-/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/elle/elle_wsl_check.sh}"
 wsl="/cygdrive/c/Windows/System32/wsl.exe"
 distribution="${ELLE_WSL_DISTRIBUTION:-Ubuntu-26.04}"
 
@@ -119,23 +128,71 @@ if [ -d "$dependency_dir/modules" ]; then
 fi
 folders+=("$(cygpath -m "$source_dir")")
 
-generated="$(java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.le")" -clinits "${folders[@]}")" || { echo "$generated"; exit 1; }
+# Elle integration s1 (Kit s1 / Hare s1 / Never s1 / Sunder s1 / ASM s1 / C3 / Teal check standard): the generator's exit
+# status is its own (not a pipe stage's), its output CR-stripped; it prints "Elle static initializers to run: N" and "Elle
+# static initializers key: R" (R random per generation)
+: > "$object_dir/generator.out"
+java -Xmx2g "$generator" "-program=$(cygpath -m "$object_dir/jprogram.le")" -clinits "${folders[@]}" > "$object_dir/generator.out" 2>&1
+generator_status=$?
+generated="$(tr -d '\r' < "$object_dir/generator.out")"
+if [ "$generator_status" != "0" ]; then
+    echo "$generated" | tail -40
+    echo "Elle generator failed: exit $generator_status"
+    echo "Elle build failed: $artifact" >&2
+    exit 1
+fi
 echo "$generated" | grep -v '^Elle program: same name interface'
+to_run="$(echo "$generated" | grep -E '^Elle static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$')"
+key_line="$(echo "$generated" | grep -E '^Elle static initializers key: [0-9a-f]+$' | head -1)"
+if [ -z "$to_run" ] || [ -z "$key_line" ]; then
+    echo "Elle generator printed no to-run/key line"
+    echo "Elle build failed: $artifact" >&2
+    exit 1
+fi
 cp "$runtime_dir/allbinary_elle.c" "$object_dir/allbinary_elle.c"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.le" | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" "$object_dir/jprogram.le" | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 
 # gcc, ellec and the run in WSL: the object dir as a WSL path (G:/x -> /mnt/g/x)
 windows_object_dir="$(cygpath -m "$object_dir")"
 drive="$(echo "${windows_object_dir:0:1}" | tr 'A-Z' 'a-z')"
 wsl_object_dir="/mnt/$drive${windows_object_dir:2}"
+# ELLE_RUN_TIMEOUT / ELLE_COMPILE_TIMEOUT (seconds, defaults 300 / 900 in the WSL half) reach WSL through WSLENV when set
+if [ -n "${ELLE_RUN_TIMEOUT:-}" ]; then
+    export WSLENV="ELLE_RUN_TIMEOUT/u${WSLENV:+:$WSLENV}"
+fi
+if [ -n "${ELLE_COMPILE_TIMEOUT:-}" ]; then
+    export WSLENV="ELLE_COMPILE_TIMEOUT/u${WSLENV:+:$WSLENV}"
+fi
+# The run output the WSL half copies back (emptied first: an old one never counts)
+: > "$object_dir/run.out"
 # A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build
-timeout "${ELLE_WSL_TIMEOUT:-900}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+timeout -k 30 "${ELLE_WSL_TIMEOUT:-1800}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
 status=$?
-tr -d '\000' < "$object_dir/wsl.out" | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
+tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0
 if [ "$status" != "0" ]; then
     errors=$((errors + 1))
+else
+    # The last two non-empty run lines (CR stripped) must be exactly this generation's key line and
+    # "Elle static initializers run: N (K left an exception)" with the generator's N and K = the exception reports printed
+    tr -d '\r' < "$object_dir/run.out" | grep -v -E '^[[:space:]]*$' > "$object_dir/run.lines"
+    reports="$(grep -c -E '^Elle static initializer .* left exception ' "$object_dir/run.lines")"
+    last_line="$(tail -1 "$object_dir/run.lines")"
+    before_last="$(tail -2 "$object_dir/run.lines" | head -1)"
+    expected="Elle static initializers run: $to_run ($reports left an exception)"
+    if [ "$(wc -l < "$object_dir/run.lines")" -lt 2 ]; then
+        echo "Elle the run printed fewer than two lines"
+        errors=$((errors + 1))
+    elif [ "$last_line" != "$expected" ]; then
+        echo "Elle the last run line is not \"$expected\": \"$last_line\""
+        errors=$((errors + 1))
+    elif [ "$before_last" != "$key_line" ]; then
+        echo "Elle the line before the count line is not this build's key line: \"$before_last\""
+        errors=$((errors + 1))
+    else
+        echo "Elle run checked: $to_run static initializers, $reports left an exception, key line ok"
+    fi
 fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have, or a function defined twice: the module fails, so the dependency is
@@ -146,7 +203,7 @@ if [ "$errors" = "0" ]; then
     echo "Elle compiled: $artifact"
     exit 0
 fi
-echo "Elle errors: $errors (gcc/ellec/run exit $status)"
+echo "Elle errors: $errors (gcc/ellec/run exit $status, generator findings $stubbed)"
 echo "Elle build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1

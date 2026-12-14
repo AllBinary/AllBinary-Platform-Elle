@@ -32,7 +32,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_hashtable, i64 
     l_hashtable: i64 = p_hashtable;
     l_ownerLayerInterface: i64 = p_ownerLayerInterface;
     l_gameInput: i64 = p_gameInput;
-    l_visitor: i64 = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    l_visitor: i64 = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
     if jexc != 0 {
         return 0;
     }
@@ -42,7 +42,7 @@ fn BasicRandomAIFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_hashtable, i64 
             return 0;
         }
     }
-    l_inputProbability: i64 = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+    l_inputProbability: i64 = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
     if jexc != 0 {
         return 0;
     }

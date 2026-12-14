@@ -77,7 +77,7 @@ fn HighScoresPaintable__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
 }
 fn HighScoresPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

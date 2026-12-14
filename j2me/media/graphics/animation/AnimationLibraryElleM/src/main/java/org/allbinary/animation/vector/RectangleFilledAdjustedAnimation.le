@@ -26,7 +26,7 @@ fn RectangleFilledAdjustedAnimation__init_5(i64 v_this, i64 p_width, i64 p_heigh
     RectangleFilledAdjustedAnimation__initFields(v_this);
     RectangleFilledAdjustedAnimation__uset_offsetX(v_this, l_offsetX);
     RectangleFilledAdjustedAnimation__uset_offsetY(v_this, l_offsetY);
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }
@@ -52,7 +52,7 @@ fn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphic
     if jexc != 0 {
         return 0;
     }
-    RectangleFilledAnimation__m_paintXY_3__hOII(v_this, l_graphics, ji(l_x + RectangleFilledAdjustedAnimation__uget_offsetX(v_this)), ji(l_y + RectangleFilledAdjustedAnimation__uget_offsetY(v_this)));
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(v_this, l_graphics, ji(l_x + RectangleFilledAdjustedAnimation__uget_offsetX(v_this)), ji(l_y + RectangleFilledAdjustedAnimation__uget_offsetY(v_this)));
     if jexc != 0 {
         return 0;
     }
@@ -73,7 +73,7 @@ fn RectangleFilledAdjustedAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
 }
 fn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(v_this, l_basicColor);
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

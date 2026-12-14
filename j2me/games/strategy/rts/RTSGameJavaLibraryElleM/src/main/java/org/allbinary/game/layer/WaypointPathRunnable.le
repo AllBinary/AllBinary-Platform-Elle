@@ -54,7 +54,7 @@ fn WaypointPathRunnable__m_run_0(i64 v_this) -> i64 {
                 break;
             }
         }
-        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(v_this))), l_geographicMapCellPosition));
+        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(v_this))), l_geographicMapCellPosition));
         if jexc != 0 {
             break;
         }

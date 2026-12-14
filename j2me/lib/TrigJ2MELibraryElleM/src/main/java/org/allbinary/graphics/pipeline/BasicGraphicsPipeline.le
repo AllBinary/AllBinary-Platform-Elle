@@ -81,7 +81,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i6
                     break;
                 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if jexc != 0 {
                     break;
                 }
@@ -163,12 +163,12 @@ fn BasicGraphicsPipeline__m_rotate_1__pI(i64 v_this, i64 p_angle) -> i64 {
                 if jexc != 0 {
                     break;
                 }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if jexc != 0 {
                     break;
                 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if jexc != 0 {
                     break;
                 }
@@ -231,12 +231,12 @@ fn BasicGraphicsPipeline__m_mirror_1__pI(i64 v_this, i64 p_width) -> i64 {
                 if jexc != 0 {
                     break;
                 }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if jexc != 0 {
                     break;
                 }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if jexc != 0 {
                     break;
                 }

@@ -112,12 +112,12 @@ fn HighScoreUtil__m_saveHighScore_0(i64 v_this) -> i64 {
     l_highScoresAsString: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N80081: i64 = 1;
+        v_jfirst_N80167: i64 = 1;
         while true {
-            if v_jfirst_N80081 == 0 {
+            if v_jfirst_N80167 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N80081 = 0;
+            v_jfirst_N80167 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

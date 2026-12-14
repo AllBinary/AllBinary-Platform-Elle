@@ -55,7 +55,7 @@ fn DisposalUtil__m_disposeImage_1__pO(i64 v_this, i64 p_image) -> i64 {
     }
     if jt(jm_isMutable_0(l_image)) {
         l_mutableImage: i64 = l_image;
-        jm_disposeResource_1__hO(v_this, jm_getImage_0(l_mutableImage));
+        jm_disposeResource_1__hO__xResource(v_this, jm_getImage_0(l_mutableImage));
         if jexc != 0 {
             return 0;
         }

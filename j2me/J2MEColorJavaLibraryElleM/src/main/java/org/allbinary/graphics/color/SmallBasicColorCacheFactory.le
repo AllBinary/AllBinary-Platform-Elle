@@ -101,7 +101,7 @@ fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(i64 v_this, i64 p_colorAs
     if jexc != 0 {
         return 0;
     }
-    jm_add_1__hO(v_this, l_basicColor);
+    jm_add_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

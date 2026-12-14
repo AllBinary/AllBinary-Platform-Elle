@@ -95,7 +95,7 @@ fn IndexedBasicArrayListCache__m_addDefault_0(i64 v_this) -> i64 {
 }
 fn IndexedBasicArrayListCache__m_addObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(v_this), l_anyType);
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(v_this), l_anyType);
     if jexc != 0 {
         return 0;
     }
@@ -103,7 +103,7 @@ fn IndexedBasicArrayListCache__m_addObject_1__pO(i64 v_this, i64 p_anyType) -> i
 }
 fn IndexedBasicArrayListCache__m_add_1__pO(i64 v_this, i64 p_cacheableInterface) -> i64 {
     l_cacheableInterface: i64 = p_cacheableInterface;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(v_this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(v_this), l_cacheableInterface);
     if jexc != 0 {
         return 0;
     }

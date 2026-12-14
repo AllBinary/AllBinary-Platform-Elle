@@ -62,12 +62,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69844: i64 = 1;
+        v_jfirst_N69859: i64 = 1;
         while true {
-            if v_jfirst_N69844 == 0 {
+            if v_jfirst_N69859 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69844 = 0;
+            v_jfirst_N69859 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -81,7 +81,7 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
                     break;
                 }
                 if jt(l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(v_this))) {
-                    return jm_duplicate_2__hOO(v_this, l_list, l_layer);
+                    return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(v_this, l_list, l_layer);
                 }
             }
         }
@@ -112,12 +112,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(i64 v_this, i
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N70436: i64 = 1;
+        v_jfirst_N70451: i64 = 1;
         while true {
-            if v_jfirst_N70436 == 0 {
+            if v_jfirst_N70451 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70436 = 0;
+            v_jfirst_N70451 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -125,7 +125,7 @@ fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(i64 v_this, i
             if jexc != 0 {
                 break;
             }
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+            jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
             if jexc != 0 {
                 break;
             }

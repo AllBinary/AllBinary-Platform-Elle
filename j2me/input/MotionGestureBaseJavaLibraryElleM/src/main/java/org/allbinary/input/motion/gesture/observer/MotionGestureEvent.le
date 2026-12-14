@@ -61,7 +61,7 @@ fn MotionGestureEvent__init_3(i64 v_this, i64 p_source, i64 p_id, i64 p_motionGe
     }
     MotionGestureEvent__initFields(v_this);
     MotionGestureEvent__uset_id(v_this, l_id);
-    jm_setMotionGesture_1__hO(v_this, l_motionGesture);
+    jm_setMotionGesture_1__hO__xMotionGestureInput(v_this, l_motionGesture);
     if jexc != 0 {
         return 0;
     }

@@ -54,7 +54,7 @@ fn GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() -> i64 {
 }
 fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(i64 v_this, i64 p_gameKeyCompleteMotionGestureInputEvent) -> i64 {
     l_gameKeyCompleteMotionGestureInputEvent: i64 = p_gameKeyCompleteMotionGestureInputEvent;
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(v_this), l_gameKeyCompleteMotionGestureInputEvent);
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(v_this), l_gameKeyCompleteMotionGestureInputEvent);
     if jexc != 0 {
         return 0;
     }

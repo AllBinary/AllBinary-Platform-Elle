@@ -61,12 +61,12 @@ fn ImageCacheBase__init_0(i64 v_this) -> i64 {
     ImageCacheBase__initFields(v_this);
     {
         l_index: i64 = ji(jr_alen(ImageCacheBase__uget_listOfList(v_this)) - 1);
-        v_jfirst_N74824: i64 = 1;
+        v_jfirst_N74894: i64 = 1;
         while true {
-            if v_jfirst_N74824 == 0 {
+            if v_jfirst_N74894 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N74824 = 0;
+            v_jfirst_N74894 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -81,12 +81,12 @@ fn ImageCacheBase__init_0(i64 v_this) -> i64 {
     }
     {
         l_index_d1: i64 = ji(jr_alen(ImageCacheBase__uget_availableListOfList(v_this)) - 1);
-        v_jfirst_N74966: i64 = 1;
+        v_jfirst_N75036: i64 = 1;
         while true {
-            if v_jfirst_N74966 == 0 {
+            if v_jfirst_N75036 == 0 {
                 l_index_d1 = ji(l_index_d1 - 1);
             }
-            v_jfirst_N74966 = 0;
+            v_jfirst_N75036 = 0;
             if jt(l_index_d1 >= 0) == 0 {
                 break;
             }
@@ -112,7 +112,7 @@ fn ImageCacheBase__new_0() -> i64 {
 }
 fn ImageCacheBase__m_getImage_1__pO(i64 v_this, i64 p_resourceId) -> i64 {
     l_resourceId: i64 = p_resourceId;
-    l_imageCanBeNull: i64 = jm_get_1__hO(ImageCacheBase__uget_hashtable(v_this), l_resourceId);
+    l_imageCanBeNull: i64 = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(v_this), l_resourceId);
     if jexc != 0 {
         return 0;
     }
@@ -124,12 +124,12 @@ fn ImageCacheBase__m_getImage_1__pO(i64 v_this, i64 p_resourceId) -> i64 {
 fn ImageCacheBase__m_releaseAll_0(i64 v_this) -> i64 {
     {
         l_index: i64 = ji(jr_alen(ImageCacheBase__uget_listOfList(v_this)) - 1);
-        v_jfirst_N75322: i64 = 1;
+        v_jfirst_N75392: i64 = 1;
         while true {
-            if v_jfirst_N75322 == 0 {
+            if v_jfirst_N75392 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N75322 = 0;
+            v_jfirst_N75392 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -159,12 +159,12 @@ fn ImageCacheBase__m_getIndexWH_2__pII(i64 v_this, i64 p_width, i64 p_height) ->
     l_size: i64 = jr_alen(ImageCacheBase__uget_widths(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N75701: i64 = 1;
+        v_jfirst_N75771: i64 = 1;
         while true {
-            if v_jfirst_N75701 == 0 {
+            if v_jfirst_N75771 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75701 = 0;
+            v_jfirst_N75771 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -221,7 +221,7 @@ fn ImageCacheBase__m_createImage_3__pSII(i64 v_this, i64 p_caller, i64 p_width, 
 fn ImageCacheBase__m_createImageFromInputStream_2__pOO(i64 v_this, i64 p_key, i64 p_inputStream) -> i64 {
     l_key: i64 = p_key;
     l_inputStream: i64 = p_inputStream;
-    return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(v_this), l_key, l_inputStream);
+    return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(v_this), l_key, l_inputStream);
 }
 fn ImageCacheBase__m_toString_0(i64 v_this) -> i64 {
     l_stringBuffer: i64 = StringMaker__new_0();
@@ -230,12 +230,12 @@ fn ImageCacheBase__m_toString_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = ji(ImageCacheBase__uget_nextIndex(v_this) - 1);
-        v_jfirst_N76842: i64 = 1;
+        v_jfirst_N76912: i64 = 1;
         while true {
-            if v_jfirst_N76842 == 0 {
+            if v_jfirst_N76912 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N76842 = 0;
+            v_jfirst_N76912 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

@@ -48,7 +48,7 @@ fn OnDemandLoader__m_init_3__pOIS(i64 v_this, i64 p_imageCache, i64 p_level, i64
         if jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(v_this))) {
             return 0;
         }
-        jm_initAll_2__hOS(v_this, l_imageCache, l_loadingString);
+        jm_initAll_2__hOS__xImageCache_String(v_this, l_imageCache, l_loadingString);
         if jexc != 0 {
             return 0;
         }
@@ -57,7 +57,7 @@ fn OnDemandLoader__m_init_3__pOIS(i64 v_this, i64 p_imageCache, i64 p_level, i64
         if jexc != 0 {
             return 0;
         }
-        jm_initLevel_4__hOOIS(v_this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(v_this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         if jexc != 0 {
             return 0;
         }
@@ -72,9 +72,9 @@ fn OnDemandLoader__m_initAll_2__pOS(i64 v_this, i64 p_imageCache, i64 p_loadingS
     l_onDemandResources: i64 = 0;
     {
         l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(v_this));
-        v_jfirst_N70714: i64 = 1;
+        v_jfirst_N70819: i64 = 1;
         while true {
-            v_jfirst_N70714 = 0;
+            v_jfirst_N70819 = 0;
             if jt(jr_predec(&l_onDemandIndex) >= 0) == 0 {
                 break;
             }
@@ -117,9 +117,9 @@ fn OnDemandLoader__m_initLevel_4__pOOIS(i64 v_this, i64 p_layerPlacementInterfac
     l_onDemandResources: i64 = 0;
     {
         l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-        v_jfirst_N71338: i64 = 1;
+        v_jfirst_N71443: i64 = 1;
         while true {
-            v_jfirst_N71338 = 0;
+            v_jfirst_N71443 = 0;
             if jt(jr_predec(&l_onDemandIndex) >= 0) == 0 {
                 break;
             }

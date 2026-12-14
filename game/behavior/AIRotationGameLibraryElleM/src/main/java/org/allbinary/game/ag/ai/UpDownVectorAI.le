@@ -84,7 +84,7 @@ fn UpDownVectorAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) ->
         UpDownVectorAI__uset_index(v_this, ji(UpDownVectorAI__uget_index(v_this) + 1));
     } else {
         UpDownVectorAI__uset_index(v_this, 0);
-        jm_processAI_1__hO(v_this, l_allBinaryLayerManager);
+        jm_processAI_1__hO__xAllBinaryLayerManager(v_this, l_allBinaryLayerManager);
         if jexc != 0 {
             return 0;
         }

@@ -63,7 +63,7 @@ fn AnalogLocationInputFactory__m_addPlayer_1__pI(i64 v_this, i64 p_playerInputId
         if jexc != 0 {
             return 0;
         }
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(v_this), l_analogLocationInput);
+        jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(v_this), l_analogLocationInput);
         if jexc != 0 {
             return 0;
         }

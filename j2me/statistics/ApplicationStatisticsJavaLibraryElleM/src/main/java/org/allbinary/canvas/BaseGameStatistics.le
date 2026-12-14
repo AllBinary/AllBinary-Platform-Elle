@@ -35,7 +35,7 @@ fn BaseGameStatistics__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    BaseGameStatistics__uset_STRING_ARRAY(v_this, jr_arrayOfStack(jk_bp0(jr_str(jr_lit(" Total Time: "))) && jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) && jk_bp(jr_str(jr_lit(" Total Frames: "))) && jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) && jk_bp(jr_str(jr_lit(" Frames/10 Sec: "))) && jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) && jk_bp(jr_str(jr_lit(" Total Paints: "))) && jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) && jk_bp(jr_str(jr_lit(" Paints/10 Sec: "))) && jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this))));
+    BaseGameStatistics__uset_STRING_ARRAY(v_this, jr_arrayOfStack(jk_bp0(jr_str(jr_lit(" Total Time: "))) + jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) + jk_bp(jr_str(jr_lit(" Total Frames: "))) + jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) + jk_bp(jr_str(jr_lit(" Frames/10 Sec: "))) + jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) + jk_bp(jr_str(jr_lit(" Total Paints: "))) + jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this)) + jk_bp(jr_str(jr_lit(" Paints/10 Sec: "))) + jk_bp(BaseGameStatistics__uget_EMPTY_STRING(v_this))));
     if jexc != 0 {
         return 0;
     }
@@ -51,7 +51,7 @@ fn BaseGameStatistics__initFields(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    BaseGameStatistics__uset_CHAR_ARRAY(v_this, jr_arrayOfStack(jk_bp0(jr_arrayOfStack(jk_bp0(70) && jk_bp(114) && jk_bp(97) && jk_bp(109) && jk_bp(101) && jk_bp(115) && jk_bp(47) && jk_bp(49) && jk_bp(48) && jk_bp(32) && jk_bp(83) && jk_bp(101) && jk_bp(99) && jk_bp(58))) && jk_bp(jr_arrayOfStack(jk_bp0(88) && jk_bp(88))) && jk_bp(jr_arrayOfStack(jk_bp0(80) && jk_bp(97) && jk_bp(105) && jk_bp(110) && jk_bp(116) && jk_bp(115) && jk_bp(47) && jk_bp(49) && jk_bp(48) && jk_bp(32) && jk_bp(83) && jk_bp(101) && jk_bp(99) && jk_bp(58))) && jk_bp(jr_arrayOfStack(jk_bp0(88) && jk_bp(88)))));
+    BaseGameStatistics__uset_CHAR_ARRAY(v_this, jr_arrayOfStack(jk_bp0(jr_arrayOfStack(jk_bp0(70) + jk_bp(114) + jk_bp(97) + jk_bp(109) + jk_bp(101) + jk_bp(115) + jk_bp(47) + jk_bp(49) + jk_bp(48) + jk_bp(32) + jk_bp(83) + jk_bp(101) + jk_bp(99) + jk_bp(58))) + jk_bp(jr_arrayOfStack(jk_bp0(88) + jk_bp(88))) + jk_bp(jr_arrayOfStack(jk_bp0(80) + jk_bp(97) + jk_bp(105) + jk_bp(110) + jk_bp(116) + jk_bp(115) + jk_bp(47) + jk_bp(49) + jk_bp(48) + jk_bp(32) + jk_bp(83) + jk_bp(101) + jk_bp(99) + jk_bp(58))) + jk_bp(jr_arrayOfStack(jk_bp0(88) + jk_bp(88)))));
     if jexc != 0 {
         return 0;
     }

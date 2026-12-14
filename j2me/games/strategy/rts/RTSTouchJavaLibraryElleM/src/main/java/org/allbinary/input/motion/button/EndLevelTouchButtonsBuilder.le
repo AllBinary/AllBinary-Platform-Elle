@@ -55,7 +55,7 @@ fn EndLevelTouchButtonsBuilder__m_getList_0(i64 v_this) -> i64 {
         if jexc != 0 {
             break;
         }
-        jm_addList_1__hO(v_this, l_list);
+        jm_addList_1__hO__xBasicArrayList(v_this, l_list);
         if jexc != 0 {
             break;
         }

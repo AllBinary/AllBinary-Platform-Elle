@@ -104,7 +104,7 @@ fn GameCommandCanvas__init_4(i64 v_this, i64 p_cmdListener, i64 p_name, i64 p_ba
     if jexc != 0 {
         return 0;
     }
-    jm_initCommands_1__hO(v_this, l_cmdListener);
+    jm_initCommands_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -150,7 +150,7 @@ fn GameCommandCanvas__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i
         if jexc != 0 {
             break;
         }
-        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(v_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(v_this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(v_this))), jm_getHeight_0(l_font))), v_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(v_this)));
+        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(v_this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(v_this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(v_this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(v_this))), jm_getHeight_0(l_font))), v_this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(v_this)));
         if jexc != 0 {
             break;
         }
@@ -216,7 +216,7 @@ fn GameCommandCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -229,7 +229,7 @@ fn GameCommandCanvas__m_initMenu_0(i64 v_this) -> i64 {
     }
     GameCommandCanvas__uset_menuForm(v_this, l_form);
     if jt(l_form != ScrollSelectionFormNoneFactory__s_getInstance_0()) {
-        jm_setMenuInputProcessor_1__hO(v_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), v_this, l_form));
+        jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(v_this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), v_this, l_form));
         if jexc != 0 {
             return 0;
         }
@@ -391,11 +391,11 @@ fn GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(i64 v_this, i64 p_keyCode, i64 p
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(v_this), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(v_this), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(v_this), l_deviceId), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(v_this), l_deviceId), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
@@ -434,11 +434,11 @@ fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(i64 v_this, i64 p_keyCode, i6
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(v_this), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(v_this), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(v_this), l_deviceId), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(v_this), l_deviceId), l_gameKeyEvent);
             if jexc != 0 {
                 break;
             }
@@ -465,11 +465,11 @@ fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(i64 v_this, i64 p_keyCode, i6
 }
 fn GameCommandCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }
-    jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(v_this), l_graphics);
+    jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

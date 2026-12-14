@@ -47,11 +47,11 @@ fn GameOptionsForm__init_4(i64 v_this, i64 p_commandListener, i64 p_title, i64 p
     if jexc != 0 {
         return 0;
     }
-    jm_initCommands_1__hO(v_this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(v_this, l_commandListener);
     if jexc != 0 {
         return 0;
     }
-    jm_setItemStateListener_1__hO(v_this, GameFeatureItemStateListener__new_1(v_this));
+    jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(v_this, GameFeatureItemStateListener__new_1(v_this));
     if jexc != 0 {
         return 0;
     }
@@ -76,7 +76,7 @@ fn GameOptionsForm__m_closeClientInformation_1__pO(i64 v_this, i64 p_abeClientIn
     if jexc != 0 {
         return 0;
     }
-    jm_save_1__hO(v_this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(v_this, l_abeClientInformation);
     if jexc != 0 {
         return 0;
     }
@@ -117,7 +117,7 @@ fn GameOptionsForm__m_addTextFields_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray: i64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if jexc != 0 {
         return 0;
     }
@@ -125,16 +125,16 @@ fn GameOptionsForm__m_addTextFields_0(i64 v_this) -> i64 {
     l_textField: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N82421: i64 = 1;
+        v_jfirst_N83527: i64 = 1;
         while true {
-            if v_jfirst_N82421 == 0 {
+            if v_jfirst_N83527 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N82421 = 0;
+            v_jfirst_N83527 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
-            l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index));
+            l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index));
             if jexc != 0 {
                 break;
             }
@@ -176,12 +176,12 @@ fn GameOptionsForm__m_addConfiguration_0(i64 v_this) -> i64 {
     l_gauge: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N83059: i64 = 1;
+        v_jfirst_N84165: i64 = 1;
         while true {
-            if v_jfirst_N83059 == 0 {
+            if v_jfirst_N84165 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N83059 = 0;
+            v_jfirst_N84165 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -201,11 +201,11 @@ fn GameOptionsForm__m_addConfiguration_0(i64 v_this) -> i64 {
             if jexc != 0 {
                 break;
             }
-            jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE);
+            jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE);
             if jexc != 0 {
                 break;
             }
-            jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(v_this));
+            jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(v_this));
             if jexc != 0 {
                 break;
             }
@@ -238,7 +238,7 @@ fn GameOptionsForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_setCommandListener_1__hO(v_this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(v_this, l_cmdListener);
     if jexc != 0 {
         return 0;
     }
@@ -253,12 +253,12 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     l_item: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N83800: i64 = 1;
+        v_jfirst_N84906: i64 = 1;
         while true {
-            if v_jfirst_N83800 == 0 {
+            if v_jfirst_N84906 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N83800 = 0;
+            v_jfirst_N84906 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -267,12 +267,12 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
                 break;
             }
             if jt(jisa(jclass(l_item), jcid_GameConfigurationGauge)) {
-                jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+                jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
                 if jexc != 0 {
                     break;
                 }
             } else if jt(jisa(jclass(l_item), jcid_TextField)) {
-                GameConfigurationTextInput__s_update_1__hO(l_item);
+                GameConfigurationTextInput__s_update_1__hO__xTextField(l_item);
                 if jexc != 0 {
                     break;
                 }
@@ -306,7 +306,7 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     if jexc != 0 {
         return 0;
     }
-    jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+    jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
     if jexc != 0 {
         return 0;
     }
@@ -314,7 +314,7 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     if jexc != 0 {
         return 0;
     }
-    jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
+    jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
     if jexc != 0 {
         return 0;
     }
@@ -325,12 +325,12 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     l_integer: i64 = 0;
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N84577: i64 = 1;
+        v_jfirst_N85683: i64 = 1;
         while true {
-            if v_jfirst_N84577 == 0 {
+            if v_jfirst_N85683 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N84577 = 0;
+            v_jfirst_N85683 = 0;
             if jt(l_index_d1 < l_size2) == 0 {
                 break;
             }
@@ -338,7 +338,7 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
             if jexc != 0 {
                 break;
             }
-            jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
             if jexc != 0 {
                 break;
             }

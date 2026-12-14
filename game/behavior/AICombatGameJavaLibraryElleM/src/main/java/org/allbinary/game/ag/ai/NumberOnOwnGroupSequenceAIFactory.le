@@ -48,23 +48,23 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(i64 v_this, i64 p_h
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N71220: i64 = 1;
+        v_jfirst_N71278: i64 = 1;
         while true {
-            if v_jfirst_N71220 == 0 {
+            if v_jfirst_N71278 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71220 = 0;
+            v_jfirst_N71278 = 0;
             if jt(l_index < jr_alen(l_integerArray)) == 0 {
                 break;
             }
-            l_integerCanBeNull: i64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+            l_integerCanBeNull: i64 = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
             if jexc != 0 {
                 break;
             }
             if jt(l_integerCanBeNull == 0) {
                 break;
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull);
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
             if jexc != 0 {
                 break;
             }
@@ -123,12 +123,12 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(i64 v_this, i64 p_h
     }
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N71984: i64 = 1;
+        v_jfirst_N72042: i64 = 1;
         while true {
-            if v_jfirst_N71984 == 0 {
+            if v_jfirst_N72042 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N71984 = 0;
+            v_jfirst_N72042 = 0;
             if jt(l_index_d1 < jr_alen(l_numberOnSameTeam)) == 0 {
                 break;
             }

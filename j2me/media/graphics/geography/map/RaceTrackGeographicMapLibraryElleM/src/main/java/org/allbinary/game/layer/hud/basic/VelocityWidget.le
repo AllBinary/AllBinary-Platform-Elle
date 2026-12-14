@@ -11,7 +11,7 @@ fn VelocityWidget__clinit() -> i64 {
     return 0;
 }
 fn VelocityWidget__initFields(i64 v_this) -> i64 {
-    VelocityWidget__uset_KILOMETERS_PER_HOUR_STR(v_this, jr_arrayOfStack(jk_bp0(32) && jk_bp(107) && jk_bp(109) && jk_bp(47) && jk_bp(104)));
+    VelocityWidget__uset_KILOMETERS_PER_HOUR_STR(v_this, jr_arrayOfStack(jk_bp0(32) + jk_bp(107) + jk_bp(109) + jk_bp(47) + jk_bp(104)));
     if jexc != 0 {
         return 0;
     }
@@ -76,15 +76,15 @@ fn VelocityWidget__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 
     if jexc != 0 {
         return 0;
     }
-    BasicHud__m_updateMeasurement_1__hO(v_this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(v_this, l_graphics);
     if jexc != 0 {
         return 0;
     }
-    VelocityWidget__uset_offset(v_this, ji(MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(v_this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    VelocityWidget__uset_offset(v_this, ji(MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(v_this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
     if jexc != 0 {
         return 0;
     }
-    VelocityWidget__uset_offset2(v_this, ji(ji(VelocityWidget__uget_offset(v_this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(v_this))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    VelocityWidget__uset_offset2(v_this, ji(ji(VelocityWidget__uget_offset(v_this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(v_this))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
     if jexc != 0 {
         return 0;
     }

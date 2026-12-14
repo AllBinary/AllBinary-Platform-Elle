@@ -40,12 +40,12 @@ fn DatabaseEncoder__s_encode_1__pA(i64 p_value) -> i64 {
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N67942: i64 = 1;
+            v_jfirst_N69125: i64 = 1;
             while true {
-                if v_jfirst_N67942 == 0 {
+                if v_jfirst_N69125 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N67942 = 0;
+                v_jfirst_N69125 = 0;
                 if jt(l_index < jr_alen(l_array)) == 0 {
                     break;
                 }
@@ -92,7 +92,7 @@ fn DatabaseEncoder__s_decode_1__pS(i64 p_value) -> i64 {
         if jexc != 0 {
             break;
         }
-        l_vector: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+        l_vector: i64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0());
         if jexc != 0 {
             break;
         }
@@ -107,12 +107,12 @@ fn DatabaseEncoder__s_decode_1__pS(i64 p_value) -> i64 {
         l_byteOfData: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N68725: i64 = 1;
+            v_jfirst_N69908: i64 = 1;
             while true {
-                if v_jfirst_N68725 == 0 {
+                if v_jfirst_N69908 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N68725 = 0;
+                v_jfirst_N69908 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

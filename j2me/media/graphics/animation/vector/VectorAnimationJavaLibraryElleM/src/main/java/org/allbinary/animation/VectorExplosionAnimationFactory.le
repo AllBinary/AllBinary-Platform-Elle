@@ -30,7 +30,7 @@ fn VectorExplosionAnimationFactory__init_2(i64 v_this, i64 p_basicColor, i64 p_a
     }
     VectorExplosionAnimationFactory__initFields(v_this);
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(v_this, l_animationBehaviorFactory);
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

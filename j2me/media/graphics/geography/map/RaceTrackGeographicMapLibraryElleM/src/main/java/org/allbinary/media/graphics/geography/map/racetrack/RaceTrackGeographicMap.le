@@ -21,7 +21,7 @@ fn RaceTrackGeographicMap__init_7(i64 v_this, i64 p_raceTrackInfo, i64 p_raceTra
     l_geographicMapCellPositionBaseFactory: i64 = p_geographicMapCellPositionBaseFactory;
     l_geographicMapCellTypeFactory: i64 = p_geographicMapCellTypeFactory;
     l_customMapGeneratorBaseFactory: i64 = p_customMapGeneratorBaseFactory;
-    BaseRaceTrackGeographicMap__init_7(v_this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
+    BaseRaceTrackGeographicMap__init_7(v_this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
     if jexc != 0 {
         return 0;
     }

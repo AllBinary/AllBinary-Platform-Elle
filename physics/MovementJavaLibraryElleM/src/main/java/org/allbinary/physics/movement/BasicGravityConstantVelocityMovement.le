@@ -37,7 +37,7 @@ fn BasicGravityConstantVelocityMovement__new_1(i64 p_speedBasicDecimal) -> i64 {
 }
 fn BasicGravityConstantVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
     l_layer: i64 = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(v_this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(v_this, l_layer);
     if jexc != 0 {
         return 0;
     }

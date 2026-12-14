@@ -27,7 +27,7 @@ fn VectorAnimationInterfaceFactory__init_3(i64 v_this, i64 p_currentPoints, i64 
     }
     VectorAnimationInterfaceFactory__initFields(v_this);
     VectorAnimationInterfaceFactory__uset_currentPoints(v_this, l_currentPoints);
-    jm_setBasicColorP_1__hO(v_this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {
         return 0;
     }

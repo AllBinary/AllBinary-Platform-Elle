@@ -99,12 +99,12 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N75207: i64 = 1;
+        v_jfirst_N75258: i64 = 1;
         while true {
-            if v_jfirst_N75207 == 0 {
+            if v_jfirst_N75258 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75207 = 0;
+            v_jfirst_N75258 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -144,8 +144,8 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
             if jexc != 0 {
                 break;
             }
-            if jt(jm_isDefault_1__hO(l_features, l_gameFeature)) {
-                jm_add_1__hO(l_features, l_gameFeature);
+            if jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature)) {
+                jm_add_1__hO__xFeature(l_features, l_gameFeature);
                 if jexc != 0 {
                     break;
                 }
@@ -154,7 +154,7 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
                     break;
                 }
             } else {
-                jm_remove_1__hO(l_features, l_gameFeature);
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature);
                 if jexc != 0 {
                     break;
                 }
@@ -205,12 +205,12 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N76309: i64 = 1;
+        v_jfirst_N76360: i64 = 1;
         while true {
-            if v_jfirst_N76309 == 0 {
+            if v_jfirst_N76360 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76309 = 0;
+            v_jfirst_N76360 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -250,13 +250,13 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64
             if jexc != 0 {
                 break;
             }
-            if jt(jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
-                jm_remove_1__hO(l_features, l_gameFeature);
+            if jt(jt(jnot(l_isSelected)) && jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature);
                 if jexc != 0 {
                     break;
                 }
-            } else if jt(jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature)))) {
-                jm_add_1__hO(l_features, l_gameFeature);
+            } else if jt(jt(l_isSelected) && jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))) {
+                jm_add_1__hO__xFeature(l_features, l_gameFeature);
                 if jexc != 0 {
                     break;
                 }
@@ -299,12 +299,12 @@ fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(i64 v_this, i64 p_choi
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N77365: i64 = 1;
+        v_jfirst_N77416: i64 = 1;
         while true {
-            if v_jfirst_N77365 == 0 {
+            if v_jfirst_N77416 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77365 = 0;
+            v_jfirst_N77416 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -360,8 +360,8 @@ fn GameFeatureUtil__m_isExclusive_1__pS(i64 v_this, i64 p_itemLabel) -> i64 {
         return 0;
     }
     l_name: i64 = 0;
-    while jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(v_this), l_enumeration)) {
-        l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(v_this), l_enumeration);
+    while jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(v_this), l_enumeration)) {
+        l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(v_this), l_enumeration);
         if jexc != 0 {
             break;
         }
@@ -388,7 +388,7 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
     if jexc != 0 {
         return 0;
     }
-    l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray: i64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if jexc != 0 {
         return 0;
     }
@@ -397,12 +397,12 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
     l_size: i64 = jr_alen(l_objectArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N78590: i64 = 1;
+        v_jfirst_N78641: i64 = 1;
         while true {
-            if v_jfirst_N78590 == 0 {
+            if v_jfirst_N78641 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N78590 = 0;
+            v_jfirst_N78641 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -410,11 +410,11 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
             if jexc != 0 {
                 break;
             }
-            l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType);
+            l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType);
             if jexc != 0 {
                 break;
             }
-            jm_updateExclusiveList_2__hOO(v_this, l_gameFeature, l_basicArrayList);
+            jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(v_this, l_gameFeature, l_basicArrayList);
             if jexc != 0 {
                 break;
             }
@@ -428,12 +428,12 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
 fn GameFeatureUtil__m_updateExclusiveList_2__pOO(i64 v_this, i64 p_gameFeature, i64 p_list) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     l_list: i64 = p_list;
-    if jt(jm_contains_1__hO(l_list, l_gameFeature)) {
+    if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) {
         l_features: i64 = Features__s_getInstance_0();
         if jexc != 0 {
             return 0;
         }
-        l_addIndex: i64 = jm_indexOf_1__hO(l_list, l_gameFeature);
+        l_addIndex: i64 = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature);
         if jexc != 0 {
             return 0;
         }
@@ -443,22 +443,22 @@ fn GameFeatureUtil__m_updateExclusiveList_2__pOO(i64 v_this, i64 p_gameFeature, 
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N79033: i64 = 1;
+            v_jfirst_N79084: i64 = 1;
             while true {
-                if v_jfirst_N79033 == 0 {
+                if v_jfirst_N79084 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N79033 = 0;
+                v_jfirst_N79084 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
                 if jt(l_addIndex != l_index) {
-                    jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                    jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                     if jexc != 0 {
                         break;
                     }
                 } else {
-                    jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                    jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                     if jexc != 0 {
                         break;
                     }

@@ -29,7 +29,7 @@ fn BasicConstantVelocityMovement__init_2(i64 v_this, i64 p_basicDecimal, i64 p_v
         return 0;
     }
     BasicConstantVelocityMovement__initFields(v_this);
-    jm_setSpeedBasicDecimal_1__hO(v_this, l_basicDecimal);
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(v_this, l_basicDecimal);
     if jexc != 0 {
         return 0;
     }

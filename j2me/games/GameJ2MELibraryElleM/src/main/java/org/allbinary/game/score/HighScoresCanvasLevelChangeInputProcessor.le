@@ -92,12 +92,12 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N79925: i64 = 1;
+        v_jfirst_N80030: i64 = 1;
         while true {
-            if v_jfirst_N79925 == 0 {
+            if v_jfirst_N80030 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N79925 = 0;
+            v_jfirst_N80030 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -105,7 +105,7 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(i64 v_this) -> i64 {
             if jexc != 0 {
                 break;
             }
-            l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+            l_key: i64 = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
             if jexc != 0 {
                 break;
             }
@@ -137,7 +137,7 @@ fn HighScoresCanvasLevelChangeInputProcessor__m_update_0(i64 v_this) -> i64 {
 }
 fn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(v_this), l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
         return 0;
     }

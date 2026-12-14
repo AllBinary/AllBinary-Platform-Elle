@@ -89,7 +89,7 @@ fn CollidableCompositeLayer__m_toStringAppend_1__pO(i64 v_this, i64 p_stringBuff
     if jexc != 0 {
         return 0;
     }
-    AllBinaryGameLayer__m_toStringAppend_1__hO(v_this, l_stringBuffer);
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(v_this, l_stringBuffer);
     if jexc != 0 {
         return 0;
     }
@@ -108,7 +108,7 @@ fn CollidableCompositeLayer__m_toString_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_toStringAppend_1__hO(v_this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(v_this, l_stringBuffer);
     if jexc != 0 {
         return 0;
     }

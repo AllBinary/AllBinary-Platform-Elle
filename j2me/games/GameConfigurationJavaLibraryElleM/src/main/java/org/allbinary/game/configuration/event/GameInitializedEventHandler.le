@@ -48,7 +48,7 @@ fn GameInitializedEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, 
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_gameInitializedListenerInterface: i64 = l_eventListenerInterface;
-    jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject);
+    jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject);
     if jexc != 0 {
         return 0;
     }

@@ -85,12 +85,12 @@ fn PopupMenuInputProcessor__m_processInputList_0(i64 v_this) -> i64 {
         l_gameKeyEvent: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N82819: i64 = 1;
+            v_jfirst_N82909: i64 = 1;
             while true {
-                if v_jfirst_N82819 == 0 {
+                if v_jfirst_N82909 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N82819 = 0;
+                v_jfirst_N82909 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -147,7 +147,7 @@ fn PopupMenuInputProcessor__m_processMotionInputs_0(i64 v_this) -> i64 {
         if jexc != 0 {
             return 0;
         }
-        jm_processMotionInput_1__hO(v_this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(v_this, l_motionGestureEvent);
         if jexc != 0 {
             return 0;
         }

@@ -74,12 +74,12 @@ fn DestroyedLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerMana
     l_layerInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N74046: i64 = 1;
+        v_jfirst_N74061: i64 = 1;
         while true {
-            if v_jfirst_N74046 == 0 {
+            if v_jfirst_N74061 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N74046 = 0;
+            v_jfirst_N74061 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -89,15 +89,15 @@ fn DestroyedLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerMana
             }
             if jt(l_layerInterfaceCanBeNull != 0) {
                 l_layerInterface = l_layerInterfaceCanBeNull;
-                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+                jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
                 if jexc != 0 {
                     break;
                 }
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface);
                 if jexc != 0 {
                     break;
                 }
-                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+                jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent);
                 if jexc != 0 {
                     break;
                 }

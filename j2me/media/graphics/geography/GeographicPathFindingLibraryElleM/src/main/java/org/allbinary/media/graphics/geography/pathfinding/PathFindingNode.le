@@ -30,7 +30,7 @@ fn PathFindingNode__init_2(i64 v_this, i64 p_parent, i64 p_geographicMapCellPosi
     }
     PathFindingNode__initFields(v_this);
     PathFindingNode__uset_parent(v_this, l_parent);
-    jm_setGeographicMapCellPositionP_1__hO(v_this, l_geographicMapCellPosition);
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(v_this, l_geographicMapCellPosition);
     if jexc != 0 {
         return 0;
     }

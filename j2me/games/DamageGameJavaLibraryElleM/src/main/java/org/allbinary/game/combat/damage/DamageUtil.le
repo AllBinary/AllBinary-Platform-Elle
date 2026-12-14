@@ -99,7 +99,7 @@ fn DamageUtil__m_debugDamage_2__pOO(i64 v_this, i64 p_collidableInterfaceComposi
         if jexc != 0 {
             return 0;
         }
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(v_this));
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(v_this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(v_this));
         if jexc != 0 {
             return 0;
         }
