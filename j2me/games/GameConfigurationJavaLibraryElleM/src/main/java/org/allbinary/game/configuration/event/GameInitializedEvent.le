@@ -47,7 +47,7 @@ fn GameInitializedEvent__m_setLevel_1__pI(i64 v_this, i64 p_level) -> i64 {
 fn GameInitializedEvent__m_getLevel_0(i64 v_this) -> i64 {
     return GameInitializedEvent__uget_level(v_this);
 }
-fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO(i64 v_this, i64 p_resourceLoadingLevel) -> i64 {
+fn GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(i64 v_this, i64 p_resourceLoadingLevel) -> i64 {
     l_resourceLoadingLevel: i64 = p_resourceLoadingLevel;
     GameInitializedEvent__uset_resourceLoadingLevel(v_this, l_resourceLoadingLevel);
     GameInitializedEvent__uset_level(v_this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(v_this)));

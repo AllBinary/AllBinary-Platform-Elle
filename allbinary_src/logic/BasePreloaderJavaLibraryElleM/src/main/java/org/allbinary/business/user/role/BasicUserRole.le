@@ -73,7 +73,7 @@ fn BasicUserRole__m_getSessionTimeout_0(i64 v_this) -> i64 {
 fn BasicUserRole__m_getSessionInactivityTimeout_0(i64 v_this) -> i64 {
     return BasicUserRole__uget_sessionInactivityTimeout(v_this);
 }
-fn BasicUserRole__m_equals_1__pO(i64 v_this, i64 p_basicUserRole) -> i64 {
+fn BasicUserRole__m_equals_1__pO__xBasicUserRole(i64 v_this, i64 p_basicUserRole) -> i64 {
     l_basicUserRole: i64 = p_basicUserRole;
     if jt(jm_getRoleId_0(v_this) == jm_getRoleId_0(l_basicUserRole)) {
         return 1;

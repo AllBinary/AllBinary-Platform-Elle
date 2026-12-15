@@ -80,7 +80,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() -> i64 {
     CurrentlyPressedTouchButtonSingletonDebug__clinit();
     return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC();
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(i64 v_this, i64 p_append, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(i64 v_this, i64 p_append, i64 p_touchButtonInput) -> i64 {
     l_append: i64 = p_append;
     l_touchButtonInput: i64 = p_touchButtonInput;
     l_stringBuffer: i64 = StringMaker__new_0();
@@ -141,7 +141,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(i64 v_this)
     }
     return 0;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(v_this), l_touchButtonInput);
     if jexc != 0 {
@@ -149,7 +149,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(i64 v_this
     }
     return 0;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(v_this), l_touchButtonInput);
     if jexc != 0 {
@@ -157,7 +157,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(i64 v_thi
     }
     return 0;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(v_this), l_touchButtonInput);
     if jexc != 0 {
@@ -165,7 +165,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(
     }
     return 0;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(v_this), l_touchButtonInput);
     if jexc != 0 {
@@ -173,7 +173,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(i64 v_this
     }
     return 0;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(v_this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(v_this), l_touchButtonInput);
     if jexc != 0 {
@@ -197,7 +197,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(i64 v_this, i64 p
     }
     return l_touchButtonInput;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     l_isRemoved: i64 = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(v_this, l_touchButtonInput);
     if jexc != 0 {
@@ -213,7 +213,7 @@ fn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(i64 v_this, i64 p_t
     }
     return l_isRemoved;
 }
-fn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(i64 v_this, i64 p_touchButtonInput) -> i64 {
+fn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(i64 v_this, i64 p_touchButtonInput) -> i64 {
     l_touchButtonInput: i64 = p_touchButtonInput;
     CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(v_this, l_touchButtonInput);
     if jexc != 0 {

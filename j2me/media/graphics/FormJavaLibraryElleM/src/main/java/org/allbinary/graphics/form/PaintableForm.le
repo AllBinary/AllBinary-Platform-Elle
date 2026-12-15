@@ -71,7 +71,7 @@ fn PaintableForm__new_4(i64 p_title, i64 p_items, i64 p_backgroundBasicColor, i6
     }
     return v_this;
 }
-fn PaintableForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
+fn PaintableForm__m_init_2__pOO__xRectangle_FormType(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
     l_rectangle: i64 = p_rectangle;
     l_formType: i64 = p_formType;
     PaintableForm__uset_rectangle(v_this, l_rectangle);

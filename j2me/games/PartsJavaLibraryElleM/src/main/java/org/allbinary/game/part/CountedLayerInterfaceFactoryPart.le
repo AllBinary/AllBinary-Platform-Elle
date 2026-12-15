@@ -71,7 +71,7 @@ fn CountedLayerInterfaceFactoryPart__new_2(i64 p_total, i64 p_countedPickedUpLay
     }
     return v_this;
 }
-fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -87,7 +87,7 @@ fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(i64 v_this, i64 p
     }
     return 0;
 }
-fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(i64 v_this, i64 p_total, i64 p_countedPickedUpLayerInterfaceFactory) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(i64 v_this, i64 p_total, i64 p_countedPickedUpLayerInterfaceFactory) -> i64 {
     l_total: i64 = p_total;
     l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
     jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(v_this, l_countedPickedUpLayerInterfaceFactory);
@@ -97,7 +97,7 @@ fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(i64 v_this, i64 p_total, i64 
     CountedLayerInterfaceFactoryPart__uset_total(v_this, l_total);
     return 0;
 }
-fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(i64 v_this, i64 p_hashtable, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(i64 v_this, i64 p_hashtable, i64 p_x, i64 p_y, i64 p_z) -> i64 {
     l_hashtable: i64 = p_hashtable;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -129,7 +129,7 @@ fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(i64 v_this, i64 p_total) -
     CountedLayerInterfaceFactoryPart__uset_myFontProcessor(v_this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(v_this));
     return 0;
 }
-fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -137,14 +137,14 @@ fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(i64 v_this, i64 p_graphics) -
     }
     return 0;
 }
-fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
 fn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(i64 v_this) -> i64 {
     return CountedLayerInterfaceFactoryPart__uget_animationInterface(v_this);
 }
-fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(i64 v_this, i64 p_animationInterface) -> i64 {
     l_animationInterface: i64 = p_animationInterface;
     CountedLayerInterfaceFactoryPart__uset_animationInterface(v_this, l_animationInterface);
     return 0;
@@ -163,7 +163,7 @@ fn CountedLayerInterfaceFactoryPart__m_getTotalString_0(i64 v_this) -> i64 {
 fn CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0(i64 v_this) -> i64 {
     return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(v_this);
 }
-fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactory) -> i64 {
+fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactory) -> i64 {
     l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
     CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(v_this, l_countedPickedUpLayerInterfaceFactory);
     return 0;

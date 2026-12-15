@@ -64,11 +64,11 @@ fn NullIndexedAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId
     l_instanceId: i64 = p_instanceId;
     return NullIndexedAnimationFactory__uget_NULL_ANIMATION(v_this);
 }
-fn NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+fn NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(i64 v_this, i64 p_animationInterface) -> i64 {
     l_animationInterface: i64 = p_animationInterface;
     return NullIndexedAnimationFactory__uget_NULL_ANIMATION(v_this);
 }
-fn NullIndexedAnimationFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+fn NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(i64 v_this, i64 p_scaleProperties) -> i64 {
     l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

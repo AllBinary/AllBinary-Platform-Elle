@@ -36,13 +36,13 @@ fn PreciseConstantVelocityMovement__new_2(i64 p_basicDecimal, i64 p_velocityProp
     }
     return v_this;
 }
-fn PreciseConstantVelocityMovement__m_init_3__pOII(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
     return 0;
 }
-fn PreciseConstantVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
+fn PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(i64 v_this, i64 p_layer) -> i64 {
     l_layer: i64 = p_layer;
     l_mathUtil: i64 = MathUtil__s_getInstance_0();
     if jexc != 0 {

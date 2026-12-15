@@ -31,7 +31,7 @@ fn ColorLessVectorAnimation__new_2(i64 p_currentPoints, i64 p_animationBehavior)
     }
     return v_this;
 }
-fn ColorLessVectorAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

@@ -53,7 +53,7 @@ fn BasicEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn BasicEventHandler__m_addListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
+fn BasicEventHandler__m_addListeners_1__pO__xBasicArrayList(i64 v_this, i64 p_vector) -> i64 {
     l_vector: i64 = p_vector;
     l_eventListenerInterface: i64 = 0;
     l_size: i64 = jm_size_0(l_vector);
@@ -62,12 +62,12 @@ fn BasicEventHandler__m_addListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N68515: i64 = 1;
+        v_jfirst_N67478: i64 = 1;
         while true {
-            if v_jfirst_N68515 == 0 {
+            if v_jfirst_N67478 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68515 = 0;
+            v_jfirst_N67478 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -86,7 +86,7 @@ fn BasicEventHandler__m_addListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
     }
     return 0;
 }
-fn BasicEventHandler__m_removeListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
+fn BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList(i64 v_this, i64 p_vector) -> i64 {
     l_vector: i64 = p_vector;
     l_eventListenerInterface: i64 = 0;
     l_size: i64 = jm_size_0(l_vector);
@@ -95,12 +95,12 @@ fn BasicEventHandler__m_removeListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N68815: i64 = 1;
+        v_jfirst_N67778: i64 = 1;
         while true {
-            if v_jfirst_N68815 == 0 {
+            if v_jfirst_N67778 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68815 = 0;
+            v_jfirst_N67778 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -119,7 +119,7 @@ fn BasicEventHandler__m_removeListeners_1__pO(i64 v_this, i64 p_vector) -> i64 {
     }
     return 0;
 }
-fn BasicEventHandler__m_addListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
         jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
@@ -129,7 +129,7 @@ fn BasicEventHandler__m_addListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventL
     }
     return 0;
 }
-fn BasicEventHandler__m_addListenerInterface_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     if jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface))) {
         jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
@@ -139,7 +139,7 @@ fn BasicEventHandler__m_addListenerInterface_1__pO(i64 v_this, i64 p_eventListen
     }
     return 0;
 }
-fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -147,7 +147,7 @@ fn BasicEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eve
     }
     return 0;
 }
-fn BasicEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -155,7 +155,7 @@ fn BasicEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInte
     }
     return 0;
 }
-fn BasicEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = 0;
     l_index: i64 = 0;
@@ -189,7 +189,7 @@ fn BasicEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
     }
     return 0;
 }
-fn BasicEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+fn BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject);

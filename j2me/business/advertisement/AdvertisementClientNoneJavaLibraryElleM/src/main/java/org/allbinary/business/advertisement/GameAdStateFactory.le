@@ -55,7 +55,7 @@ fn GameAdStateFactory__s_getInstance_0() -> i64 {
 fn GameAdStateFactory__m_getCurrentInstance_0(i64 v_this) -> i64 {
     return GameAdStateFactory__uget_gameAdState(v_this);
 }
-fn GameAdStateFactory__m_getInstanceForApp_1__pO(i64 v_this, i64 p_softwareInformation) -> i64 {
+fn GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(i64 v_this, i64 p_softwareInformation) -> i64 {
     l_softwareInformation: i64 = p_softwareInformation;
     GameAdStateFactory__uset_gameAdState(v_this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(v_this), 0));
     if jexc != 0 {

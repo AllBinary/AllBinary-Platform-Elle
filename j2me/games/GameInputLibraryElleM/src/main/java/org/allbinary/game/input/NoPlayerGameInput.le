@@ -44,11 +44,11 @@ fn NoPlayerGameInput__new_0() -> i64 {
     }
     return v_this;
 }
-fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }

@@ -43,12 +43,12 @@ fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI(i64 v_this, i64 p_inst
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N67160: i64 = 1;
+        v_jfirst_N66682: i64 = 1;
         while true {
-            if v_jfirst_N67160 == 0 {
+            if v_jfirst_N66682 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67160 = 0;
+            v_jfirst_N66682 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -61,30 +61,30 @@ fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI(i64 v_this, i64 p_inst
     if jexc != 0 {
         return 0;
     }
-    return jm_createAnimation_1__hA(v_this, l_animationInterfaceArray);
+    return jm_createAnimation_1__hA__xAnimationA(v_this, l_animationInterfaceArray);
 }
 fn CompoundAnimationInterfaceFactory__m_createArray_1__pI(i64 v_this, i64 p_size) -> i64 {
     l_size: i64 = p_size;
     return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0());
 }
-fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(i64 v_this, i64 p_animationInterfaceArray) -> i64 {
+fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(i64 v_this, i64 p_animationInterfaceArray) -> i64 {
     l_animationInterfaceArray: i64 = p_animationInterfaceArray;
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
 }
 fn CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(i64 v_this) -> i64 {
     return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(v_this);
 }
-fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(i64 v_this, i64 p_scaleProperties) -> i64 {
     l_scaleProperties: i64 = p_scaleProperties;
     l_size: i64 = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N67688: i64 = 1;
+        v_jfirst_N67210: i64 = 1;
         while true {
-            if v_jfirst_N67688 == 0 {
+            if v_jfirst_N67210 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67688 = 0;
+            v_jfirst_N67210 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

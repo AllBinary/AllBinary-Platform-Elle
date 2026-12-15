@@ -69,7 +69,7 @@ fn PressStartMenuPaintable__new_0() -> i64 {
     }
     return v_this;
 }
-fn PressStartMenuPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -89,7 +89,7 @@ fn PressStartMenuPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics
     }
     return 0;
 }
-fn PressStartMenuPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PressStartMenuPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     if jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(v_this))) {
         if jt(jm_isFlash_0(v_this)) {

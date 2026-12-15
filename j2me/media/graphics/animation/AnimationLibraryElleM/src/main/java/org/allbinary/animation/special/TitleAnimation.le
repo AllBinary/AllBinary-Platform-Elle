@@ -108,7 +108,7 @@ fn TitleAnimation__m_isComplete_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn TitleAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn TitleAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -125,12 +125,12 @@ fn TitleAnimation__m_setFrame_1__pI(i64 v_this, i64 p_frame) -> i64 {
     l_frame: i64 = p_frame;
     {
         l_index: i64 = 0;
-        v_jfirst_N71363: i64 = 1;
+        v_jfirst_N70842: i64 = 1;
         while true {
-            if v_jfirst_N71363 == 0 {
+            if v_jfirst_N70842 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71363 = 0;
+            v_jfirst_N70842 = 0;
             if jt(l_index < TitleAnimation__uget_sizeP(v_this)) == 0 {
                 break;
             }
@@ -170,12 +170,12 @@ fn TitleAnimation__m_reset_0(i64 v_this) -> i64 {
 fn TitleAnimation__m_previousFrame_0(i64 v_this) -> i64 {
     {
         l_index: i64 = 0;
-        v_jfirst_N71755: i64 = 1;
+        v_jfirst_N71234: i64 = 1;
         while true {
-            if v_jfirst_N71755 == 0 {
+            if v_jfirst_N71234 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71755 = 0;
+            v_jfirst_N71234 = 0;
             if jt(l_index < TitleAnimation__uget_sizeP(v_this)) == 0 {
                 break;
             }
@@ -190,7 +190,7 @@ fn TitleAnimation__m_previousFrame_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn TitleAnimation__m_paintFrameXY_4__pOIII(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
+fn TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_frame: i64 = p_frame;
     l_x: i64 = p_x;
@@ -205,7 +205,7 @@ fn TitleAnimation__m_paintFrameXY_4__pOIII(i64 v_this, i64 p_graphics, i64 p_fra
     }
     return 0;
 }
-fn TitleAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_ax, i64 p_ay) -> i64 {
+fn TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_ax, i64 p_ay) -> i64 {
     l_graphics: i64 = p_graphics;
     l_ax: i64 = p_ax;
     l_ay: i64 = p_ay;
@@ -220,12 +220,12 @@ fn TitleAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_ax, i64 p
     l_deltaY: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N72338: i64 = 1;
+        v_jfirst_N71817: i64 = 1;
         while true {
-            if v_jfirst_N72338 == 0 {
+            if v_jfirst_N71817 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N72338 = 0;
+            v_jfirst_N71817 = 0;
             if jt(l_index < TitleAnimation__uget_sizeP(v_this)) == 0 {
                 break;
             }

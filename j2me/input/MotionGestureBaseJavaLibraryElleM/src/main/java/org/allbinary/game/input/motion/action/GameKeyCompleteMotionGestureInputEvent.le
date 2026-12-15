@@ -63,11 +63,11 @@ fn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(i64 v_this) -> i64 {
 }
 fn GameKeyCompleteMotionGestureInputEvent__m_update_0(i64 v_this) -> i64 {
     while true {
-        jm_setGameKey_1__hU(v_this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(v_this), jm_getId_0(jm_getMotionGestureInput_0(v_this))));
+        jm_setGameKey_1__hU__xGameKey(v_this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(v_this), jm_getId_0(jm_getMotionGestureInput_0(v_this))));
         if jexc != 0 {
             break;
         }
-        jm_setGameKeyEvent_1__hU(v_this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(v_this), v_this, jm_getGameKey_0(v_this)));
+        jm_setGameKeyEvent_1__hU__xGameKeyEvent(v_this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(v_this), v_this, jm_getGameKey_0(v_this)));
         if jexc != 0 {
             break;
         }
@@ -90,7 +90,7 @@ fn GameKeyCompleteMotionGestureInputEvent__m_update_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(v_this, l_gameKeyEvent);
     return 0;
@@ -98,7 +98,7 @@ fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(i64 v_this, i
 fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(i64 v_this) -> i64 {
     return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(v_this);
 }
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(i64 v_this, i64 p_gameKey) -> i64 {
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(i64 v_this, i64 p_gameKey) -> i64 {
     l_gameKey: i64 = p_gameKey;
     GameKeyCompleteMotionGestureInputEvent__uset_gameKey(v_this, l_gameKey);
     return 0;

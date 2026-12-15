@@ -57,7 +57,7 @@ fn NumberStringHud__new_6(i64 p_prependString, i64 p_max, i64 p_location, i64 p_
     }
     return v_this;
 }
-fn NumberStringHud__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn NumberStringHud__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -108,7 +108,7 @@ fn NumberStringHud__m_reduce_1__pI(i64 v_this, i64 p_value) -> i64 {
     }
     return 0;
 }
-fn NumberStringHud__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn NumberStringHud__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(v_this, l_graphics, NumberStringHud__uget_PREPEND_STRING(v_this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(v_this)), NumberStringHud__uget_valueString(v_this), 0, NumberStringHud__uget_valueTotalDigits(v_this), NumberStringHud__uget_offset(v_this));
     if jexc != 0 {
@@ -116,7 +116,7 @@ fn NumberStringHud__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn NumberStringHud__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -132,17 +132,17 @@ fn NumberStringHud__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p
     if jexc != 0 {
         return 0;
     }
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
     if jexc != 0 {
         return 0;
     }
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(v_this)), l_y, 0);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(v_this)), l_y, 0);
     if jexc != 0 {
         return 0;
     }
     return 0;
 }
-fn NumberStringHud__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn NumberStringHud__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

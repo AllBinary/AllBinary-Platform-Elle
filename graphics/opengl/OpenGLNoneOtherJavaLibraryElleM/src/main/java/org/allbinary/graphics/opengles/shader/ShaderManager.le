@@ -57,14 +57,14 @@ fn ShaderManager__new_2(i64 p_GL_VERTEX_SHADER, i64 p_GL_FRAGMENT_SHADER) -> i64
     }
     return v_this;
 }
-fn ShaderManager__m_load_4__pOSAI(i64 v_this, i64 p_gl, i64 p_resource, i64 p_shaderAsStringArray, i64 p_shaderType) -> i64 {
+fn ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(i64 v_this, i64 p_gl, i64 p_resource, i64 p_shaderAsStringArray, i64 p_shaderType) -> i64 {
     l_gl: i64 = p_gl;
     l_resource: i64 = p_resource;
     l_shaderAsStringArray: i64 = p_shaderAsStringArray;
     l_shaderType: i64 = p_shaderType;
     return (-1);
 }
-fn ShaderManager__m_loadShader_4__pOSOI(i64 v_this, i64 p_gl, i64 p_resource, i64 p_stringList, i64 p_shaderType) -> i64 {
+fn ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(i64 v_this, i64 p_gl, i64 p_resource, i64 p_stringList, i64 p_shaderType) -> i64 {
     l_gl: i64 = p_gl;
     l_resource: i64 = p_resource;
     l_stringList: i64 = p_stringList;

@@ -44,7 +44,7 @@ fn DamageableBaseBehavior__s_getInstance_0() -> i64 {
     return DamageableBaseBehavior__sget_instance();
 }
 fn DamageableBaseBehavior__m_getName_0(i64 v_this) -> i64 {
-    return jr_classNameOf(v_this);
+    return jm_getName_0(jr_classOfObject(v_this));
 }
 fn DamageableBaseBehavior__m_damage_2__pII(i64 v_this, i64 p_damage, i64 p_damageType) -> i64 {
     l_damage: i64 = p_damage;

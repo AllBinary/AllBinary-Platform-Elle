@@ -59,7 +59,7 @@ fn PickupBehavior__new_2(i64 p_ownerLayerInterface, i64 p_countedIndex) -> i64 {
     }
     return v_this;
 }
-fn PickupBehavior__m_doPickup_1__pO(i64 v_this, i64 p_pickupProcessorInterface) -> i64 {
+fn PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(i64 v_this, i64 p_pickupProcessorInterface) -> i64 {
     l_pickupProcessorInterface: i64 = p_pickupProcessorInterface;
     while true {
         l_healthInterfaceCompositeInterface: i64 = PickupBehavior__uget_ownerLayerInterface(v_this);
@@ -88,7 +88,7 @@ fn PickupBehavior__m_doPickup_1__pO(i64 v_this, i64 p_pickupProcessorInterface) 
     }
     return 0;
 }
-fn PickupBehavior__m_doPickupLayer_1__pO(i64 v_this, i64 p_pickupLayerInterface) -> i64 {
+fn PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(i64 v_this, i64 p_pickupLayerInterface) -> i64 {
     l_pickupLayerInterface: i64 = p_pickupLayerInterface;
     while true {
         l_pickedUpLayerInterfaceFactoryInterface: i64 = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface);
@@ -145,7 +145,7 @@ fn PickupBehavior__m_doPickupLayer_1__pO(i64 v_this, i64 p_pickupLayerInterface)
     }
     return 0;
 }
-fn PickupBehavior__m_add_1__pO(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactoryInterface) -> i64 {
+fn PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactoryInterface) -> i64 {
     l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
     l_partIndex: i64 = ji(jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(v_this));
     if jexc != 0 {
@@ -157,7 +157,7 @@ fn PickupBehavior__m_add_1__pO(i64 v_this, i64 p_countedPickedUpLayerInterfaceFa
     }
     return 0;
 }
-fn PickupBehavior__m_addAt_2__pOI(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactoryInterface, i64 p_partIndex) -> i64 {
+fn PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(i64 v_this, i64 p_countedPickedUpLayerInterfaceFactoryInterface, i64 p_partIndex) -> i64 {
     l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
     l_partIndex: i64 = p_partIndex;
     l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(v_this);
@@ -171,7 +171,7 @@ fn PickupBehavior__m_addAt_2__pOI(i64 v_this, i64 p_countedPickedUpLayerInterfac
     }
     return 0;
 }
-fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(i64 v_this, i64 p_pickedUpLayerTypeArray) -> i64 {
+fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(i64 v_this, i64 p_pickedUpLayerTypeArray) -> i64 {
     l_pickedUpLayerTypeArray: i64 = p_pickedUpLayerTypeArray;
     l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(v_this);
     l_partInterfaceArray: i64 = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer);
@@ -183,12 +183,12 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(i64 v_t
     l_countedPickedUpLayerInterfaceFactory: i64 = 0;
     {
         l_index: i64 = PickupBehavior__uget_countedIndex(v_this);
-        v_jfirst_N74692: i64 = 1;
+        v_jfirst_N75908: i64 = 1;
         while true {
-            if v_jfirst_N74692 == 0 {
+            if v_jfirst_N75908 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N74692 = 0;
+            v_jfirst_N75908 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -202,9 +202,9 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(i64 v_t
             }
             {
                 l_index2: i64 = jr_alen(l_pickedUpLayerTypeArray);
-                v_jfirst_N74790: i64 = 1;
+                v_jfirst_N76006: i64 = 1;
                 while true {
-                    v_jfirst_N74790 = 0;
+                    v_jfirst_N76006 = 0;
                     if jt(jr_predec(&l_index2) >= 0) == 0 {
                         break;
                     }
@@ -237,12 +237,12 @@ fn PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(i64 v_this, i6
     l_nextCountedLayerInterfaceFactory: i64 = 0;
     {
         l_index: i64 = PickupBehavior__uget_countedIndex(v_this);
-        v_jfirst_N75325: i64 = 1;
+        v_jfirst_N76541: i64 = 1;
         while true {
-            if v_jfirst_N75325 == 0 {
+            if v_jfirst_N76541 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75325 = 0;
+            v_jfirst_N76541 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

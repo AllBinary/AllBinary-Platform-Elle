@@ -39,7 +39,7 @@ fn ColorFillBasePaintable__new_1(i64 p_basicColor) -> i64 {
     }
     return v_this;
 }
-fn ColorFillBasePaintable__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     ColorFillBasePaintable__uset_basicColor(v_this, l_basicColor);
     jm_setColor_1__hI(v_this, jm_intValue_0(jm_getBasicColorP_0(v_this)));
@@ -59,7 +59,7 @@ fn ColorFillBasePaintable__m_setColor_1__pI(i64 v_this, i64 p_color) -> i64 {
     ColorFillBasePaintable__uset_colorP(v_this, l_color);
     return 0;
 }
-fn ColorFillBasePaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ColorFillBasePaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

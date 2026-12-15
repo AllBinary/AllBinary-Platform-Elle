@@ -49,7 +49,7 @@ fn EndGameInfo__new_0() -> i64 {
     }
     return v_this;
 }
-fn EndGameInfo__m_update_2__pOO(i64 v_this, i64 p_gameInfo, i64 p_myCanvas) -> i64 {
+fn EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(i64 v_this, i64 p_gameInfo, i64 p_myCanvas) -> i64 {
     l_gameInfo: i64 = p_gameInfo;
     l_myCanvas: i64 = p_myCanvas;
     if jt(jm_isLastLevel_0(l_gameInfo)) {

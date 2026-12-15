@@ -42,7 +42,7 @@ fn RectangleFilledAnimation__new_3(i64 p_width, i64 p_height, i64 p_basicColor) 
 fn RectangleFilledAnimation__m_nextFrame_0(i64 v_this) -> i64 {
     return 0;
 }
-fn RectangleFilledAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn RectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -69,7 +69,7 @@ fn RectangleFilledAnimation__m_setHeight_1__pI(i64 v_this, i64 p_height) -> i64 
 fn RectangleFilledAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
     return Animation__m_getBasicColorP_0(v_this);
 }
-fn RectangleFilledAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn RectangleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     Animation__m_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {

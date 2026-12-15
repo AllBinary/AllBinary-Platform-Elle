@@ -52,7 +52,7 @@ fn DrawStringUtil__s_getInstance_0() -> i64 {
     DrawStringUtil__clinit();
     return DrawStringUtil__sget_instance();
 }
-fn DrawStringUtil__m_drawCenterString_6__pOSIIII(i64 v_this, i64 p_graphics, i64 p_string, i64 p_offset, i64 p_length, i64 p_x, i64 p_y) -> i64 {
+fn DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(i64 v_this, i64 p_graphics, i64 p_string, i64 p_offset, i64 p_length, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_string: i64 = p_string;
     l_offset: i64 = p_offset;
@@ -83,7 +83,7 @@ fn DrawStringUtil__m_drawCenterString_6__pOSIIII(i64 v_this, i64 p_graphics, i64
     }
     return 0;
 }
-fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(i64 v_this, i64 p_graphics, i64 p_stringArray, i64 p_maxWidth, i64 p_charHeight, i64 p_x, i64 p_y) -> i64 {
+fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(i64 v_this, i64 p_graphics, i64 p_stringArray, i64 p_maxWidth, i64 p_charHeight, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_stringArray: i64 = p_stringArray;
     l_maxWidth: i64 = p_maxWidth;
@@ -93,12 +93,12 @@ fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(i64 v_this, i64 p_graphics, i6
     l_extraLines: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N69122: i64 = 1;
+        v_jfirst_N68218: i64 = 1;
         while true {
-            if v_jfirst_N69122 == 0 {
+            if v_jfirst_N68218 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69122 = 0;
+            v_jfirst_N68218 = 0;
             if jt(l_index < jr_alen(l_stringArray)) == 0 {
                 break;
             }

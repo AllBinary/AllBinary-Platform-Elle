@@ -34,7 +34,7 @@ fn TextItemNumberVisitor__new_0() -> i64 {
     }
     return v_this;
 }
-fn TextItemNumberVisitor__m_visit_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn TextItemNumberVisitor__m_visit_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     l_value: i64 = l_anyType;
     if jt(jm_length_0(l_value) < 2) {

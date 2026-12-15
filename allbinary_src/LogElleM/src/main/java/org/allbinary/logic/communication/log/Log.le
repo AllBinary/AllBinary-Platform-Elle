@@ -59,7 +59,7 @@ fn Log__m_toString_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    l_clazz: i64 = jr_classNameOf(Log__uget_anyType(v_this));
+    l_clazz: i64 = jr_classOfObject(Log__uget_anyType(v_this));
     if jexc != 0 {
         return 0;
     }

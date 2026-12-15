@@ -30,7 +30,7 @@ fn Special5GameInputInterfaceProcessor__new_1(i64 p_collidableDestroyableDamagea
     }
     return v_this;
 }
-fn Special5GameInputInterfaceProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+fn Special5GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(v_this), l_allbinaryLayerManager, l_gameKeyEvent);

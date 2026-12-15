@@ -54,7 +54,7 @@ fn TimeUtil__s_getInstance_0() -> i64 {
     TimeUtil__clinit();
     return TimeUtil__sget_instance();
 }
-fn TimeUtil__m_setCalendar_5__pOSSSS(i64 v_this, i64 p_calendar, i64 p_yearString, i64 p_monthString, i64 p_dayString, i64 p_hourString) -> i64 {
+fn TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(i64 v_this, i64 p_calendar, i64 p_yearString, i64 p_monthString, i64 p_dayString, i64 p_hourString) -> i64 {
     l_calendar: i64 = p_calendar;
     l_yearString: i64 = p_yearString;
     l_monthString: i64 = p_monthString;
@@ -82,7 +82,7 @@ fn TimeUtil__m_setCalendar_5__pOSSSS(i64 v_this, i64 p_calendar, i64 p_yearStrin
     }
     return 0;
 }
-fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(i64 v_this, i64 p_calendar, i64 p_yearString, i64 p_monthString, i64 p_dayString, i64 p_hourString, i64 p_minuteString, i64 p_secondString) -> i64 {
+fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(i64 v_this, i64 p_calendar, i64 p_yearString, i64 p_monthString, i64 p_dayString, i64 p_hourString, i64 p_minuteString, i64 p_secondString) -> i64 {
     l_calendar: i64 = p_calendar;
     l_yearString: i64 = p_yearString;
     l_monthString: i64 = p_monthString;
@@ -120,7 +120,7 @@ fn TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(i64 v_this, i64 p_calendar, i64 p
     }
     return 0;
 }
-fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(i64 v_this, i64 p_calendar, i64 p_yearsString, i64 p_monthsString, i64 p_daysString, i64 p_hoursString, i64 p_minutesString, i64 p_secondsString) -> i64 {
+fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(i64 v_this, i64 p_calendar, i64 p_yearsString, i64 p_monthsString, i64 p_daysString, i64 p_hoursString, i64 p_minutesString, i64 p_secondsString) -> i64 {
     l_calendar: i64 = p_calendar;
     l_yearsString: i64 = p_yearsString;
     l_monthsString: i64 = p_monthsString;
@@ -128,27 +128,27 @@ fn TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(i64 v_this, i64 p_calendar, i64
     l_hoursString: i64 = p_hoursString;
     l_minutesString: i64 = p_minutesString;
     l_secondsString: i64 = p_secondsString;
-    l_year: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_YEAR()) + jm_intValue_0(Integer__new_1(l_yearsString)));
+    l_year: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_YEAR()), jm_intValue_0(Integer__new_1(l_yearsString)));
     if jexc != 0 {
         return 0;
     }
-    l_month: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_MONTH()) + jm_intValue_0(Integer__new_1(l_monthsString)));
+    l_month: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MONTH()), jm_intValue_0(Integer__new_1(l_monthsString)));
     if jexc != 0 {
         return 0;
     }
-    l_day: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_DAY_OF_MONTH()) + jm_intValue_0(Integer__new_1(l_daysString)));
+    l_day: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_DAY_OF_MONTH()), jm_intValue_0(Integer__new_1(l_daysString)));
     if jexc != 0 {
         return 0;
     }
-    l_hour: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_HOUR()) + jm_intValue_0(Integer__new_1(l_hoursString)));
+    l_hour: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_HOUR()), jm_intValue_0(Integer__new_1(l_hoursString)));
     if jexc != 0 {
         return 0;
     }
-    l_minute: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_MINUTE()) + jm_intValue_0(Integer__new_1(l_minutesString)));
+    l_minute: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MINUTE()), jm_intValue_0(Integer__new_1(l_minutesString)));
     if jexc != 0 {
         return 0;
     }
-    l_second: i64 = ji(jm_get_1__hI(l_calendar, Calendar__sget_SECOND()) + jm_intValue_0(Integer__new_1(l_secondsString)));
+    l_second: i64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_SECOND()), jm_intValue_0(Integer__new_1(l_secondsString)));
     if jexc != 0 {
         return 0;
     }

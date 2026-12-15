@@ -66,7 +66,7 @@ fn InputMapping__m_removeAll_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn InputMapping__m_remove_2__pOO(i64 v_this, i64 p_input, i64 p_mappedToInput) -> i64 {
+fn InputMapping__m_remove_2__pOO__xInput_Input(i64 v_this, i64 p_input, i64 p_mappedToInput) -> i64 {
     l_input: i64 = p_input;
     l_mappedToInput: i64 = p_mappedToInput;
     l_stringBuffer: i64 = StringMaker__new_0();
@@ -162,7 +162,7 @@ fn InputMapping__m_remove_2__pOO(i64 v_this, i64 p_input, i64 p_mappedToInput) -
     }
     return 0;
 }
-fn InputMapping__m_addMapping_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
+fn InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
     l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(v_this))));
     if jexc != 0 {
@@ -170,7 +170,7 @@ fn InputMapping__m_addMapping_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> 
     }
     return 0;
 }
-fn InputMapping__m_add_2__pOO(i64 v_this, i64 p_input, i64 p_mappedToInput) -> i64 {
+fn InputMapping__m_add_2__pOO__xInput_Input(i64 v_this, i64 p_input, i64 p_mappedToInput) -> i64 {
     l_input: i64 = p_input;
     l_mappedToInput: i64 = p_mappedToInput;
     l_list: i64 = jm_getMappedInput_1__hO__xInput(v_this, l_input);
@@ -189,11 +189,11 @@ fn InputMapping__m_add_2__pOO(i64 v_this, i64 p_input, i64 p_mappedToInput) -> i
     }
     return 0;
 }
-fn InputMapping__m_isMapped_1__pO(i64 v_this, i64 p_input) -> i64 {
+fn InputMapping__m_isMapped_1__pO__xInput(i64 v_this, i64 p_input) -> i64 {
     l_input: i64 = p_input;
     return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(v_this), l_input);
 }
-fn InputMapping__m_getMappedInput_1__pO(i64 v_this, i64 p_id) -> i64 {
+fn InputMapping__m_getMappedInput_1__pO__xInput(i64 v_this, i64 p_id) -> i64 {
     l_id: i64 = p_id;
     l_mappingInputCanBeNullList: i64 = jm_get_1__hO__xInput(InputMapping__uget_hashtable(v_this), l_id);
     if jexc != 0 {

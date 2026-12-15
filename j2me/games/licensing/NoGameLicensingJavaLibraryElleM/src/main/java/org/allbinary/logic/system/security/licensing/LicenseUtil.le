@@ -53,7 +53,7 @@ fn LicenseUtil__m_setRunning_1__pZ(i64 v_this, i64 p_running) -> i64 {
     l_running: i64 = p_running;
     return 0;
 }
-fn LicenseUtil__m_shouldWait_1__pO(i64 v_this, i64 p_commandListener) -> i64 {
+fn LicenseUtil__m_shouldWait_1__pO__xCommandListener(i64 v_this, i64 p_commandListener) -> i64 {
     l_commandListener: i64 = p_commandListener;
     return jm_isRunning_0(v_this);
 }

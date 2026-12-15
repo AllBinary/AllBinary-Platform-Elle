@@ -52,7 +52,7 @@ fn GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() -> i64 {
     GameKeyCompleteMotionGestureInputEventFactory__clinit();
     return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON();
 }
-fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(i64 v_this, i64 p_gameKeyCompleteMotionGestureInputEvent) -> i64 {
+fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(i64 v_this, i64 p_gameKeyCompleteMotionGestureInputEvent) -> i64 {
     l_gameKeyCompleteMotionGestureInputEvent: i64 = p_gameKeyCompleteMotionGestureInputEvent;
     jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(v_this), l_gameKeyCompleteMotionGestureInputEvent);
     if jexc != 0 {
@@ -67,12 +67,12 @@ fn GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(i64 v_this) -> i
     }
     {
         l_index: i64 = ji(jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(v_this)) - 1);
-        v_jfirst_N68532: i64 = 1;
+        v_jfirst_N67547: i64 = 1;
         while true {
-            if v_jfirst_N68532 == 0 {
+            if v_jfirst_N67547 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N68532 = 0;
+            v_jfirst_N67547 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

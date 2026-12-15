@@ -31,7 +31,7 @@ fn UniformLightColorOpenGLProcessor__new_2(i64 p_shaderComposite, i64 p_handleIn
     }
     return v_this;
 }
-fn UniformLightColorOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_unused) -> i64 {
+fn UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(i64 v_this, i64 p_gl, i64 p_unused) -> i64 {
     l_gl: i64 = p_gl;
     l_unused: i64 = p_unused;
     return 0;

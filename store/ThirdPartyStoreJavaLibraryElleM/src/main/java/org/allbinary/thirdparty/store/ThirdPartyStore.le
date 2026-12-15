@@ -32,7 +32,7 @@ fn ThirdPartyStore__new_1(i64 p_name) -> i64 {
     }
     return v_this;
 }
-fn ThirdPartyStore__m_authorize_1__pO(i64 v_this, i64 p_clientInformationInterface) -> i64 {
+fn ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_clientInformationInterface) -> i64 {
     l_clientInformationInterface: i64 = p_clientInformationInterface;
     return 0;
 }

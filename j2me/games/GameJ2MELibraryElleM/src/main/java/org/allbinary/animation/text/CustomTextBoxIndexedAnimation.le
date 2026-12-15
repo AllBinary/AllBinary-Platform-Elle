@@ -44,7 +44,7 @@ fn CustomTextBoxIndexedAnimation__new_1(i64 p_customTextBox) -> i64 {
     }
     return v_this;
 }
-fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(v_this)), l_basicColor);
     if jexc != 0 {
@@ -52,7 +52,7 @@ fn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basic
     }
     return 0;
 }
-fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(v_this)), l_basicColor);
     if jexc != 0 {
@@ -60,7 +60,7 @@ fn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(i64 v_this, i
     }
     return 0;
 }
-fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(i64 v_this, i64 p_text, i64 p_textChangeListener) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(i64 v_this, i64 p_text, i64 p_textChangeListener) -> i64 {
     l_text: i64 = p_text;
     l_textChangeListener: i64 = p_textChangeListener;
     jm_setText_1__hS(v_this, l_text);
@@ -70,7 +70,7 @@ fn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(i64 v_this, i64 
     CustomTextBoxIndexedAnimation__uset_textChangeListener(v_this, l_textChangeListener);
     return 0;
 }
-fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -114,7 +114,7 @@ fn CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ(i64 v_this, i64 p_keyCode
 fn CustomTextBoxIndexedAnimation__m_getFontHeight_0(i64 v_this) -> i64 {
     return jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(v_this)));
 }
-fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -124,7 +124,7 @@ fn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, 
     }
     return 0;
 }
-fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+fn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y, i64 p_z) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

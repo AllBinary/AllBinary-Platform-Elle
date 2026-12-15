@@ -28,20 +28,20 @@ fn LayerManagerLoggingBase__new_0() -> i64 {
     }
     return v_this;
 }
-fn LayerManagerLoggingBase__m_append_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     return 0;
 }
-fn LayerManagerLoggingBase__m_appendAt_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_index) -> i64 {
+fn LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int(i64 v_this, i64 p_layerInterface, i64 p_index) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     l_index: i64 = p_index;
     return 0;
 }
-fn LayerManagerLoggingBase__m_remove_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     return 0;
 }
-fn LayerManagerLoggingBase__m_removeResult_3__pOOZ(i64 v_this, i64 p_layerManager, i64 p_layerInterface, i64 p_result) -> i64 {
+fn LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(i64 v_this, i64 p_layerManager, i64 p_layerInterface, i64 p_result) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_layerInterface: i64 = p_layerInterface;
     l_result: i64 = p_result;

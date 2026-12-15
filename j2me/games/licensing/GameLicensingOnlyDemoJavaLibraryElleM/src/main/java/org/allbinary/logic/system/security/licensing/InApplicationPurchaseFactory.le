@@ -44,12 +44,12 @@ fn InApplicationPurchaseFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn InApplicationPurchaseFactory__m_init_2__pOO(i64 v_this, i64 p_anyType, i64 p_stateObject) -> i64 {
+fn InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(i64 v_this, i64 p_anyType, i64 p_stateObject) -> i64 {
     l_anyType: i64 = p_anyType;
     l_stateObject: i64 = p_stateObject;
     return 0;
 }
-fn InApplicationPurchaseFactory__m_onCreate_2__pOO(i64 v_this, i64 p_anyType, i64 p_stateObject) -> i64 {
+fn InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(i64 v_this, i64 p_anyType, i64 p_stateObject) -> i64 {
     l_anyType: i64 = p_anyType;
     l_stateObject: i64 = p_stateObject;
     return 0;
@@ -57,13 +57,13 @@ fn InApplicationPurchaseFactory__m_onCreate_2__pOO(i64 v_this, i64 p_anyType, i6
 fn InApplicationPurchaseFactory__m_onStart_0(i64 v_this) -> i64 {
     return 0;
 }
-fn InApplicationPurchaseFactory__m_onResult_3__pIIO(i64 v_this, i64 p_requestCode, i64 p_resultCode, i64 p_data) -> i64 {
+fn InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(i64 v_this, i64 p_requestCode, i64 p_resultCode, i64 p_data) -> i64 {
     l_requestCode: i64 = p_requestCode;
     l_resultCode: i64 = p_resultCode;
     l_data: i64 = p_data;
     return 0;
 }
-fn InApplicationPurchaseFactory__m_onSaveState_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     return 0;
 }
@@ -73,15 +73,15 @@ fn InApplicationPurchaseFactory__m_onStop_0(i64 v_this) -> i64 {
 fn InApplicationPurchaseFactory__m_onDestroy_0(i64 v_this) -> i64 {
     return 0;
 }
-fn InApplicationPurchaseFactory__m_purchase_1__pO(i64 v_this, i64 p_lockableFeature) -> i64 {
+fn InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(i64 v_this, i64 p_lockableFeature) -> i64 {
     l_lockableFeature: i64 = p_lockableFeature;
     return 0;
 }
-fn InApplicationPurchaseFactory__m_isPurchased_1__pO(i64 v_this, i64 p_lockableFeature) -> i64 {
+fn InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(i64 v_this, i64 p_lockableFeature) -> i64 {
     l_lockableFeature: i64 = p_lockableFeature;
     return 0;
 }
-fn InApplicationPurchaseFactory__m_add_1__pO(i64 v_this, i64 p_lockableFeature) -> i64 {
+fn InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(i64 v_this, i64 p_lockableFeature) -> i64 {
     l_lockableFeature: i64 = p_lockableFeature;
     return 0;
 }

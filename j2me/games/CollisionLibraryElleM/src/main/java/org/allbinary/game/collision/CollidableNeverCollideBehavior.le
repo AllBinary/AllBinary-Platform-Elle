@@ -30,22 +30,22 @@ fn CollidableNeverCollideBehavior__new_1(i64 p_isCollidable) -> i64 {
     }
     return v_this;
 }
-fn CollidableNeverCollideBehavior__m_isCollision_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
+fn CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
     return 0;
 }
-fn CollidableNeverCollideBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
+fn CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
     return 0;
 }
-fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     return 0;
 }
-fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     return 0;

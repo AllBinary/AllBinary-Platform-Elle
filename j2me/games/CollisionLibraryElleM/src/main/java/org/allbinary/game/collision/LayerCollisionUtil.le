@@ -64,7 +64,7 @@ fn LayerCollisionUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn LayerCollisionUtil__m_isCollision_2__pOO(i64 v_this, i64 p_myLayer, i64 p_myLayer2) -> i64 {
+fn LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(i64 v_this, i64 p_myLayer, i64 p_myLayer2) -> i64 {
     l_myLayer: i64 = p_myLayer;
     l_myLayer2: i64 = p_myLayer2;
     return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(v_this), l_myLayer, l_myLayer2);

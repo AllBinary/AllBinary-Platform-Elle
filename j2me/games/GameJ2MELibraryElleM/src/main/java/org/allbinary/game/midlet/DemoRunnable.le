@@ -54,7 +54,7 @@ fn DemoRunnable__m_run_0(i64 v_this) -> i64 {
         if jexc != 0 {
             break;
         }
-        jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(v_this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(v_this)));
+        jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(DemoRunnable__uget_demoGameMidlet(v_this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(v_this)));
         if jexc != 0 {
             break;
         }

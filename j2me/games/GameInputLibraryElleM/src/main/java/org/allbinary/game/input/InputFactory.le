@@ -71,12 +71,12 @@ fn InputFactory__init_0(i64 v_this) -> i64 {
     l_size: i64 = jr_alen(InputFactory__uget_inputIntegerArray(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N68488: i64 = 1;
+        v_jfirst_N67265: i64 = 1;
         while true {
-            if v_jfirst_N68488 == 0 {
+            if v_jfirst_N67265 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68488 = 0;
+            v_jfirst_N67265 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -100,7 +100,7 @@ fn InputFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn InputFactory__m_add_2__pIO(i64 v_this, i64 p_id, i64 p_input) -> i64 {
+fn InputFactory__m_add_2__pIO__xint_Input(i64 v_this, i64 p_id, i64 p_input) -> i64 {
     l_id: i64 = p_id;
     l_input: i64 = p_input;
     jr_aset(InputFactory__uget_inputIntegerArray(v_this), l_id, l_input);

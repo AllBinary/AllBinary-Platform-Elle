@@ -49,11 +49,11 @@ fn ImageCache__new_0() -> i64 {
     }
     return v_this;
 }
-fn ImageCache__m_addListener_1__pO(i64 v_this, i64 p_renderer) -> i64 {
+fn ImageCache__m_addListener_1__pO__xAny(i64 v_this, i64 p_renderer) -> i64 {
     l_renderer: i64 = p_renderer;
     return 0;
 }
-fn ImageCache__m_getIndex_1__pO(i64 v_this, i64 p_key) -> i64 {
+fn ImageCache__m_getIndex_1__pO__xAny(i64 v_this, i64 p_key) -> i64 {
     l_key: i64 = p_key;
     l_gdResources: i64 = GDResources__s_getInstance_0();
     if jexc != 0 {
@@ -63,12 +63,12 @@ fn ImageCache__m_getIndex_1__pO(i64 v_this, i64 p_key) -> i64 {
     l_size: i64 = jr_alen(l_resourceStringArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N75556: i64 = 1;
+        v_jfirst_N71432: i64 = 1;
         while true {
-            if v_jfirst_N75556 == 0 {
+            if v_jfirst_N71432 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75556 = 0;
+            v_jfirst_N71432 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -137,7 +137,7 @@ fn ImageCache__m_get_3__pSII(i64 v_this, i64 p_caller, i64 p_width, i64 p_height
     }
     return l_image;
 }
-fn ImageCache__m_getWithKey_1__pO(i64 v_this, i64 p_key) -> i64 {
+fn ImageCache__m_getWithKey_1__pO__xAny(i64 v_this, i64 p_key) -> i64 {
     l_key: i64 = p_key;
     l_image: i64 = jm_getImage_1__hO__xAny(v_this, l_key);
     if jexc != 0 {

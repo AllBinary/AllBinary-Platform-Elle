@@ -44,7 +44,7 @@ fn AllBinaryCollisionManager__s_getInstance_0() -> i64 {
     AllBinaryCollisionManager__clinit();
     return AllBinaryCollisionManager__sget_allBinaryCollisionManager();
 }
-fn AllBinaryCollisionManager__m_process_3__pOOI(i64 v_this, i64 p_layerManager, i64 p_collidableInterfaceCompositeInterface, i64 p_startIndex) -> i64 {
+fn AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(i64 v_this, i64 p_layerManager, i64 p_collidableInterfaceCompositeInterface, i64 p_startIndex) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     l_startIndex: i64 = p_startIndex;
@@ -54,12 +54,12 @@ fn AllBinaryCollisionManager__m_process_3__pOOI(i64 v_this, i64 p_layerManager, 
     }
     {
         l_index: i64 = ji(l_startIndex + 1);
-        v_jfirst_N69978: i64 = 1;
+        v_jfirst_N71866: i64 = 1;
         while true {
-            if v_jfirst_N69978 == 0 {
+            if v_jfirst_N71866 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69978 = 0;
+            v_jfirst_N71866 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -78,7 +78,7 @@ fn AllBinaryCollisionManager__m_process_3__pOOI(i64 v_this, i64 p_layerManager, 
     }
     return 0;
 }
-fn AllBinaryCollisionManager__m_collide_3__pOOO(i64 v_this, i64 p_layerManager, i64 p_collidableInterfaceCompositeInterface, i64 p_collidableInterfaceCompositeInterface2) -> i64 {
+fn AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_layerManager, i64 p_collidableInterfaceCompositeInterface, i64 p_collidableInterfaceCompositeInterface2) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     l_collidableInterfaceCompositeInterface2: i64 = p_collidableInterfaceCompositeInterface2;

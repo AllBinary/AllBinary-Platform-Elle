@@ -54,7 +54,7 @@ fn DefaultGameInitializationListener__new_0() -> i64 {
     }
     return v_this;
 }
-fn DefaultGameInitializationListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
     if jexc != 0 {
@@ -62,7 +62,7 @@ fn DefaultGameInitializationListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObj
     }
     return 0;
 }
-fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(i64 v_this, i64 p_gameInitializedEvent) -> i64 {
+fn DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(i64 v_this, i64 p_gameInitializedEvent) -> i64 {
     l_gameInitializedEvent: i64 = p_gameInitializedEvent;
     l_ON_GAME_INITIALIZED: i64 = jr_str(jr_lit("onGameInitialized"));
     l_commonStrings: i64 = CommonStrings__s_getInstance_0();

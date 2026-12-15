@@ -49,7 +49,7 @@ fn OpenGLTextureFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn OpenGLTextureFactory__m_load_6__pOIIOIZ(i64 v_this, i64 p_gl, i64 p_target, i64 p_level, i64 p_image, i64 p_border, i64 p_flip) -> i64 {
+fn OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(i64 v_this, i64 p_gl, i64 p_target, i64 p_level, i64 p_image, i64 p_border, i64 p_flip) -> i64 {
     l_gl: i64 = p_gl;
     l_target: i64 = p_target;
     l_level: i64 = p_level;

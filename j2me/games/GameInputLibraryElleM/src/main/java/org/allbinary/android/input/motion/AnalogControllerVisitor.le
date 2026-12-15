@@ -28,7 +28,7 @@ fn AnalogControllerVisitor__new_0() -> i64 {
     }
     return v_this;
 }
-fn AnalogControllerVisitor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
+fn AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
     return 0;

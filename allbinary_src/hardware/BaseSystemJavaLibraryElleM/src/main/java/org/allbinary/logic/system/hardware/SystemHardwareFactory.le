@@ -57,7 +57,7 @@ fn SystemHardwareFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn SystemHardwareFactory__m_getInstance_1__pO(i64 v_this, i64 p_operatingSystemInterface) -> i64 {
+fn SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(i64 v_this, i64 p_operatingSystemInterface) -> i64 {
     l_operatingSystemInterface: i64 = p_operatingSystemInterface;
     while true {
         if jt(SystemHardwareFactory__uget_hardwareInterface(v_this) == NoHardware__s_getInstance_0()) {

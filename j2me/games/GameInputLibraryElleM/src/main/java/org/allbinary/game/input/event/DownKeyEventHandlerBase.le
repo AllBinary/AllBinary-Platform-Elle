@@ -56,7 +56,7 @@ fn DownKeyEventHandlerBase__new_0() -> i64 {
     }
     return v_this;
 }
-fn DownKeyEventHandlerBase__m_addListener_1__pO(i64 v_this, i64 p_playerGameInput) -> i64 {
+fn DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(i64 v_this, i64 p_playerGameInput) -> i64 {
     l_playerGameInput: i64 = p_playerGameInput;
     if jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(v_this), l_playerGameInput))) {
         jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(v_this), l_playerGameInput);
@@ -77,7 +77,7 @@ fn DownKeyEventHandlerBase__m_removeAllListeners_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -89,7 +89,7 @@ fn DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -101,13 +101,13 @@ fn DownKeyEventHandlerBase__m_removeListener_1__pO(i64 v_this, i64 p_eventListen
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_fireEventI_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     {
         l_index: i64 = jm_size_0(DownKeyEventHandlerBase__uget_list(v_this));
-        v_jfirst_N68394: i64 = 1;
+        v_jfirst_N67845: i64 = 1;
         while true {
-            v_jfirst_N68394 = 0;
+            v_jfirst_N67845 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -170,7 +170,7 @@ fn DownKeyEventHandlerBase__m_fireEventI_1__pO(i64 v_this, i64 p_eventObject) ->
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_size: i64 = jm_size_0(DownKeyEventHandlerBase__uget_list(v_this));
     if jexc != 0 {
@@ -178,9 +178,9 @@ fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(i64 v_this, i64 p_e
     }
     {
         l_index: i64 = l_size;
-        v_jfirst_N69144: i64 = 1;
+        v_jfirst_N68595: i64 = 1;
         while true {
-            v_jfirst_N69144 = 0;
+            v_jfirst_N68595 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -243,7 +243,7 @@ fn DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(i64 v_this, i64 p_e
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_processI_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+fn DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_downKeyEventListenerInterface: i64 = l_eventListenerInterface;
@@ -253,7 +253,7 @@ fn DownKeyEventHandlerBase__m_processI_2__pOO(i64 v_this, i64 p_eventObject, i64
     }
     return 0;
 }
-fn DownKeyEventHandlerBase__m_processEvent_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+fn DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_downKeyEventListenerInterface: i64 = l_eventListenerInterface;
@@ -283,12 +283,12 @@ fn DownKeyEventHandlerBase__m_toString_0(i64 v_this) -> i64 {
     l_eventListenerInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N70442: i64 = 1;
+        v_jfirst_N69893: i64 = 1;
         while true {
-            if v_jfirst_N70442 == 0 {
+            if v_jfirst_N69893 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70442 = 0;
+            v_jfirst_N69893 = 0;
             if jt(l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(v_this))) == 0 {
                 break;
             }

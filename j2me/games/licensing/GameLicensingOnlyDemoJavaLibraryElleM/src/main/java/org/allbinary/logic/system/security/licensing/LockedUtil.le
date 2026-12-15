@@ -46,7 +46,7 @@ fn LockedUtil__s_getInstance_0() -> i64 {
 fn LockedUtil__m_isLocked_0(i64 v_this) -> i64 {
     return 1;
 }
-fn LockedUtil__m_isLockedFeature_1__pO(i64 v_this, i64 p_lockableFeatrue) -> i64 {
+fn LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(i64 v_this, i64 p_lockableFeatrue) -> i64 {
     l_lockableFeatrue: i64 = p_lockableFeatrue;
     return 1;
 }

@@ -30,7 +30,7 @@ fn SpecialLeftGameInputProcessor__new_1(i64 p_collidableDestroyableDamageableLay
     }
     return v_this;
 }
-fn SpecialLeftGameInputProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_left_0(SpecialLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(v_this));

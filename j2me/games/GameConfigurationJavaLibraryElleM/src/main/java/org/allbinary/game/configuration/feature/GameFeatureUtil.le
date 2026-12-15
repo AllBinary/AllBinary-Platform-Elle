@@ -64,7 +64,7 @@ fn GameFeatureUtil__s_getInstance_0() -> i64 {
     GameFeatureUtil__clinit();
     return GameFeatureUtil__sget_instance();
 }
-fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
+fn GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(i64 v_this, i64 p_choiceGroup) -> i64 {
     l_choiceGroup: i64 = p_choiceGroup;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -77,7 +77,7 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if jexc != 0 {
         return 0;
     }
@@ -99,12 +99,12 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N75258: i64 = 1;
+        v_jfirst_N78227: i64 = 1;
         while true {
-            if v_jfirst_N75258 == 0 {
+            if v_jfirst_N78227 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75258 = 0;
+            v_jfirst_N78227 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -170,7 +170,7 @@ fn GameFeatureUtil__m_setDefault_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
     }
     return 0;
 }
-fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
+fn GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(i64 v_this, i64 p_choiceGroup) -> i64 {
     l_choiceGroup: i64 = p_choiceGroup;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -183,7 +183,7 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64
     if jexc != 0 {
         return 0;
     }
-    l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if jexc != 0 {
         return 0;
     }
@@ -205,12 +205,12 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N76360: i64 = 1;
+        v_jfirst_N79329: i64 = 1;
         while true {
-            if v_jfirst_N76360 == 0 {
+            if v_jfirst_N79329 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76360 = 0;
+            v_jfirst_N79329 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -268,7 +268,7 @@ fn GameFeatureUtil__m_updateMultiple_1__pO(i64 v_this, i64 p_choiceGroup) -> i64
     }
     return 0;
 }
-fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(i64 v_this, i64 p_choiceGroup) -> i64 {
+fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(i64 v_this, i64 p_choiceGroup) -> i64 {
     l_choiceGroup: i64 = p_choiceGroup;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -281,7 +281,7 @@ fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(i64 v_this, i64 p_choi
     if jexc != 0 {
         return 0;
     }
-    l_total: i64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    l_total: i64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if jexc != 0 {
         return 0;
     }
@@ -299,12 +299,12 @@ fn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(i64 v_this, i64 p_choi
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N77416: i64 = 1;
+        v_jfirst_N80385: i64 = 1;
         while true {
-            if v_jfirst_N77416 == 0 {
+            if v_jfirst_N80385 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77416 = 0;
+            v_jfirst_N80385 = 0;
             if jt(l_index < jr_alen(l_selectedArray_return)) == 0 {
                 break;
             }
@@ -397,12 +397,12 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
     l_size: i64 = jr_alen(l_objectArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N78641: i64 = 1;
+        v_jfirst_N81610: i64 = 1;
         while true {
-            if v_jfirst_N78641 == 0 {
+            if v_jfirst_N81610 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N78641 = 0;
+            v_jfirst_N81610 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -425,7 +425,7 @@ fn GameFeatureUtil__m_updateExclusive_1__pS(i64 v_this, i64 p_selectedChoiceLabe
     }
     return 0;
 }
-fn GameFeatureUtil__m_updateExclusiveList_2__pOO(i64 v_this, i64 p_gameFeature, i64 p_list) -> i64 {
+fn GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(i64 v_this, i64 p_gameFeature, i64 p_list) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     l_list: i64 = p_list;
     if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) {
@@ -443,12 +443,12 @@ fn GameFeatureUtil__m_updateExclusiveList_2__pOO(i64 v_this, i64 p_gameFeature, 
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N79084: i64 = 1;
+            v_jfirst_N82053: i64 = 1;
             while true {
-                if v_jfirst_N79084 == 0 {
+                if v_jfirst_N82053 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N79084 = 0;
+                v_jfirst_N82053 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

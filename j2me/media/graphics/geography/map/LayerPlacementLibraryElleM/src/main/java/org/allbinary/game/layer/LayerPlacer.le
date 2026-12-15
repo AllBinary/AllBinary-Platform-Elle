@@ -38,7 +38,7 @@ fn LayerPlacer__new_2(i64 p_layerInterfaceVisitor, i64 p_dimension) -> i64 {
     }
     return v_this;
 }
-fn LayerPlacer__m_processList_1__pO(i64 v_this, i64 p_list) -> i64 {
+fn LayerPlacer__m_processList_1__pO__xBasicArrayList(i64 v_this, i64 p_list) -> i64 {
     l_list: i64 = p_list;
     l_size: i64 = jm_size_0(l_list);
     if jexc != 0 {
@@ -47,12 +47,12 @@ fn LayerPlacer__m_processList_1__pO(i64 v_this, i64 p_list) -> i64 {
     l_layerPlacementInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N70066: i64 = 1;
+        v_jfirst_N71334: i64 = 1;
         while true {
-            if v_jfirst_N70066 == 0 {
+            if v_jfirst_N71334 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70066 = 0;
+            v_jfirst_N71334 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -71,7 +71,7 @@ fn LayerPlacer__m_processList_1__pO(i64 v_this, i64 p_list) -> i64 {
     }
     return 0;
 }
-fn LayerPlacer__m_process_1__pO(i64 v_this, i64 p_layerPlacementInterface) -> i64 {
+fn LayerPlacer__m_process_1__pO__xLayerPlacementInterface(i64 v_this, i64 p_layerPlacementInterface) -> i64 {
     l_layerPlacementInterface: i64 = p_layerPlacementInterface;
     l_relativePoint: i64 = jm_getPoint_1__hO__xLayerPlacementInterface(v_this, l_layerPlacementInterface);
     if jexc != 0 {
@@ -130,7 +130,7 @@ fn LayerPlacer__m_process_1__pO(i64 v_this, i64 p_layerPlacementInterface) -> i6
     }
     return 0;
 }
-fn LayerPlacer__m_getPoint_1__pO(i64 v_this, i64 p_layerPlacementInterface) -> i64 {
+fn LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface(i64 v_this, i64 p_layerPlacementInterface) -> i64 {
     l_layerPlacementInterface: i64 = p_layerPlacementInterface;
     l_pointFactory: i64 = PointFactory__s_getInstance_0();
     if jexc != 0 {

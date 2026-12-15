@@ -37,12 +37,12 @@ fn KeyPressesAI__init_3(i64 v_this, i64 p_hashtable, i64 p_ownerLayerInterface, 
     l_size: i64 = jr_alen(l_objectArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N71192: i64 = 1;
+        v_jfirst_N72327: i64 = 1;
         while true {
-            if v_jfirst_N71192 == 0 {
+            if v_jfirst_N72327 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71192 = 0;
+            v_jfirst_N72327 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -66,21 +66,21 @@ fn KeyPressesAI__new_3(i64 p_hashtable, i64 p_ownerLayerInterface, i64 p_gameInp
     }
     return v_this;
 }
-fn KeyPressesAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     if jt(KeyPressesAI__uget_on(v_this)) {
         {
             l_index: i64 = 0;
-            v_jfirst_N71475: i64 = 1;
+            v_jfirst_N72610: i64 = 1;
             while true {
-                if v_jfirst_N71475 == 0 {
+                if v_jfirst_N72610 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N71475 = 0;
+                v_jfirst_N72610 = 0;
                 if jt(l_index < jr_alen(KeyPressesAI__uget_keys(v_this))) == 0 {
                     break;
                 }
-                BasicAI__m_processKeyAI_1__hI(v_this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(v_this), l_index)));
+                BasicAI__m_processKeyAI_1__hU(v_this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(v_this), l_index)));
                 if jexc != 0 {
                     break;
                 }

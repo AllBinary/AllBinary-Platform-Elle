@@ -49,7 +49,7 @@ fn StraightMultiProjectileWeaponPart__new_7(i64 p_animationInterface, i64 p_sour
     }
     return v_this;
 }
-fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_angle, i64 p_otherAngle, i64 p_weaponProperties, i64 p_scoreableInterface) -> i64 {
+fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(i64 v_this, i64 p_allbinaryLayerManager, i64 p_angle, i64 p_otherAngle, i64 p_weaponProperties, i64 p_scoreableInterface) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
@@ -81,12 +81,12 @@ fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(i64 v_this, i64 p
     l_next: i64 = ji(0 - l_halfWidth);
     {
         l_index: i64 = 0;
-        v_jfirst_N74369: i64 = 1;
+        v_jfirst_N75768: i64 = 1;
         while true {
-            if v_jfirst_N74369 == 0 {
+            if v_jfirst_N75768 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N74369 = 0;
+            v_jfirst_N75768 = 0;
             if jt(l_index < StraightMultiProjectileWeaponPart__uget_total(v_this)) == 0 {
                 break;
             }
@@ -104,7 +104,7 @@ fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(i64 v_this, i64 p
             if jexc != 0 {
                 break;
             }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
             if jexc != 0 {
                 break;
             }

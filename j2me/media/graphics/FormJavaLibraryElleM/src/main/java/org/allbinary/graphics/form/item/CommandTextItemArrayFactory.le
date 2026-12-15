@@ -36,7 +36,7 @@ fn CommandTextItemArrayFactory__new_1(i64 p_visitorInterface) -> i64 {
     }
     return v_this;
 }
-fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, i64 p_backgroundBasicColor, i64 p_foregroundBasicColor) -> i64 {
+fn CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(i64 v_this, i64 p_vector, i64 p_backgroundBasicColor, i64 p_foregroundBasicColor) -> i64 {
     l_vector: i64 = p_vector;
     l_backgroundBasicColor: i64 = p_backgroundBasicColor;
     l_foregroundBasicColor: i64 = p_foregroundBasicColor;
@@ -68,12 +68,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
     l_command: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N73899: i64 = 1;
+        v_jfirst_N75966: i64 = 1;
         while true {
-            if v_jfirst_N73899 == 0 {
+            if v_jfirst_N75966 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73899 = 0;
+            v_jfirst_N75966 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -109,12 +109,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_vector, 
     l_size2: i64 = jr_alen(l_textItemArray);
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N74434: i64 = 1;
+        v_jfirst_N76501: i64 = 1;
         while true {
-            if v_jfirst_N74434 == 0 {
+            if v_jfirst_N76501 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N74434 = 0;
+            v_jfirst_N76501 = 0;
             if jt(l_index_d1 < l_size2) == 0 {
                 break;
             }

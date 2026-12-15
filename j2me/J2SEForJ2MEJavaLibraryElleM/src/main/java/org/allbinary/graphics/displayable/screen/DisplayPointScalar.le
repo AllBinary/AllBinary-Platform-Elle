@@ -52,7 +52,7 @@ fn DisplayPointScalar__m_processY_1__pI(i64 v_this, i64 p_value) -> i64 {
     l_value: i64 = p_value;
     return l_value;
 }
-fn DisplayPointScalar__m_process_1__pO(i64 v_this, i64 p_point) -> i64 {
+fn DisplayPointScalar__m_process_1__pO__xGPoint(i64 v_this, i64 p_point) -> i64 {
     l_point: i64 = p_point;
     return l_point;
 }

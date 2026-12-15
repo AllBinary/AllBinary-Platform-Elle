@@ -35,7 +35,7 @@ fn GameCanvasPaintHelper__new_1(i64 p_gameCanvas) -> i64 {
 fn GameCanvasPaintHelper__m_process_0(i64 v_this) -> i64 {
     return 0;
 }
-fn GameCanvasPaintHelper__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn GameCanvasPaintHelper__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(v_this), l_graphics);
     if jexc != 0 {

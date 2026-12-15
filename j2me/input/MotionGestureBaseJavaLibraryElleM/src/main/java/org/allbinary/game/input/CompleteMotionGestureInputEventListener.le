@@ -28,11 +28,11 @@ fn CompleteMotionGestureInputEventListener__new_0() -> i64 {
     }
     return v_this;
 }
-fn CompleteMotionGestureInputEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     return 0;
 }
-fn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(i64 v_this, i64 p_completeMotionGestureInputEvent) -> i64 {
+fn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(i64 v_this, i64 p_completeMotionGestureInputEvent) -> i64 {
     l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
     return 0;
 }

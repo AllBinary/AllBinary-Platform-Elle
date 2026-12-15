@@ -96,7 +96,7 @@ fn CustomTextAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instanceId)
     }
     return l_customTextAnimation;
 }
-fn CustomTextAnimationFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+fn CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(i64 v_this, i64 p_scaleProperties) -> i64 {
     l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

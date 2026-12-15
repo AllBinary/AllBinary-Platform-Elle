@@ -45,7 +45,7 @@ fn IconLayer__new_3(i64 p_animationInterface, i64 p_width, i64 p_height) -> i64 
     }
     return v_this;
 }
-fn IconLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn IconLayer__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(v_this), l_graphics, IconLayer__uget_x(v_this), IconLayer__uget_y(v_this));
     if jexc != 0 {
@@ -53,7 +53,7 @@ fn IconLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn IconLayer__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn IconLayer__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(v_this), l_graphics, IconLayer__uget_x(v_this), IconLayer__uget_y(v_this), IconLayer__uget_z(v_this));
     if jexc != 0 {

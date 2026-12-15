@@ -29,7 +29,7 @@ fn SimpleWeaponProperties__new_0() -> i64 {
     }
     return v_this;
 }
-fn SimpleWeaponProperties__m_set_1__pO(i64 v_this, i64 p_simpleWeaponProperties) -> i64 {
+fn SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(i64 v_this, i64 p_simpleWeaponProperties) -> i64 {
     l_simpleWeaponProperties: i64 = p_simpleWeaponProperties;
     jm_setDamage_1__hI(v_this, jm_getDamage_0(l_simpleWeaponProperties));
     if jexc != 0 {

@@ -28,7 +28,7 @@ fn OpenGLESGL10ImageFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn OpenGLESGL10ImageFactory__m_getInstance_3__pOOO(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
+fn OpenGLESGL10ImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(i64 v_this, i64 p_image, i64 p_bitmapFactory, i64 p_textureFactory) -> i64 {
     l_image: i64 = p_image;
     l_bitmapFactory: i64 = p_bitmapFactory;
     l_textureFactory: i64 = p_textureFactory;

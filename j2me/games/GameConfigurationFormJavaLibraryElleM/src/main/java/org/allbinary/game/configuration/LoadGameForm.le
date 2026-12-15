@@ -50,7 +50,7 @@ fn LoadGameForm__new_4(i64 p_commandListener, i64 p_title, i64 p_backgrounBasicC
     }
     return v_this;
 }
-fn LoadGameForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn LoadGameForm__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
     if jexc != 0 {
@@ -106,7 +106,7 @@ fn LoadGameForm__m_update_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn LoadGameForm__m_add_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
+fn LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
     l_list: i64 = p_list;
     l_name: i64 = p_name;
     l_option: i64 = p_option;
@@ -126,7 +126,7 @@ fn LoadGameForm__m_add_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option)
     }
     return 0;
 }
-fn LoadGameForm__m_getChoiceGroup_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
+fn LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(i64 v_this, i64 p_list, i64 p_name, i64 p_option) -> i64 {
     l_list: i64 = p_list;
     l_name: i64 = p_name;
     l_option: i64 = p_option;
@@ -142,12 +142,12 @@ fn LoadGameForm__m_getChoiceGroup_3__pOSI(i64 v_this, i64 p_list, i64 p_name, i6
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N81226: i64 = 1;
+        v_jfirst_N80810: i64 = 1;
         while true {
-            if v_jfirst_N81226 == 0 {
+            if v_jfirst_N80810 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N81226 = 0;
+            v_jfirst_N80810 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

@@ -52,7 +52,7 @@ fn GameNotification__new_0() -> i64 {
     }
     return v_this;
 }
-fn GameNotification__m_add_3__pSOO(i64 v_this, i64 p_string, i64 p_seconds, i64 p_basicColor) -> i64 {
+fn GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(i64 v_this, i64 p_string, i64 p_seconds, i64 p_basicColor) -> i64 {
     l_string: i64 = p_string;
     l_seconds: i64 = p_seconds;
     l_basicColor: i64 = p_basicColor;

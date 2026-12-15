@@ -36,7 +36,7 @@ fn BasicGraphicsPipeline__new_1(i64 p_points) -> i64 {
     }
     return v_this;
 }
-fn BasicGraphicsPipeline__m_setInitMatrix_1__pO(i64 v_this, i64 p_points) -> i64 {
+fn BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(i64 v_this, i64 p_points) -> i64 {
     l_points: i64 = p_points;
     BasicGraphicsPipeline__uset_pointBasicArrayList(v_this, l_points);
     return 0;
@@ -62,12 +62,12 @@ fn BasicGraphicsPipeline__m_translate_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i6
     l_secondPoint: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N67185: i64 = 1;
+        v_jfirst_N66786: i64 = 1;
         while true {
-            if v_jfirst_N67185 == 0 {
+            if v_jfirst_N66786 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67185 = 0;
+            v_jfirst_N66786 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -76,7 +76,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i6
                 break;
             }
             if jt(jm_getX_0(l_secondPoint) != 1000) {
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
+                jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
                 if jexc != 0 {
                     break;
                 }
@@ -94,7 +94,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i6
     BasicGraphicsPipeline__uset_pointBasicArrayList(v_this, l_newBasicArrayList);
     return 0;
 }
-fn BasicGraphicsPipeline__m_rotateToAngle_1__pO(i64 v_this, i64 p_angle) -> i64 {
+fn BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(i64 v_this, i64 p_angle) -> i64 {
     l_angle: i64 = p_angle;
     jm_rotate_1__hI(v_this, jm_getValue_0(l_angle));
     if jexc != 0 {
@@ -125,12 +125,12 @@ fn BasicGraphicsPipeline__m_rotate_1__pI(i64 v_this, i64 p_angle) -> i64 {
     l_cos: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N68031: i64 = 1;
+        v_jfirst_N67632: i64 = 1;
         while true {
-            if v_jfirst_N68031 == 0 {
+            if v_jfirst_N67632 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N68031 = 0;
+            v_jfirst_N67632 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -201,12 +201,12 @@ fn BasicGraphicsPipeline__m_mirror_1__pI(i64 v_this, i64 p_width) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69012: i64 = 1;
+        v_jfirst_N68613: i64 = 1;
         while true {
-            if v_jfirst_N69012 == 0 {
+            if v_jfirst_N68613 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69012 = 0;
+            v_jfirst_N68613 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

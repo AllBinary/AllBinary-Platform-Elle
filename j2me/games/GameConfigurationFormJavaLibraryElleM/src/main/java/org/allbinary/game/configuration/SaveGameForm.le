@@ -81,7 +81,7 @@ fn SaveGameForm__new_4(i64 p_commandListener, i64 p_title, i64 p_backgrounBasicC
     }
     return v_this;
 }
-fn SaveGameForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn SaveGameForm__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
     if jexc != 0 {

@@ -49,13 +49,13 @@ fn StreamUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn StreamUtil__m_get_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outputStream, i64 p_buffer) -> i64 {
+fn StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(i64 v_this, i64 p_inputStream, i64 p_outputStream, i64 p_buffer) -> i64 {
     l_inputStream: i64 = p_inputStream;
     l_outputStream: i64 = p_outputStream;
     l_buffer: i64 = p_buffer;
     l_len: i64 = 0;
     while jt(1) {
-        l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
+        l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
         if jexc != 0 {
             break;
         }
@@ -63,7 +63,7 @@ fn StreamUtil__m_get_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outputStream, 
         } else {
             break;
         }
-        jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len);
+        jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len);
         if jexc != 0 {
             break;
         }
@@ -73,17 +73,21 @@ fn StreamUtil__m_get_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outputStream, 
     }
     return l_outputStream;
 }
-fn StreamUtil__m_getByteArray_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outputStream2, i64 p_byteArray) -> i64 {
+fn StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(i64 v_this, i64 p_inputStream, i64 p_outputStream2, i64 p_byteArray) -> i64 {
     l_inputStream: i64 = p_inputStream;
     l_outputStream2: i64 = p_outputStream2;
     l_byteArray: i64 = p_byteArray;
     l_outputStream: i64 = l_outputStream2;
     while true {
-        jm_get_3__hOOA(v_this, l_inputStream, l_outputStream, l_byteArray);
+        jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(v_this, l_inputStream, l_outputStream, l_byteArray);
         if jexc != 0 {
             break;
         }
-        return jm_toByteArray_0(l_outputStream);
+        v_jreturn_N67967: i64 = jm_toByteArray_0(l_outputStream);
+        if jexc != 0 {
+            break;
+        }
+        return v_jreturn_N67967;
     }
     if jexc != 0 && jr_catch(jcid_Exception) {
         l_e: i64 = jexc;
@@ -94,14 +98,14 @@ fn StreamUtil__m_getByteArray_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outpu
         }
     }
     {
-        v_jsave_N69233: i64 = jexc;
+        v_jsave_N67884: i64 = jexc;
         jexc = 0;
         jm_close_1__hO__xByteArrayOutputStream(v_this, l_outputStream);
         if jexc != 0 {
             return 0;
         }
         if jexc == 0 {
-            jexc = v_jsave_N69233;
+            jexc = v_jsave_N67884;
         }
     }
     if jexc != 0 {
@@ -109,7 +113,7 @@ fn StreamUtil__m_getByteArray_3__pOOA(i64 v_this, i64 p_inputStream, i64 p_outpu
     }
     return 0;
 }
-fn StreamUtil__m_close_1__pO(i64 v_this, i64 p_closeable) -> i64 {
+fn StreamUtil__m_close_1__pO__xCloseable(i64 v_this, i64 p_closeable) -> i64 {
     l_closeable: i64 = p_closeable;
     while true {
         if jt(l_closeable != 0) {
@@ -118,7 +122,11 @@ fn StreamUtil__m_close_1__pO(i64 v_this, i64 p_closeable) -> i64 {
                 break;
             }
         }
-        return 1;
+        v_jreturn_N68214: i64 = 1;
+        if jexc != 0 {
+            break;
+        }
+        return v_jreturn_N68214;
     }
     if jexc != 0 && jr_catch(jcid_Exception) {
         l_e: i64 = jexc;

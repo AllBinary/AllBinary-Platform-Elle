@@ -36,7 +36,7 @@ fn CommonGameInitialization__new_2(i64 p_resourceInitializationArray, i64 p_port
     }
     return v_this;
 }
-fn CommonGameInitialization__m_init_3__pOOI(i64 v_this, i64 p_abeClientInformation, i64 p_commandListener, i64 p_level) -> i64 {
+fn CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(i64 v_this, i64 p_abeClientInformation, i64 p_commandListener, i64 p_level) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_commandListener: i64 = p_commandListener;
     l_level: i64 = p_level;

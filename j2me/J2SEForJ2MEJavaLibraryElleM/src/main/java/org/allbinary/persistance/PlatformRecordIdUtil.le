@@ -48,7 +48,7 @@ fn PlatformRecordIdUtil__s_getInstance_0() -> i64 {
     PlatformRecordIdUtil__clinit();
     return PlatformRecordIdUtil__sget_instance();
 }
-fn PlatformRecordIdUtil__m_getRecordId_2__pOS(i64 v_this, i64 p_abeClientInformation, i64 p_baseRecordId) -> i64 {
+fn PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(i64 v_this, i64 p_abeClientInformation, i64 p_baseRecordId) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_baseRecordId: i64 = p_baseRecordId;
     return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(v_this)), l_baseRecordId));

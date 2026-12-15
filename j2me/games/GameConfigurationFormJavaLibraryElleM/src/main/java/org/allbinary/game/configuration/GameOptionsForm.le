@@ -70,7 +70,7 @@ fn GameOptionsForm__new_4(i64 p_commandListener, i64 p_title, i64 p_backgrounBas
     }
     return v_this;
 }
-fn GameOptionsForm__m_closeClientInformation_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     CommandForm__m_close_0(v_this);
     if jexc != 0 {
@@ -125,12 +125,12 @@ fn GameOptionsForm__m_addTextFields_0(i64 v_this) -> i64 {
     l_textField: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N83527: i64 = 1;
+        v_jfirst_N79774: i64 = 1;
         while true {
-            if v_jfirst_N83527 == 0 {
+            if v_jfirst_N79774 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N83527 = 0;
+            v_jfirst_N79774 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -176,12 +176,12 @@ fn GameOptionsForm__m_addConfiguration_0(i64 v_this) -> i64 {
     l_gauge: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N84165: i64 = 1;
+        v_jfirst_N80412: i64 = 1;
         while true {
-            if v_jfirst_N84165 == 0 {
+            if v_jfirst_N80412 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N84165 = 0;
+            v_jfirst_N80412 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -220,7 +220,7 @@ fn GameOptionsForm__m_addConfiguration_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn GameOptionsForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn GameOptionsForm__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
     if jexc != 0 {
@@ -244,7 +244,7 @@ fn GameOptionsForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
     }
     return 0;
 }
-fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_size: i64 = jm_size_0(v_this);
     if jexc != 0 {
@@ -253,12 +253,12 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     l_item: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N84906: i64 = 1;
+        v_jfirst_N81153: i64 = 1;
         while true {
-            if v_jfirst_N84906 == 0 {
+            if v_jfirst_N81153 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N84906 = 0;
+            v_jfirst_N81153 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -325,12 +325,12 @@ fn GameOptionsForm__m_save_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 
     l_integer: i64 = 0;
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N85683: i64 = 1;
+        v_jfirst_N81930: i64 = 1;
         while true {
-            if v_jfirst_N85683 == 0 {
+            if v_jfirst_N81930 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N85683 = 0;
+            v_jfirst_N81930 = 0;
             if jt(l_index_d1 < l_size2) == 0 {
                 break;
             }

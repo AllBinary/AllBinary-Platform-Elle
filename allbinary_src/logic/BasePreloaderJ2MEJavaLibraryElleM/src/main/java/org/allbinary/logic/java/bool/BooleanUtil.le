@@ -93,7 +93,7 @@ fn BooleanUtil__m_isStringBoolean_1__pS(i64 v_this, i64 p_booleanString) -> i64 
     }
     return 0;
 }
-fn BooleanUtil__m_toStringFromBooleanArray_1__pA(i64 v_this, i64 p_booleanArray) -> i64 {
+fn BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(i64 v_this, i64 p_booleanArray) -> i64 {
     l_booleanArray: i64 = p_booleanArray;
     l_stringMaker: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -102,12 +102,12 @@ fn BooleanUtil__m_toStringFromBooleanArray_1__pA(i64 v_this, i64 p_booleanArray)
     l_size: i64 = jr_alen(l_booleanArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N67537: i64 = 1;
+        v_jfirst_N67151: i64 = 1;
         while true {
-            if v_jfirst_N67537 == 0 {
+            if v_jfirst_N67151 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67537 = 0;
+            v_jfirst_N67151 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

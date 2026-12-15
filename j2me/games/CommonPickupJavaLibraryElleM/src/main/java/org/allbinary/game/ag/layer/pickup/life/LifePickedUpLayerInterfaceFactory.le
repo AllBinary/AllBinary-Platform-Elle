@@ -60,7 +60,7 @@ fn LifePickedUpLayerInterfaceFactory__s_getInstance_0() -> i64 {
     LifePickedUpLayerInterfaceFactory__clinit();
     return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
 }
-fn LifePickedUpLayerInterfaceFactory__m_process_1__pO(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
+fn LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
     l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(v_this), l_sourceLayerInterface);
     if jexc != 0 {

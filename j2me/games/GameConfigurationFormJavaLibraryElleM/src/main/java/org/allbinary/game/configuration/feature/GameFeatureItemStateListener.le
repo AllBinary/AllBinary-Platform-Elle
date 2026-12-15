@@ -94,7 +94,7 @@ fn GameFeatureItemStateListener__s_add_1__pO(i64 p_gameFeature) -> i64 {
     }
     return 0;
 }
-fn GameFeatureItemStateListener__m_itemStateChanged_1__pO(i64 v_this, i64 p_item) -> i64 {
+fn GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
     while true {
         l_itemLabel: i64 = jm_getLabel_0(l_item);

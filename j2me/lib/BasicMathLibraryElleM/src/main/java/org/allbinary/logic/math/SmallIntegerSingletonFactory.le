@@ -120,12 +120,12 @@ fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(i64 v_this, i64 p_value,
     l_negativeValue: i64 = p_negativeValue;
     {
         l_index: i64 = ji(l_value - 1);
-        v_jfirst_N68466: i64 = 1;
+        v_jfirst_N67319: i64 = 1;
         while true {
-            if v_jfirst_N68466 == 0 {
+            if v_jfirst_N67319 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N68466 = 0;
+            v_jfirst_N67319 = 0;
             if jt(l_index >= SmallIntegerSingletonFactory__uget_lastMin(v_this)) == 0 {
                 break;
             }
@@ -140,12 +140,12 @@ fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(i64 v_this, i64 p_value,
     }
     {
         l_index_d1: i64 = ji(l_negativeValue - 1);
-        v_jfirst_N68627: i64 = 1;
+        v_jfirst_N67480: i64 = 1;
         while true {
-            if v_jfirst_N68627 == 0 {
+            if v_jfirst_N67480 == 0 {
                 l_index_d1 = ji(l_index_d1 - 1);
             }
-            v_jfirst_N68627 = 0;
+            v_jfirst_N67480 = 0;
             if jt(l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this)) == 0 {
                 break;
             }
@@ -171,12 +171,12 @@ fn SmallIntegerSingletonFactory__m_init_0(i64 v_this) -> i64 {
     if jt(jt(SmallIntegerSingletonFactory__uget_lastMin(v_this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this)) || jt(SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this))) {
         {
             l_index: i64 = ji(SmallIntegerSingletonFactory__uget_POSITIVE_MAX(v_this) - 1);
-            v_jfirst_N69052: i64 = 1;
+            v_jfirst_N67905: i64 = 1;
             while true {
-                if v_jfirst_N69052 == 0 {
+                if v_jfirst_N67905 == 0 {
                     l_index = ji(l_index - 1);
                 }
-                v_jfirst_N69052 = 0;
+                v_jfirst_N67905 = 0;
                 if jt(l_index >= SmallIntegerSingletonFactory__uget_lastMin(v_this)) == 0 {
                     break;
                 }
@@ -191,12 +191,12 @@ fn SmallIntegerSingletonFactory__m_init_0(i64 v_this) -> i64 {
         }
         {
             l_index_d1: i64 = ji(SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(v_this) - 1);
-            v_jfirst_N69216: i64 = 1;
+            v_jfirst_N68069: i64 = 1;
             while true {
-                if v_jfirst_N69216 == 0 {
+                if v_jfirst_N68069 == 0 {
                     l_index_d1 = ji(l_index_d1 - 1);
                 }
-                v_jfirst_N69216 = 0;
+                v_jfirst_N68069 = 0;
                 if jt(l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(v_this)) == 0 {
                     break;
                 }

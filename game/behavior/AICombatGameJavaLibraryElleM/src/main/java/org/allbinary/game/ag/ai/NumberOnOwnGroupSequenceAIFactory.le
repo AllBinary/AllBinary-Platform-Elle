@@ -33,7 +33,7 @@ fn NumberOnOwnGroupSequenceAIFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(i64 v_this, i64 p_hashtable, i64 p_artificialIntelligenceInterface, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(i64 v_this, i64 p_hashtable, i64 p_artificialIntelligenceInterface, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
     l_hashtable: i64 = p_hashtable;
     l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     l_ownerLayerInterface: i64 = p_ownerLayerInterface;
@@ -48,12 +48,12 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(i64 v_this, i64 p_h
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N71278: i64 = 1;
+        v_jfirst_N71963: i64 = 1;
         while true {
-            if v_jfirst_N71278 == 0 {
+            if v_jfirst_N71963 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71278 = 0;
+            v_jfirst_N71963 = 0;
             if jt(l_index < jr_alen(l_integerArray)) == 0 {
                 break;
             }
@@ -123,12 +123,12 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(i64 v_this, i64 p_h
     }
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N72042: i64 = 1;
+        v_jfirst_N72727: i64 = 1;
         while true {
-            if v_jfirst_N72042 == 0 {
+            if v_jfirst_N72727 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N72042 = 0;
+            v_jfirst_N72727 = 0;
             if jt(l_index_d1 < jr_alen(l_numberOnSameTeam)) == 0 {
                 break;
             }

@@ -69,7 +69,7 @@ fn ImageSwtRotationUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI(i64 v_this, i64 p_bufferedImage, i64 p_totalAngle) -> i64 {
+fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(i64 v_this, i64 p_bufferedImage, i64 p_totalAngle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_totalAngle: i64 = p_totalAngle;
     if jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(v_this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(v_this))))) {
@@ -81,7 +81,7 @@ fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI(i64 v_this, i64 p_bufferedImag
     }
     return l_bufferedImage;
 }
-fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(i64 v_this, i64 p_bufferedImage, i64 p_newBufferedImage, i64 p_gc, i64 p_angle) -> i64 {
+fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(i64 v_this, i64 p_bufferedImage, i64 p_newBufferedImage, i64 p_gc, i64 p_angle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newBufferedImage: i64 = p_newBufferedImage;
     l_gc: i64 = p_gc;
@@ -95,21 +95,21 @@ fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(i64 v_this, i64 p_bufferedI
     }
     return l_bufferedImage;
 }
-fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI(i64 v_this, i64 p_originalSwtImage, i64 p_newSwtImage, i64 p_gc, i64 p_totalAngle) -> i64 {
+fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(i64 v_this, i64 p_originalSwtImage, i64 p_newSwtImage, i64 p_gc, i64 p_totalAngle) -> i64 {
     l_originalSwtImage: i64 = p_originalSwtImage;
     l_newSwtImage: i64 = p_newSwtImage;
     l_gc: i64 = p_gc;
     l_totalAngle: i64 = p_totalAngle;
     return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(v_this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
 }
-fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(i64 v_this, i64 p_bufferedImage, i64 p_newSwtImage, i64 p_gc, i64 p_totalAngle) -> i64 {
+fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(i64 v_this, i64 p_bufferedImage, i64 p_newSwtImage, i64 p_gc, i64 p_totalAngle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newSwtImage: i64 = p_newSwtImage;
     l_gc: i64 = p_gc;
     l_totalAngle: i64 = p_totalAngle;
     return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(v_this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
 }
-fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(i64 v_this, i64 p_bufferedImage, i64 p_numberOfFrames, i64 p_totalAngle) -> i64 {
+fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(i64 v_this, i64 p_bufferedImage, i64 p_numberOfFrames, i64 p_totalAngle) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_numberOfFrames: i64 = p_numberOfFrames;
     l_totalAngle: i64 = p_totalAngle;
@@ -121,12 +121,12 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(i64 v_this, i64 p_bufferedIm
     l_size: i64 = jr_alen(l_bufferedImageArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N76648: i64 = 1;
+        v_jfirst_N78339: i64 = 1;
         while true {
-            if v_jfirst_N76648 == 0 {
+            if v_jfirst_N78339 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76648 = 0;
+            v_jfirst_N78339 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -142,7 +142,7 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(i64 v_this, i64 p_bufferedIm
     }
     return l_bufferedImageArray;
 }
-fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(i64 v_this, i64 p_bufferedImageArray) -> i64 {
+fn ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(i64 v_this, i64 p_bufferedImageArray) -> i64 {
     l_bufferedImageArray: i64 = p_bufferedImageArray;
     l_columns: i64 = 9;
     l_rows: i64 = 0;
@@ -183,12 +183,12 @@ fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(i64 v_this, i64 p_bufferedIma
     l_nextBufferedImage: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N77638: i64 = 1;
+        v_jfirst_N79329: i64 = 1;
         while true {
-            if v_jfirst_N77638 == 0 {
+            if v_jfirst_N79329 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77638 = 0;
+            v_jfirst_N79329 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

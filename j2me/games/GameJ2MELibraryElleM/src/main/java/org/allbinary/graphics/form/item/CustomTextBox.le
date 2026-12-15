@@ -147,7 +147,7 @@ fn CustomTextBox__m_keyReleasedByDevice_2__pII(i64 v_this, i64 p_keyCode, i64 p_
     l_deviceId: i64 = p_deviceId;
     return 0;
 }
-fn CustomTextBox__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CustomTextBox__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(v_this));
     if jexc != 0 {
@@ -177,7 +177,7 @@ fn CustomTextBox__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn CustomTextBox__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

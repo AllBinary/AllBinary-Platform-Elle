@@ -104,11 +104,11 @@ fn MyCanvas__m_sizeChanged_2__pII(i64 v_this, i64 p_w, i64 p_h) -> i64 {
 fn MyCanvas__m_getCommandStack_0(i64 v_this) -> i64 {
     return MyCanvas__uget_commandStack(v_this);
 }
-fn MyCanvas__m_isCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
+fn MyCanvas__m_isCommand_1__pO__xCommand(i64 v_this, i64 p_command) -> i64 {
     l_command: i64 = p_command;
     return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(v_this), l_command);
 }
-fn MyCanvas__m_addCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
+fn MyCanvas__m_addCommand_1__pO__xCommand(i64 v_this, i64 p_command) -> i64 {
     l_command: i64 = p_command;
     if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(v_this), l_command))) {
         jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(v_this), l_command);
@@ -122,7 +122,7 @@ fn MyCanvas__m_addCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
     }
     return 0;
 }
-fn MyCanvas__m_removeCommand_1__pO(i64 v_this, i64 p_command) -> i64 {
+fn MyCanvas__m_removeCommand_1__pO__xCommand(i64 v_this, i64 p_command) -> i64 {
     l_command: i64 = p_command;
     jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(v_this), l_command);
     if jexc != 0 {
@@ -141,12 +141,12 @@ fn MyCanvas__m_removeAllCommands_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N80708: i64 = 1;
+        v_jfirst_N84213: i64 = 1;
         while true {
-            if v_jfirst_N80708 == 0 {
+            if v_jfirst_N84213 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N80708 = 0;
+            v_jfirst_N84213 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -161,7 +161,7 @@ fn MyCanvas__m_removeAllCommands_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn MyCanvas__m_setCommandListener_1__pO(i64 v_this, i64 p_l) -> i64 {
+fn MyCanvas__m_setCommandListener_1__pO__xCommandListener(i64 v_this, i64 p_l) -> i64 {
     l_l: i64 = p_l;
     Canvas__m_setCommandListener_1__hO__xCommandListener(v_this, l_l);
     if jexc != 0 {
@@ -228,15 +228,15 @@ fn MyCanvas__m_process_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn MyCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn MyCanvas__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn MyCanvas__m_draw_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn MyCanvas__m_draw_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn MyCanvas__m_hasChild_1__pO(i64 v_this, i64 p_displayable) -> i64 {
+fn MyCanvas__m_hasChild_1__pO__xMyCanvas(i64 v_this, i64 p_displayable) -> i64 {
     l_displayable: i64 = p_displayable;
     return jm_contains_1__hS(MyCanvas__uget_childNameList(v_this), jgetf_name(l_displayable));
 }
@@ -294,7 +294,7 @@ fn MyCanvas__m_pointerReleased_2__pII(i64 v_this, i64 p_x, i64 p_y) -> i64 {
     }
     return 0;
 }
-fn MyCanvas__m_nextSong_3__pOII(i64 v_this, i64 p_nextSongSound, i64 p_leftVolume, i64 p_rightVolume) -> i64 {
+fn MyCanvas__m_nextSong_3__pOII__xSound_int_int(i64 v_this, i64 p_nextSongSound, i64 p_leftVolume, i64 p_rightVolume) -> i64 {
     l_nextSongSound: i64 = p_nextSongSound;
     l_leftVolume: i64 = p_leftVolume;
     l_rightVolume: i64 = p_rightVolume;

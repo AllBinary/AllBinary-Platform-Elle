@@ -43,12 +43,12 @@ fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(i64 v_this) -> i64 {
     l_gameKeyEvent: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N76820: i64 = 1;
+        v_jfirst_N82994: i64 = 1;
         while true {
-            if v_jfirst_N76820 == 0 {
+            if v_jfirst_N82994 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76820 = 0;
+            v_jfirst_N82994 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

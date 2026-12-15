@@ -39,7 +39,7 @@ fn Rectangle__new_3(i64 p_point, i64 p_width, i64 p_height) -> i64 {
 fn Rectangle__m_getPoint_0(i64 v_this) -> i64 {
     return Rectangle__uget_point(v_this);
 }
-fn Rectangle__m_setPoint_1__pO(i64 v_this, i64 p_point) -> i64 {
+fn Rectangle__m_setPoint_1__pO__xGPoint(i64 v_this, i64 p_point) -> i64 {
     l_point: i64 = p_point;
     Rectangle__uset_point(v_this, l_point);
     return 0;

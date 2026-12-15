@@ -48,7 +48,7 @@ fn CamelCaseUtil__s_getInstance_0() -> i64 {
     CamelCaseUtil__clinit();
     return CamelCaseUtil__sget_instance();
 }
-fn CamelCaseUtil__m_getAsCamelCase_2__pSO(i64 v_this, i64 p_string, i64 p_stringBuilder) -> i64 {
+fn CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(i64 v_this, i64 p_string, i64 p_stringBuilder) -> i64 {
     l_string: i64 = p_string;
     l_stringBuilder: i64 = p_stringBuilder;
     l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
@@ -78,12 +78,12 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(i64 v_this, i64 p_string, i64 p_string
     l_word: i64 = 0;
     {
         l_i: i64 = 0;
-        v_jfirst_N69269: i64 = 1;
+        v_jfirst_N67233: i64 = 1;
         while true {
-            if v_jfirst_N69269 == 0 {
+            if v_jfirst_N67233 == 0 {
                 l_i = ji(l_i + 1);
             }
-            v_jfirst_N69269 = 0;
+            v_jfirst_N67233 = 0;
             if jt(l_i < l_size) == 0 {
                 break;
             }
@@ -91,7 +91,7 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(i64 v_this, i64 p_string, i64 p_string
             if jexc != 0 {
                 break;
             }
-            l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
+            l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hU(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
             if jexc != 0 {
                 break;
             }

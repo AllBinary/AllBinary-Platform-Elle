@@ -106,7 +106,7 @@ fn DirectionalAnalogLocationInputProcessor__new_1(i64 p_inputProcessorArray) -> 
     }
     return v_this;
 }
-fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInput) -> i64 {
+fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInput) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_analogLocationInput: i64 = p_analogLocationInput;
     while true {

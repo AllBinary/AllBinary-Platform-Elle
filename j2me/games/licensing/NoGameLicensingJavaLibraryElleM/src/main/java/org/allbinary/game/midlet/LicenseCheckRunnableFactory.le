@@ -28,7 +28,7 @@ fn LicenseCheckRunnableFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn LicenseCheckRunnableFactory__m_getInstance_1__pO(i64 v_this, i64 p_specialDemoGameMidlet) -> i64 {
+fn LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(i64 v_this, i64 p_specialDemoGameMidlet) -> i64 {
     l_specialDemoGameMidlet: i64 = p_specialDemoGameMidlet;
     return NullABRunnable__s_getInstance_0();
 }

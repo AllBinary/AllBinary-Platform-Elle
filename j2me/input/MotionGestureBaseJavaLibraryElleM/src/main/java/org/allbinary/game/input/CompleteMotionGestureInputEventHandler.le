@@ -49,7 +49,7 @@ fn CompleteMotionGestureInputEventHandler__new_0() -> i64 {
     }
     return v_this;
 }
-fn CompleteMotionGestureInputEventHandler__m_addListener_1__pO(i64 v_this, i64 p_completeMotionGestureInputEventListener) -> i64 {
+fn CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(i64 v_this, i64 p_completeMotionGestureInputEventListener) -> i64 {
     l_completeMotionGestureInputEventListener: i64 = p_completeMotionGestureInputEventListener;
     if jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(v_this), l_completeMotionGestureInputEventListener))) {
         jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(v_this), l_completeMotionGestureInputEventListener);
@@ -70,7 +70,7 @@ fn CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(i64 v_this) ->
     }
     return 0;
 }
-fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -82,13 +82,13 @@ fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(i64 v_this, i6
     }
     return 0;
 }
-fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     {
         l_index: i64 = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(v_this));
-        v_jfirst_N67801: i64 = 1;
+        v_jfirst_N67399: i64 = 1;
         while true {
-            v_jfirst_N67801 = 0;
+            v_jfirst_N67399 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -125,7 +125,7 @@ fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_e
     }
     return 0;
 }
-fn CompleteMotionGestureInputEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+fn CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_completeMotionGestureInputEventListenerInterface: i64 = l_eventListenerInterface;

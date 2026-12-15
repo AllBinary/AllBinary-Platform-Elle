@@ -49,7 +49,7 @@ fn BasicColorCacheFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn BasicColorCacheFactory__m_add_1__pO(i64 v_this, i64 p_basicDefaultColor) -> i64 {
+fn BasicColorCacheFactory__m_add_1__pO__xBasicColor(i64 v_this, i64 p_basicDefaultColor) -> i64 {
     l_basicDefaultColor: i64 = p_basicDefaultColor;
     jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(v_this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
     if jexc != 0 {
@@ -57,7 +57,7 @@ fn BasicColorCacheFactory__m_add_1__pO(i64 v_this, i64 p_basicDefaultColor) -> i
     }
     return 0;
 }
-fn BasicColorCacheFactory__m_getAndOrCreate_1__pO(i64 v_this, i64 p_integer) -> i64 {
+fn BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(i64 v_this, i64 p_integer) -> i64 {
     l_integer: i64 = p_integer;
     l_basicColor: i64 = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(v_this), l_integer);
     if jexc != 0 {

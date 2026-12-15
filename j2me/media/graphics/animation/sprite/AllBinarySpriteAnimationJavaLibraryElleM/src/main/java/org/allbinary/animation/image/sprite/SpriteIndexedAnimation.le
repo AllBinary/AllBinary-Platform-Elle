@@ -46,16 +46,16 @@ fn SpriteIndexedAnimation__new_4(i64 p_sprite, i64 p_image, i64 p_basicColorArra
 fn SpriteIndexedAnimation__m_getAnimationSize_0(i64 v_this) -> i64 {
     return jm_getSize_0(v_this);
 }
-fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     {
         l_index: i64 = 0;
-        v_jfirst_N73789: i64 = 1;
+        v_jfirst_N71474: i64 = 1;
         while true {
-            if v_jfirst_N73789 == 0 {
+            if v_jfirst_N71474 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73789 = 0;
+            v_jfirst_N71474 = 0;
             if jt(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(v_this))) == 0 {
                 break;
             }
@@ -81,7 +81,7 @@ fn SpriteIndexedAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn SpriteIndexedAnimation__m_paintFrame_4__pOIII(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
+fn SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_frame: i64 = p_frame;
     l_x: i64 = p_x;
@@ -100,7 +100,7 @@ fn SpriteIndexedAnimation__m_paintFrame_4__pOIII(i64 v_this, i64 p_graphics, i64
     }
     return 0;
 }
-fn SpriteIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -114,7 +114,7 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x
     }
     return 0;
 }
-fn SpriteIndexedAnimation__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn SpriteIndexedAnimation__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(v_this), l_graphics);
     if jexc != 0 {
@@ -161,7 +161,7 @@ fn SpriteIndexedAnimation__m_isLastFrame_0(i64 v_this) -> i64 {
 fn SpriteIndexedAnimation__m_getLastFrame_0(i64 v_this) -> i64 {
     return jm_getSize_0(v_this);
 }
-fn SpriteIndexedAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn SpriteIndexedAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }

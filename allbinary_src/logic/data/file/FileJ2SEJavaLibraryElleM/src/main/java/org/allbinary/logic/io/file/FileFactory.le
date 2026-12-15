@@ -47,7 +47,7 @@ fn FileFactory__m_getInstance_1__pS(i64 v_this, i64 p_filePath) -> i64 {
     l_filePath: i64 = p_filePath;
     return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
 }
-fn FileFactory__m_getInstance_2__pOS(i64 v_this, i64 p_file, i64 p_childFilePath) -> i64 {
+fn FileFactory__m_getInstance_2__pOS__xAbFile_String(i64 v_this, i64 p_file, i64 p_childFilePath) -> i64 {
     l_file: i64 = p_file;
     l_childFilePath: i64 = p_childFilePath;
     return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);

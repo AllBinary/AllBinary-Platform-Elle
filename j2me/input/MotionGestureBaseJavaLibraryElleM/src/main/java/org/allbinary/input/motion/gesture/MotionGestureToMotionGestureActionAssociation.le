@@ -37,7 +37,7 @@ fn MotionGestureToMotionGestureActionAssociation__new_2(i64 p_list, i64 p_comman
 fn MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(i64 v_this) -> i64 {
     return MotionGestureToMotionGestureActionAssociation__uget_list(v_this);
 }
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(i64 v_this, i64 p_list) -> i64 {
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(i64 v_this, i64 p_list) -> i64 {
     l_list: i64 = p_list;
     MotionGestureToMotionGestureActionAssociation__uset_list(v_this, l_list);
     return 0;
@@ -45,12 +45,12 @@ fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(i64 
 fn MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(i64 v_this) -> i64 {
     return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(v_this);
 }
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(i64 v_this, i64 p_commandAction) -> i64 {
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(i64 v_this, i64 p_commandAction) -> i64 {
     l_commandAction: i64 = p_commandAction;
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(v_this, l_commandAction);
     return 0;
 }
-fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(i64 v_this, i64 p_aList) -> i64 {
+fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(i64 v_this, i64 p_aList) -> i64 {
     l_aList: i64 = p_aList;
     l_size: i64 = jm_size_0(l_aList);
     if jexc != 0 {
@@ -61,12 +61,12 @@ fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1
     }
     {
         l_i: i64 = ji(l_size - 1);
-        v_jfirst_N67100: i64 = 1;
+        v_jfirst_N66750: i64 = 1;
         while true {
-            if v_jfirst_N67100 == 0 {
+            if v_jfirst_N66750 == 0 {
                 l_i = ji(l_i - 1);
             }
-            v_jfirst_N67100 = 0;
+            v_jfirst_N66750 = 0;
             if jt(l_i >= 0) == 0 {
                 break;
             }

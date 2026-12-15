@@ -43,24 +43,24 @@ fn OpenGLESImageProcessor__s_getInstance_0() -> i64 {
     OpenGLESImageProcessor__clinit();
     return OpenGLESImageProcessor__sget_instance();
 }
-fn OpenGLESImageProcessor__m_translate_3__pODD(i64 v_this, i64 p_gl, i64 p_translateX, i64 p_translateY) -> i64 {
+fn OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(i64 v_this, i64 p_gl, i64 p_translateX, i64 p_translateY) -> i64 {
     l_gl: i64 = p_gl;
     l_translateX: i64 = p_translateX;
     l_translateY: i64 = p_translateY;
     return 0;
 }
-fn OpenGLESImageProcessor__m_rotate_2__pOD(i64 v_this, i64 p_gl, i64 p_angle) -> i64 {
+fn OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(i64 v_this, i64 p_gl, i64 p_angle) -> i64 {
     l_gl: i64 = p_gl;
     l_angle: i64 = p_angle;
     return 0;
 }
-fn OpenGLESImageProcessor__m_scale_3__pODD(i64 v_this, i64 p_gl, i64 p_scaleX, i64 p_scaleY) -> i64 {
+fn OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(i64 v_this, i64 p_gl, i64 p_scaleX, i64 p_scaleY) -> i64 {
     l_gl: i64 = p_gl;
     l_scaleX: i64 = p_scaleX;
     l_scaleY: i64 = p_scaleY;
     return 0;
 }
-fn OpenGLESImageProcessor__m_colorMask_5__pODDDD(i64 v_this, i64 p_gl, i64 p_red, i64 p_green, i64 p_blue, i64 p_alpha) -> i64 {
+fn OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(i64 v_this, i64 p_gl, i64 p_red, i64 p_green, i64 p_blue, i64 p_alpha) -> i64 {
     l_gl: i64 = p_gl;
     l_red: i64 = p_red;
     l_green: i64 = p_green;

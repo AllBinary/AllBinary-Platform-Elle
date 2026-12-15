@@ -53,7 +53,7 @@ fn DamageUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn DamageUtil__m_process_2__pOO(i64 v_this, i64 p_damageableInterface, i64 p_damageableInterface2) -> i64 {
+fn DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(i64 v_this, i64 p_damageableInterface, i64 p_damageableInterface2) -> i64 {
     l_damageableInterface: i64 = p_damageableInterface;
     l_damageableInterface2: i64 = p_damageableInterface2;
     jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0);
@@ -62,7 +62,7 @@ fn DamageUtil__m_process_2__pOO(i64 v_this, i64 p_damageableInterface, i64 p_dam
     }
     return 0;
 }
-fn DamageUtil__m_debugDamage_2__pOO(i64 v_this, i64 p_collidableInterfaceCompositeInterface1, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_collidableInterfaceCompositeInterface1, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_collidableInterfaceCompositeInterface1: i64 = p_collidableInterfaceCompositeInterface1;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     l_collidableDestroyableDamageableLayer: i64 = l_collidableInterfaceCompositeInterface;

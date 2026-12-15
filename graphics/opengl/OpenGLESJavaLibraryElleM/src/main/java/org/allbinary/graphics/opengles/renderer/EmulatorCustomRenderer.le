@@ -41,7 +41,7 @@ fn EmulatorCustomRenderer__new_0() -> i64 {
     }
     return v_this;
 }
-fn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(i64 v_this, i64 p_gl, i64 p_eglConfig) -> i64 {
+fn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(i64 v_this, i64 p_gl, i64 p_eglConfig) -> i64 {
     l_gl: i64 = p_gl;
     l_eglConfig: i64 = p_eglConfig;
     jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(v_this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(v_this)), v_this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(v_this)));

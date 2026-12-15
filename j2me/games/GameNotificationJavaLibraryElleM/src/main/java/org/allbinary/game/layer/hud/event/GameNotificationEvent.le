@@ -70,7 +70,7 @@ fn GameNotificationEvent__m_setString_1__pS(i64 v_this, i64 p_string) -> i64 {
     GameNotificationEvent__uset_string(v_this, l_string);
     return 0;
 }
-fn GameNotificationEvent__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     GameNotificationEvent__uset_basicColor(v_this, l_basicColor);
     return 0;

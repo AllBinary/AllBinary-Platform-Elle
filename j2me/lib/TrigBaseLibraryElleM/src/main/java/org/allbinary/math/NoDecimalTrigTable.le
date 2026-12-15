@@ -4425,12 +4425,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
     if jt(jt(l_dx >= 0) && jt(l_dy < 0)) {
         {
             l_index: i64 = 180;
-            v_jfirst_N106635: i64 = 1;
+            v_jfirst_N106110: i64 = 1;
             while true {
-                if v_jfirst_N106635 == 0 {
+                if v_jfirst_N106110 == 0 {
                     l_index = ji(l_index - 1);
                 }
-                v_jfirst_N106635 = 0;
+                v_jfirst_N106110 = 0;
                 if jt(l_index > 90) == 0 {
                     break;
                 }
@@ -4449,12 +4449,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
     } else if jt(jt(l_dx < 0) && jt(l_dy <= 0)) {
         {
             l_index_d1: i64 = 270;
-            v_jfirst_N106432: i64 = 1;
+            v_jfirst_N105907: i64 = 1;
             while true {
-                if v_jfirst_N106432 == 0 {
+                if v_jfirst_N105907 == 0 {
                     l_index_d1 = ji(l_index_d1 - 1);
                 }
-                v_jfirst_N106432 = 0;
+                v_jfirst_N105907 = 0;
                 if jt(l_index_d1 > 180) == 0 {
                     break;
                 }
@@ -4469,12 +4469,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
     } else if jt(jt(l_dx < 0) && jt(l_dy > 0)) {
         {
             l_index_d2: i64 = ji(jr_alen(NoDecimalTrigTable__uget_noDecimalTan(v_this)) - 1);
-            v_jfirst_N106089: i64 = 1;
+            v_jfirst_N105564: i64 = 1;
             while true {
-                if v_jfirst_N106089 == 0 {
+                if v_jfirst_N105564 == 0 {
                     l_index_d2 = ji(l_index_d2 - 1);
                 }
-                v_jfirst_N106089 = 0;
+                v_jfirst_N105564 = 0;
                 if jt(l_index_d2 > 270) == 0 {
                     break;
                 }
@@ -4493,12 +4493,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(i64 v_this, i64 p_dx, i64 p_dy) -> i64 {
     } else if jt(jt(l_dx >= 0) && jt(l_dy >= 0)) {
         {
             l_index_d3: i64 = 90;
-            v_jfirst_N105886: i64 = 1;
+            v_jfirst_N105361: i64 = 1;
             while true {
-                if v_jfirst_N105886 == 0 {
+                if v_jfirst_N105361 == 0 {
                     l_index_d3 = ji(l_index_d3 - 1);
                 }
-                v_jfirst_N105886 = 0;
+                v_jfirst_N105361 = 0;
                 if jt(l_index_d3 > 0) == 0 {
                     break;
                 }
@@ -4620,23 +4620,23 @@ fn NoDecimalTrigTable__m_antiTanDebug_4__pIIII(i64 v_this, i64 p_screenX, i64 p_
     l_angle: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N108493: i64 = 1;
+        v_jfirst_N107968: i64 = 1;
         while true {
-            if v_jfirst_N108493 == 0 {
+            if v_jfirst_N107968 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N108493 = 0;
+            v_jfirst_N107968 = 0;
             if jt(l_index < jr_alen(l_dx)) == 0 {
                 break;
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N108501: i64 = 1;
+                v_jfirst_N107976: i64 = 1;
                 while true {
-                    if v_jfirst_N108501 == 0 {
+                    if v_jfirst_N107976 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N108501 = 0;
+                    v_jfirst_N107976 = 0;
                     if jt(l_index2 < jr_alen(l_dy)) == 0 {
                         break;
                     }

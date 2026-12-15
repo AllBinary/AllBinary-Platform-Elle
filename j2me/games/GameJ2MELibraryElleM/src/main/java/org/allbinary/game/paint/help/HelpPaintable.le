@@ -59,7 +59,7 @@ fn HelpPaintable__new_3(i64 p_title, i64 p_backgroundBasicColor, i64 p_basicColo
     }
     return v_this;
 }
-fn HelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn HelpPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -76,12 +76,12 @@ fn HelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N70491: i64 = 1;
+        v_jfirst_N69596: i64 = 1;
         while true {
-            if v_jfirst_N70491 == 0 {
+            if v_jfirst_N69596 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70491 = 0;
+            v_jfirst_N69596 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -100,7 +100,7 @@ fn HelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn HelpPaintable__m_setInputInfoP_1__pA(i64 v_this, i64 p_inputInfo) -> i64 {
+fn HelpPaintable__m_setInputInfoP_1__pA__xStringA(i64 v_this, i64 p_inputInfo) -> i64 {
     l_inputInfo: i64 = p_inputInfo;
     HelpPaintable__uset_inputInfo(v_this, l_inputInfo);
     HelpPaintable__uset_beginWidthArray(v_this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(v_this))));
@@ -110,7 +110,7 @@ fn HelpPaintable__m_setInputInfoP_1__pA(i64 v_this, i64 p_inputInfo) -> i64 {
     HelpPaintable__uset_myFontProcessor(v_this, HelpPaintable__uget_updateMyFontProcessor(v_this));
     return 0;
 }
-fn HelpPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn HelpPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -131,12 +131,12 @@ fn HelpPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N71179: i64 = 1;
+        v_jfirst_N70284: i64 = 1;
         while true {
-            if v_jfirst_N71179 == 0 {
+            if v_jfirst_N70284 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71179 = 0;
+            v_jfirst_N70284 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

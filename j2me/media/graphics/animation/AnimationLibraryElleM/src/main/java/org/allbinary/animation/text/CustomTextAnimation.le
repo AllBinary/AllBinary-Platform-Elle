@@ -50,7 +50,7 @@ fn CustomTextAnimation__new_3(i64 p_text, i64 p_fontSize, i64 p_animationBehavio
     }
     return v_this;
 }
-fn CustomTextAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -92,7 +92,7 @@ fn CustomTextAnimation__m_setScale_2__pDD(i64 v_this, i64 p_scaleX, i64 p_scaleY
     }
     return 0;
 }
-fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(i64 v_this, i64 p_text, i64 p_textChangeListener) -> i64 {
+fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(i64 v_this, i64 p_text, i64 p_textChangeListener) -> i64 {
     l_text: i64 = p_text;
     l_textChangeListener: i64 = p_textChangeListener;
     TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(v_this, l_text, l_textChangeListener);

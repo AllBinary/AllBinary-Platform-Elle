@@ -49,7 +49,7 @@ fn FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() -> i64 {
     FeaturedResourceRelativeRelationshipFactory__clinit();
     return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
 }
-fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(i64 v_this, i64 p_resource, i64 p_layer) -> i64 {
+fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(i64 v_this, i64 p_resource, i64 p_layer) -> i64 {
     l_resource: i64 = p_resource;
     l_layer: i64 = p_layer;
     l_featureReleaseList: i64 = jm_getList_0(v_this);
@@ -62,12 +62,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69859: i64 = 1;
+        v_jfirst_N71847: i64 = 1;
         while true {
-            if v_jfirst_N69859 == 0 {
+            if v_jfirst_N71847 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69859 = 0;
+            v_jfirst_N71847 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -95,7 +95,7 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
     }
     return 0;
 }
-fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(i64 v_this, i64 p_list, i64 p_layer) -> i64 {
+fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(i64 v_this, i64 p_list, i64 p_layer) -> i64 {
     l_list: i64 = p_list;
     l_layer: i64 = p_layer;
     l_pointFactory: i64 = PointFactory__s_getInstance_0();
@@ -112,12 +112,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(i64 v_this, i
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N70451: i64 = 1;
+        v_jfirst_N72439: i64 = 1;
         while true {
-            if v_jfirst_N70451 == 0 {
+            if v_jfirst_N72439 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70451 = 0;
+            v_jfirst_N72439 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

@@ -32,7 +32,7 @@ fn MultipleScrollSelectionFormHorizontalPaintable__new_1(i64 p_multipleScrollSel
     }
     return v_this;
 }
-fn MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;

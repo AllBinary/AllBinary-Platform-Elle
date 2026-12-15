@@ -307,14 +307,14 @@ fn OpenGLConfiguration__m_write_0(i64 v_this) -> i64 {
         }
     }
     {
-        v_jsave_N75197: i64 = jexc;
+        v_jsave_N72125: i64 = jexc;
         jexc = 0;
         jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
         if jexc != 0 {
             return 0;
         }
         if jexc == 0 {
-            jexc = v_jsave_N75197;
+            jexc = v_jsave_N72125;
         }
     }
     if jexc != 0 {
@@ -402,7 +402,7 @@ fn OpenGLConfiguration__m_init_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn OpenGLConfiguration__m_update_2__pOZ(i64 v_this, i64 p_gameFeature, i64 p_colorLocked) -> i64 {
+fn OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(i64 v_this, i64 p_gameFeature, i64 p_colorLocked) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     l_colorLocked: i64 = p_colorLocked;
     l_features: i64 = Features__s_getInstance_0();
@@ -509,7 +509,7 @@ fn OpenGLConfiguration__m_setOpenGL_1__pZ(i64 v_this, i64 p_opengl) -> i64 {
 fn OpenGLConfiguration__m_isOpenGL_0(i64 v_this) -> i64 {
     return OpenGLConfiguration__uget_opengl(v_this);
 }
-fn OpenGLConfiguration__m_setImageColor_1__pO(i64 v_this, i64 p_imageColor) -> i64 {
+fn OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(i64 v_this, i64 p_imageColor) -> i64 {
     l_imageColor: i64 = p_imageColor;
     OpenGLConfiguration__uset_imageColor(v_this, l_imageColor);
     return 0;
@@ -517,7 +517,7 @@ fn OpenGLConfiguration__m_setImageColor_1__pO(i64 v_this, i64 p_imageColor) -> i
 fn OpenGLConfiguration__m_getImageColor_0(i64 v_this) -> i64 {
     return OpenGLConfiguration__uget_imageColor(v_this);
 }
-fn OpenGLConfiguration__m_setColor_1__pO(i64 v_this, i64 p_color) -> i64 {
+fn OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(i64 v_this, i64 p_color) -> i64 {
     l_color: i64 = p_color;
     OpenGLConfiguration__uset_color(v_this, l_color);
     return 0;
@@ -525,7 +525,7 @@ fn OpenGLConfiguration__m_setColor_1__pO(i64 v_this, i64 p_color) -> i64 {
 fn OpenGLConfiguration__m_getColor_0(i64 v_this) -> i64 {
     return OpenGLConfiguration__uget_color(v_this);
 }
-fn OpenGLConfiguration__m_setVersionSelector_1__pO(i64 v_this, i64 p_versionSelector) -> i64 {
+fn OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(i64 v_this, i64 p_versionSelector) -> i64 {
     l_versionSelector: i64 = p_versionSelector;
     OpenGLConfiguration__uset_versionSelector(v_this, l_versionSelector);
     return 0;
@@ -533,7 +533,7 @@ fn OpenGLConfiguration__m_setVersionSelector_1__pO(i64 v_this, i64 p_versionSele
 fn OpenGLConfiguration__m_getVersionSelector_0(i64 v_this) -> i64 {
     return OpenGLConfiguration__uget_versionSelector(v_this);
 }
-fn OpenGLConfiguration__m_setType_1__pO(i64 v_this, i64 p_type) -> i64 {
+fn OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(i64 v_this, i64 p_type) -> i64 {
     l_type: i64 = p_type;
     OpenGLConfiguration__uset_type(v_this, l_type);
     return 0;

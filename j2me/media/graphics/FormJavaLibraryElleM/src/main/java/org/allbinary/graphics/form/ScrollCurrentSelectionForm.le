@@ -59,7 +59,7 @@ fn ScrollCurrentSelectionForm__new_8(i64 p_title, i64 p_items, i64 p_formPaintab
     }
     return v_this;
 }
-fn ScrollCurrentSelectionForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
+fn ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
     l_rectangle: i64 = p_rectangle;
     l_formType: i64 = p_formType;
     ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(v_this, l_rectangle, l_formType);
@@ -107,7 +107,7 @@ fn ScrollCurrentSelectionForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_
     ScrollCurrentSelectionForm__uset_myFontProcessor(v_this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(v_this));
     return 0;
 }
-fn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     ScrollCurrentSelectionForm__uset_myFontProcessor(v_this, MyFontProcessor__s_getInstance_0());
     if jexc != 0 {
@@ -132,12 +132,12 @@ fn ScrollCurrentSelectionForm__m_processHorizontalForm_0(i64 v_this) -> i64 {
     l_item: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N75104: i64 = 1;
+        v_jfirst_N77907: i64 = 1;
         while true {
-            if v_jfirst_N75104 == 0 {
+            if v_jfirst_N77907 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75104 = 0;
+            v_jfirst_N77907 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -179,12 +179,12 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0(i64 v_this) -> i64 {
     l_item2: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N75661: i64 = 1;
+        v_jfirst_N78464: i64 = 1;
         while true {
-            if v_jfirst_N75661 == 0 {
+            if v_jfirst_N78464 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75661 = 0;
+            v_jfirst_N78464 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -227,28 +227,28 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return jm_getDiffX_1__hO__xABCustomItem(v_this, l_item);
 }
-fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return 0;
 }
-fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return ji(jm_getDiffX_1__hO__xABCustomItem(v_this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(v_this));
 }
-fn ScrollCurrentSelectionForm__m_getDiffX_1__pO(i64 v_this, i64 p_item) -> i64 {
+fn ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
     return jishr(ji(ScrollCurrentSelectionForm__uget_maxWidth(v_this) - jm_getMinimumWidth_0(l_item)), 1);
 }
@@ -258,7 +258,7 @@ fn ScrollCurrentSelectionForm__m_getDx_0(i64 v_this) -> i64 {
 fn ScrollCurrentSelectionForm__m_getDy_0(i64 v_this) -> i64 {
     return ScrollCurrentSelectionForm__uget_dy(v_this);
 }
-fn ScrollCurrentSelectionForm__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     while true {
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(v_this));
@@ -285,12 +285,12 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 
         l_item: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N77117: i64 = 1;
+            v_jfirst_N79920: i64 = 1;
             while true {
-                if v_jfirst_N77117 == 0 {
+                if v_jfirst_N79920 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N77117 = 0;
+                v_jfirst_N79920 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

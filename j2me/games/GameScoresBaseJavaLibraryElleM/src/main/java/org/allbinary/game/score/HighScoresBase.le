@@ -34,7 +34,7 @@ fn HighScoresBase__new_0() -> i64 {
     }
     return v_this;
 }
-fn HighScoresBase__m_fetchHighScores_2__pOO(i64 v_this, i64 p_gameInfo, i64 p_highScoresResultsListener) -> i64 {
+fn HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(i64 v_this, i64 p_gameInfo, i64 p_highScoresResultsListener) -> i64 {
     l_gameInfo: i64 = p_gameInfo;
     l_highScoresResultsListener: i64 = p_highScoresResultsListener;
     jthrow(RuntimeException__new_0());
@@ -43,7 +43,7 @@ fn HighScoresBase__m_fetchHighScores_2__pOO(i64 v_this, i64 p_gameInfo, i64 p_hi
     }
     return 0;
 }
-fn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(i64 v_this, i64 p_gameInfo, i64 p_highScoresResultsListener, i64 p_preload) -> i64 {
+fn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(i64 v_this, i64 p_gameInfo, i64 p_highScoresResultsListener, i64 p_preload) -> i64 {
     l_gameInfo: i64 = p_gameInfo;
     l_highScoresResultsListener: i64 = p_highScoresResultsListener;
     l_preload: i64 = p_preload;

@@ -29,7 +29,7 @@ fn WeaponLayerCircularPool__new_0() -> i64 {
     }
     return v_this;
 }
-fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(i64 v_this, i64 p_sourceLayerInterface, i64 p_x, i64 p_y, i64 p_z, i64 p_angle, i64 p_otherAngle, i64 p_weaponProperties, i64 p_scoreable) -> i64 {
+fn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(i64 v_this, i64 p_sourceLayerInterface, i64 p_x, i64 p_y, i64 p_z, i64 p_angle, i64 p_otherAngle, i64 p_weaponProperties, i64 p_scoreable) -> i64 {
     l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

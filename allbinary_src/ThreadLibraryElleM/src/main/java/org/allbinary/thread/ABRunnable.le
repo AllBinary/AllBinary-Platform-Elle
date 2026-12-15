@@ -33,7 +33,7 @@ fn ABRunnable__new_0() -> i64 {
     }
     return v_this;
 }
-fn ABRunnable__m_setThread_1__pO(i64 v_this, i64 p_thread) -> i64 {
+fn ABRunnable__m_setThread_1__pO__xThread(i64 v_this, i64 p_thread) -> i64 {
     l_thread: i64 = p_thread;
     return 0;
 }

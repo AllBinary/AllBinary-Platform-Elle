@@ -53,7 +53,7 @@ fn BasicGameResources__new_0() -> i64 {
     }
     return v_this;
 }
-fn BasicGameResources__m_init_2__pSA(i64 v_this, i64 p_ROOT, i64 p_SIZE) -> i64 {
+fn BasicGameResources__m_init_2__pSA__xString_StringA(i64 v_this, i64 p_ROOT, i64 p_SIZE) -> i64 {
     l_ROOT: i64 = p_ROOT;
     l_SIZE: i64 = p_SIZE;
     while true {

@@ -106,7 +106,7 @@ fn ProgressCanvas__new_3(i64 p_title, i64 p_backgroundBasicColor, i64 p_foregrou
     }
     return v_this;
 }
-fn ProgressCanvas__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -122,16 +122,16 @@ fn ProgressCanvas__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 
     }
     return 0;
 }
-fn ProgressCanvas__m_init_1__pO(i64 v_this, i64 p_gameMidlet) -> i64 {
+fn ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(i64 v_this, i64 p_gameMidlet) -> i64 {
     l_gameMidlet: i64 = p_gameMidlet;
     ProgressCanvas__uset_allbinaryMidlet(v_this, l_gameMidlet);
     return 0;
 }
-fn ProgressCanvas__m_update_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ProgressCanvas__m_update_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn ProgressCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn ProgressCanvas__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     return 0;
 }
@@ -321,7 +321,7 @@ fn ProgressCanvas__m_setValue_1__pI(i64 v_this, i64 p_value) -> i64 {
     }
     return 0;
 }
-fn ProgressCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ProgressCanvas__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(v_this), l_graphics);
     if jexc != 0 {
@@ -329,7 +329,7 @@ fn ProgressCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn ProgressCanvas__m_paint2_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ProgressCanvas__m_paint2_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -350,7 +350,7 @@ fn ProgressCanvas__m_paint2_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     ProgressCanvas__uset_hasPainted(v_this, 1);
     return 0;
 }
-fn ProgressCanvas__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ProgressCanvas__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

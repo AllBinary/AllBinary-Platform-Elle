@@ -98,7 +98,7 @@ fn MotionGestureRecognizer__new_1(i64 p_id) -> i64 {
     }
     return v_this;
 }
-fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
+fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
     l_current: i64 = p_current;
     l_deviceId: i64 = p_deviceId;
     l_button: i64 = p_button;
@@ -122,7 +122,7 @@ fn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(i64 v_this, i64 
     }
     return 1;
 }
-fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
+fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
     l_current: i64 = p_current;
     l_deviceId: i64 = p_deviceId;
     l_button: i64 = p_button;
@@ -144,7 +144,7 @@ fn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(i64 v_this, i64
     }
     return 1;
 }
-fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_buttonMask) -> i64 {
+fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_buttonMask) -> i64 {
     l_current: i64 = p_current;
     l_deviceId: i64 = p_deviceId;
     l_buttonMask: i64 = p_buttonMask;
@@ -165,7 +165,7 @@ fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(i64 v_this, i64 
     if jexc != 0 {
         return 0;
     }
-    if jt(jt(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(v_this)))) < l_minimumMotionGesture) && jt(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(v_this)))) < l_minimumMotionGesture)) {
+    if jt(jt(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(v_this))))) < jf(jd2f(jl2d(l_minimumMotionGesture)))) && jt(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(v_this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))) {
         MotionGestureRecognizer__uset_intermediate(v_this, l_current);
         return 0;
     }
@@ -173,7 +173,7 @@ fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(i64 v_this, i64 
     if jexc != 0 {
         return 0;
     }
-    l_absGradient: i64 = jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(l_gradient)));
+    l_absGradient: i64 = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(v_this), jd2f(l_gradient));
     if jexc != 0 {
         return 0;
     }
@@ -247,7 +247,7 @@ fn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(i64 v_this, i64 
     }
     return 0;
 }
-fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
+fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
     l_current: i64 = p_current;
     l_deviceId: i64 = p_deviceId;
     l_button: i64 = p_button;
@@ -269,7 +269,7 @@ fn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(i64 v_this, i64 p_
     }
     return 1;
 }
-fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
+fn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(i64 v_this, i64 p_current, i64 p_deviceId, i64 p_button) -> i64 {
     l_current: i64 = p_current;
     l_deviceId: i64 = p_deviceId;
     l_button: i64 = p_button;

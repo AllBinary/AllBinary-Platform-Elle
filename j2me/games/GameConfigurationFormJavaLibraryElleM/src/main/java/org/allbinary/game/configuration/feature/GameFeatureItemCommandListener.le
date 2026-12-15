@@ -36,7 +36,7 @@ fn GameFeatureItemCommandListener__new_1(i64 p_gameOptionsForm) -> i64 {
     }
     return v_this;
 }
-fn GameFeatureItemCommandListener__m_commandAction_2__pOO(i64 v_this, i64 p_command, i64 p_item) -> i64 {
+fn GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(i64 v_this, i64 p_command, i64 p_item) -> i64 {
     l_command: i64 = p_command;
     l_item: i64 = p_item;
     while true {

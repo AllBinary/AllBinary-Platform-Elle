@@ -80,7 +80,7 @@ fn GroupFactory__m_getNextGroupByName_1__pS(i64 v_this, i64 p_name) -> i64 {
     }
     return l_group;
 }
-fn GroupFactory__m_init_2__pIA(i64 v_this, i64 p_groups, i64 p_nameArray) -> i64 {
+fn GroupFactory__m_init_2__pIA__xshort_StringA(i64 v_this, i64 p_groups, i64 p_nameArray) -> i64 {
     l_groups: i64 = p_groups;
     l_nameArray: i64 = p_nameArray;
     l_stringMaker: i64 = StringMaker__new_0();

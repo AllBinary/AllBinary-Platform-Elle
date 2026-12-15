@@ -45,7 +45,7 @@ fn BasicLayerPlacement__m_getHeight_0(i64 v_this) -> i64 {
 fn BasicLayerPlacement__m_getLayerType_0(i64 v_this) -> i64 {
     return BasicLayerPlacement__uget_layerType(v_this);
 }
-fn BasicLayerPlacement__m_setLayerType_1__pO(i64 v_this, i64 p_layerType) -> i64 {
+fn BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(i64 v_this, i64 p_layerType) -> i64 {
     l_layerType: i64 = p_layerType;
     BasicLayerPlacement__uset_layerType(v_this, l_layerType);
     return 0;

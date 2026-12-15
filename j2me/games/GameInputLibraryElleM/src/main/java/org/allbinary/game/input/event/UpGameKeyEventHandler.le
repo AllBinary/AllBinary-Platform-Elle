@@ -79,12 +79,12 @@ fn UpGameKeyEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-        v_jfirst_N67439: i64 = 1;
+        v_jfirst_N67113: i64 = 1;
         while true {
-            if v_jfirst_N67439 == 0 {
+            if v_jfirst_N67113 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67439 = 0;
+            v_jfirst_N67113 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -99,7 +99,7 @@ fn UpGameKeyEventHandler__m_removeAllListeners_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(v_this, l_eventListenerInterface);
     if jexc != 0 {
@@ -107,12 +107,12 @@ fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p
     }
     {
         l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-        v_jfirst_N67640: i64 = 1;
+        v_jfirst_N67314: i64 = 1;
         while true {
-            if v_jfirst_N67640 == 0 {
+            if v_jfirst_N67314 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67640 = 0;
+            v_jfirst_N67314 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -127,7 +127,7 @@ fn UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(i64 v_this, i64 p
     }
     return 0;
 }
-fn UpGameKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(v_this, l_eventListenerInterface);
     if jexc != 0 {
@@ -135,12 +135,12 @@ fn UpGameKeyEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListener
     }
     {
         l_index: i64 = ji(jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-        v_jfirst_N67872: i64 = 1;
+        v_jfirst_N67546: i64 = 1;
         while true {
-            if v_jfirst_N67872 == 0 {
+            if v_jfirst_N67546 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67872 = 0;
+            v_jfirst_N67546 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

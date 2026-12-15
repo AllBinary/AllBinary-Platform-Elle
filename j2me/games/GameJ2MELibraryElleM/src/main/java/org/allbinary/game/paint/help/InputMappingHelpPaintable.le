@@ -120,7 +120,7 @@ fn InputMappingHelpPaintable__new_3(i64 p_gameInputMappingArray, i64 p_backgroun
     }
     return v_this;
 }
-fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -171,12 +171,12 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphi
     l_size2: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N73813: i64 = 1;
+        v_jfirst_N72412: i64 = 1;
         while true {
-            if v_jfirst_N73813 == 0 {
+            if v_jfirst_N72412 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73813 = 0;
+            v_jfirst_N72412 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -230,12 +230,12 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphi
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N74608: i64 = 1;
+                v_jfirst_N73207: i64 = 1;
                 while true {
-                    if v_jfirst_N74608 == 0 {
+                    if v_jfirst_N73207 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N74608 = 0;
+                    v_jfirst_N73207 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }
@@ -294,7 +294,7 @@ fn InputMappingHelpPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphi
     }
     return 0;
 }
-fn InputMappingHelpPaintable__m_update_2__pOO(i64 v_this, i64 p_selectedGameKey, i64 p_selectedInput) -> i64 {
+fn InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(i64 v_this, i64 p_selectedGameKey, i64 p_selectedInput) -> i64 {
     l_selectedGameKey: i64 = p_selectedGameKey;
     l_selectedInput: i64 = p_selectedInput;
     l_stringMaker: i64 = StringMaker__new_0();
@@ -331,12 +331,12 @@ fn InputMappingHelpPaintable__m_update_2__pOO(i64 v_this, i64 p_selectedGameKey,
     l_list: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N76295: i64 = 1;
+        v_jfirst_N74894: i64 = 1;
         while true {
-            if v_jfirst_N76295 == 0 {
+            if v_jfirst_N74894 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N76295 = 0;
+            v_jfirst_N74894 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -362,12 +362,12 @@ fn InputMappingHelpPaintable__m_update_2__pOO(i64 v_this, i64 p_selectedGameKey,
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N76523: i64 = 1;
+                v_jfirst_N75122: i64 = 1;
                 while true {
-                    if v_jfirst_N76523 == 0 {
+                    if v_jfirst_N75122 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N76523 = 0;
+                    v_jfirst_N75122 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }
@@ -433,14 +433,14 @@ fn InputMappingHelpPaintable__m_update_2__pOO(i64 v_this, i64 p_selectedGameKey,
     InputMappingHelpPaintable__uset_keyMappingArray(v_this, l_keyMappingArray);
     InputMappingHelpPaintable__uset_actionBasicColor(v_this, l_actionBasicColor);
     InputMappingHelpPaintable__uset_inputBasicColorArray(v_this, l_inputBasicColorArray);
-    HelpPaintable__m_setInputInfoP_1__hA(v_this, l_keyInfo);
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(v_this, l_keyInfo);
     if jexc != 0 {
         return 0;
     }
     InputMappingHelpPaintable__uset_myFontProcessor(v_this, InputMappingHelpPaintable__uget_updateMyFontProcessor(v_this));
     return 0;
 }
-fn InputMappingHelpPaintable__m_get_1__pO(i64 v_this, i64 p_keyList) -> i64 {
+fn InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(i64 v_this, i64 p_keyList) -> i64 {
     l_keyList: i64 = p_keyList;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -453,12 +453,12 @@ fn InputMappingHelpPaintable__m_get_1__pO(i64 v_this, i64 p_keyList) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N77712: i64 = 1;
+        v_jfirst_N76311: i64 = 1;
         while true {
-            if v_jfirst_N77712 == 0 {
+            if v_jfirst_N76311 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N77712 = 0;
+            v_jfirst_N76311 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -497,7 +497,7 @@ fn InputMappingHelpPaintable__m_get_1__pO(i64 v_this, i64 p_keyList) -> i64 {
     }
     return jm_toString_0(l_stringBuffer);
 }
-fn InputMappingHelpPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn InputMappingHelpPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -527,12 +527,12 @@ fn InputMappingHelpPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_beginWidth: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N78746: i64 = 1;
+        v_jfirst_N77345: i64 = 1;
         while true {
-            if v_jfirst_N78746 == 0 {
+            if v_jfirst_N77345 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N78746 = 0;
+            v_jfirst_N77345 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -568,12 +568,12 @@ fn InputMappingHelpPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N79208: i64 = 1;
+                v_jfirst_N77807: i64 = 1;
                 while true {
-                    if v_jfirst_N79208 == 0 {
+                    if v_jfirst_N77807 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N79208 = 0;
+                    v_jfirst_N77807 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }

@@ -44,7 +44,7 @@ fn TouchButtonsPaintable__new_1(i64 p_basicColor) -> i64 {
     }
     return v_this;
 }
-fn TouchButtonsPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn TouchButtonsPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_list: i64 = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(v_this));
     if jexc != 0 {
@@ -57,9 +57,9 @@ fn TouchButtonsPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_touchButton: i64 = 0;
     {
         l_index: i64 = jm_size_0(l_list);
-        v_jfirst_N68982: i64 = 1;
+        v_jfirst_N68514: i64 = 1;
         while true {
-            v_jfirst_N68982 = 0;
+            v_jfirst_N68514 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -78,9 +78,9 @@ fn TouchButtonsPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     {
         l_index_d1: i64 = jm_size_0(l_list);
-        v_jfirst_N69141: i64 = 1;
+        v_jfirst_N68673: i64 = 1;
         while true {
-            v_jfirst_N69141 = 0;
+            v_jfirst_N68673 = 0;
             if jt(jr_predec(&l_index_d1) >= 0) == 0 {
                 break;
             }

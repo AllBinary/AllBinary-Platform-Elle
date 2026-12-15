@@ -28,7 +28,7 @@ fn AllBinaryOrientationSensor__initFields(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn AllBinaryOrientationSensor__m_setListener_1__pO(i64 v_this, i64 p_completeMotionGestureInputEventListenerInterface) -> i64 {
+fn AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(i64 v_this, i64 p_completeMotionGestureInputEventListenerInterface) -> i64 {
     l_completeMotionGestureInputEventListenerInterface: i64 = p_completeMotionGestureInputEventListenerInterface;
     AllBinaryOrientationSensor__uset_listener(v_this, l_completeMotionGestureInputEventListenerInterface);
     return 0;

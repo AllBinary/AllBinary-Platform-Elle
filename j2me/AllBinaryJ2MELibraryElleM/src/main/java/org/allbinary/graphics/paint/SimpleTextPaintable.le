@@ -58,7 +58,7 @@ fn SimpleTextPaintable__new_2(i64 p_text, i64 p_basicColor) -> i64 {
     }
     return v_this;
 }
-fn SimpleTextPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -78,7 +78,7 @@ fn SimpleTextPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) ->
     }
     return 0;
 }
-fn SimpleTextPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn SimpleTextPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -98,7 +98,7 @@ fn SimpleTextPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn SimpleTextPaintable__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     SimpleTextPaintable__uset_basicColor(v_this, l_basicColor);
     return 0;

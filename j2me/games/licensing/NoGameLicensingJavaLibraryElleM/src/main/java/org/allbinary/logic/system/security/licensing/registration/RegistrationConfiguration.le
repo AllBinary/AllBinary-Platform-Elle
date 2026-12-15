@@ -60,7 +60,7 @@ fn RegistrationConfiguration__m_write_0(i64 v_this) -> i64 {
     return 0;
 }
 fn RegistrationConfiguration__m_toString_0(i64 v_this) -> i64 {
-    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Registration Code: "))), jr_strOf(jm_getRegistrationCode_0(v_this))));
+    return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("Registration Code: "))), jm_getRegistrationCode_0(v_this)));
 }
 fn RegistrationConfiguration__m_setRegistrationCode_1__pS(i64 v_this, i64 p_registrationCode) -> i64 {
     l_registrationCode: i64 = p_registrationCode;

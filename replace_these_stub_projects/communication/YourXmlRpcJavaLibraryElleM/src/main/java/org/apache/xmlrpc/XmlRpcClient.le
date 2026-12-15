@@ -43,12 +43,12 @@ fn XmlRpcClient__m_setBasicAuthentication_2__pSS(i64 v_this, i64 p_user, i64 p_p
     l_password: i64 = p_password;
     return 0;
 }
-fn XmlRpcClient__m_execute_2__pSO(i64 v_this, i64 p_method, i64 p_params) -> i64 {
+fn XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(i64 v_this, i64 p_method, i64 p_params) -> i64 {
     l_method: i64 = p_method;
     l_params: i64 = p_params;
     return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
 }
-fn XmlRpcClient__m_executeWithCrypt_3__pSOO(i64 v_this, i64 p_method, i64 p_params, i64 p_cryptInterface) -> i64 {
+fn XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(i64 v_this, i64 p_method, i64 p_params, i64 p_cryptInterface) -> i64 {
     l_method: i64 = p_method;
     l_params: i64 = p_params;
     l_cryptInterface: i64 = p_cryptInterface;

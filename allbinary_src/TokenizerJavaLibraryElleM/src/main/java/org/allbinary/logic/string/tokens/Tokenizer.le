@@ -93,7 +93,7 @@ fn Tokenizer__m_getInsideSep_1__pS(i64 v_this, i64 p_string) -> i64 {
     }
     return l_tokenList;
 }
-fn Tokenizer__m_getTokensFromString_2__pSO(i64 v_this, i64 p_string, i64 p_tokenVector) -> i64 {
+fn Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(i64 v_this, i64 p_string, i64 p_tokenVector) -> i64 {
     l_string: i64 = p_string;
     l_tokenVector: i64 = p_tokenVector;
     l_index: i64 = 0;
@@ -125,7 +125,7 @@ fn Tokenizer__m_getTokensFromString_2__pSO(i64 v_this, i64 p_string, i64 p_token
     }
     return l_tokenVector;
 }
-fn Tokenizer__m_getTokens_1__pO(i64 v_this, i64 p_stringVector) -> i64 {
+fn Tokenizer__m_getTokens_1__pO__xBasicArrayList(i64 v_this, i64 p_stringVector) -> i64 {
     l_stringVector: i64 = p_stringVector;
     l_tokenHashtable: i64 = jm_createHashtable_0(StdUtil__s_getInstance_0());
     if jexc != 0 {
@@ -142,12 +142,12 @@ fn Tokenizer__m_getTokens_1__pO(i64 v_this, i64 p_stringVector) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N70873: i64 = 1;
+        v_jfirst_N68080: i64 = 1;
         while true {
-            if v_jfirst_N70873 == 0 {
+            if v_jfirst_N68080 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70873 = 0;
+            v_jfirst_N68080 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

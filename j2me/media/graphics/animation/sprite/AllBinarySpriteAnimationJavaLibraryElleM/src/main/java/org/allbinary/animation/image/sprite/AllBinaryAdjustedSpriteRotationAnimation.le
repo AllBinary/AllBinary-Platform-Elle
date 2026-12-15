@@ -37,7 +37,7 @@ fn AllBinaryAdjustedSpriteRotationAnimation__new_5(i64 p_sprite, i64 p_image, i6
     }
     return v_this;
 }
-fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
+fn AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
     l_g: i64 = p_g;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

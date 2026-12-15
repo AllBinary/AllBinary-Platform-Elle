@@ -63,7 +63,7 @@ fn StringMaker__m_appendchar_1__pC(i64 v_this, i64 p_c) -> i64 {
     }
     return v_this;
 }
-fn StringMaker__m_appendCharArray_3__pAII(i64 v_this, i64 p_charArray, i64 p_start, i64 p_end) -> i64 {
+fn StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(i64 v_this, i64 p_charArray, i64 p_start, i64 p_end) -> i64 {
     l_charArray: i64 = p_charArray;
     l_start: i64 = p_start;
     l_end: i64 = p_end;
@@ -73,12 +73,12 @@ fn StringMaker__m_appendCharArray_3__pAII(i64 v_this, i64 p_charArray, i64 p_sta
     }
     {
         l_index: i64 = l_start;
-        v_jfirst_N67312: i64 = 1;
+        v_jfirst_N66354: i64 = 1;
         while true {
-            if v_jfirst_N67312 == 0 {
+            if v_jfirst_N66354 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N67312 = 0;
+            v_jfirst_N66354 = 0;
             if jt(l_index < l_end) == 0 {
                 break;
             }

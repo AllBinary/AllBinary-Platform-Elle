@@ -44,28 +44,28 @@ fn GameInputProcessor__new_0() -> i64 {
     }
     return v_this;
 }
-fn GameInputProcessor__m_processEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+fn GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn GameInputProcessor__m_processReleasedEvent_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
+fn GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn GameInputProcessor__m_processAnalog_3__pOOI(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent, i64 p_analogValue) -> i64 {
+fn GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent, i64 p_analogValue) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     l_analogValue: i64 = p_analogValue;
     return 0;
 }
-fn GameInputProcessor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_keyAsInteger) -> i64 {
+fn GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(i64 v_this, i64 p_allbinaryLayerManager, i64 p_keyAsInteger) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_keyAsInteger: i64 = p_keyAsInteger;
     return 0;
 }
-fn GameInputProcessor__m_processReleased_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_keyAsInteger) -> i64 {
+fn GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(i64 v_this, i64 p_allbinaryLayerManager, i64 p_keyAsInteger) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_keyAsInteger: i64 = p_keyAsInteger;
     return 0;

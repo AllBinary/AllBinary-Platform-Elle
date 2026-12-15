@@ -41,7 +41,7 @@ fn TrackingEvent__new_1(i64 p_allBinaryLayerInterface) -> i64 {
     }
     return v_this;
 }
-fn TrackingEvent__m_init_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn TrackingEvent__m_init_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     jm_setSource_1__hO__xAny(v_this, l_anyType);
     if jexc != 0 {
@@ -52,12 +52,12 @@ fn TrackingEvent__m_init_1__pO(i64 v_this, i64 p_anyType) -> i64 {
 fn TrackingEvent__m_getLayerInterface_0(i64 v_this) -> i64 {
     return TrackingEvent__uget_layerInterface(v_this);
 }
-fn TrackingEvent__m_setLayerInterface_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     TrackingEvent__uset_layerInterface(v_this, l_layerInterface);
     return 0;
 }
-fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     TrackingEvent__uset_layerInterface(v_this, l_layerInterface);
     return 0;

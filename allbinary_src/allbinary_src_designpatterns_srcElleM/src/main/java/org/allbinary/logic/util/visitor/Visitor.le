@@ -44,7 +44,7 @@ fn Visitor__new_0() -> i64 {
     }
     return v_this;
 }
-fn Visitor__m_visit_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn Visitor__m_visit_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(v_this));
 }

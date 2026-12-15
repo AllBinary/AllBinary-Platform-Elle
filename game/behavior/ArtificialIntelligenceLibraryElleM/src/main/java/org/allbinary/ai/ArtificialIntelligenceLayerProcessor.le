@@ -29,7 +29,7 @@ fn ArtificialIntelligenceLayerProcessor__new_0() -> i64 {
     }
     return v_this;
 }
-fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(i64 v_this, i64 p_allBinaryLayerManager, i64 p_layerInterface, i64 p_index) -> i64 {
+fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(i64 v_this, i64 p_allBinaryLayerManager, i64 p_layerInterface, i64 p_index) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_layerInterface: i64 = p_layerInterface;
     l_index: i64 = p_index;
@@ -40,7 +40,7 @@ fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(i64 v_this, i64 p_a
     }
     return 0;
 }
-fn ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     if jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface)) {
         return 1;

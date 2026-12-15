@@ -28,7 +28,7 @@ fn MotionInputMappingEventListener__new_0() -> i64 {
     }
     return v_this;
 }
-fn MotionInputMappingEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
     if jexc != 0 {
@@ -36,13 +36,13 @@ fn MotionInputMappingEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObjec
     }
     return 0;
 }
-fn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(i64 v_this, i64 p_inputMappingEvent) -> i64 {
+fn MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(i64 v_this, i64 p_inputMappingEvent) -> i64 {
     l_inputMappingEvent: i64 = p_inputMappingEvent;
     jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }
-    jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
+    jm_updateAll_1__hU__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
     if jexc != 0 {
         return 0;
     }

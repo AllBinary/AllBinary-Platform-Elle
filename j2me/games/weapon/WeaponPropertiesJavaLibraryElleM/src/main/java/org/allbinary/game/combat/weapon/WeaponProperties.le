@@ -168,7 +168,7 @@ fn WeaponProperties__m_getTargetingTime_0(i64 v_this) -> i64 {
 fn WeaponProperties__m_getSpeed_0(i64 v_this) -> i64 {
     return WeaponProperties__uget_speed(v_this);
 }
-fn WeaponProperties__m_setSpeed_1__pO(i64 v_this, i64 p_speed) -> i64 {
+fn WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(i64 v_this, i64 p_speed) -> i64 {
     l_speed: i64 = p_speed;
     WeaponProperties__uset_speed(v_this, l_speed);
     return 0;

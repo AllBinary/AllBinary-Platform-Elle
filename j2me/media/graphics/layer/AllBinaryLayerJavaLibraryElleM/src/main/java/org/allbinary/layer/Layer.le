@@ -114,7 +114,7 @@ fn Layer__m_setVisible_1__pZ(i64 v_this, i64 p_visible) -> i64 {
 fn Layer__m_isVisible_0(i64 v_this) -> i64 {
     return Layer__uget_visible(v_this);
 }
-fn Layer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn Layer__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_commonStrings: i64 = CommonStrings__s_getInstance_0();
     if jexc != 0 {
@@ -152,7 +152,7 @@ fn Layer__m_setLayerHeight_1__pI(i64 v_this, i64 p_height) -> i64 {
     Layer__uset_height(v_this, l_height);
     return 0;
 }
-fn Layer__m_toStringAppend_1__pO(i64 v_this, i64 p_stringBuffer) -> i64 {
+fn Layer__m_toStringAppend_1__pO__xStringMaker(i64 v_this, i64 p_stringBuffer) -> i64 {
     l_stringBuffer: i64 = p_stringBuffer;
     return 0;
 }

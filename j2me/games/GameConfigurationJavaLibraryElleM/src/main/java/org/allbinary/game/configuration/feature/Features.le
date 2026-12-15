@@ -71,7 +71,7 @@ fn Features__new_0() -> i64 {
     }
     return v_this;
 }
-fn Features__m_addDefault_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_addDefault_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     jm_add_1__hO__xFeature(v_this, l_gameFeature);
     if jexc != 0 {
@@ -85,7 +85,7 @@ fn Features__m_addDefault_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
     }
     return 0;
 }
-fn Features__m_add_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_add_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     if jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(v_this), l_gameFeature))) {
         jm_putF_3__hSOS(Features__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), v_this, jgetf_ADD(Features__uget_commonStrings(v_this)));
@@ -103,7 +103,7 @@ fn Features__m_add_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
     }
     return 0;
 }
-fn Features__m_removeDefault_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_removeDefault_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     jm_putF_3__hSOS(Features__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), v_this, jr_str(jr_lit("removeDefault")));
     if jexc != 0 {
@@ -119,7 +119,7 @@ fn Features__m_removeDefault_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
     }
     return 0;
 }
-fn Features__m_remove_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_remove_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     if jt(jm_contains_1__hO__xFeature(Features__uget_list(v_this), l_gameFeature)) {
         jm_putF_3__hSOS(Features__uget_logUtil(v_this), jgetf_START(Features__uget_commonStrings(v_this)), v_this, jgetf_REMOVE(Features__uget_commonStrings(v_this)));
@@ -237,15 +237,15 @@ fn Features__m_init_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn Features__m_isDefault_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_isDefault_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     return jm_contains_1__hO__xFeature(Features__uget_defaultList(v_this), l_gameFeature);
 }
-fn Features__m_isFeature_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_isFeature_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     return jm_contains_1__hO__xFeature(Features__uget_list(v_this), l_gameFeature);
 }
-fn Features__m_toggle_1__pO(i64 v_this, i64 p_gameFeature) -> i64 {
+fn Features__m_toggle_1__pO__xFeature(i64 v_this, i64 p_gameFeature) -> i64 {
     l_gameFeature: i64 = p_gameFeature;
     if jt(jm_isFeature_1__hO__xFeature(v_this, l_gameFeature)) {
         jm_remove_1__hO__xFeature(v_this, l_gameFeature);

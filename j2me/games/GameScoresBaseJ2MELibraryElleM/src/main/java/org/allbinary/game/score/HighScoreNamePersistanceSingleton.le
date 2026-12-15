@@ -79,7 +79,7 @@ fn HighScoreNamePersistanceSingleton__m_clear_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo) -> i64 {
+fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_gameInfo: i64 = p_gameInfo;
     l_size: i64 = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(v_this));
@@ -88,12 +88,12 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(i64 v_this, i64 p_abeCl
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N72793: i64 = 1;
+        v_jfirst_N69098: i64 = 1;
         while true {
-            if v_jfirst_N72793 == 0 {
+            if v_jfirst_N69098 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N72793 = 0;
+            v_jfirst_N69098 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -101,7 +101,7 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(i64 v_this, i64 p_abeCl
             if jexc != 0 {
                 break;
             }
-            jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(v_this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+            jm_delete_3__hOOU(v_this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
             if jexc != 0 {
                 break;
             }
@@ -116,11 +116,11 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(i64 v_this, i64 p_abeCl
     }
     return 0;
 }
-fn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(v_this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(v_this));
 }
-fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_deleteId) -> i64 {
+fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_deleteId) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_gameInfo: i64 = p_gameInfo;
     l_deleteId: i64 = p_deleteId;
@@ -149,7 +149,7 @@ fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(i64 v_this, i64 p_abeClie
         }
     }
     {
-        v_jsave_N73241: i64 = jexc;
+        v_jsave_N69546: i64 = jexc;
         jexc = 0;
         if jt(l_recordStore != 0) {
             PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("Closing RecordStore")), v_this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(v_this)));
@@ -162,7 +162,7 @@ fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(i64 v_this, i64 p_abeClie
             }
         }
         if jexc == 0 {
-            jexc = v_jsave_N73241;
+            jexc = v_jsave_N69546;
         }
     }
     if jexc != 0 {
@@ -173,7 +173,7 @@ fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(i64 v_this, i64 p_abeClie
 fn HighScoreNamePersistanceSingleton__m_getIds_0(i64 v_this) -> i64 {
     return HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(v_this);
 }
-fn HighScoreNamePersistanceSingleton__m_load_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo) -> i64 {
+fn HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_gameInfo: i64 = p_gameInfo;
     l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -225,7 +225,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(i64 v_this, i64 p_abeClientI
                 if jexc != 0 {
                     break;
                 }
-                jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(v_this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+                jm_add_1__hU__xInteger(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(v_this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
                 if jexc != 0 {
                     break;
                 }
@@ -249,7 +249,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(i64 v_this, i64 p_abeClientI
         }
     }
     {
-        v_jsave_N73788: i64 = jexc;
+        v_jsave_N70093: i64 = jexc;
         jexc = 0;
         while true {
             if jt(l_recordStore != 0) {
@@ -276,7 +276,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(i64 v_this, i64 p_abeClientI
             return 0;
         }
         if jexc == 0 {
-            jexc = v_jsave_N73788;
+            jexc = v_jsave_N70093;
         }
     }
     if jexc != 0 {
@@ -284,7 +284,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(i64 v_this, i64 p_abeClientI
     }
     return HighScoreNamePersistanceSingleton__uget_name(v_this);
 }
-fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_name) -> i64 {
+fn HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(i64 v_this, i64 p_abeClientInformation, i64 p_gameInfo, i64 p_name) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_gameInfo: i64 = p_gameInfo;
     l_name: i64 = p_name;
@@ -314,7 +314,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(i64 v_this, i64 p_abeClient
         if jexc != 0 {
             break;
         }
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
         if jexc != 0 {
             break;
         }
@@ -330,7 +330,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(i64 v_this, i64 p_abeClient
         }
     }
     {
-        v_jsave_N75197: i64 = jexc;
+        v_jsave_N71502: i64 = jexc;
         jexc = 0;
         while true {
             if jt(l_recordStore != 0) {
@@ -357,7 +357,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(i64 v_this, i64 p_abeClient
             return 0;
         }
         if jexc == 0 {
-            jexc = v_jsave_N75197;
+            jexc = v_jsave_N71502;
         }
     }
     if jexc != 0 {

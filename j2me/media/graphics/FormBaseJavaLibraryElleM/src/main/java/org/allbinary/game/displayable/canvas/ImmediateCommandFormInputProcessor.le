@@ -39,7 +39,7 @@ fn ImmediateCommandFormInputProcessor__new_4(i64 p_gameKeyEventList, i64 p_playe
     }
     return v_this;
 }
-fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
         CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
@@ -71,7 +71,7 @@ fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(i64 v_this, i
     }
     return 0;
 }
-fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
         CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
@@ -103,7 +103,7 @@ fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(i64 v_this, i6
     }
     return 0;
 }
-fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     while true {
         CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
@@ -135,7 +135,7 @@ fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 
     }
     return 0;
 }
-fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(i64 v_this, i64 p_motionGestureEvent) -> i64 {
+fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(i64 v_this, i64 p_motionGestureEvent) -> i64 {
     l_motionGestureEvent: i64 = p_motionGestureEvent;
     while true {
         CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(v_this, l_motionGestureEvent);

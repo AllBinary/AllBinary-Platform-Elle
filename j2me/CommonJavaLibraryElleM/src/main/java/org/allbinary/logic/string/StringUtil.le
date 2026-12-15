@@ -86,12 +86,12 @@ fn StringUtil__m_count_2__pSC(i64 v_this, i64 p_string, i64 p_aChar) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N66891: i64 = 1;
+        v_jfirst_N66515: i64 = 1;
         while true {
-            if v_jfirst_N66891 == 0 {
+            if v_jfirst_N66515 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N66891 = 0;
+            v_jfirst_N66515 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -105,7 +105,7 @@ fn StringUtil__m_count_2__pSC(i64 v_this, i64 p_string, i64 p_aChar) -> i64 {
     }
     return l_count;
 }
-fn StringUtil__m_toString_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn StringUtil__m_toString_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     if jt(l_anyType != 0) {
         return jm_toString_0(l_anyType);

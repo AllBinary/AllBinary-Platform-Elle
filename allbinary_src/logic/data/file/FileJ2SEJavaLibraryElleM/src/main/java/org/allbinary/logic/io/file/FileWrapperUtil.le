@@ -38,12 +38,12 @@ fn FileWrapperUtil__s_wrapFiles_1__pA(i64 p_files) -> i64 {
         }
         {
             l_index: i64 = ji(jr_alen(l_files) - 1);
-            v_jfirst_N67319: i64 = 1;
+            v_jfirst_N66317: i64 = 1;
             while true {
-                if v_jfirst_N67319 == 0 {
+                if v_jfirst_N66317 == 0 {
                     l_index = ji(l_index - 1);
                 }
-                v_jfirst_N67319 = 0;
+                v_jfirst_N66317 = 0;
                 if jt(l_index >= 0) == 0 {
                     break;
                 }
@@ -56,7 +56,11 @@ fn FileWrapperUtil__s_wrapFiles_1__pA(i64 p_files) -> i64 {
         if jexc != 0 {
             break;
         }
-        return l_abFileArray;
+        v_jreturn_N66484: i64 = l_abFileArray;
+        if jexc != 0 {
+            break;
+        }
+        return v_jreturn_N66484;
     }
     if jexc != 0 && jr_catch(jcid_Exception) {
         l_e: i64 = jexc;
@@ -76,7 +80,11 @@ fn FileWrapperUtil__s_wrapFile_1__pO(i64 p_file) -> i64 {
     FileWrapperUtil__clinit();
     l_file: i64 = p_file;
     while true {
-        return AbFile__new_1(l_file);
+        v_jreturn_N66676: i64 = AbFile__new_1(l_file);
+        if jexc != 0 {
+            break;
+        }
+        return v_jreturn_N66676;
     }
     if jexc != 0 && jr_catch(jcid_Exception) {
         l_e: i64 = jexc;

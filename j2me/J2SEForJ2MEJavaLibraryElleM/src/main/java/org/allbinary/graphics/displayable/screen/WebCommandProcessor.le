@@ -56,7 +56,7 @@ fn WebCommandProcessor__s_getInstance_0() -> i64 {
     WebCommandProcessor__clinit();
     return WebCommandProcessor__sget_instance();
 }
-fn WebCommandProcessor__m_process_3__pOOO(i64 v_this, i64 p_midletCommandListener, i64 p_command, i64 p_canvas) -> i64 {
+fn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(i64 v_this, i64 p_midletCommandListener, i64 p_command, i64 p_canvas) -> i64 {
     l_midletCommandListener: i64 = p_midletCommandListener;
     l_command: i64 = p_command;
     l_canvas: i64 = p_canvas;

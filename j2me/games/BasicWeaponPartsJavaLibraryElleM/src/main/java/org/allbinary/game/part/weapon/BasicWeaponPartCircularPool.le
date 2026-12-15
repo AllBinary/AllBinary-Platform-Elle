@@ -44,7 +44,7 @@ fn BasicWeaponPartCircularPool__new_0() -> i64 {
     }
     return v_this;
 }
-fn BasicWeaponPartCircularPool__m_init_1__pO(i64 v_this, i64 p_basicWeaponPartFactoryInterface) -> i64 {
+fn BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(i64 v_this, i64 p_basicWeaponPartFactoryInterface) -> i64 {
     l_basicWeaponPartFactoryInterface: i64 = p_basicWeaponPartFactoryInterface;
     BasicWeaponPartCircularPool__uset_basicWeaponPart(v_this, jm_getInstance_0(l_basicWeaponPartFactoryInterface));
     if jexc != 0 {
@@ -52,7 +52,7 @@ fn BasicWeaponPartCircularPool__m_init_1__pO(i64 v_this, i64 p_basicWeaponPartFa
     }
     return 0;
 }
-fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(i64 v_this, i64 p_sourceLayerInterface, i64 p_weaponProperties, i64 p_scoreableInterface, i64 p_relativeRelationship) -> i64 {
+fn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(i64 v_this, i64 p_sourceLayerInterface, i64 p_weaponProperties, i64 p_scoreableInterface, i64 p_relativeRelationship) -> i64 {
     l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     l_weaponProperties: i64 = p_weaponProperties;
     l_scoreableInterface: i64 = p_scoreableInterface;

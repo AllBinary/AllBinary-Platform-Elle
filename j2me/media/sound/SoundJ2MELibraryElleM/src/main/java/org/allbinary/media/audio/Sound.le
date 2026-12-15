@@ -42,7 +42,7 @@ fn Sound__m_getResource_0(i64 v_this) -> i64 {
 fn Sound__m_getPlayerP_0(i64 v_this) -> i64 {
     return Sound__uget_player(v_this);
 }
-fn Sound__m_setPlayerP_1__pO(i64 v_this, i64 p_player) -> i64 {
+fn Sound__m_setPlayerP_1__pO__xPlayer(i64 v_this, i64 p_player) -> i64 {
     l_player: i64 = p_player;
     Sound__uset_player(v_this, l_player);
     return 0;

@@ -35,7 +35,7 @@ fn InputMappingEvent__new_1(i64 p_anyType) -> i64 {
     }
     return v_this;
 }
-fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
+fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
     l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
     InputMappingEvent__uset_inputToGameKeyMapping(v_this, l_inputToGameKeyMapping);
     return 0;

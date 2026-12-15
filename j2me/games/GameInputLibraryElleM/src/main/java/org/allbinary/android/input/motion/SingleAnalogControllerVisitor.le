@@ -32,7 +32,7 @@ fn SingleAnalogControllerVisitor__new_1(i64 p_playerInputId) -> i64 {
     }
     return v_this;
 }
-fn SingleAnalogControllerVisitor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
+fn SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
     l_analogLocationInput: i64 = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(v_this));

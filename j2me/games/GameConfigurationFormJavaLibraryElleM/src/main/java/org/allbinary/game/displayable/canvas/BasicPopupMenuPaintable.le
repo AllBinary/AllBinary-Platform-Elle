@@ -74,7 +74,7 @@ fn BasicPopupMenuPaintable__new_3(i64 p_rectangle, i64 p_backgroundBasicColor, i
     }
     return v_this;
 }
-fn BasicPopupMenuPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -141,7 +141,7 @@ fn BasicPopupMenuPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics
     }
     return 0;
 }
-fn BasicPopupMenuPaintable__m_init_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
+fn BasicPopupMenuPaintable__m_init_1__pO__xRectangle(i64 v_this, i64 p_rectangle) -> i64 {
     l_rectangle: i64 = p_rectangle;
     BasicPopupMenuPaintable__uset_rectangle(v_this, l_rectangle);
     l_width: i64 = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(v_this));
@@ -166,7 +166,7 @@ fn BasicPopupMenuPaintable__m_init_1__pO(i64 v_this, i64 p_rectangle) -> i64 {
     }
     return 0;
 }
-fn BasicPopupMenuPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {

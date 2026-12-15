@@ -45,7 +45,7 @@ fn AdjustedRightToLeftImageAnimation__m_init_2__pII(i64 v_this, i64 p_dx, i64 p_
     AdjustedRightToLeftImageAnimation__uset_dy(v_this, l_dy);
     return 0;
 }
-fn AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

@@ -44,7 +44,7 @@ fn ScreenRepaintProcessorFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn ScreenRepaintProcessorFactory__m_create_1__pO(i64 v_this, i64 p_displayable) -> i64 {
+fn ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(i64 v_this, i64 p_displayable) -> i64 {
     l_displayable: i64 = p_displayable;
     if jt(jnot(J2MEUtil__s_isJ2ME_0())) {
         return ScreenRepaintProcessor__new_1(l_displayable);

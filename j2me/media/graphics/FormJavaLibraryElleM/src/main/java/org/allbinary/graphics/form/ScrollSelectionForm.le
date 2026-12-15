@@ -94,7 +94,11 @@ fn ScrollSelectionForm__s_createForm_6__pSAOIOO(i64 p_title, i64 p_items, i64 p_
     l_foregroundBasicColor: i64 = p_foregroundBasicColor;
     while true {
         if jt(l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0()) {
-            return ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor);
+            v_jreturn_N84621: i64 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor);
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N84621;
         } else {
             l_commonStrings: i64 = CommonStrings__s_getInstance_0();
             if jexc != 0 {
@@ -108,7 +112,11 @@ fn ScrollSelectionForm__s_createForm_6__pSAOIOO(i64 p_title, i64 p_items, i64 p_
             if jexc != 0 {
                 break;
             }
-            return PaintableForm__s_getNullPaintableForm_0();
+            v_jreturn_N84590: i64 = PaintableForm__s_getNullPaintableForm_0();
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N84590;
         }
         break;
     }
@@ -186,7 +194,7 @@ fn ScrollSelectionForm__new_7(i64 p_title, i64 p_items, i64 p_formPaintableFacto
     }
     return v_this;
 }
-fn ScrollSelectionForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
+fn ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
     l_rectangle: i64 = p_rectangle;
     l_formType: i64 = p_formType;
     PaintableForm__m_init_2__hOO__xRectangle_FormType(v_this, l_rectangle, l_formType);
@@ -233,7 +241,7 @@ fn ScrollSelectionForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formTyp
     }
     return 0;
 }
-fn ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
+fn ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -245,7 +253,7 @@ fn ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(i64 v_this, i64 p_graphi
     }
     return ji(ji(l_x + l_width) + ScrollSelectionForm__uget_border(v_this));
 }
-fn ScrollSelectionForm__m_paintItemVertical_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
+fn ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -257,7 +265,7 @@ fn ScrollSelectionForm__m_paintItemVertical_5__pOIOII(i64 v_this, i64 p_graphics
     }
     return ji(ji(l_y + l_height) + ScrollSelectionForm__uget_border(v_this));
 }
-fn ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
+fn ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -265,32 +273,32 @@ fn ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(i64 v_this, i64 p_gr
     l_y: i64 = p_y;
     return 0;
 }
-fn ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return ji(l_dx - ScrollSelectionForm__uget_halfBorder(v_this));
 }
-fn ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(v_this, l_item));
 }
-fn ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(i64 v_this, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_index: i64 = p_index;
     l_item: i64 = p_item;
     l_dx: i64 = p_dx;
     l_dy: i64 = p_dy;
     return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(v_this, l_item));
 }
-fn ScrollSelectionForm__m_append_1__pO(i64 v_this, i64 p_item) -> i64 {
+fn ScrollSelectionForm__m_append_1__pO__xABCustomItem(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
     return PaintableForm__m_append_1__hO__xABCustomItem(v_this, l_item);
 }
-fn ScrollSelectionForm__m_getSelectedItem_1__pO(i64 v_this, i64 p_point) -> i64 {
+fn ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(i64 v_this, i64 p_point) -> i64 {
     l_point: i64 = p_point;
     l_index: i64 = jm_getSelectedIndexForPoint_1__hO__xGPoint(v_this, l_point);
     if jexc != 0 {
@@ -303,7 +311,7 @@ fn ScrollSelectionForm__m_getSelectedItem_1__pO(i64 v_this, i64 p_point) -> i64 
     }
     return 0;
 }
-fn ScrollSelectionForm__m_getItemIndex_1__pO(i64 v_this, i64 p_item) -> i64 {
+fn ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
     l_nextItem: i64 = 0;
     l_size: i64 = jm_size_0(v_this);
@@ -312,12 +320,12 @@ fn ScrollSelectionForm__m_getItemIndex_1__pO(i64 v_this, i64 p_item) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N84507: i64 = 1;
+        v_jfirst_N88583: i64 = 1;
         while true {
-            if v_jfirst_N84507 == 0 {
+            if v_jfirst_N88583 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N84507 = 0;
+            v_jfirst_N88583 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -338,7 +346,7 @@ fn ScrollSelectionForm__m_getItemIndex_1__pO(i64 v_this, i64 p_item) -> i64 {
 fn ScrollSelectionForm__m_getStartIndex_0(i64 v_this) -> i64 {
     return 0;
 }
-fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(i64 v_this, i64 p_point) -> i64 {
+fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(i64 v_this, i64 p_point) -> i64 {
     l_point: i64 = p_point;
     l_start: i64 = jm_getStartIndex_0(v_this);
     if jexc != 0 {
@@ -398,12 +406,12 @@ fn ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(i64 v_this, i64 p_point
     l_diffX: i64 = 0;
     {
         l_index: i64 = l_start;
-        v_jfirst_N85469: i64 = 1;
+        v_jfirst_N89545: i64 = 1;
         while true {
-            if v_jfirst_N85469 == 0 {
+            if v_jfirst_N89545 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N85469 = 0;
+            v_jfirst_N89545 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -532,7 +540,7 @@ fn ScrollSelectionForm__m_processInputKey_1__pI(i64 v_this, i64 p_gameKeyCode) -
     }
     return (-1);
 }
-fn ScrollSelectionForm__m_isInForm_1__pO(i64 v_this, i64 p_point) -> i64 {
+fn ScrollSelectionForm__m_isInForm_1__pO__xGPoint(i64 v_this, i64 p_point) -> i64 {
     l_point: i64 = p_point;
     if jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(v_this), ScrollSelectionForm__uget_x(v_this), ji(ScrollSelectionForm__uget_y(v_this) - ScrollSelectionForm__uget_halfBorder(v_this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(v_this)) + ScrollSelectionForm__uget_border(v_this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(v_this)) + ScrollSelectionForm__uget_border(v_this)), jm_getX_0(l_point), jm_getY_0(l_point))) {
         jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), v_this, ScrollSelectionForm__sget_IS_IN_FORM());
@@ -543,7 +551,7 @@ fn ScrollSelectionForm__m_isInForm_1__pO(i64 v_this, i64 p_point) -> i64 {
     }
     return 0;
 }
-fn ScrollSelectionForm__m_paintItem_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
+fn ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -572,7 +580,7 @@ fn ScrollSelectionForm__m_paintItem_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_
     }
     return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(v_this), l_graphics, l_index, l_item, l_x, l_y);
 }
-fn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
+fn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -588,7 +596,7 @@ fn ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(i64 v_this, i64 p_graphi
     }
     return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(v_this), l_graphics, l_index, l_item, l_x, l_y);
 }
-fn ScrollSelectionForm__m_getDiffX_1__pO(i64 v_this, i64 p_item) -> i64 {
+fn ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(i64 v_this, i64 p_item) -> i64 {
     l_item: i64 = p_item;
     return 0;
 }
@@ -598,7 +606,7 @@ fn ScrollSelectionForm__m_getDx_0(i64 v_this) -> i64 {
 fn ScrollSelectionForm__m_getDy_0(i64 v_this) -> i64 {
     return ScrollSelectionForm__uget_y(v_this);
 }
-fn ScrollSelectionForm__m_setButtonBasicColor_1__pO(i64 v_this, i64 p_buttonBasicColor) -> i64 {
+fn ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(i64 v_this, i64 p_buttonBasicColor) -> i64 {
     l_buttonBasicColor: i64 = p_buttonBasicColor;
     ScrollSelectionForm__uset_buttonBasicColor(v_this, l_buttonBasicColor);
     return 0;

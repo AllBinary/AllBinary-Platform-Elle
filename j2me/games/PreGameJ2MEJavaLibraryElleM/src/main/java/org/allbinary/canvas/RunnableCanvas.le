@@ -132,7 +132,7 @@ fn RunnableCanvas__new_3(i64 p_commandListener, i64 p_childNameList, i64 p_hasPa
     }
     return v_this;
 }
-fn RunnableCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn RunnableCanvas__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(v_this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(v_this)), v_this, jr_str(jr_lit("initCommands")));
     if jexc != 0 {
@@ -148,7 +148,7 @@ fn RunnableCanvas__m_isMainCanvas_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn RunnableCanvas__m_setThread_1__pO(i64 v_this, i64 p_thread) -> i64 {
+fn RunnableCanvas__m_setThread_1__pO__xThread(i64 v_this, i64 p_thread) -> i64 {
     l_thread: i64 = p_thread;
     RunnableCanvas__uset_thread(v_this, l_thread);
     return 0;

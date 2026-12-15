@@ -32,11 +32,11 @@ fn PointsLayer__new_1(i64 p_points) -> i64 {
     }
     return v_this;
 }
-fn PointsLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PointsLayer__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn PointsLayer__m_visit_1__pO(i64 v_this, i64 p_scoreableInterface) -> i64 {
+fn PointsLayer__m_visit_1__pO__xScoreableInterface(i64 v_this, i64 p_scoreableInterface) -> i64 {
     l_scoreableInterface: i64 = p_scoreableInterface;
     jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(v_this));
     if jexc != 0 {

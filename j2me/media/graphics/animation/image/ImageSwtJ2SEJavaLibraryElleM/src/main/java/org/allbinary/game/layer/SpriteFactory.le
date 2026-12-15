@@ -48,7 +48,7 @@ fn SpriteFactory__s_getInstance_0() -> i64 {
     SpriteFactory__clinit();
     return SpriteFactory__sget_instance();
 }
-fn SpriteFactory__m_createSprite_3__pOII(i64 v_this, i64 p_image, i64 p_frameWidth, i64 p_frameHeight) -> i64 {
+fn SpriteFactory__m_createSprite_3__pOII__xImage_int_int(i64 v_this, i64 p_image, i64 p_frameWidth, i64 p_frameHeight) -> i64 {
     l_image: i64 = p_image;
     l_frameWidth: i64 = p_frameWidth;
     l_frameHeight: i64 = p_frameHeight;

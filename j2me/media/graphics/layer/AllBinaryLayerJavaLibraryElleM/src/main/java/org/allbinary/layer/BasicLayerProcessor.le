@@ -49,7 +49,7 @@ fn BasicLayerProcessor__new_0() -> i64 {
     }
     return v_this;
 }
-fn BasicLayerProcessor__m_add_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(v_this), l_layerInterface))) {
         jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(v_this), l_layerInterface);
@@ -59,7 +59,7 @@ fn BasicLayerProcessor__m_add_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     return 0;
 }
-fn BasicLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
     if jexc != 0 {

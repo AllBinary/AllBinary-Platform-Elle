@@ -47,7 +47,7 @@ fn CompositeGroup__m_clear_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn CompositeGroup__m_add_1__pO(i64 v_this, i64 p_groupInterface) -> i64 {
+fn CompositeGroup__m_add_1__pO__xGroup(i64 v_this, i64 p_groupInterface) -> i64 {
     l_groupInterface: i64 = p_groupInterface;
     l_commonStrings: i64 = CommonStrings__s_getInstance_0();
     if jexc != 0 {
@@ -87,7 +87,7 @@ fn CompositeGroup__m_add_1__pO(i64 v_this, i64 p_groupInterface) -> i64 {
     }
     return 0;
 }
-fn CompositeGroup__m_isInGroup_1__pO(i64 v_this, i64 p_groupInterface) -> i64 {
+fn CompositeGroup__m_isInGroup_1__pO__xGroup(i64 v_this, i64 p_groupInterface) -> i64 {
     l_groupInterface: i64 = p_groupInterface;
     if jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(v_this), l_groupInterface)) {
         return 1;

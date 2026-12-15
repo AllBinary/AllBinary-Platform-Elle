@@ -33,7 +33,7 @@ fn ImageArrayAnimation__init_2(i64 v_this, i64 p_imageArray, i64 p_animationBeha
         return 0;
     }
     ImageArrayAnimation__initFields(v_this);
-    jm_setImageArray_1__hA(v_this, l_imageArray);
+    jm_setImageArray_1__hA__xImageA(v_this, l_imageArray);
     if jexc != 0 {
         return 0;
     }
@@ -79,7 +79,7 @@ fn ImageArrayAnimation__m_getFrame_0(i64 v_this) -> i64 {
 fn ImageArrayAnimation__m_getSize_0(i64 v_this) -> i64 {
     return ImageArrayAnimation__uget_totalFrames(v_this);
 }
-fn ImageArrayAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn ImageArrayAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }
@@ -93,7 +93,7 @@ fn ImageArrayAnimation__m_getImage_1__pI(i64 v_this, i64 p_index) -> i64 {
 fn ImageArrayAnimation__m_getImageArray_0(i64 v_this) -> i64 {
     return ImageArrayAnimation__uget_imageArray(v_this);
 }
-fn ImageArrayAnimation__m_setImageArray_1__pA(i64 v_this, i64 p_imageArray) -> i64 {
+fn ImageArrayAnimation__m_setImageArray_1__pA__xImageA(i64 v_this, i64 p_imageArray) -> i64 {
     l_imageArray: i64 = p_imageArray;
     ImageArrayAnimation__uset_imageArray(v_this, l_imageArray);
     ImageArrayAnimation__uset_totalFrames(v_this, jr_alen(l_imageArray));
@@ -103,7 +103,7 @@ fn ImageArrayAnimation__m_setImageArray_1__pA(i64 v_this, i64 p_imageArray) -> i
     }
     return 0;
 }
-fn ImageArrayAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

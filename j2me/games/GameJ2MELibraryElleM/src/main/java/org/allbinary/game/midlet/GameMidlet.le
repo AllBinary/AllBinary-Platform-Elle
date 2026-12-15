@@ -132,7 +132,7 @@ fn GameMidlet__init_1(i64 v_this, i64 p_clientInformationFactory) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
+    jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }
@@ -419,7 +419,7 @@ fn GameMidlet__m_startApp_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn GameMidlet__m_commandAction_2__pOO(i64 v_this, i64 p_command, i64 p_displayable) -> i64 {
+fn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(i64 v_this, i64 p_command, i64 p_displayable) -> i64 {
     l_command: i64 = p_command;
     l_displayable: i64 = p_displayable;
     while true {
@@ -871,7 +871,7 @@ fn GameMidlet__m_commandAction_2__pOO(i64 v_this, i64 p_command, i64 p_displayab
                 if jexc != 0 {
                     break;
                 }
-                jm_setStartStateHashtable_1__hU(v_this, jm_get_1__hI(l_keyValuePersistance_d1, l_index));
+                jm_setStartStateHashtable_1__hU__xABHashtable(v_this, jm_get_1__hI(l_keyValuePersistance_d1, l_index));
                 if jexc != 0 {
                     break;
                 }
@@ -1048,7 +1048,7 @@ fn GameMidlet__m_updateFullScreen_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn GameMidlet__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
     if jexc != 0 {
@@ -1163,7 +1163,7 @@ fn GameMidlet__m_stopGameCanvasRunnableInterface_0(i64 v_this) -> i64 {
 fn GameMidlet__m_getGameCanvasRunnableInterface_0(i64 v_this) -> i64 {
     return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(v_this);
 }
-fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO(i64 v_this, i64 p_gameCanvasRunnableInterface) -> i64 {
+fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(i64 v_this, i64 p_gameCanvasRunnableInterface) -> i64 {
     l_gameCanvasRunnableInterface: i64 = p_gameCanvasRunnableInterface;
     GameMidlet__uset_allbinaryGameCanvasRunnableInterface(v_this, l_gameCanvasRunnableInterface);
     return 0;
@@ -1232,7 +1232,7 @@ fn GameMidlet__m_getCurrentStateHashtable_0(i64 v_this) -> i64 {
     }
     return l_hashtable;
 }
-fn GameMidlet__m_setLoadGameForm_1__pO(i64 v_this, i64 p_loadGameForm) -> i64 {
+fn GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(i64 v_this, i64 p_loadGameForm) -> i64 {
     l_loadGameForm: i64 = p_loadGameForm;
     GameMidlet__uset_loadGameForm(v_this, l_loadGameForm);
     return 0;

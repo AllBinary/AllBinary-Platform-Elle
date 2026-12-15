@@ -86,7 +86,7 @@ fn InGameOptionsForm__new_4(i64 p_commandListener, i64 p_title, i64 p_backgrounB
     }
     return v_this;
 }
-fn InGameOptionsForm__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn InGameOptionsForm__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     jm_removeAllCommands_0(v_this);
     if jexc != 0 {

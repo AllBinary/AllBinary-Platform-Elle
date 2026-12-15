@@ -48,7 +48,7 @@ fn LevelLayersFinder__s_getInstance_0() -> i64 {
     LevelLayersFinder__clinit();
     return LevelLayersFinder__sget_instance();
 }
-fn LevelLayersFinder__m_get_1__pO(i64 v_this, i64 p_hashtable) -> i64 {
+fn LevelLayersFinder__m_get_1__pO__xABHashtable(i64 v_this, i64 p_hashtable) -> i64 {
     l_hashtable: i64 = p_hashtable;
     l_smallIntegerSingletonFactory: i64 = SmallIntegerSingletonFactory__s_getInstance_0();
     if jexc != 0 {
@@ -74,7 +74,7 @@ fn LevelLayersFinder__m_get_1__pO(i64 v_this, i64 p_hashtable) -> i64 {
         if jexc != 0 {
             break;
         }
-        l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
+        l_cachedIntegerCanBeNull = jm_getAt_1__hU(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
         if jexc != 0 {
             break;
         }

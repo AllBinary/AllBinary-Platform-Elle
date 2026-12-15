@@ -35,7 +35,7 @@ fn NumberOnOwnGroupSequenceAI__new_4(i64 p_numberOnSameTeam, i64 p_artificialInt
     }
     return v_this;
 }
-fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_layerInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
     if jexc != 0 {

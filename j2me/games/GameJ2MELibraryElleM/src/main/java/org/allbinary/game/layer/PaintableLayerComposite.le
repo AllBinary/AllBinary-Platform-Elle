@@ -32,13 +32,13 @@ fn PaintableLayerComposite__new_1(i64 p_paintableArray) -> i64 {
     }
     return v_this;
 }
-fn PaintableLayerComposite__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PaintableLayerComposite__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     {
         l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(v_this));
-        v_jfirst_N67620: i64 = 1;
+        v_jfirst_N66746: i64 = 1;
         while true {
-            v_jfirst_N67620 = 0;
+            v_jfirst_N66746 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -53,14 +53,14 @@ fn PaintableLayerComposite__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn PaintableLayerComposite__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PaintableLayerComposite__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_paintableInterface: i64 = 0;
     {
         l_index: i64 = jr_alen(PaintableLayerComposite__uget_paintableArray(v_this));
-        v_jfirst_N67830: i64 = 1;
+        v_jfirst_N66956: i64 = 1;
         while true {
-            v_jfirst_N67830 = 0;
+            v_jfirst_N66956 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }

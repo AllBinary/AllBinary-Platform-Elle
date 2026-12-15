@@ -43,14 +43,14 @@ fn OpenGLUtil__s_getInstance_0() -> i64 {
     OpenGLUtil__clinit();
     return OpenGLUtil__sget_instance();
 }
-fn OpenGLUtil__m_addImage_1__pO(i64 v_this, i64 p_image) -> i64 {
+fn OpenGLUtil__m_addImage_1__pO__xImage(i64 v_this, i64 p_image) -> i64 {
     l_image: i64 = p_image;
     return l_image;
 }
 fn OpenGLUtil__m_clear_0(i64 v_this) -> i64 {
     return 0;
 }
-fn OpenGLUtil__m_addRunnable_1__pO(i64 v_this, i64 p_runnable) -> i64 {
+fn OpenGLUtil__m_addRunnable_1__pO__xRunnable(i64 v_this, i64 p_runnable) -> i64 {
     l_runnable: i64 = p_runnable;
     return 0;
 }

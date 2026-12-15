@@ -62,7 +62,7 @@ fn EndGameProcessor__m_process_0(i64 v_this) -> i64 {
                     if jexc != 0 {
                         return 0;
                     }
-                    jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(v_this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(v_this)));
+                    jm_setHighScoresPaintable_1__hU__xHighScoresPaintable(EndGameProcessor__uget_gameCanvas(v_this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(v_this)));
                     if jexc != 0 {
                         return 0;
                     }
@@ -72,7 +72,7 @@ fn EndGameProcessor__m_process_0(i64 v_this) -> i64 {
                 if jexc != 0 {
                     return 0;
                 }
-                jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(v_this), NullPaintable__s_getInstance_0());
+                jm_setHighScoresPaintable_1__hU__xPaintable(EndGameProcessor__uget_gameCanvas(v_this), NullPaintable__s_getInstance_0());
                 if jexc != 0 {
                     return 0;
                 }

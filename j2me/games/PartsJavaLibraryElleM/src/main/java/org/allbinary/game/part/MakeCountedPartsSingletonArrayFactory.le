@@ -52,7 +52,7 @@ fn MakeCountedPartsSingletonArrayFactory__s_getInstance_0() -> i64 {
     MakeCountedPartsSingletonArrayFactory__clinit();
     return MakeCountedPartsSingletonArrayFactory__sget_instance();
 }
-fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(i64 v_this, i64 p_partInterfaceArray) -> i64 {
+fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(i64 v_this, i64 p_partInterfaceArray) -> i64 {
     l_partInterfaceArray: i64 = p_partInterfaceArray;
     MakeCountedPartsSingletonArrayFactory__uset_list(v_this, BasicArrayListD__new_0());
     if jexc != 0 {
@@ -60,12 +60,12 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(i64 v_this, i64 p_p
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69594: i64 = 1;
+        v_jfirst_N68508: i64 = 1;
         while true {
-            if v_jfirst_N69594 == 0 {
+            if v_jfirst_N68508 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69594 = 0;
+            v_jfirst_N68508 = 0;
             if jt(l_index < jr_alen(l_partInterfaceArray)) == 0 {
                 break;
             }
@@ -89,12 +89,12 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(i64 v_this, i64 p_p
     }
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N69846: i64 = 1;
+        v_jfirst_N68760: i64 = 1;
         while true {
-            if v_jfirst_N69846 == 0 {
+            if v_jfirst_N68760 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N69846 = 0;
+            v_jfirst_N68760 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }
@@ -146,12 +146,12 @@ fn MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(i64 v_this, i64 p_p
     l_newSize: i64 = jr_alen(l_newPartInterfaceArray);
     {
         l_index_d2: i64 = 0;
-        v_jfirst_N70449: i64 = 1;
+        v_jfirst_N69363: i64 = 1;
         while true {
-            if v_jfirst_N70449 == 0 {
+            if v_jfirst_N69363 == 0 {
                 l_index_d2 = ji(l_index_d2 + 1);
             }
-            v_jfirst_N70449 = 0;
+            v_jfirst_N69363 = 0;
             if jt(l_index_d2 < l_newSize) == 0 {
                 break;
             }

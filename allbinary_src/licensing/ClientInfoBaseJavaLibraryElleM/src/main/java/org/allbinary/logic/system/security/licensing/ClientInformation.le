@@ -130,7 +130,7 @@ fn ClientInformation__m_toHashtable_0(i64 v_this) -> i64 {
     if jexc != 0 {
         return 0;
     }
-    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+    jm_put_2__hSU__xString_String(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
     if jexc != 0 {
         return 0;
     }
@@ -161,7 +161,7 @@ fn ClientInformation__m_isSameId_1__pS(i64 v_this, i64 p_alicenseId) -> i64 {
     }
     return 0;
 }
-fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(i64 v_this, i64 p_list) -> i64 {
+fn ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(i64 v_this, i64 p_list) -> i64 {
     l_list: i64 = p_list;
     l_size: i64 = ji(jm_size_0(l_list) - 1);
     if jexc != 0 {
@@ -176,12 +176,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(i64 v_this, i64 p_li
     }
     {
         l_index: i64 = l_size;
-        v_jfirst_N89949: i64 = 1;
+        v_jfirst_N88327: i64 = 1;
         while true {
-            if v_jfirst_N89949 == 0 {
+            if v_jfirst_N88327 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N89949 = 0;
+            v_jfirst_N88327 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -191,12 +191,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(i64 v_this, i64 p_li
             }
             {
                 l_index2: i64 = l_currentSize;
-                v_jfirst_N90031: i64 = 1;
+                v_jfirst_N88409: i64 = 1;
                 while true {
-                    if v_jfirst_N90031 == 0 {
+                    if v_jfirst_N88409 == 0 {
                         l_index2 = ji(l_index2 - 1);
                     }
-                    v_jfirst_N90031 = 0;
+                    v_jfirst_N88409 = 0;
                     if jt(l_index2 >= 0) == 0 {
                         break;
                     }
@@ -227,7 +227,7 @@ fn ClientInformation__m_setHardSale_1__pZ(i64 v_this, i64 p_hardSale) -> i64 {
 fn ClientInformation__m_isHardSale_0(i64 v_this) -> i64 {
     return ClientInformation__uget_hardSale(v_this);
 }
-fn ClientInformation__m_setOperatingSystemInterface_1__pO(i64 v_this, i64 p_operatingSystemInterface) -> i64 {
+fn ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(i64 v_this, i64 p_operatingSystemInterface) -> i64 {
     l_operatingSystemInterface: i64 = p_operatingSystemInterface;
     ClientInformation__uset_operatingSystemInterface(v_this, l_operatingSystemInterface);
     return 0;
@@ -237,7 +237,7 @@ fn ClientInformation__m_setLicenseId_1__pS(i64 v_this, i64 p_licenseId) -> i64 {
     ClientInformation__uset_licenseId(v_this, l_licenseId);
     return 0;
 }
-fn ClientInformation__m_setLicenseServers_1__pO(i64 v_this, i64 p_licenseServers) -> i64 {
+fn ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(i64 v_this, i64 p_licenseServers) -> i64 {
     l_licenseServers: i64 = p_licenseServers;
     ClientInformation__uset_licenseServers(v_this, l_licenseServers);
     return 0;

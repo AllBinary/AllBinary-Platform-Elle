@@ -28,7 +28,7 @@ fn TimedVectorAnimationFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn TimedVectorAnimationFactory__m_getInstance_2__pAO(i64 v_this, i64 p_points, i64 p_basicColor) -> i64 {
+fn TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(i64 v_this, i64 p_points, i64 p_basicColor) -> i64 {
     l_points: i64 = p_points;
     l_basicColor: i64 = p_basicColor;
     return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0());

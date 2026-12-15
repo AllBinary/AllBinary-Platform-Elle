@@ -48,12 +48,12 @@ fn ArrayUtil__s_getInstance_0() -> i64 {
     ArrayUtil__clinit();
     return ArrayUtil__sget_instance();
 }
-fn ArrayUtil__m_copyOf_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOf_2__pAI__xAnyA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
-    return jm_copyOfType_3__hAIU(v_this, l_original, l_newLength, jr_classNameOf(l_original));
+    return jm_copyOfType_3__hAIU(v_this, l_original, l_newLength, jr_classOfObject(l_original));
 }
-fn ArrayUtil__m_copyOfType_3__pAIO(i64 v_this, i64 p_original, i64 p_newLength, i64 p_newType) -> i64 {
+fn ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(i64 v_this, i64 p_original, i64 p_newLength, i64 p_newType) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_newType: i64 = p_newType;
@@ -67,7 +67,7 @@ fn ArrayUtil__m_copyOfType_3__pAIO(i64 v_this, i64 p_original, i64 p_newLength, 
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfbyte_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -80,7 +80,7 @@ fn ArrayUtil__m_copyOfbyte_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfshort_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -93,7 +93,7 @@ fn ArrayUtil__m_copyOfshort_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) 
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfint_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfint_2__pAI__xintA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -106,7 +106,7 @@ fn ArrayUtil__m_copyOfint_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) ->
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOflong_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOflong_2__pAI__xlongA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -119,7 +119,7 @@ fn ArrayUtil__m_copyOflong_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfchar_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -132,7 +132,7 @@ fn ArrayUtil__m_copyOfchar_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOffloat_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -145,7 +145,7 @@ fn ArrayUtil__m_copyOffloat_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) 
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfdouble_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -158,7 +158,7 @@ fn ArrayUtil__m_copyOfdouble_2__pAI(i64 v_this, i64 p_original, i64 p_newLength)
     }
     return l_copy;
 }
-fn ArrayUtil__m_copyOfboolean_2__pAI(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
+fn ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(i64 v_this, i64 p_original, i64 p_newLength) -> i64 {
     l_original: i64 = p_original;
     l_newLength: i64 = p_newLength;
     l_copy: i64 = jr_newArray(l_newLength);
@@ -171,19 +171,19 @@ fn ArrayUtil__m_copyOfboolean_2__pAI(i64 v_this, i64 p_original, i64 p_newLength
     }
     return l_copy;
 }
-fn ArrayUtil__m_reverse_1__pA(i64 v_this, i64 p_intArray) -> i64 {
+fn ArrayUtil__m_reverse_1__pA__xintA(i64 v_this, i64 p_intArray) -> i64 {
     l_intArray: i64 = p_intArray;
     l_length: i64 = ji(jr_alen(l_intArray) - 1);
     l_temp: i64 = 0;
     l_size: i64 = jidiv(l_length, 2);
     {
         l_index: i64 = 0;
-        v_jfirst_N70021: i64 = 1;
+        v_jfirst_N69027: i64 = 1;
         while true {
-            if v_jfirst_N70021 == 0 {
+            if v_jfirst_N69027 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70021 = 0;
+            v_jfirst_N69027 = 0;
             if jt(l_index <= l_size) == 0 {
                 break;
             }
@@ -206,7 +206,7 @@ fn ArrayUtil__m_reverse_1__pA(i64 v_this, i64 p_intArray) -> i64 {
     }
     return 0;
 }
-fn ArrayUtil__m_flip_3__pAII(i64 v_this, i64 p_intArray, i64 p_width, i64 p_height) -> i64 {
+fn ArrayUtil__m_flip_3__pAII__xintA_int_int(i64 v_this, i64 p_intArray, i64 p_width, i64 p_height) -> i64 {
     l_intArray: i64 = p_intArray;
     l_width: i64 = p_width;
     l_height: i64 = p_height;
@@ -216,23 +216,23 @@ fn ArrayUtil__m_flip_3__pAII(i64 v_this, i64 p_intArray, i64 p_width, i64 p_heig
     l_rowIndex: i64 = 0;
     {
         l_y: i64 = 0;
-        v_jfirst_N70424: i64 = 1;
+        v_jfirst_N69430: i64 = 1;
         while true {
-            if v_jfirst_N70424 == 0 {
+            if v_jfirst_N69430 == 0 {
                 l_y = ji(l_y + 1);
             }
-            v_jfirst_N70424 = 0;
+            v_jfirst_N69430 = 0;
             if jt(l_y <= jidiv(l_length, 2)) == 0 {
                 break;
             }
             {
                 l_x: i64 = 0;
-                v_jfirst_N70432: i64 = 1;
+                v_jfirst_N69438: i64 = 1;
                 while true {
-                    if v_jfirst_N70432 == 0 {
+                    if v_jfirst_N69438 == 0 {
                         l_x = ji(l_x + 1);
                     }
-                    v_jfirst_N70432 = 0;
+                    v_jfirst_N69438 = 0;
                     if jt(l_x < l_width) == 0 {
                         break;
                     }
@@ -262,7 +262,7 @@ fn ArrayUtil__m_flip_3__pAII(i64 v_this, i64 p_intArray, i64 p_width, i64 p_heig
     }
     return 0;
 }
-fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(i64 v_this, i64 p_twoDimensionalIntArray) -> i64 {
+fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(i64 v_this, i64 p_twoDimensionalIntArray) -> i64 {
     l_twoDimensionalIntArray: i64 = p_twoDimensionalIntArray;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -279,12 +279,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(i64 v_this, i64 p_twoDimens
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N71144: i64 = 1;
+        v_jfirst_N70150: i64 = 1;
         while true {
-            if v_jfirst_N71144 == 0 {
+            if v_jfirst_N70150 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71144 = 0;
+            v_jfirst_N70150 = 0;
             if jt(l_index < l_endIndex) == 0 {
                 break;
             }
@@ -294,12 +294,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(i64 v_this, i64 p_twoDimens
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N71191: i64 = 1;
+                v_jfirst_N70197: i64 = 1;
                 while true {
-                    if v_jfirst_N71191 == 0 {
+                    if v_jfirst_N70197 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N71191 = 0;
+                    v_jfirst_N70197 = 0;
                     if jt(l_index2 < l_endIndex2) == 0 {
                         break;
                     }
@@ -331,7 +331,7 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(i64 v_this, i64 p_twoDimens
     }
     return jm_toString_0(l_stringBuffer);
 }
-fn ArrayUtil__m_toStringFromObjectArray_1__pA(i64 v_this, i64 p_objectArray) -> i64 {
+fn ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(i64 v_this, i64 p_objectArray) -> i64 {
     l_objectArray: i64 = p_objectArray;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -343,12 +343,12 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA(i64 v_this, i64 p_objectArray) -> 
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N71693: i64 = 1;
+        v_jfirst_N70699: i64 = 1;
         while true {
-            if v_jfirst_N71693 == 0 {
+            if v_jfirst_N70699 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71693 = 0;
+            v_jfirst_N70699 = 0;
             if jt(l_index < jr_alen(l_objectArray)) == 0 {
                 break;
             }
@@ -367,7 +367,7 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA(i64 v_this, i64 p_objectArray) -> 
     }
     return jm_toString_0(l_stringBuffer);
 }
-fn ArrayUtil__m_toStringFromByteArray_1__pA(i64 v_this, i64 p_byteArray) -> i64 {
+fn ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(i64 v_this, i64 p_byteArray) -> i64 {
     l_byteArray: i64 = p_byteArray;
     l_stringBuffer: i64 = StringMaker__new_0();
     if jexc != 0 {
@@ -379,12 +379,12 @@ fn ArrayUtil__m_toStringFromByteArray_1__pA(i64 v_this, i64 p_byteArray) -> i64 
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N72073: i64 = 1;
+        v_jfirst_N71079: i64 = 1;
         while true {
-            if v_jfirst_N72073 == 0 {
+            if v_jfirst_N71079 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N72073 = 0;
+            v_jfirst_N71079 = 0;
             if jt(l_index < jr_alen(l_byteArray)) == 0 {
                 break;
             }

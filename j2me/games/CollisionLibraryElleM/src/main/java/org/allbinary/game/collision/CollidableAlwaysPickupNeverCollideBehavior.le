@@ -29,7 +29,7 @@ fn CollidableAlwaysPickupNeverCollideBehavior__new_0() -> i64 {
     }
     return v_this;
 }
-fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0());
 }

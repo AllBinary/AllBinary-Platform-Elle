@@ -59,7 +59,7 @@ fn CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_i
     }
     return CustomTextBoxIndexedAnimation__new_1(l_customTextBox);
 }
-fn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+fn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(i64 v_this, i64 p_scaleProperties) -> i64 {
     l_scaleProperties: i64 = p_scaleProperties;
     l_fontSize: i64 = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(v_this));
     CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(v_this, l_scaleProperties);

@@ -61,7 +61,7 @@ fn SmallBasicColorCacheFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn SmallBasicColorCacheFactory__m_add_1__pO(i64 v_this, i64 p_basicDefaultColor) -> i64 {
+fn SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(i64 v_this, i64 p_basicDefaultColor) -> i64 {
     l_basicDefaultColor: i64 = p_basicDefaultColor;
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(v_this), SmallBasicColorCacheFactory__uget_colorIndex(v_this), l_basicDefaultColor);
     if jexc != 0 {
@@ -79,12 +79,12 @@ fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(i64 v_this, i64 p_colorAs
     l_basicColor: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N66862: i64 = 1;
+        v_jfirst_N66581: i64 = 1;
         while true {
-            if v_jfirst_N66862 == 0 {
+            if v_jfirst_N66581 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N66862 = 0;
+            v_jfirst_N66581 = 0;
             if jt(l_index < SmallBasicColorCacheFactory__uget_SIZE(v_this)) == 0 {
                 break;
             }

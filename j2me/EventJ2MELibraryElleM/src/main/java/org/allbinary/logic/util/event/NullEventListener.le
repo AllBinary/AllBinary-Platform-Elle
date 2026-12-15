@@ -39,7 +39,7 @@ fn NullEventListener__new_0() -> i64 {
     }
     return v_this;
 }
-fn NullEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     return 0;
 }

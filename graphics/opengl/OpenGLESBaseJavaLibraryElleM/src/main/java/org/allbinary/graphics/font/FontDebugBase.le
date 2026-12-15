@@ -48,19 +48,19 @@ fn FontDebugBase__s_getInstance_0() -> i64 {
     FontDebugBase__clinit();
     return FontDebugBase__sget_instanceBase();
 }
-fn FontDebugBase__m_debugMetrics_4__pODOO(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_displayMetrics, i64 p_stringBuffer) -> i64 {
+fn FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_displayMetrics, i64 p_stringBuffer) -> i64 {
     l_currentFont: i64 = p_currentFont;
     l_convertedTextSize: i64 = p_convertedTextSize;
     l_displayMetrics: i64 = p_displayMetrics;
     l_stringBuffer: i64 = p_stringBuffer;
     return 0;
 }
-fn FontDebugBase__m_debugDpi_2__pIO(i64 v_this, i64 p_densityDpi, i64 p_stringBuffer) -> i64 {
+fn FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(i64 v_this, i64 p_densityDpi, i64 p_stringBuffer) -> i64 {
     l_densityDpi: i64 = p_densityDpi;
     l_stringBuffer: i64 = p_stringBuffer;
     return 0;
 }
-fn FontDebugBase__m_debugDimension_4__pODIO(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_longestDimensionTotalPixels, i64 p_stringBuffer) -> i64 {
+fn FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(i64 v_this, i64 p_currentFont, i64 p_convertedTextSize, i64 p_longestDimensionTotalPixels, i64 p_stringBuffer) -> i64 {
     l_currentFont: i64 = p_currentFont;
     l_convertedTextSize: i64 = p_convertedTextSize;
     l_longestDimensionTotalPixels: i64 = p_longestDimensionTotalPixels;

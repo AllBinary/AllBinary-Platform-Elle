@@ -56,7 +56,7 @@ fn TouchButtonInput__new_2(i64 p_id, i64 p_name) -> i64 {
     }
     return v_this;
 }
-fn TouchButtonInput__m_update_1__pO(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
+fn TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(i64 v_this, i64 p_inputToGameKeyMapping) -> i64 {
     l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
     while true {
         l_gameKey: i64 = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(v_this));

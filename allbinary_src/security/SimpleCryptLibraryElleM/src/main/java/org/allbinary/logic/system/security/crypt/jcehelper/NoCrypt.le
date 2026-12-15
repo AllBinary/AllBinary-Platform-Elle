@@ -28,11 +28,11 @@ fn NoCrypt__new_0() -> i64 {
     }
     return v_this;
 }
-fn NoCrypt__m_encrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+fn NoCrypt__m_encrypt_1__pA__xbyteA(i64 v_this, i64 p_array) -> i64 {
     l_array: i64 = p_array;
     return l_array;
 }
-fn NoCrypt__m_decrypt_1__pA(i64 v_this, i64 p_array) -> i64 {
+fn NoCrypt__m_decrypt_1__pA__xbyteA(i64 v_this, i64 p_array) -> i64 {
     l_array: i64 = p_array;
     return l_array;
 }

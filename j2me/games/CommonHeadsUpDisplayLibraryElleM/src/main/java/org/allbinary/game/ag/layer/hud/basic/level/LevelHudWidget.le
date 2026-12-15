@@ -60,7 +60,7 @@ fn LevelHudWidget__new_3(i64 p_maxlevel, i64 p_location, i64 p_direction) -> i64
     }
     return v_this;
 }
-fn LevelHudWidget__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -127,7 +127,7 @@ fn LevelHudWidget__m_isComplete_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn LevelHudWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn LevelHudWidget__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(v_this, l_graphics, LevelHudWidget__uget_levelString(v_this), 0, jr_alen(LevelHudWidget__uget_levelString(v_this)), LevelHudWidget__uget_levelNumberCharArray(v_this), 0, LevelHudWidget__uget_levelNumberTotalDigits(v_this), LevelHudWidget__uget_offset(v_this));
     if jexc != 0 {
@@ -135,7 +135,7 @@ fn LevelHudWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn LevelHudWidget__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn LevelHudWidget__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

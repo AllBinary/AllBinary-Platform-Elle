@@ -69,12 +69,12 @@ fn PrimitiveLongSingleton__m_getNumberFromChar_1__pC(i64 v_this, i64 p_numberAsC
     l_size: i64 = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N66717: i64 = 1;
+        v_jfirst_N66384: i64 = 1;
         while true {
-            if v_jfirst_N66717 == 0 {
+            if v_jfirst_N66384 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N66717 = 0;
+            v_jfirst_N66384 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

@@ -53,7 +53,11 @@ fn NullGameCanvas__initFields(i64 v_this) -> i64 {
 fn NullGameCanvas__s_createNull_0() -> i64 {
     NullGameCanvas__clinit();
     while true {
-        return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
+        v_jreturn_N88555: i64 = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
+        if jexc != 0 {
+            break;
+        }
+        return v_jreturn_N88555;
     }
     if jexc != 0 && jr_catch(jcid_Exception) {
         l_e: i64 = jexc;
@@ -146,7 +150,7 @@ fn NullGameCanvas__m_unPause_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn NullGameCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn NullGameCanvas__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     jm_removeAllCommands_0(v_this);
     if jexc != 0 {
@@ -162,7 +166,7 @@ fn NullGameCanvas__m_buildGameInit_1__pZ(i64 v_this, i64 p_isProgress) -> i64 {
     l_isProgress: i64 = p_isProgress;
     return 0;
 }
-fn NullGameCanvas__m_draw_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn NullGameCanvas__m_draw_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

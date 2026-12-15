@@ -52,37 +52,37 @@ fn CollidableBaseBehavior__m_update_0(i64 v_this) -> i64 {
     return 0;
 }
 fn CollidableBaseBehavior__m_getName_0(i64 v_this) -> i64 {
-    return jr_classNameOf(v_this);
+    return jm_getName_0(jr_classOfObject(v_this));
 }
 fn CollidableBaseBehavior__m_setCollidable_1__pZ(i64 v_this, i64 p_collidable) -> i64 {
     l_collidable: i64 = p_collidable;
     CollidableBaseBehavior__uset_collidable(v_this, l_collidable);
     return 0;
 }
-fn CollidableBaseBehavior__m_isCollidable_1__pO(i64 v_this, i64 p_ownerLayer) -> i64 {
+fn CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(i64 v_this, i64 p_ownerLayer) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     return CollidableBaseBehavior__uget_collidable(v_this);
 }
-fn CollidableBaseBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
+fn CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_ownerLayer, i64 p_allbinaryCollidableLayer) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(v_this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(v_this)))));
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(v_this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(v_this))))));
     if jexc != 0 {
         return 0;
     }
     return 0;
 }
-fn CollidableBaseBehavior__m_isCollision_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collisionLayer) -> i64 {
+fn CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_ownerLayer, i64 p_collisionLayer) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collisionLayer: i64 = p_collisionLayer;
     return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(v_this), l_ownerLayer, l_collisionLayer);
 }
-fn CollidableBaseBehavior__m_isCollisionInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(v_this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
 }
-fn CollidableBaseBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(v_this))));
@@ -91,12 +91,12 @@ fn CollidableBaseBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLaye
     }
     return 0;
 }
-fn CollidableBaseBehavior__m_paint_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_graphics) -> i64 {
+fn CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(i64 v_this, i64 p_ownerLayer, i64 p_graphics) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());
 }

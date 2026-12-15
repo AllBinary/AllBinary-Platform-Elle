@@ -34,7 +34,7 @@ fn PickupLayer__init_7(i64 v_this, i64 p_name, i64 p_remoteInfo, i64 p_total, i6
         return 0;
     }
     PickupLayer__initFields(v_this);
-    jm_setCollidableInferface_1__hU(v_this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+    jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(v_this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
     if jexc != 0 {
         return 0;
     }
@@ -61,7 +61,7 @@ fn PickupLayer__new_7(i64 p_name, i64 p_remoteInfo, i64 p_total, i64 p_pickedUpL
     }
     return v_this;
 }
-fn PickupLayer__m_init_2__pOO(i64 v_this, i64 p_pickedUpLayerInterfaceFactoryInterface, i64 p_animationInterface) -> i64 {
+fn PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(i64 v_this, i64 p_pickedUpLayerInterfaceFactoryInterface, i64 p_animationInterface) -> i64 {
     l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
     l_animationInterface: i64 = p_animationInterface;
     PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(v_this, l_pickedUpLayerInterfaceFactoryInterface);
@@ -82,7 +82,7 @@ fn PickupLayer__m_initXYZ_3__pIII(i64 v_this, i64 p_x, i64 p_y, i64 p_z) -> i64 
     }
     return 0;
 }
-fn PickupLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PickupLayer__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_viewPosition: i64 = jm_getViewPosition_0(v_this);
     if jexc != 0 {
@@ -102,7 +102,7 @@ fn PickupLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn PickupLayer__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn PickupLayer__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_viewPosition: i64 = jm_getViewPosition_0(v_this);
     if jexc != 0 {
@@ -155,7 +155,7 @@ fn PickupLayer__m_getDamage_1__pI(i64 v_this, i64 p_damageType) -> i64 {
     l_damageType: i64 = p_damageType;
     return 0;
 }
-fn PickupLayer__m_set_1__pO(i64 v_this, i64 p_gl) -> i64 {
+fn PickupLayer__m_set_1__pO__xGL(i64 v_this, i64 p_gl) -> i64 {
     l_gl: i64 = p_gl;
     l_openGLSurfaceChangedInterface: i64 = PickupLayer__uget_animationInterface(v_this);
     jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl);

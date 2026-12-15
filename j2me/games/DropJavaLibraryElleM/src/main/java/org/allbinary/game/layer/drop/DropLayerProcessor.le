@@ -44,7 +44,7 @@ fn DropLayerProcessor__s_getInstance_0() -> i64 {
     DropLayerProcessor__clinit();
     return DropLayerProcessor__sget_LAYER_PROCESSOR();
 }
-fn DropLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_list: i64 = jm_getList_0(v_this);
     if jexc != 0 {
@@ -58,12 +58,12 @@ fn DropLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) 
     l_dropLayerInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N70146: i64 = 1;
+        v_jfirst_N72019: i64 = 1;
         while true {
-            if v_jfirst_N70146 == 0 {
+            if v_jfirst_N72019 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70146 = 0;
+            v_jfirst_N72019 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -76,7 +76,7 @@ fn DropLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) 
             if jexc != 0 {
                 break;
             }
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
             if jexc != 0 {
                 break;
             }

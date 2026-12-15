@@ -30,7 +30,7 @@ fn SpecialAnalogLeftTriggerGameInputProcessor__new_1(i64 p_collidableDestroyable
     }
     return v_this;
 }
-fn SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent, i64 p_yAnalogValue) -> i64 {
+fn SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(i64 v_this, i64 p_allbinaryLayerManager, i64 p_gameKeyEvent, i64 p_yAnalogValue) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     l_yAnalogValue: i64 = p_yAnalogValue;

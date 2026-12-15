@@ -39,7 +39,7 @@ fn ScoreComparator__new_1(i64 p_isHighestBest) -> i64 {
 fn ScoreComparator__m_getBestScore_0(i64 v_this) -> i64 {
     return (jt(ScoreComparator__uget_isHighestBest(v_this)) ? Long__sget_MAX_VALUE() : 0);
 }
-fn ScoreComparator__m_compare_2__pAA(i64 v_this, i64 p_recordOne, i64 p_recordTwo) -> i64 {
+fn ScoreComparator__m_compare_2__pAA__xbyteA_byteA(i64 v_this, i64 p_recordOne, i64 p_recordTwo) -> i64 {
     l_recordOne: i64 = p_recordOne;
     l_recordTwo: i64 = p_recordTwo;
     l_byteArrayInputStreamOne: i64 = ByteArrayInputStream__new_1(l_recordOne);

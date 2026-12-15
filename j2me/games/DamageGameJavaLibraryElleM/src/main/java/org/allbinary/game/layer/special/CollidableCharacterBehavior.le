@@ -30,7 +30,7 @@ fn CollidableCharacterBehavior__new_1(i64 p_collidable) -> i64 {
     }
     return v_this;
 }
-fn CollidableCharacterBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
@@ -55,7 +55,7 @@ fn CollidableCharacterBehavior__m_collide_2__pOO(i64 v_this, i64 p_ownerLayer, i
     }
     return 0;
 }
-fn CollidableCharacterBehavior__m_collideInterface_2__pOO(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
+fn CollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(i64 v_this, i64 p_ownerLayer, i64 p_collidableInterfaceCompositeInterface) -> i64 {
     l_ownerLayer: i64 = p_ownerLayer;
     l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterBehavior__uget_commonStrings(v_this)), v_this);

@@ -46,41 +46,41 @@ fn SpecialGameInput__m_strafeLeft_0(i64 v_this) -> i64 {
 fn SpecialGameInput__m_strafeRight_0(i64 v_this) -> i64 {
     return 0;
 }
-fn SpecialGameInput__m_fire_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_special1_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_special2_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_special3_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_special4_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_special5_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn SpecialGameInput__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn SpecialGameInput__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }
-fn SpecialGameInput__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn SpecialGameInput__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

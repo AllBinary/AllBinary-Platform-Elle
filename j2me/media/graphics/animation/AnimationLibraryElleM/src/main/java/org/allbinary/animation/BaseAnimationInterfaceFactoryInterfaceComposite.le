@@ -39,12 +39,12 @@ fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(i64 v_th
 fn BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(i64 v_this) -> i64 {
     return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(v_this);
 }
-fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(i64 v_this, i64 p_basicAnimationInterfaceFactoryInterfaceArray) -> i64 {
+fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(i64 v_this, i64 p_basicAnimationInterfaceFactoryInterfaceArray) -> i64 {
     l_basicAnimationInterfaceFactoryInterfaceArray: i64 = p_basicAnimationInterfaceFactoryInterfaceArray;
     BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(v_this, l_basicAnimationInterfaceFactoryInterfaceArray);
     return 0;
 }
-fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(i64 v_this, i64 p_scaleProperties) -> i64 {
+fn BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(i64 v_this, i64 p_scaleProperties) -> i64 {
     l_scaleProperties: i64 = p_scaleProperties;
     return 0;
 }

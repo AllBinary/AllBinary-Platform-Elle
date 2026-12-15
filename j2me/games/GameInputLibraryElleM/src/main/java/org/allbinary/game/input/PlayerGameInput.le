@@ -38,7 +38,7 @@ fn PlayerGameInput__new_3(i64 p_gameKeyEventList, i64 p_removalGameKeyEventList,
     }
     return v_this;
 }
-fn PlayerGameInput__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_add_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
@@ -50,7 +50,7 @@ fn PlayerGameInput__m_onPressGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) 
     }
     return 0;
 }
-fn PlayerGameInput__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_add_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
@@ -58,7 +58,7 @@ fn PlayerGameInput__m_onDownGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -
     }
     return 0;
 }
-fn PlayerGameInput__m_onDownKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_add_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
@@ -70,7 +70,7 @@ fn PlayerGameInput__m_onDownKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i6
     }
     return 0;
 }
-fn PlayerGameInput__m_onDownKey_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onDownKey_1__pO__xInteger(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), v_this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(v_this)));
     if jexc != 0 {
@@ -78,7 +78,7 @@ fn PlayerGameInput__m_onDownKey_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     }
     return 0;
 }
-fn PlayerGameInput__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     jm_addForRemoval_1__hO__xGameKeyEvent(v_this, l_gameKeyEvent);
     if jexc != 0 {
@@ -86,11 +86,11 @@ fn PlayerGameInput__m_onUpGameKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> 
     }
     return 0;
 }
-fn PlayerGameInput__m_onUpKeyEvent_1__pO(i64 v_this, i64 p_gameKeyEvent) -> i64 {
+fn PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(i64 v_this, i64 p_gameKeyEvent) -> i64 {
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn PlayerGameInput__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
     if jexc != 0 {

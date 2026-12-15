@@ -43,7 +43,7 @@ fn PointsUtil__s_getInstance_0() -> i64 {
     PointsUtil__clinit();
     return PointsUtil__sget_instance();
 }
-fn PointsUtil__m_adjustXY_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) -> i64 {
+fn PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(i64 v_this, i64 p_points, i64 p_x, i64 p_y) -> i64 {
     l_points: i64 = p_points;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -54,12 +54,12 @@ fn PointsUtil__m_adjustXY_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) ->
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N66026: i64 = 1;
+        v_jfirst_N65863: i64 = 1;
         while true {
-            if v_jfirst_N66026 == 0 {
+            if v_jfirst_N65863 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N66026 = 0;
+            v_jfirst_N65863 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -73,12 +73,12 @@ fn PointsUtil__m_adjustXY_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) ->
             }
             {
                 l_index2: i64 = 0;
-                v_jfirst_N66152: i64 = 1;
+                v_jfirst_N65989: i64 = 1;
                 while true {
-                    if v_jfirst_N66152 == 0 {
+                    if v_jfirst_N65989 == 0 {
                         l_index2 = ji(l_index2 + 1);
                     }
-                    v_jfirst_N66152 = 0;
+                    v_jfirst_N65989 = 0;
                     if jt(l_index2 < l_size2) == 0 {
                         break;
                     }
@@ -113,12 +113,12 @@ fn PointsUtil__m_adjustXY_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) ->
     }
     return l_newPoints;
 }
-fn PointsUtil__m_adjust_2__pAI(i64 v_this, i64 p_points, i64 p_both) -> i64 {
+fn PointsUtil__m_adjust_2__pAI__xintAA_int(i64 v_this, i64 p_points, i64 p_both) -> i64 {
     l_points: i64 = p_points;
     l_both: i64 = p_both;
-    return jm_adjust_3__hAII(v_this, l_points, l_both, l_both);
+    return jm_adjust_3__hAII__xintAA_int_int(v_this, l_points, l_both, l_both);
 }
-fn PointsUtil__m_adjust_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) -> i64 {
+fn PointsUtil__m_adjust_3__pAII__xintAA_int_int(i64 v_this, i64 p_points, i64 p_x, i64 p_y) -> i64 {
     l_points: i64 = p_points;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -128,12 +128,12 @@ fn PointsUtil__m_adjust_3__pAII(i64 v_this, i64 p_points, i64 p_x, i64 p_y) -> i
     }
     {
         l_index2: i64 = 0;
-        v_jfirst_N67001: i64 = 1;
+        v_jfirst_N66838: i64 = 1;
         while true {
-            if v_jfirst_N67001 == 0 {
+            if v_jfirst_N66838 == 0 {
                 l_index2 = ji(l_index2 + 1);
             }
-            v_jfirst_N67001 = 0;
+            v_jfirst_N66838 = 0;
             if jt(l_index2 < jr_alen(l_points)) == 0 {
                 break;
             }

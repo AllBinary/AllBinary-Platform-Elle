@@ -31,7 +31,7 @@ fn UniformCameraPositionOpenGLProcessor__new_2(i64 p_shaderComposite, i64 p_hand
     }
     return v_this;
 }
-fn UniformCameraPositionOpenGLProcessor__m_process_2__pOO(i64 v_this, i64 p_gl, i64 p_anyType) -> i64 {
+fn UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(i64 v_this, i64 p_gl, i64 p_anyType) -> i64 {
     l_gl: i64 = p_gl;
     l_anyType: i64 = p_anyType;
     return 0;

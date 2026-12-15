@@ -35,7 +35,7 @@ fn ImageArrayBaseRotationAnimation__init_3(i64 v_this, i64 p_originalImageArray,
     }
     ImageArrayBaseRotationAnimation__initFields(v_this);
     ImageArrayBaseRotationAnimation__uset_originalImageArray(v_this, l_originalImageArray);
-    jm_setImageArray_1__hU(v_this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(v_this), l_originalImageArray));
+    jm_setImageArray_1__hU__xImageA(v_this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(v_this), l_originalImageArray));
     if jexc != 0 {
         return 0;
     }
@@ -137,14 +137,14 @@ fn ImageArrayBaseRotationAnimation__m_setFrame_1__pI(i64 v_this, i64 p_index2) -
     }
     return 0;
 }
-fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }
 fn ImageArrayBaseRotationAnimation__m_getSequence_0(i64 v_this) -> i64 {
     return PrimitiveIntUtil__s_getArrayInstance_0();
 }
-fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(i64 v_this, i64 p_imageArray) -> i64 {
+fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(i64 v_this, i64 p_imageArray) -> i64 {
     l_imageArray: i64 = p_imageArray;
     ImageArrayBaseRotationAnimation__uset_imageArray(v_this, l_imageArray);
     ImageArrayBaseRotationAnimation__uset_totalFrames(v_this, jr_alen(l_imageArray));
@@ -154,7 +154,7 @@ fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(i64 v_this, i64 p_imag
     }
     return 0;
 }
-fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -172,12 +172,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(i64 v_this) -> i64 {
     l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N75182: i64 = 1;
+        v_jfirst_N73015: i64 = 1;
         while true {
-            if v_jfirst_N75182 == 0 {
+            if v_jfirst_N73015 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75182 = 0;
+            v_jfirst_N73015 = 0;
             if jt(l_index < l_size2) == 0 {
                 break;
             }
@@ -193,12 +193,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(i64 v_this) -> i64 {
     l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N75351: i64 = 1;
+        v_jfirst_N73184: i64 = 1;
         while true {
-            if v_jfirst_N75351 == 0 {
+            if v_jfirst_N73184 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N75351 = 0;
+            v_jfirst_N73184 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }
@@ -225,12 +225,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(i64 v_this) -> i64 {
     l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N75640: i64 = 1;
+        v_jfirst_N73473: i64 = 1;
         while true {
-            if v_jfirst_N75640 == 0 {
+            if v_jfirst_N73473 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N75640 = 0;
+            v_jfirst_N73473 = 0;
             if jt(l_index < l_size2) == 0 {
                 break;
             }
@@ -246,12 +246,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(i64 v_this) -> i64 {
     l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N75809: i64 = 1;
+        v_jfirst_N73642: i64 = 1;
         while true {
-            if v_jfirst_N75809 == 0 {
+            if v_jfirst_N73642 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N75809 = 0;
+            v_jfirst_N73642 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }

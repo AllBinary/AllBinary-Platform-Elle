@@ -42,6 +42,6 @@ fn BaseTouchInput__m_getList_0(i64 v_this) -> i64 {
     return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(v_this));
 }
 fn BaseTouchInput__m_toString_0(i64 v_this) -> i64 {
-    return jr_classNameOf(v_this);
+    return jm_getName_0(jr_classOfObject(v_this));
 }
 

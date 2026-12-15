@@ -41,7 +41,7 @@ fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(i6
     l_size: i64 = p_size;
     return jr_newArray(l_size);
 }
-fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(i64 v_this, i64 p_animationInterfaceArray) -> i64 {
+fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(i64 v_this, i64 p_animationInterfaceArray) -> i64 {
     l_animationInterfaceArray: i64 = p_animationInterfaceArray;
     return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(v_this)));
 }

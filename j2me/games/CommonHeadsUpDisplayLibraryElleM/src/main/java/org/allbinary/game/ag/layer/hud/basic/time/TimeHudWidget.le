@@ -65,7 +65,7 @@ fn TimeHudWidget__new_5(i64 p_location, i64 p_direction, i64 p_bufferZone, i64 p
     }
     return v_this;
 }
-fn TimeHudWidget__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -110,7 +110,7 @@ fn TimeHudWidget__m_set_0(i64 v_this) -> i64 {
 fn TimeHudWidget__m_getTimer_0(i64 v_this) -> i64 {
     return TimeHudWidget__uget_timer(v_this);
 }
-fn TimeHudWidget__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn TimeHudWidget__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(v_this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(v_this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(v_this)), TimeHudWidget__uget_string(v_this), 0, TimeHudWidget__uget_totalDigits(v_this), TimeHudWidget__uget_offset(v_this));
     if jexc != 0 {

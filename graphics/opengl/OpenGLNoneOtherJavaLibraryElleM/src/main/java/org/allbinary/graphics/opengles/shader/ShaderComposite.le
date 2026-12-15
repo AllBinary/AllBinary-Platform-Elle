@@ -102,7 +102,7 @@ fn ShaderComposite__new_8(i64 p_requiresOpenGLVersion, i64 p_shaderArray, i64 p_
     }
     return v_this;
 }
-fn ShaderComposite__m_init_1__pO(i64 v_this, i64 p_gl) -> i64 {
+fn ShaderComposite__m_init_1__pO__xGL10(i64 v_this, i64 p_gl) -> i64 {
     l_gl: i64 = p_gl;
     ShaderComposite__uset_programHandle(v_this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(v_this), l_gl, ShaderComposite__uget_shaderArray(v_this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())));
     if jexc != 0 {

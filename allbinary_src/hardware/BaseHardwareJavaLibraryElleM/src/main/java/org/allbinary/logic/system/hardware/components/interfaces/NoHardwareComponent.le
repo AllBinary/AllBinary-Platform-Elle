@@ -43,7 +43,7 @@ fn NoHardwareComponent__s_getInstance_0() -> i64 {
     NoHardwareComponent__clinit();
     return NoHardwareComponent__sget_instance();
 }
-fn NoHardwareComponent__m_compareTo_1__pO(i64 v_this, i64 p_componentInterface) -> i64 {
+fn NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(i64 v_this, i64 p_componentInterface) -> i64 {
     l_componentInterface: i64 = p_componentInterface;
     if jt(v_this == l_componentInterface) {
         return 1;

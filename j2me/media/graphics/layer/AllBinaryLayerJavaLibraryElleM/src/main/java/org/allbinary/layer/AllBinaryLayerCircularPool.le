@@ -29,7 +29,7 @@ fn AllBinaryLayerCircularPool__new_0() -> i64 {
     }
     return v_this;
 }
-fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(i64 v_this, i64 p_allbinaryLayerFactoryInterface, i64 p_total) -> i64 {
+fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(i64 v_this, i64 p_allbinaryLayerFactoryInterface, i64 p_total) -> i64 {
     l_allbinaryLayerFactoryInterface: i64 = p_allbinaryLayerFactoryInterface;
     l_total: i64 = p_total;
     AllBinaryLayerCircularPool__uset_circularIndexUtil(v_this, CircularIndexUtil__s_createInstance_1__hI(l_total));
@@ -42,12 +42,12 @@ fn AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(i64 v_thi
     }
     {
         l_localIndex: i64 = 0;
-        v_jfirst_N66933: i64 = 1;
+        v_jfirst_N66523: i64 = 1;
         while true {
-            if v_jfirst_N66933 == 0 {
+            if v_jfirst_N66523 == 0 {
                 l_localIndex = ji(l_localIndex + 1);
             }
-            v_jfirst_N66933 = 0;
+            v_jfirst_N66523 = 0;
             if jt(l_localIndex < l_total) == 0 {
                 break;
             }

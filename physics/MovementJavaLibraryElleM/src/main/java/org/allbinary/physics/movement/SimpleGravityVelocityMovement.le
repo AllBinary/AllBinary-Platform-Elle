@@ -35,7 +35,7 @@ fn SimpleGravityVelocityMovement__new_1(i64 p_speedBasicDecimal) -> i64 {
     }
     return v_this;
 }
-fn SimpleGravityVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
+fn SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(i64 v_this, i64 p_layer) -> i64 {
     l_layer: i64 = p_layer;
     jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(v_this), jm_getVelocityProperties_0(v_this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(v_this)));
     if jexc != 0 {

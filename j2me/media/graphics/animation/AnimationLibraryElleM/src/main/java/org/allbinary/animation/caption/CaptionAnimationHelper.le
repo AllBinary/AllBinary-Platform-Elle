@@ -68,7 +68,7 @@ fn CaptionAnimationHelper__m_tick_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn CaptionAnimationHelper__m_update_2__pSO(i64 v_this, i64 p_message, i64 p_basicColor) -> i64 {
+fn CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor(i64 v_this, i64 p_message, i64 p_basicColor) -> i64 {
     l_message: i64 = p_message;
     l_basicColor: i64 = p_basicColor;
     jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(v_this), l_basicColor);
@@ -86,7 +86,7 @@ fn CaptionAnimationHelper__m_update_2__pSO(i64 v_this, i64 p_message, i64 p_basi
     }
     return 0;
 }
-fn CaptionAnimationHelper__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

@@ -39,7 +39,7 @@ fn NullRecordFilter__new_0() -> i64 {
     }
     return v_this;
 }
-fn NullRecordFilter__m_matches_1__pA(i64 v_this, i64 p_candidate) -> i64 {
+fn NullRecordFilter__m_matches_1__pA__xbyteA(i64 v_this, i64 p_candidate) -> i64 {
     l_candidate: i64 = p_candidate;
     return 1;
 }

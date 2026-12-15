@@ -59,7 +59,7 @@ fn CountedLayersHudPaintable__new_5(i64 p_partInterfaceArray, i64 p_dropSize, i6
     }
     return v_this;
 }
-fn CountedLayersHudPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -85,7 +85,7 @@ fn CountedLayersHudPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphi
     }
     return 0;
 }
-fn CountedLayersHudPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayersHudPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -105,12 +105,12 @@ fn CountedLayersHudPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_charArray: i64 = 0;
     {
         l_index: i64 = CountedLayersHudPaintable__uget_startIndex(v_this);
-        v_jfirst_N73085: i64 = 1;
+        v_jfirst_N74799: i64 = 1;
         while true {
-            if v_jfirst_N73085 == 0 {
+            if v_jfirst_N74799 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N73085 = 0;
+            v_jfirst_N74799 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -148,7 +148,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
                 if jexc != 0 {
                     break;
                 }
-                jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji(l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0);
+                jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji(l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0);
                 if jexc != 0 {
                     break;
                 }
@@ -171,7 +171,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn CountedLayersHudPaintable__m_paintThreed_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     return 0;
 }

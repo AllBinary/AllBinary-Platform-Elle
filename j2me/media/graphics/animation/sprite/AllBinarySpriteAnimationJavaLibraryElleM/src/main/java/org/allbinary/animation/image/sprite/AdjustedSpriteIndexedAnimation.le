@@ -38,7 +38,7 @@ fn AdjustedSpriteIndexedAnimation__new_6(i64 p_sprite, i64 p_image, i64 p_basicC
     }
     return v_this;
 }
-fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
+fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(i64 v_this, i64 p_graphics, i64 p_frame, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_frame: i64 = p_frame;
     l_x: i64 = p_x;
@@ -57,7 +57,7 @@ fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(i64 v_this, i64 p_graph
     }
     return 0;
 }
-fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
+fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
     l_g: i64 = p_g;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -71,7 +71,7 @@ fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_g, i64 p_
     }
     return 0;
 }
-fn AdjustedSpriteIndexedAnimation__m_paint_1__pO(i64 v_this, i64 p_g) -> i64 {
+fn AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(i64 v_this, i64 p_g) -> i64 {
     l_g: i64 = p_g;
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(v_this), AdjustedSpriteIndexedAnimation__uget_dx(v_this), AdjustedSpriteIndexedAnimation__uget_dy(v_this));
     if jexc != 0 {

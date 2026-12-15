@@ -29,7 +29,7 @@ fn NoThirdPartyStore__new_0() -> i64 {
     }
     return v_this;
 }
-fn NoThirdPartyStore__m_authorize_1__pO(i64 v_this, i64 p_clientInformationInterface) -> i64 {
+fn NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_clientInformationInterface) -> i64 {
     l_clientInformationInterface: i64 = p_clientInformationInterface;
     jm_setAuthorized_1__hZ(v_this, 1);
     if jexc != 0 {

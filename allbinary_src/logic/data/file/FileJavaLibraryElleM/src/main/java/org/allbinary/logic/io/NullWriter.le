@@ -43,7 +43,7 @@ fn NullWriter__m_write_1__pI(i64 v_this, i64 p_c) -> i64 {
     l_c: i64 = p_c;
     return 0;
 }
-fn NullWriter__m_write_3__pAII(i64 v_this, i64 p_cbuf, i64 p_off, i64 p_len) -> i64 {
+fn NullWriter__m_write_3__pAII__xcharA_int_int(i64 v_this, i64 p_cbuf, i64 p_off, i64 p_len) -> i64 {
     l_cbuf: i64 = p_cbuf;
     l_off: i64 = p_off;
     l_len: i64 = p_len;

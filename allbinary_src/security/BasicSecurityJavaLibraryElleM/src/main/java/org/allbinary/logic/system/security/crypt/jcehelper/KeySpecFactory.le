@@ -57,7 +57,7 @@ fn KeySpecFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn KeySpecFactory__m_getInstance_2__pSA(i64 v_this, i64 p_algorithm, i64 p_keyData) -> i64 {
+fn KeySpecFactory__m_getInstance_2__pSA__xString_byteA(i64 v_this, i64 p_algorithm, i64 p_keyData) -> i64 {
     l_algorithm: i64 = p_algorithm;
     l_keyData: i64 = p_keyData;
     while true {
@@ -66,9 +66,17 @@ fn KeySpecFactory__m_getInstance_2__pSA(i64 v_this, i64 p_algorithm, i64 p_keyDa
             break;
         }
         if jt(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(v_this)) == 0) {
-            return DESKeySpec__new_1(l_keyData);
+            v_jreturn_N66726: i64 = DESKeySpec__new_1(l_keyData);
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N66726;
         } else if jt(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(v_this)) == 0) {
-            return DESedeKeySpec__new_1(l_keyData);
+            v_jreturn_N66691: i64 = DESedeKeySpec__new_1(l_keyData);
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N66691;
         } else {
             jthrow(RuntimeException__new_0());
             if jexc != 0 {

@@ -48,7 +48,7 @@ fn AlwaysRepaintBehavior__s_getInstance_0() -> i64 {
     AlwaysRepaintBehavior__clinit();
     return AlwaysRepaintBehavior__sget_instanceC();
 }
-fn AlwaysRepaintBehavior__m_repaint_1__pO(i64 v_this, i64 p_canvas) -> i64 {
+fn AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas(i64 v_this, i64 p_canvas) -> i64 {
     l_canvas: i64 = p_canvas;
     l_features: i64 = Features__s_getInstance_0();
     if jexc != 0 {
@@ -75,7 +75,7 @@ fn AlwaysRepaintBehavior__m_repaint_1__pO(i64 v_this, i64 p_canvas) -> i64 {
     }
     return 0;
 }
-fn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(i64 v_this, i64 p_canvas) -> i64 {
+fn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(i64 v_this, i64 p_canvas) -> i64 {
     l_canvas: i64 = p_canvas;
     return 0;
 }

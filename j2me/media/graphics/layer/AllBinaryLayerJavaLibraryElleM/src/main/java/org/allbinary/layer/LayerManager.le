@@ -60,11 +60,11 @@ fn LayerManager__new_1(i64 p_layerManagerLogging) -> i64 {
     }
     return v_this;
 }
-fn LayerManager__m_contains_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManager__m_contains_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(v_this), l_layerInterface);
 }
-fn LayerManager__m_update_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManager__m_update_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     l_had: i64 = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(v_this), l_layerInterface);
     if jexc != 0 {
@@ -78,12 +78,12 @@ fn LayerManager__m_update_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
         }
         {
             l_index: i64 = 0;
-            v_jfirst_N71528: i64 = 1;
+            v_jfirst_N72700: i64 = 1;
             while true {
-                if v_jfirst_N71528 == 0 {
+                if v_jfirst_N72700 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N71528 = 0;
+                v_jfirst_N72700 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -110,7 +110,7 @@ fn LayerManager__m_update_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     return 0;
 }
-fn LayerManager__m_insert_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManager__m_insert_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     l_nextLayerInterface: i64 = 0;
     l_size: i64 = jm_size_0(LayerManager__uget_list(v_this));
@@ -119,12 +119,12 @@ fn LayerManager__m_insert_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N71930: i64 = 1;
+        v_jfirst_N73102: i64 = 1;
         while true {
-            if v_jfirst_N71930 == 0 {
+            if v_jfirst_N73102 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71930 = 0;
+            v_jfirst_N73102 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -150,7 +150,7 @@ fn LayerManager__m_insert_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     return 0;
 }
-fn LayerManager__m_append_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManager__m_append_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(v_this), l_layerInterface);
     if jexc != 0 {
@@ -162,7 +162,7 @@ fn LayerManager__m_append_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
     }
     return 0;
 }
-fn LayerManager__m_appendAt_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_index) -> i64 {
+fn LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(i64 v_this, i64 p_layerInterface, i64 p_index) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     l_index: i64 = p_index;
     jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(v_this), l_layerInterface, l_index);
@@ -175,7 +175,7 @@ fn LayerManager__m_appendAt_2__pOI(i64 v_this, i64 p_layerInterface, i64 p_index
     }
     return 0;
 }
-fn LayerManager__m_remove_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerManager__m_remove_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     {
         jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(v_this), l_layerInterface);
@@ -221,7 +221,7 @@ fn LayerManager__m_cleanup_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn LayerManager__m_paint_3__pOII(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
+fn LayerManager__m_paint_3__pOII__xGraphics_int_int(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
     l_g: i64 = p_g;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -229,9 +229,9 @@ fn LayerManager__m_paint_3__pOII(i64 v_this, i64 p_g, i64 p_x, i64 p_y) -> i64 {
         l_comp: i64 = 0;
         {
             l_index: i64 = jm_size_0(LayerManager__uget_list(v_this));
-            v_jfirst_N73101: i64 = 1;
+            v_jfirst_N74273: i64 = 1;
             while true {
-                v_jfirst_N73101 = 0;
+                v_jfirst_N74273 = 0;
                 if jt(jr_predec(&l_index) >= 0) == 0 {
                     break;
                 }

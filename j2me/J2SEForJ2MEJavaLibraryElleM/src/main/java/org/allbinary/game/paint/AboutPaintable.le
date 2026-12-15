@@ -68,7 +68,7 @@ fn AboutPaintable__new_2(i64 p_info, i64 p_developers) -> i64 {
     }
     return v_this;
 }
-fn AboutPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn AboutPaintable__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -85,12 +85,12 @@ fn AboutPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 
     l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N70383: i64 = 1;
+        v_jfirst_N69576: i64 = 1;
         while true {
-            if v_jfirst_N70383 == 0 {
+            if v_jfirst_N69576 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N70383 = 0;
+            v_jfirst_N69576 = 0;
             if jt(l_index < l_infoSize) == 0 {
                 break;
             }
@@ -106,12 +106,12 @@ fn AboutPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 
     l_size: i64 = jr_alen(AboutPaintable__uget_developers(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N70593: i64 = 1;
+        v_jfirst_N69786: i64 = 1;
         while true {
-            if v_jfirst_N70593 == 0 {
+            if v_jfirst_N69786 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N70593 = 0;
+            v_jfirst_N69786 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }
@@ -133,7 +133,7 @@ fn AboutPaintable__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 
 fn AboutPaintable__m_getPaintableArrayInstance_0(i64 v_this) -> i64 {
     return AboutPaintable__uget_paintableArray(v_this);
 }
-fn AboutPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn AboutPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -150,12 +150,12 @@ fn AboutPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(v_this));
     {
         l_index: i64 = 0;
-        v_jfirst_N71124: i64 = 1;
+        v_jfirst_N70317: i64 = 1;
         while true {
-            if v_jfirst_N71124 == 0 {
+            if v_jfirst_N70317 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N71124 = 0;
+            v_jfirst_N70317 = 0;
             if jt(l_index < l_infoSize) == 0 {
                 break;
             }
@@ -171,12 +171,12 @@ fn AboutPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     l_size: i64 = jr_alen(AboutPaintable__uget_developers(v_this));
     {
         l_index_d1: i64 = 0;
-        v_jfirst_N71377: i64 = 1;
+        v_jfirst_N70570: i64 = 1;
         while true {
-            if v_jfirst_N71377 == 0 {
+            if v_jfirst_N70570 == 0 {
                 l_index_d1 = ji(l_index_d1 + 1);
             }
-            v_jfirst_N71377 = 0;
+            v_jfirst_N70570 = 0;
             if jt(l_index_d1 < l_size) == 0 {
                 break;
             }

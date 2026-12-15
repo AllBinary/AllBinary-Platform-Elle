@@ -199,7 +199,7 @@ fn Health__m_setHealth_1__pI(i64 v_this, i64 p_health) -> i64 {
 fn Health__m_getHealth_0(i64 v_this) -> i64 {
     return Health__uget_health(v_this);
 }
-fn Health__m_addListener_1__pO(i64 v_this, i64 p_healthGraphic) -> i64 {
+fn Health__m_addListener_1__pO__xHealthListenerInterface(i64 v_this, i64 p_healthGraphic) -> i64 {
     l_healthGraphic: i64 = p_healthGraphic;
     Health__uset_healthListenerInterface(v_this, l_healthGraphic);
     return 0;

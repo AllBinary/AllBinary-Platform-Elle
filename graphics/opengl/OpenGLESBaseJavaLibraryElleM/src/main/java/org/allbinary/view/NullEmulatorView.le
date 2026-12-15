@@ -39,15 +39,15 @@ fn NullEmulatorView__new_0() -> i64 {
     }
     return v_this;
 }
-fn NullEmulatorView__m_setMidlet_1__pO(i64 v_this, i64 p_midlet) -> i64 {
+fn NullEmulatorView__m_setMidlet_1__pO__xMIDlet(i64 v_this, i64 p_midlet) -> i64 {
     l_midlet: i64 = p_midlet;
     return 0;
 }
-fn NullEmulatorView__m_onEmulatorInitComplete_1__pO(i64 v_this, i64 p_midletActivity) -> i64 {
+fn NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(i64 v_this, i64 p_midletActivity) -> i64 {
     l_midletActivity: i64 = p_midletActivity;
     return 0;
 }
-fn NullEmulatorView__m_onSetDisplayable_1__pO(i64 v_this, i64 p_displayable) -> i64 {
+fn NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(i64 v_this, i64 p_displayable) -> i64 {
     l_displayable: i64 = p_displayable;
     return 0;
 }

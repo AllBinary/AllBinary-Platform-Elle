@@ -30,7 +30,7 @@ fn SourceCollisionHelper__new_1(i64 p_layerInterface) -> i64 {
     }
     return v_this;
 }
-fn SourceCollisionHelper__m_isCollidable_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     if jt(SourceCollisionHelper__uget_sourceLayerInterface(v_this) != l_layerInterface) {
         return 1;

@@ -49,7 +49,7 @@ fn NullDisplayable__new_0() -> i64 {
     }
     return v_this;
 }
-fn NullDisplayable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn NullDisplayable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(v_this));
     if jexc != 0 {

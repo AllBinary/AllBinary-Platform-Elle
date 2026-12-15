@@ -104,7 +104,7 @@ fn SpriteIndexedAnimationFactory__m_getInstance_1__pI(i64 v_this, i64 p_instance
     }
     return 0;
 }
-fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(i64 v_this, i64 p_animationInterface) -> i64 {
+fn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(i64 v_this, i64 p_animationInterface) -> i64 {
     l_animationInterface: i64 = p_animationInterface;
     return jm_getInstance_1__hI(v_this, 0);
 }

@@ -37,7 +37,7 @@ fn ShakeAnimationListener__m_onMediumShakeEvent_0(i64 v_this) -> i64 {
 fn ShakeAnimationListener__m_onLargeShakeEvent_0(i64 v_this) -> i64 {
     return 0;
 }
-fn ShakeAnimationListener__m_onShakeEvent_1__pO(i64 v_this, i64 p_shakeEvent) -> i64 {
+fn ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(i64 v_this, i64 p_shakeEvent) -> i64 {
     l_shakeEvent: i64 = p_shakeEvent;
     return 0;
 }

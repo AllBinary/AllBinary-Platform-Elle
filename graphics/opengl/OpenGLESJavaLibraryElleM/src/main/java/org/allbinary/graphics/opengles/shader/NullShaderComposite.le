@@ -78,7 +78,7 @@ fn NullShaderComposite_1__new_9(i64 p_jouter, i64 v_a1, i64 v_a2, i64 v_a3, i64 
     }
     return v_this;
 }
-fn NullShaderComposite_1__m_init_1__pO(i64 v_this, i64 p_gl) -> i64 {
+fn NullShaderComposite_1__m_init_1__pO__xGL10(i64 v_this, i64 p_gl) -> i64 {
     l_gl: i64 = p_gl;
     return 0;
 }

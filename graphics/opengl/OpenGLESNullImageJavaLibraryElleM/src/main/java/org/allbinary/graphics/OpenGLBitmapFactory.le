@@ -48,17 +48,17 @@ fn OpenGLBitmapFactory__s_getInstance_0() -> i64 {
     OpenGLBitmapFactory__clinit();
     return OpenGLBitmapFactory__sget_instance();
 }
-fn OpenGLBitmapFactory__m_createBitmap_3__pIIO(i64 v_this, i64 p_width, i64 p_height, i64 p_config) -> i64 {
+fn OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(i64 v_this, i64 p_width, i64 p_height, i64 p_config) -> i64 {
     l_width: i64 = p_width;
     l_height: i64 = p_height;
     l_config: i64 = p_config;
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
 }
-fn OpenGLBitmapFactory__m_decodeStream_1__pO(i64 v_this, i64 p_inputStream) -> i64 {
+fn OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(i64 v_this, i64 p_inputStream) -> i64 {
     l_inputStream: i64 = p_inputStream;
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
 }
-fn OpenGLBitmapFactory__m_createBitmap_1__pO(i64 v_this, i64 p_image) -> i64 {
+fn OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(i64 v_this, i64 p_image) -> i64 {
     l_image: i64 = p_image;
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
 }

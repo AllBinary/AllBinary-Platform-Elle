@@ -35,7 +35,7 @@ fn ColorChangeEvent__new_1(i64 p_anyType) -> i64 {
     }
     return v_this;
 }
-fn ColorChangeEvent__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     ColorChangeEvent__uset_basicColor(v_this, l_basicColor);
     return 0;

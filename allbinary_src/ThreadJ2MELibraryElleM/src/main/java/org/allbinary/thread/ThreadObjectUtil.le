@@ -48,7 +48,7 @@ fn ThreadObjectUtil__s_getInstance_0() -> i64 {
     ThreadObjectUtil__clinit();
     return ThreadObjectUtil__sget_instance();
 }
-fn ThreadObjectUtil__m_notifyObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn ThreadObjectUtil__m_notifyObject_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     jm_notify_0(l_anyType);
     if jexc != 0 {
@@ -56,7 +56,7 @@ fn ThreadObjectUtil__m_notifyObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
     }
     return 0;
 }
-fn ThreadObjectUtil__m_waitObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
+fn ThreadObjectUtil__m_waitObject_1__pO__xAny(i64 v_this, i64 p_anyType) -> i64 {
     l_anyType: i64 = p_anyType;
     jm_wait_0(l_anyType);
     if jexc != 0 {
@@ -64,7 +64,7 @@ fn ThreadObjectUtil__m_waitObject_1__pO(i64 v_this, i64 p_anyType) -> i64 {
     }
     return 0;
 }
-fn ThreadObjectUtil__m_waitObjectFor_2__pOL(i64 v_this, i64 p_anyType, i64 p_delay) -> i64 {
+fn ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(i64 v_this, i64 p_anyType, i64 p_delay) -> i64 {
     l_anyType: i64 = p_anyType;
     l_delay: i64 = p_delay;
     jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
@@ -73,7 +73,7 @@ fn ThreadObjectUtil__m_waitObjectFor_2__pOL(i64 v_this, i64 p_anyType, i64 p_del
     }
     return 0;
 }
-fn ThreadObjectUtil__m_processThread_1__pO(i64 v_this, i64 p_runnable) -> i64 {
+fn ThreadObjectUtil__m_processThread_1__pO__xRunnable(i64 v_this, i64 p_runnable) -> i64 {
     l_runnable: i64 = p_runnable;
     l_thread: i64 = Thread__new_1(l_runnable);
     if jexc != 0 {

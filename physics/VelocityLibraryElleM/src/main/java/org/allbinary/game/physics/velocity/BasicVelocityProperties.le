@@ -78,7 +78,7 @@ fn BasicVelocityProperties__m_getVelocityYBasicDecimalP_0(i64 v_this) -> i64 {
 fn BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(i64 v_this) -> i64 {
     return BasicVelocityProperties__uget_velocityZBasicDecimal(v_this);
 }
-fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_direction, i64 p_otherDirection) -> i64 {
+fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_direction, i64 p_otherDirection) -> i64 {
     l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     l_direction: i64 = p_direction;
     l_otherDirection: i64 = p_otherDirection;
@@ -96,7 +96,7 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(i64 
     }
     return 0;
 }
-fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(i64 v_this, i64 p_magnitude, i64 p_direction, i64 p_otherDirection) -> i64 {
+fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(i64 v_this, i64 p_magnitude, i64 p_direction, i64 p_otherDirection) -> i64 {
     l_magnitude: i64 = p_magnitude;
     l_direction: i64 = p_direction;
     l_otherDirection: i64 = p_otherDirection;
@@ -114,7 +114,7 @@ fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(i64 v_this, i64 p
     }
     return 0;
 }
-fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_direction, i64 p_otherDirection) -> i64 {
+fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_direction, i64 p_otherDirection) -> i64 {
     l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     l_direction: i64 = p_direction;
     l_otherDirection: i64 = p_otherDirection;
@@ -132,7 +132,7 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(i64 
     }
     return 0;
 }
-fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(i64 v_this, i64 p_magnitude, i64 p_direction, i64 p_otherDirection) -> i64 {
+fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(i64 v_this, i64 p_magnitude, i64 p_direction, i64 p_otherDirection) -> i64 {
     l_magnitude: i64 = p_magnitude;
     l_direction: i64 = p_direction;
     l_otherDirection: i64 = p_otherDirection;
@@ -150,7 +150,7 @@ fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(i64 v_this, i64 p
     }
     return 0;
 }
-fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
@@ -164,7 +164,7 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(i64 v_this, i64 
     }
     return 0;
 }
-fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(i64 v_this, i64 p_magnitudeBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
@@ -178,7 +178,7 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(i64 v_this, i64 
     }
     return 0;
 }
-fn BasicVelocityProperties__m_setVelocity_3__pLOO(i64 v_this, i64 p_magnitude, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(i64 v_this, i64 p_magnitude, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_magnitude: i64 = p_magnitude;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
@@ -188,7 +188,7 @@ fn BasicVelocityProperties__m_setVelocity_3__pLOO(i64 v_this, i64 p_magnitude, i
     }
     return 0;
 }
-fn BasicVelocityProperties__m_addVelocity_3__pLOO(i64 v_this, i64 p_magnitude, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(i64 v_this, i64 p_magnitude, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_magnitude: i64 = p_magnitude;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;

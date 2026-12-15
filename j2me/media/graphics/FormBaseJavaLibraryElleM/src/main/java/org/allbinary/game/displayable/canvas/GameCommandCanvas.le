@@ -143,7 +143,7 @@ fn GameCommandCanvas__new_4(i64 p_cmdListener, i64 p_name, i64 p_backgroundBasic
     }
     return v_this;
 }
-fn GameCommandCanvas__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     while true {
         l_font: i64 = jm_getFont_0(l_graphics);
@@ -189,7 +189,7 @@ fn GameCommandCanvas__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i
     }
     return 0;
 }
-fn GameCommandCanvas__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), v_this);
     if jexc != 0 {
@@ -197,7 +197,7 @@ fn GameCommandCanvas__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
     }
     return 0;
 }
-fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO(i64 v_this, i64 p_displayChangeEvent) -> i64 {
+fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(i64 v_this, i64 p_displayChangeEvent) -> i64 {
     l_displayChangeEvent: i64 = p_displayChangeEvent;
     jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(v_this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(v_this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), v_this, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(v_this)));
     if jexc != 0 {
@@ -206,7 +206,7 @@ fn GameCommandCanvas__m_onDisplayChangeEvent_1__pO(i64 v_this, i64 p_displayChan
     GameCommandCanvas__uset_myFontProcessor(v_this, GameCommandCanvas__uget_updateMyFontProcessor(v_this));
     return 0;
 }
-fn GameCommandCanvas__m_initCommands_1__pO(i64 v_this, i64 p_cmdListener) -> i64 {
+fn GameCommandCanvas__m_initCommands_1__pO__xCommandListener(i64 v_this, i64 p_cmdListener) -> i64 {
     l_cmdListener: i64 = p_cmdListener;
     jm_removeAllCommands_0(v_this);
     if jexc != 0 {
@@ -463,7 +463,7 @@ fn GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(i64 v_this, i64 p_keyCode, i6
     }
     return 0;
 }
-fn GameCommandCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn GameCommandCanvas__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(v_this), l_graphics);
     if jexc != 0 {
@@ -479,7 +479,7 @@ fn GameCommandCanvas__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
     }
     return 0;
 }
-fn GameCommandCanvas__m_setMenuInputProcessor_1__pO(i64 v_this, i64 p_menuInputProcessor) -> i64 {
+fn GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(i64 v_this, i64 p_menuInputProcessor) -> i64 {
     l_menuInputProcessor: i64 = p_menuInputProcessor;
     GameCommandCanvas__uset_menuInputProcessor(v_this, l_menuInputProcessor);
     return 0;

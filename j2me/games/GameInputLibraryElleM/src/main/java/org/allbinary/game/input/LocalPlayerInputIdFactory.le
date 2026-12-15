@@ -60,12 +60,12 @@ fn LocalPlayerInputIdFactory__init_0(i64 v_this) -> i64 {
     LocalPlayerInputIdFactory__initFields(v_this);
     {
         l_index: i64 = ji(jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(v_this)) - 1);
-        v_jfirst_N67697: i64 = 1;
+        v_jfirst_N66741: i64 = 1;
         while true {
-            if v_jfirst_N67697 == 0 {
+            if v_jfirst_N66741 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N67697 = 0;
+            v_jfirst_N66741 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }
@@ -111,12 +111,12 @@ fn LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(i64 v_this, i64 p_devic
     } else {
         {
             l_index = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(v_this) - 1);
-            v_jfirst_N68032: i64 = 1;
+            v_jfirst_N67076: i64 = 1;
             while true {
-                if v_jfirst_N68032 == 0 {
+                if v_jfirst_N67076 == 0 {
                     l_index = ji(l_index - 1);
                 }
-                v_jfirst_N68032 = 0;
+                v_jfirst_N67076 = 0;
                 if jt(l_index >= 0) == 0 {
                     break;
                 }
@@ -160,12 +160,12 @@ fn LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(i64 v_this) -> i64 {
     l_total: i64 = 0;
     {
         l_index: i64 = ji(LocalPlayerInputIdFactory__uget_totalDevicesMapped(v_this) - 1);
-        v_jfirst_N68841: i64 = 1;
+        v_jfirst_N67885: i64 = 1;
         while true {
-            if v_jfirst_N68841 == 0 {
+            if v_jfirst_N67885 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N68841 = 0;
+            v_jfirst_N67885 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

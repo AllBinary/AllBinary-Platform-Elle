@@ -27,7 +27,7 @@ fn VectorBaseRotationAnimation__init_4(i64 v_this, i64 p_angleInfo, i64 p_curren
         return 0;
     }
     VectorBaseRotationAnimation__initFields(v_this);
-    jm_setPoints_1__hA(v_this, l_currentPoints);
+    jm_setPoints_1__hA__xintAAA(v_this, l_currentPoints);
     if jexc != 0 {
         return 0;
     }
@@ -77,14 +77,14 @@ fn VectorBaseRotationAnimation__m_previousFrame_0(i64 v_this) -> i64 {
 fn VectorBaseRotationAnimation__m_getSize_0(i64 v_this) -> i64 {
     return jr_alen(VectorBaseRotationAnimation__uget_currentPoints(v_this));
 }
-fn VectorBaseRotationAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }
 fn VectorBaseRotationAnimation__m_getSequence_0(i64 v_this) -> i64 {
     return PrimitiveIntUtil__s_getArrayInstance_0();
 }
-fn VectorBaseRotationAnimation__m_paintXY_3__pOII(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
+fn VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(i64 v_this, i64 p_graphics, i64 p_x, i64 p_y) -> i64 {
     l_graphics: i64 = p_graphics;
     l_x: i64 = p_x;
     l_y: i64 = p_y;
@@ -151,7 +151,7 @@ fn VectorBaseRotationAnimation__m_getPoints_1__pI(i64 v_this, i64 p_frame) -> i6
     l_frame: i64 = p_frame;
     return jr_aget(VectorBaseRotationAnimation__uget_currentPoints(v_this), l_frame);
 }
-fn VectorBaseRotationAnimation__m_setPoints_1__pA(i64 v_this, i64 p_currentPoints) -> i64 {
+fn VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(i64 v_this, i64 p_currentPoints) -> i64 {
     l_currentPoints: i64 = p_currentPoints;
     VectorBaseRotationAnimation__uset_currentPoints(v_this, l_currentPoints);
     VectorBaseRotationAnimation__uset_circularIndexUtil(v_this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(v_this))));
@@ -163,7 +163,7 @@ fn VectorBaseRotationAnimation__m_setPoints_1__pA(i64 v_this, i64 p_currentPoint
 fn VectorBaseRotationAnimation__m_getBasicColorP_0(i64 v_this) -> i64 {
     return RotationAnimation__m_getBasicColorP_0(v_this);
 }
-fn VectorBaseRotationAnimation__m_setBasicColorP_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
     RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(v_this, l_basicColor);
     if jexc != 0 {

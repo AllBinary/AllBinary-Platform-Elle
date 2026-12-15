@@ -36,7 +36,7 @@ fn LayerProcessor__new_1(i64 p_layerManager) -> i64 {
     }
     return v_this;
 }
-fn LayerProcessor__m_processAt_3__pOOI(i64 v_this, i64 p_allBinaryLayerManager, i64 p_layerInterface, i64 p_index) -> i64 {
+fn LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(i64 v_this, i64 p_allBinaryLayerManager, i64 p_layerInterface, i64 p_index) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_layerInterface: i64 = p_layerInterface;
     l_index: i64 = p_index;
@@ -46,7 +46,7 @@ fn LayerProcessor__m_processAt_3__pOOI(i64 v_this, i64 p_allBinaryLayerManager, 
     }
     return 0;
 }
-fn LayerProcessor__m_isProcessorLayer_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(v_this))));
     if jexc != 0 {
@@ -57,7 +57,7 @@ fn LayerProcessor__m_isProcessorLayer_1__pO(i64 v_this, i64 p_layerInterface) ->
 fn LayerProcessor__m_getLayerManager_0(i64 v_this) -> i64 {
     return LayerProcessor__uget_layerManager(v_this);
 }
-fn LayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_layerManager: i64 = jm_getLayerManager_0(v_this);
     if jexc != 0 {
@@ -69,12 +69,12 @@ fn LayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69940: i64 = 1;
+        v_jfirst_N71867: i64 = 1;
         while true {
-            if v_jfirst_N69940 == 0 {
+            if v_jfirst_N71867 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69940 = 0;
+            v_jfirst_N71867 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

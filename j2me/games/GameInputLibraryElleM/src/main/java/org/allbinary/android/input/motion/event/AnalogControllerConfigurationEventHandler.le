@@ -49,7 +49,7 @@ fn AnalogControllerConfigurationEventHandler__new_0() -> i64 {
     }
     return v_this;
 }
-fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO(i64 v_this, i64 p_analogControllerConfigurationEventListenerInterface) -> i64 {
+fn AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface(i64 v_this, i64 p_analogControllerConfigurationEventListenerInterface) -> i64 {
     l_analogControllerConfigurationEventListenerInterface: i64 = p_analogControllerConfigurationEventListenerInterface;
     if jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_analogControllerConfigurationEventListenerInterface))) {
         jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_analogControllerConfigurationEventListenerInterface);
@@ -70,7 +70,7 @@ fn AnalogControllerConfigurationEventHandler__m_removeAllListeners_0(i64 v_this)
     }
     return 0;
 }
-fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(i64 v_this, i64 p_eventListenerInterface) -> i64 {
+fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface(i64 v_this, i64 p_eventListenerInterface) -> i64 {
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(v_this), l_eventListenerInterface);
     if jexc != 0 {
@@ -82,13 +82,13 @@ fn AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(i64 v_this,
     }
     return 0;
 }
-fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     {
         l_index: i64 = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(v_this));
-        v_jfirst_N67668: i64 = 1;
+        v_jfirst_N67266: i64 = 1;
         while true {
-            v_jfirst_N67668 = 0;
+            v_jfirst_N67266 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -125,7 +125,7 @@ fn AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(i64 v_this, i64 
     }
     return 0;
 }
-fn AnalogControllerConfigurationEventHandler__m_process_2__pOO(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
+fn AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(i64 v_this, i64 p_eventObject, i64 p_eventListenerInterface) -> i64 {
     l_eventObject: i64 = p_eventObject;
     l_eventListenerInterface: i64 = p_eventListenerInterface;
     l_analogControllerConfigurationEventListenerInterface: i64 = l_eventListenerInterface;

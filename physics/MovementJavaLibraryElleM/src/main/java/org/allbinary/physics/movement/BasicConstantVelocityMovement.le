@@ -45,7 +45,7 @@ fn BasicConstantVelocityMovement__new_2(i64 p_basicDecimal, i64 p_velocityProper
     }
     return v_this;
 }
-fn BasicConstantVelocityMovement__m_init_3__pOII(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(i64 v_this, i64 p_speedBasicDecimal, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     l_angle: i64 = p_angle;
     l_otherAngle: i64 = p_otherAngle;
@@ -54,13 +54,13 @@ fn BasicConstantVelocityMovement__m_init_3__pOII(i64 v_this, i64 p_speedBasicDec
     if jexc != 0 {
         return 0;
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(BasicConstantVelocityMovement__uget_velocityProperties(v_this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(BasicConstantVelocityMovement__uget_velocityProperties(v_this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
     if jexc != 0 {
         return 0;
     }
     return 0;
 }
-fn BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(i64 v_this, i64 p_layer, i64 p_radius, i64 p_angle, i64 p_otherAngle) -> i64 {
+fn BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(i64 v_this, i64 p_layer, i64 p_radius, i64 p_angle, i64 p_otherAngle) -> i64 {
     l_layer: i64 = p_layer;
     l_radius: i64 = p_radius;
     l_angle: i64 = p_angle;
@@ -87,7 +87,7 @@ fn BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(i64 v_this, i64 p
     }
     return 0;
 }
-fn BasicConstantVelocityMovement__m_process_1__pO(i64 v_this, i64 p_layer) -> i64 {
+fn BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(i64 v_this, i64 p_layer) -> i64 {
     l_layer: i64 = p_layer;
     jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(v_this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(v_this))), jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(v_this))));
     if jexc != 0 {
@@ -108,12 +108,12 @@ fn BasicConstantVelocityMovement__m_stop_0(i64 v_this) -> i64 {
 fn BasicConstantVelocityMovement__m_getVelocityProperties_0(i64 v_this) -> i64 {
     return BasicConstantVelocityMovement__uget_velocityProperties(v_this);
 }
-fn BasicConstantVelocityMovement__m_setVelocityProperties_1__pO(i64 v_this, i64 p_velocityProperties) -> i64 {
+fn BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(i64 v_this, i64 p_velocityProperties) -> i64 {
     l_velocityProperties: i64 = p_velocityProperties;
     BasicConstantVelocityMovement__uset_velocityProperties(v_this, l_velocityProperties);
     return 0;
 }
-fn BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(i64 v_this, i64 p_speedBasicDecimal) -> i64 {
+fn BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(i64 v_this, i64 p_speedBasicDecimal) -> i64 {
     l_speedBasicDecimal: i64 = p_speedBasicDecimal;
     BasicConstantVelocityMovement__uset_speedBasicDecimal(v_this, l_speedBasicDecimal);
     return 0;

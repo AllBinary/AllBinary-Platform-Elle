@@ -82,14 +82,14 @@ fn IndexedAnimation__m_isLastFrame_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn IndexedAnimation__m_setSequence_1__pA(i64 v_this, i64 p_sequence) -> i64 {
+fn IndexedAnimation__m_setSequence_1__pA__xintA(i64 v_this, i64 p_sequence) -> i64 {
     l_sequence: i64 = p_sequence;
     return 0;
 }
 fn IndexedAnimation__m_getSequence_0(i64 v_this) -> i64 {
     return PrimitiveIntUtil__s_getArrayInstance_0();
 }
-fn IndexedAnimation__m_setState_1__pO(i64 v_this, i64 p_indexedAnimation) -> i64 {
+fn IndexedAnimation__m_setState_1__pO__xIndexedAnimation(i64 v_this, i64 p_indexedAnimation) -> i64 {
     l_indexedAnimation: i64 = p_indexedAnimation;
     jm_setFrame_1__hI(v_this, jm_getFrame_0(l_indexedAnimation));
     if jexc != 0 {

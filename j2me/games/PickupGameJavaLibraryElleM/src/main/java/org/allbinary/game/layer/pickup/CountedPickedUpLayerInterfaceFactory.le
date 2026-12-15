@@ -56,7 +56,7 @@ fn CountedPickedUpLayerInterfaceFactory__new_3(i64 p_pickeUpLayerType, i64 p_ico
     }
     return v_this;
 }
-fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(i64 v_this, i64 p_hashtable, i64 p_x, i64 p_y, i64 p_z) -> i64 {
+fn CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(i64 v_this, i64 p_hashtable, i64 p_x, i64 p_y, i64 p_z) -> i64 {
     l_hashtable: i64 = p_hashtable;
     l_x: i64 = p_x;
     l_y: i64 = p_y;

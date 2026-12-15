@@ -32,7 +32,7 @@ fn FormPaintable__new_1(i64 p_form) -> i64 {
     }
     return v_this;
 }
-fn FormPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn FormPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_paint_1__hO__xGraphics(FormPaintable__uget_form(v_this), l_graphics);
     if jexc != 0 {

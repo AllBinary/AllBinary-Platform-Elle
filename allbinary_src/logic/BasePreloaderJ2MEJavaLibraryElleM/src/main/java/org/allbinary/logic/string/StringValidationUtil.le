@@ -65,12 +65,12 @@ fn StringValidationUtil__m_isNumber_1__pS(i64 v_this, i64 p_value) -> i64 {
     l_numberOfDecimalPoints: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N66526: i64 = 1;
+        v_jfirst_N66237: i64 = 1;
         while true {
-            if v_jfirst_N66526 == 0 {
+            if v_jfirst_N66237 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N66526 = 0;
+            v_jfirst_N66237 = 0;
             if jt(l_index < jm_length_0(l_value)) == 0 {
                 break;
             }

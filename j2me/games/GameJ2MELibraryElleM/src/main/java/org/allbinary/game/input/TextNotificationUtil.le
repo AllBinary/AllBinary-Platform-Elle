@@ -58,7 +58,7 @@ fn TextNotificationUtil__s_getInstance_0() -> i64 {
 }
 fn TextNotificationUtil__m_fireError_1__pS(i64 v_this, i64 p_message) -> i64 {
     l_message: i64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }
@@ -70,7 +70,7 @@ fn TextNotificationUtil__m_fireError_1__pS(i64 v_this, i64 p_message) -> i64 {
 }
 fn TextNotificationUtil__m_fireNew_1__pS(i64 v_this, i64 p_message) -> i64 {
     l_message: i64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }
@@ -82,7 +82,7 @@ fn TextNotificationUtil__m_fireNew_1__pS(i64 v_this, i64 p_message) -> i64 {
 }
 fn TextNotificationUtil__m_fireSuccess_1__pS(i64 v_this, i64 p_message) -> i64 {
     l_message: i64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }

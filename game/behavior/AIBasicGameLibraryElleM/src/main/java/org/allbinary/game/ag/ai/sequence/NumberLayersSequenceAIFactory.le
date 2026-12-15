@@ -28,7 +28,7 @@ fn NumberLayersSequenceAIFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(i64 v_this, i64 p_numberOfEnemiesLeft, i64 p_artificialIntelligenceInterface, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
+fn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(i64 v_this, i64 p_numberOfEnemiesLeft, i64 p_artificialIntelligenceInterface, i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
     l_numberOfEnemiesLeft: i64 = p_numberOfEnemiesLeft;
     l_artificialIntelligenceInterface: i64 = p_artificialIntelligenceInterface;
     l_ownerLayerInterface: i64 = p_ownerLayerInterface;

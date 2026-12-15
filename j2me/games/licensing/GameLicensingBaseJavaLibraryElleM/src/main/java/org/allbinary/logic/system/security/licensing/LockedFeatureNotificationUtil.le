@@ -49,7 +49,7 @@ fn LockedFeatureNotificationUtil__s_getInstance_0() -> i64 {
     return LockedFeatureNotificationUtil__sget_instance();
 }
 fn LockedFeatureNotificationUtil__m_fire_0(i64 v_this) -> i64 {
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }
@@ -59,9 +59,9 @@ fn LockedFeatureNotificationUtil__m_fire_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO(i64 v_this, i64 p_basicColor) -> i64 {
+fn LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(i64 v_this, i64 p_basicColor) -> i64 {
     l_basicColor: i64 = p_basicColor;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if jexc != 0 {
         return 0;
     }

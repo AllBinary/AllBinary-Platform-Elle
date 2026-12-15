@@ -39,7 +39,7 @@ fn NullRecordComparator__new_0() -> i64 {
     }
     return v_this;
 }
-fn NullRecordComparator__m_compare_2__pAA(i64 v_this, i64 p_rec1, i64 p_rec2) -> i64 {
+fn NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(i64 v_this, i64 p_rec1, i64 p_rec2) -> i64 {
     l_rec1: i64 = p_rec1;
     l_rec2: i64 = p_rec2;
     return 0;

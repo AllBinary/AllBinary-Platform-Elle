@@ -35,7 +35,7 @@ fn ColorFillPaintable__new_1(i64 p_basicColor) -> i64 {
     }
     return v_this;
 }
-fn ColorFillPaintable__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn ColorFillPaintable__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(v_this));
     if jexc != 0 {

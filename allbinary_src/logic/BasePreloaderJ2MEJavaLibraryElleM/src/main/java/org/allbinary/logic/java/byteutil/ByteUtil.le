@@ -44,7 +44,7 @@ fn ByteUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn ByteUtil__m_xor_2__pAI(i64 v_this, i64 p_array, i64 p_mask) -> i64 {
+fn ByteUtil__m_xor_2__pAI__xbyteA_byte(i64 v_this, i64 p_array, i64 p_mask) -> i64 {
     l_array: i64 = p_array;
     l_mask: i64 = p_mask;
     l_bytes: i64 = jr_newArray(jr_alen(l_array));
@@ -70,7 +70,7 @@ fn ByteUtil__m_xor_2__pAI(i64 v_this, i64 p_array, i64 p_mask) -> i64 {
     }
     return l_bytes;
 }
-fn ByteUtil__m_not_1__pA(i64 v_this, i64 p_array) -> i64 {
+fn ByteUtil__m_not_1__pA__xbyteA(i64 v_this, i64 p_array) -> i64 {
     l_array: i64 = p_array;
     l_bytes: i64 = jr_newArray(jr_alen(l_array));
     if jexc != 0 {
@@ -90,7 +90,7 @@ fn ByteUtil__m_not_1__pA(i64 v_this, i64 p_array) -> i64 {
     }
     return l_bytes;
 }
-fn ByteUtil__m_xorByte_2__pAI(i64 v_this, i64 p_array, i64 p_index) -> i64 {
+fn ByteUtil__m_xorByte_2__pAI__xbyteA_int(i64 v_this, i64 p_array, i64 p_index) -> i64 {
     l_array: i64 = p_array;
     l_index: i64 = p_index;
     l_mask: i64 = 0;
@@ -118,9 +118,9 @@ fn ByteUtil__m_xorByte_2__pAI(i64 v_this, i64 p_array, i64 p_index) -> i64 {
     if jt(l_index == 7) {
         l_mask = jr_i8((-127));
     }
-    return jm_xor_2__hAI(v_this, l_array, l_mask);
+    return jm_xor_2__hAI__xbyteA_byte(v_this, l_array, l_mask);
 }
-fn ByteUtil__m_compare_2__pAA(i64 v_this, i64 p_newByteArray, i64 p_oldByteArray) -> i64 {
+fn ByteUtil__m_compare_2__pAA__xbyteA_byteA(i64 v_this, i64 p_newByteArray, i64 p_oldByteArray) -> i64 {
     l_newByteArray: i64 = p_newByteArray;
     l_oldByteArray: i64 = p_oldByteArray;
     if jt(jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)) {
@@ -149,7 +149,7 @@ fn ByteUtil__m_compare_2__pAA(i64 v_this, i64 p_newByteArray, i64 p_oldByteArray
     }
     return 1;
 }
-fn ByteUtil__m_compareWithStats_4__pAIAA(i64 v_this, i64 p_newByteArray, i64 p_newSize, i64 p_oldByteArray, i64 p_stats) -> i64 {
+fn ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(i64 v_this, i64 p_newByteArray, i64 p_newSize, i64 p_oldByteArray, i64 p_stats) -> i64 {
     l_newByteArray: i64 = p_newByteArray;
     l_newSize: i64 = p_newSize;
     l_oldByteArray: i64 = p_oldByteArray;

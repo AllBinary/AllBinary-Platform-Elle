@@ -86,7 +86,7 @@ fn MultipleScrollSelectionHorizontalForm__new_6(i64 p_title, i64 p_items, i64 p_
     }
     return v_this;
 }
-fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(v_this));
     if jexc != 0 {
@@ -98,7 +98,7 @@ fn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(i64 v_this, i64 p_gra
     }
     return 0;
 }
-fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(i64 v_this, i64 p_rectangle, i64 p_formType) -> i64 {
     l_rectangle: i64 = p_rectangle;
     l_formType: i64 = p_formType;
     ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(v_this, l_rectangle, l_formType);
@@ -128,7 +128,7 @@ fn MultipleScrollSelectionHorizontalForm__m_init_2__pOO(i64 v_this, i64 p_rectan
     }
     return 0;
 }
-fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     l_font: i64 = jm_getFont_0(l_graphics);
     if jexc != 0 {
@@ -144,7 +144,7 @@ fn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(i64 v_this, 
     }
     return 0;
 }
-fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -161,7 +161,7 @@ fn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(i64 v_this
     l_dx = l_dx2;
     return l_dx;
 }
-fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(i64 v_this, i64 p_graphics, i64 p_index, i64 p_item, i64 p_dx, i64 p_dy) -> i64 {
     l_graphics: i64 = p_graphics;
     l_index: i64 = p_index;
     l_item: i64 = p_item;
@@ -180,7 +180,7 @@ fn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(i64 v_this, 
 fn MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(i64 v_this) -> i64 {
     return jm_getSelectedIndex_0(v_this);
 }
-fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     while true {
         jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(v_this), l_graphics);
@@ -208,12 +208,12 @@ fn MultipleScrollSelectionHorizontalForm__m_paint_1__pO(i64 v_this, i64 p_graphi
         l_item: i64 = 0;
         {
             l_index: i64 = l_start;
-            v_jfirst_N77557: i64 = 1;
+            v_jfirst_N79549: i64 = 1;
             while true {
-                if v_jfirst_N77557 == 0 {
+                if v_jfirst_N79549 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N77557 = 0;
+                v_jfirst_N79549 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }

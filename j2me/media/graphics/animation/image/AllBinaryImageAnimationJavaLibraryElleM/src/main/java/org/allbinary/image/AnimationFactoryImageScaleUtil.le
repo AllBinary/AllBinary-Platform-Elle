@@ -48,7 +48,7 @@ fn AnimationFactoryImageScaleUtil__s_getInstance_0() -> i64 {
     AnimationFactoryImageScaleUtil__clinit();
     return AnimationFactoryImageScaleUtil__sget_instance();
 }
-fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(i64 v_this, i64 p_image, i64 p_width, i64 p_height, i64 p_scaleWidth, i64 p_scaleHeight) -> i64 {
+fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(i64 v_this, i64 p_image, i64 p_width, i64 p_height, i64 p_scaleWidth, i64 p_scaleHeight) -> i64 {
     l_image: i64 = p_image;
     l_width: i64 = p_width;
     l_height: i64 = p_height;
@@ -73,7 +73,7 @@ fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(i64 v_this, i64 p_ima
     }
     return l_scaledImage;
 }
-fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(i64 v_this, i64 p_baseImageAnimationFactory) -> i64 {
+fn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(i64 v_this, i64 p_baseImageAnimationFactory) -> i64 {
     l_baseImageAnimationFactory: i64 = p_baseImageAnimationFactory;
     l_scaleProperties: i64 = jm_getScalePropertiesP_0(l_baseImageAnimationFactory);
     if jexc != 0 {

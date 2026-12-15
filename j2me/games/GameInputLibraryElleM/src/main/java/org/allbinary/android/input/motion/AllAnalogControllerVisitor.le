@@ -28,7 +28,7 @@ fn AllAnalogControllerVisitor__new_0() -> i64 {
     }
     return v_this;
 }
-fn AllAnalogControllerVisitor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
+fn AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(i64 v_this, i64 p_allbinaryLayerManager, i64 p_analogLocationInputProcessor) -> i64 {
     l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
     l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
     l_analogLocationInputList: i64 = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0());
@@ -38,12 +38,12 @@ fn AllAnalogControllerVisitor__m_process_2__pOO(i64 v_this, i64 p_allbinaryLayer
     l_analogLocationInput: i64 = 0;
     {
         l_index: i64 = ji(jm_size_0(l_analogLocationInputList) - 1);
-        v_jfirst_N68345: i64 = 1;
+        v_jfirst_N67777: i64 = 1;
         while true {
-            if v_jfirst_N68345 == 0 {
+            if v_jfirst_N67777 == 0 {
                 l_index = ji(l_index - 1);
             }
-            v_jfirst_N68345 = 0;
+            v_jfirst_N67777 = 0;
             if jt(l_index >= 0) == 0 {
                 break;
             }

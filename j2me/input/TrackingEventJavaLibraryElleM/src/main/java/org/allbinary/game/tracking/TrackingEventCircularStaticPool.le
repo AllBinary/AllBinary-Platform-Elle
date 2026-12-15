@@ -55,7 +55,7 @@ fn TrackingEventCircularStaticPool__m_init_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO(i64 v_this, i64 p_layerInterface) -> i64 {
+fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(i64 v_this, i64 p_layerInterface) -> i64 {
     l_layerInterface: i64 = p_layerInterface;
     l_trackingEvent: i64 = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(v_this));
     if jexc != 0 {

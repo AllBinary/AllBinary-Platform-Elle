@@ -92,7 +92,7 @@ fn ImageUtil__m_create_2__pII(i64 v_this, i64 p_width, i64 p_height) -> i64 {
     }
     return SwtGraphicsImage__new_3(l_display, l_width, l_height);
 }
-fn ImageUtil__m_createBufferedImage_3__pAIZ(i64 v_this, i64 p_bufferedImageArray, i64 p_percent, i64 p_scale) -> i64 {
+fn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(i64 v_this, i64 p_bufferedImageArray, i64 p_percent, i64 p_scale) -> i64 {
     l_bufferedImageArray: i64 = p_bufferedImageArray;
     l_percent: i64 = p_percent;
     l_scale: i64 = p_scale;
@@ -105,12 +105,12 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ(i64 v_this, i64 p_bufferedImageArray
     l_imageData: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N96644: i64 = 1;
+        v_jfirst_N91879: i64 = 1;
         while true {
-            if v_jfirst_N96644 == 0 {
+            if v_jfirst_N91879 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N96644 = 0;
+            v_jfirst_N91879 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -135,7 +135,7 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ(i64 v_this, i64 p_bufferedImageArray
     }
     return l_scaledBufferedImageArray;
 }
-fn ImageUtil__m_createBufferedImage2_3__pADZ(i64 v_this, i64 p_bufferedImageArray, i64 p_percent, i64 p_scale) -> i64 {
+fn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(i64 v_this, i64 p_bufferedImageArray, i64 p_percent, i64 p_scale) -> i64 {
     l_bufferedImageArray: i64 = p_bufferedImageArray;
     l_percent: i64 = p_percent;
     l_scale: i64 = p_scale;
@@ -148,12 +148,12 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ(i64 v_this, i64 p_bufferedImageArra
     l_imageData: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N97319: i64 = 1;
+        v_jfirst_N92554: i64 = 1;
         while true {
-            if v_jfirst_N97319 == 0 {
+            if v_jfirst_N92554 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N97319 = 0;
+            v_jfirst_N92554 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -178,7 +178,7 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ(i64 v_this, i64 p_bufferedImageArra
     }
     return l_scaledBufferedImageArray;
 }
-fn ImageUtil__m_createBufferedImage3_4__pAIIZ(i64 v_this, i64 p_bufferedImageArray, i64 p_width, i64 p_height, i64 p_scale) -> i64 {
+fn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(i64 v_this, i64 p_bufferedImageArray, i64 p_width, i64 p_height, i64 p_scale) -> i64 {
     l_bufferedImageArray: i64 = p_bufferedImageArray;
     l_width: i64 = p_width;
     l_height: i64 = p_height;
@@ -190,12 +190,12 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ(i64 v_this, i64 p_bufferedImageArr
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N97922: i64 = 1;
+        v_jfirst_N93157: i64 = 1;
         while true {
-            if v_jfirst_N97922 == 0 {
+            if v_jfirst_N93157 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N97922 = 0;
+            v_jfirst_N93157 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -210,20 +210,20 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ(i64 v_this, i64 p_bufferedImageArr
     }
     return l_scaledBufferedImageArray;
 }
-fn ImageUtil__m_createBufferedImage4_3__pOII(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight) -> i64 {
+fn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newWidth: i64 = p_newWidth;
     l_newHeight: i64 = p_newHeight;
     return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(v_this, l_bufferedImage, l_newWidth, l_newHeight, 1);
 }
-fn ImageUtil__m_createBufferedImage5_4__pOIIZ(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight, i64 p_scale) -> i64 {
+fn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight, i64 p_scale) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newWidth: i64 = p_newWidth;
     l_newHeight: i64 = p_newHeight;
     l_scale: i64 = p_scale;
     return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(v_this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
 }
-fn ImageUtil__m_createBufferedImage6_5__pOIIZZ(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight, i64 p_scale, i64 p_allowTranslate) -> i64 {
+fn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(i64 v_this, i64 p_bufferedImage, i64 p_newWidth, i64 p_newHeight, i64 p_scale, i64 p_allowTranslate) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_newWidth: i64 = p_newWidth;
     l_newHeight: i64 = p_newHeight;
@@ -301,7 +301,7 @@ fn ImageUtil__m_createBufferedImage6_5__pOIIZZ(i64 v_this, i64 p_bufferedImage, 
     }
     return l_newBufferedImage;
 }
-fn ImageUtil__m_drawTransformedImage_6__pOOIIII(i64 v_this, i64 p_image, i64 p_parent, i64 p_dx, i64 p_dy, i64 p_width, i64 p_height) -> i64 {
+fn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(i64 v_this, i64 p_image, i64 p_parent, i64 p_dx, i64 p_dy, i64 p_width, i64 p_height) -> i64 {
     l_image: i64 = p_image;
     l_parent: i64 = p_parent;
     l_dx: i64 = p_dx;
@@ -318,7 +318,7 @@ fn ImageUtil__m_drawTransformedImage_6__pOOIIII(i64 v_this, i64 p_image, i64 p_p
     }
     return l_imageCanvas;
 }
-fn ImageUtil__m_toString_1__pO(i64 v_this, i64 p_bufferedImage) -> i64 {
+fn ImageUtil__m_toString_1__pO__xSwtGraphicsImage(i64 v_this, i64 p_bufferedImage) -> i64 {
     l_bufferedImage: i64 = p_bufferedImage;
     l_commonLabels: i64 = CommonLabels__s_getInstance_0();
     if jexc != 0 {
@@ -389,7 +389,7 @@ fn ImageUtil_1__new_6(i64 p_jouter, i64 p_c_dx, i64 p_c_dy, i64 p_c_image, i64 p
     }
     return v_this;
 }
-fn ImageUtil_1__m_paintControl_1__pO(i64 v_this, i64 p_event) -> i64 {
+fn ImageUtil_1__m_paintControl_1__pO__xPaintEvent(i64 v_this, i64 p_event) -> i64 {
     l_event: i64 = p_event;
     l_gc: i64 = jgetf_gc(l_event);
     l_affineTransform: i64 = Transform__new_1(jm_getDevice_0(l_gc));

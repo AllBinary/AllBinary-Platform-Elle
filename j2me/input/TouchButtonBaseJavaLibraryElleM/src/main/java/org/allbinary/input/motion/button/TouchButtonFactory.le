@@ -69,7 +69,7 @@ fn TouchButtonFactory__m_defaultList_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn TouchButtonFactory__m_toggle_2__pZO(i64 v_this, i64 p_save, i64 p_list) -> i64 {
+fn TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(i64 v_this, i64 p_save, i64 p_list) -> i64 {
     l_save: i64 = p_save;
     l_list: i64 = p_list;
     if jt(l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) {
@@ -92,7 +92,7 @@ fn TouchButtonFactory__m_toggle_2__pZO(i64 v_this, i64 p_save, i64 p_list) -> i6
     }
     return 0;
 }
-fn TouchButtonFactory__m_setList_1__pO(i64 v_this, i64 p_list) -> i64 {
+fn TouchButtonFactory__m_setList_1__pO__xBasicArrayList(i64 v_this, i64 p_list) -> i64 {
     l_list: i64 = p_list;
     if jt(l_list == 0) {
         jthrow(Exception__new_1(jr_str(jr_lit("Null List"))));

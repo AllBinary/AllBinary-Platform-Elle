@@ -74,7 +74,7 @@ fn CommandFormInputProcessor__new_4(i64 p_gameKeyEventList, i64 p_playerInputId,
 fn CommandFormInputProcessor__m_processInput_1__pI(i64 v_this, i64 p_key) -> i64 {
     l_key: i64 = p_key;
     if jt(jt(jt(jt(l_key == Canvas__sget_LEFT()) || jt(l_key == Canvas__sget_RIGHT())) || jt(l_key == Canvas__sget_UP())) || jt(l_key == Canvas__sget_DOWN())) {
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if jexc != 0 {
             return 0;
         }
@@ -84,7 +84,7 @@ fn CommandFormInputProcessor__m_processInput_1__pI(i64 v_this, i64 p_key) -> i64
         }
         return 1;
     } else if jt(l_key == Canvas__sget_FIRE()) {
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if jexc != 0 {
             return 0;
         }
@@ -146,12 +146,12 @@ fn CommandFormInputProcessor__m_processInputList_0(i64 v_this) -> i64 {
         l_gameKeyEvent: i64 = 0;
         {
             l_index: i64 = 0;
-            v_jfirst_N83635: i64 = 1;
+            v_jfirst_N89174: i64 = 1;
             while true {
-                if v_jfirst_N83635 == 0 {
+                if v_jfirst_N89174 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N83635 = 0;
+                v_jfirst_N89174 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -178,9 +178,17 @@ fn CommandFormInputProcessor__m_processInputList_0(i64 v_this) -> i64 {
             break;
         }
         if jt(jt(l_size > 0) || jt(l_motionInputsIndex >= 0)) {
-            return 1;
+            v_jreturn_N89512: i64 = 1;
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N89512;
         } else {
-            return (-1);
+            v_jreturn_N89492: i64 = (-1);
+            if jexc != 0 {
+                break;
+            }
+            return v_jreturn_N89492;
         }
         break;
     }
@@ -219,7 +227,7 @@ fn CommandFormInputProcessor__m_processMotionInputs_0(i64 v_this) -> i64 {
     }
     return l_lastIndex;
 }
-fn CommandFormInputProcessor__m_processMotionInput_1__pO(i64 v_this, i64 p_motionGestureEvent) -> i64 {
+fn CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(i64 v_this, i64 p_motionGestureEvent) -> i64 {
     l_motionGestureEvent: i64 = p_motionGestureEvent;
     l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
     if jexc != 0 {
@@ -240,7 +248,7 @@ fn CommandFormInputProcessor__m_processMotionInput_1__pO(i64 v_this, i64 p_motio
                 return 0;
             }
             if jt(l_index != (-1)) {
-                jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+                jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                 if jexc != 0 {
                     return 0;
                 }

@@ -60,7 +60,7 @@ fn ExceptionUtil__new_0() -> i64 {
     }
     return v_this;
 }
-fn ExceptionUtil__m_getStackTrace_1__pO(i64 v_this, i64 p_e) -> i64 {
+fn ExceptionUtil__m_getStackTrace_1__pO__xThrowable(i64 v_this, i64 p_e) -> i64 {
     l_e: i64 = p_e;
     if jt(l_e != 0) {
         l_byteArrayOutputStream: i64 = ByteArrayOutputStream__new_0();

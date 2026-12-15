@@ -39,7 +39,7 @@ fn PlatformBitmapBaseFactory__new_0() -> i64 {
     }
     return v_this;
 }
-fn PlatformBitmapBaseFactory__m_createBitmap_1__pO(i64 v_this, i64 p_image) -> i64 {
+fn PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(i64 v_this, i64 p_image) -> i64 {
     l_image: i64 = p_image;
     return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE();
 }

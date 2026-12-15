@@ -35,7 +35,7 @@ fn LifeLayerCircularStaticPool__new_2(i64 p_allbinaryLayerFactoryInterface, i64 
     }
     return v_this;
 }
-fn LifeLayerCircularStaticPool__m_visit_1__pO(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
+fn LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(i64 v_this, i64 p_sourceLayerInterface) -> i64 {
     l_sourceLayerInterface: i64 = p_sourceLayerInterface;
     l_lifeLayer: i64 = jm_getNextInstance_0(v_this);
     if jexc != 0 {

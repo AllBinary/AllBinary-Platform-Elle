@@ -52,7 +52,7 @@ fn DestroyedLayerProcessor__s_getInstance_0() -> i64 {
     DestroyedLayerProcessor__clinit();
     return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
 }
-fn DestroyedLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_list: i64 = jm_getList_0(v_this);
     if jexc != 0 {
@@ -74,12 +74,12 @@ fn DestroyedLayerProcessor__m_process_1__pO(i64 v_this, i64 p_allBinaryLayerMana
     l_layerInterface: i64 = 0;
     {
         l_index: i64 = 0;
-        v_jfirst_N74061: i64 = 1;
+        v_jfirst_N75432: i64 = 1;
         while true {
-            if v_jfirst_N74061 == 0 {
+            if v_jfirst_N75432 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N74061 = 0;
+            v_jfirst_N75432 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

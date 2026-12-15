@@ -56,7 +56,7 @@ fn CombatGameCanvas__m_CombatGameCanvas_init_0(i64 v_this) -> i64 {
     }
     return 0;
 }
-fn CombatGameCanvas__m_initApp_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     jm_CombatGameCanvas_init_0(v_this);
     if jexc != 0 {
@@ -118,9 +118,9 @@ fn CombatGameCanvas__m_processPlayingGame_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-        v_jfirst_N84503: i64 = 1;
+        v_jfirst_N90463: i64 = 1;
         while true {
-            v_jfirst_N84503 = 0;
+            v_jfirst_N90463 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }
@@ -142,9 +142,9 @@ fn CombatGameCanvas__m_cleanupGame_0(i64 v_this) -> i64 {
     }
     {
         l_index: i64 = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-        v_jfirst_N84698: i64 = 1;
+        v_jfirst_N90658: i64 = 1;
         while true {
-            v_jfirst_N84698 = 0;
+            v_jfirst_N90658 = 0;
             if jt(jr_predec(&l_index) >= 0) == 0 {
                 break;
             }

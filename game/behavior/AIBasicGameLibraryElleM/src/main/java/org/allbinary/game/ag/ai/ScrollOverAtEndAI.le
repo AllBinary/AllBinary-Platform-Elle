@@ -31,7 +31,7 @@ fn ScrollOverAtEndAI__new_2(i64 p_ownerLayerInterface, i64 p_gameInput) -> i64 {
     }
     return v_this;
 }
-fn ScrollOverAtEndAI__m_processAI_1__pO(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
+fn ScrollOverAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(i64 v_this, i64 p_allBinaryLayerManager) -> i64 {
     l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
     l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(v_this);
     if jexc != 0 {

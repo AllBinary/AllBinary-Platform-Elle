@@ -28,15 +28,15 @@ fn LayerManagerEventListener__new_0() -> i64 {
     }
     return v_this;
 }
-fn LayerManagerEventListener__m_onEvent_1__pO(i64 v_this, i64 p_eventObject) -> i64 {
+fn LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(i64 v_this, i64 p_eventObject) -> i64 {
     l_eventObject: i64 = p_eventObject;
     return 0;
 }
-fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(i64 v_this, i64 p_layerManagerEvent) -> i64 {
+fn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(i64 v_this, i64 p_layerManagerEvent) -> i64 {
     l_layerManagerEvent: i64 = p_layerManagerEvent;
     return 0;
 }
-fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(i64 v_this, i64 p_layerManagerEvent) -> i64 {
+fn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(i64 v_this, i64 p_layerManagerEvent) -> i64 {
     l_layerManagerEvent: i64 = p_layerManagerEvent;
     return 0;
 }

@@ -56,7 +56,7 @@ fn BasicPersitance__new_1(i64 p_recordId) -> i64 {
     }
     return v_this;
 }
-fn BasicPersitance__m_deleteRecoreStore_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(v_this, l_abeClientInformation));
     if jexc != 0 {
@@ -64,7 +64,7 @@ fn BasicPersitance__m_deleteRecoreStore_1__pO(i64 v_this, i64 p_abeClientInforma
     }
     return 0;
 }
-fn BasicPersitance__m_deleteAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_size: i64 = jm_size_0(BasicPersitance__uget_idList(v_this));
     if jexc != 0 {
@@ -72,12 +72,12 @@ fn BasicPersitance__m_deleteAll_1__pO(i64 v_this, i64 p_abeClientInformation) ->
     }
     {
         l_index: i64 = 0;
-        v_jfirst_N69509: i64 = 1;
+        v_jfirst_N68060: i64 = 1;
         while true {
-            if v_jfirst_N69509 == 0 {
+            if v_jfirst_N68060 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N69509 = 0;
+            v_jfirst_N68060 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }
@@ -85,7 +85,7 @@ fn BasicPersitance__m_deleteAll_1__pO(i64 v_this, i64 p_abeClientInformation) ->
             if jexc != 0 {
                 break;
             }
-            jm_delete_2__hOI__xAbeClientInformationInterface_int(v_this, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOU(v_this, l_abeClientInformation, jm_intValue_0(l_integer));
             if jexc != 0 {
                 break;
             }
@@ -100,7 +100,7 @@ fn BasicPersitance__m_deleteAll_1__pO(i64 v_this, i64 p_abeClientInformation) ->
     }
     return 0;
 }
-fn BasicPersitance__m_delete_2__pOI(i64 v_this, i64 p_abeClientInformation, i64 p_deleteId) -> i64 {
+fn BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(i64 v_this, i64 p_abeClientInformation, i64 p_deleteId) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_deleteId: i64 = p_deleteId;
     l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -128,7 +128,7 @@ fn BasicPersitance__m_delete_2__pOI(i64 v_this, i64 p_abeClientInformation, i64 
         }
     }
     {
-        v_jsave_N69820: i64 = jexc;
+        v_jsave_N68371: i64 = jexc;
         jexc = 0;
         if jt(l_recordStore != 0) {
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(v_this)), v_this, jgetf_delete(BasicPersitance__uget_commonStrings(v_this)));
@@ -141,7 +141,7 @@ fn BasicPersitance__m_delete_2__pOI(i64 v_this, i64 p_abeClientInformation, i64 
             }
         }
         if jexc == 0 {
-            jexc = v_jsave_N69820;
+            jexc = v_jsave_N68371;
         }
     }
     if jexc != 0 {
@@ -149,7 +149,7 @@ fn BasicPersitance__m_delete_2__pOI(i64 v_this, i64 p_abeClientInformation, i64 
     }
     return 0;
 }
-fn BasicPersitance__m_getRecordId_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(v_this), l_abeClientInformation, BasicPersitance__uget_recordId(v_this));
 }

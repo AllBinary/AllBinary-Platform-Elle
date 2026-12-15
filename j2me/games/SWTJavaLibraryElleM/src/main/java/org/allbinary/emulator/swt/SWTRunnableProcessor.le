@@ -44,7 +44,7 @@ fn SWTRunnableProcessor__new_0() -> i64 {
     }
     return v_this;
 }
-fn SWTRunnableProcessor__m_process_1__pO(i64 v_this, i64 p_display) -> i64 {
+fn SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(i64 v_this, i64 p_display) -> i64 {
     l_display: i64 = p_display;
     jm_run_0(SWTRunnableProcessor__uget_runnable(v_this));
     if jexc != 0 {

@@ -115,7 +115,7 @@ fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(i64 v_this, i
     CollidableDestroyableDamageableLayer__uset_initZ(v_this, l_z);
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_paint_1__pO(i64 v_this, i64 p_graphics) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(i64 v_this, i64 p_graphics) -> i64 {
     l_graphics: i64 = p_graphics;
     CollidableCompositeLayer__m_paint_1__hO__xGraphics(v_this, l_graphics);
     if jexc != 0 {
@@ -150,12 +150,12 @@ fn CollidableDestroyableDamageableLayer__m_isDestroyed_0(i64 v_this) -> i64 {
 fn CollidableDestroyableDamageableLayer__m_getGroupInterface_0(i64 v_this) -> i64 {
     return CollidableDestroyableDamageableLayer__uget_groupInterface(v_this);
 }
-fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(i64 v_this, i64 p_teamInterface) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(i64 v_this, i64 p_teamInterface) -> i64 {
     l_teamInterface: i64 = p_teamInterface;
     CollidableDestroyableDamageableLayer__uset_groupInterface(v_this, l_teamInterface);
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(i64 v_this, i64 p_allBinaryGameLayerManager) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(i64 v_this, i64 p_allBinaryGameLayerManager) -> i64 {
     l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
     CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(v_this, l_allBinaryGameLayerManager);
     if jt(CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(v_this) == 0) {
@@ -204,32 +204,32 @@ fn CollidableDestroyableDamageableLayer__m_strafeLeft_0(i64 v_this) -> i64 {
 fn CollidableDestroyableDamageableLayer__m_strafeRight_0(i64 v_this) -> i64 {
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_fire_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_special1_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_special2_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_special3_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_special4_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_special5_2__pOO(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     return 0;
@@ -250,35 +250,35 @@ fn CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(i64 v_this, i64 p_xA
     l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent, i64 p_xAnalogValue) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent, i64 p_xAnalogValue) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent, i64 p_xAnalogValue) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(i64 v_this, i64 p_layerManager, i64 p_gameKeyEvent, i64 p_xAnalogValue) -> i64 {
     l_layerManager: i64 = p_layerManager;
     l_gameKeyEvent: i64 = p_gameKeyEvent;
     l_xAnalogValue: i64 = p_xAnalogValue;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(i64 v_this, i64 p_destroyedEvent) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(i64 v_this, i64 p_destroyedEvent) -> i64 {
     l_destroyedEvent: i64 = p_destroyedEvent;
     return 0;
 }
 fn CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(i64 v_this) -> i64 {
     return CollidableDestroyableDamageableLayer__uget_pickupBehavior(v_this);
 }
-fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(i64 v_this, i64 p_pickupBehavior) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(i64 v_this, i64 p_pickupBehavior) -> i64 {
     l_pickupBehavior: i64 = p_pickupBehavior;
     CollidableDestroyableDamageableLayer__uset_pickupBehavior(v_this, l_pickupBehavior);
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_addPart_1__pO(i64 v_this, i64 p_pickedUpLayerInterfaceFactoryInterface) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(i64 v_this, i64 p_pickedUpLayerInterfaceFactoryInterface) -> i64 {
     l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
     return 0;
 }
-fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(i64 v_this, i64 p_partInterfaceArray) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(i64 v_this, i64 p_partInterfaceArray) -> i64 {
     l_partInterfaceArray: i64 = p_partInterfaceArray;
     CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(v_this, l_partInterfaceArray);
     return 0;
@@ -286,7 +286,7 @@ fn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(i64 v_thi
 fn CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(i64 v_this) -> i64 {
     return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(v_this);
 }
-fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(i64 v_this, i64 p_stringBuffer) -> i64 {
+fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(i64 v_this, i64 p_stringBuffer) -> i64 {
     l_stringBuffer: i64 = p_stringBuffer;
     l_commonSeps: i64 = CommonSeps__s_getInstance_0();
     if jexc != 0 {
@@ -311,12 +311,12 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(i64 v_this, i64 
     l_size: i64 = jr_alen(l_groupInterfaceArray);
     {
         l_index: i64 = 0;
-        v_jfirst_N82082: i64 = 1;
+        v_jfirst_N90759: i64 = 1;
         while true {
-            if v_jfirst_N82082 == 0 {
+            if v_jfirst_N90759 == 0 {
                 l_index = ji(l_index + 1);
             }
-            v_jfirst_N82082 = 0;
+            v_jfirst_N90759 = 0;
             if jt(l_index < l_size) == 0 {
                 break;
             }

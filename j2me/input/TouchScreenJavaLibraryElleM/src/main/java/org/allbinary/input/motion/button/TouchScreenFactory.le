@@ -103,7 +103,7 @@ fn TouchScreenFactory__m_setMultiTouchDistinct_1__pZ(i64 v_this, i64 p_multiTouc
 fn TouchScreenFactory__m_isMultiTouchDistinct_0(i64 v_this) -> i64 {
     return TouchScreenFactory__uget_multiTouchDistinct(v_this);
 }
-fn TouchScreenFactory__m_setTouchScreenType_1__pO(i64 v_this, i64 p_touchScreenType) -> i64 {
+fn TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(i64 v_this, i64 p_touchScreenType) -> i64 {
     l_touchScreenType: i64 = p_touchScreenType;
     TouchScreenFactory__uset_touchScreenType(v_this, l_touchScreenType);
     return 0;

@@ -39,7 +39,7 @@ fn InputPersistance__new_1(i64 p_name) -> i64 {
     }
     return v_this;
 }
-fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> i64 {
+fn InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(i64 v_this, i64 p_abeClientInformation) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
     while true {
@@ -124,7 +124,7 @@ fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> 
                     if jexc != 0 {
                         break;
                     }
-                    l_value = Integer__s_parseInt_1__hS(jm_readUTF_0(l_inputStream));
+                    l_value = Integer__s_parseInt_1__hU(jm_readUTF_0(l_inputStream));
                     if jexc != 0 {
                         break;
                     }
@@ -204,7 +204,7 @@ fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> 
                 if jexc != 0 {
                     break;
                 }
-                jm_add_1__hU(InputPersistance__uget_idList(v_this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+                jm_add_1__hU__xInteger(InputPersistance__uget_idList(v_this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
                 if jexc != 0 {
                     break;
                 }
@@ -225,7 +225,7 @@ fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> 
         }
     }
     {
-        v_jsave_N72892: i64 = jexc;
+        v_jsave_N68808: i64 = jexc;
         jexc = 0;
         if jt(l_recordStore != 0) {
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(v_this)), v_this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(v_this)));
@@ -238,7 +238,7 @@ fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> 
             }
         }
         if jexc == 0 {
-            jexc = v_jsave_N72892;
+            jexc = v_jsave_N68808;
         }
     }
     if jexc != 0 {
@@ -246,7 +246,7 @@ fn InputPersistance__m_loadAll_1__pO(i64 v_this, i64 p_abeClientInformation) -> 
     }
     return 0;
 }
-fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p_hashtable) -> i64 {
+fn InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(i64 v_this, i64 p_abeClientInformation, i64 p_hashtable) -> i64 {
     l_abeClientInformation: i64 = p_abeClientInformation;
     l_hashtable: i64 = p_hashtable;
     l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -290,12 +290,12 @@ fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p
         l_size: i64 = jr_alen(l_inputObjectArray);
         {
             l_index: i64 = 0;
-            v_jfirst_N76198: i64 = 1;
+            v_jfirst_N72114: i64 = 1;
             while true {
-                if v_jfirst_N76198 == 0 {
+                if v_jfirst_N72114 == 0 {
                     l_index = ji(l_index + 1);
                 }
-                v_jfirst_N76198 = 0;
+                v_jfirst_N72114 = 0;
                 if jt(l_index < l_size) == 0 {
                     break;
                 }
@@ -309,12 +309,12 @@ fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p
                 }
                 {
                     l_index2: i64 = 0;
-                    v_jfirst_N76335: i64 = 1;
+                    v_jfirst_N72251: i64 = 1;
                     while true {
-                        if v_jfirst_N76335 == 0 {
+                        if v_jfirst_N72251 == 0 {
                             l_index2 = ji(l_index2 + 1);
                         }
-                        v_jfirst_N76335 = 0;
+                        v_jfirst_N72251 = 0;
                         if jt(l_index2 < jm_size_0(l_list)) == 0 {
                             break;
                         }
@@ -356,7 +356,7 @@ fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p
         if jexc != 0 {
             break;
         }
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
         if jexc != 0 {
             break;
         }
@@ -371,7 +371,7 @@ fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p
         }
     }
     {
-        v_jsave_N75410: i64 = jexc;
+        v_jsave_N71326: i64 = jexc;
         jexc = 0;
         if jt(l_recordStore != 0) {
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(v_this)), v_this, jgetf_SAVE(InputPersistance__uget_commonStrings(v_this)));
@@ -384,7 +384,7 @@ fn InputPersistance__m_save_2__pOO(i64 v_this, i64 p_abeClientInformation, i64 p
             }
         }
         if jexc == 0 {
-            jexc = v_jsave_N75410;
+            jexc = v_jsave_N71326;
         }
     }
     if jexc != 0 {
