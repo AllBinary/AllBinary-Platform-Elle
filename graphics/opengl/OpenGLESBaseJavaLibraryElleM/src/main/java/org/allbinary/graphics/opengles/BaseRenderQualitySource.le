@@ -1,0 +1,37 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass BaseRenderQualitySource extends Object implements RenderQualitySource
+let BaseRenderQualitySource__sinit: i64 = 0;
+fn BaseRenderQualitySource__clinit() -> i64 {
+    if BaseRenderQualitySource__sinit != 0 {
+        return 0;
+    }
+    BaseRenderQualitySource__sinit = 1;
+    Object__clinit();
+    return 0;
+}
+fn BaseRenderQualitySource__initFields(i64 v_this) -> i64 {
+    return 0;
+}
+fn BaseRenderQualitySource__init_0(i64 v_this) -> i64 {
+    Object__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return BaseRenderQualitySource__initFields(v_this);
+}
+fn BaseRenderQualitySource__new_0() -> i64 {
+    BaseRenderQualitySource__clinit();
+    v_this: i64 = jnew(jcid_BaseRenderQualitySource, jsize_BaseRenderQualitySource);
+    BaseRenderQualitySource__init_0(v_this);
+    if jexc != 0 {
+        return 0;
+    }
+    return v_this;
+}
+fn BaseRenderQualitySource__m_scene_0(i64 v_this) -> i64 {
+    return FrameQuality__sget_NONE();
+}
+fn BaseRenderQualitySource__m_targetMs_0(i64 v_this) -> i64 {
+    return 33;
+}
+
